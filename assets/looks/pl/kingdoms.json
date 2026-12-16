@@ -1,0 +1,100 @@
+{
+  "Map_KingOfNothing": [
+    "Szeroka zielona łąka widziana z góry, otoczona sosnami.",
+    "Trawa jest jasnozielona, ze słabymi ciemniejszymi plamami, a środek jest otwarty.",
+    "Wzdłuż góry biegnie gruby mur z szarych kamieni.",
+    "Wznosi się od lewej krawędzi ku górze, opada do punktu w prawym górnym rogu, po czym znów wspina się do prawej krawędzi.",
+    "Ciemnozielone sosny rosną gęsto po lewej stronie i wzdłuż dołu.",
+    "Kolejne sosny stoją luźną grupą po prawej i u podnóża muru, a wśród drzew widać kilka niskich, okrągłych krzewów.",
+    "W lewym dolnym rogu leży niebieskie jezioro o czerwonobrązowym brzegu, a przy samej lewej krawędzi stoi szary głaz.",
+    "Światło jest miękkie i zielone, a w powietrzu unoszą się drobne żółte punkciki."
+  ],
+  "Map_KingOfSpells": [
+    "Ciemne fioletowoniebieskie pole nocą, z szerokim płatem bladego bruku pośrodku.",
+    "Bruk to liliowoszary kamień, popękany i wyszczerbiony na brzegach, z małymi kępkami trawy między płytami.",
+    "Wokół niego ziemię pokrywa ciemna niebieskofioletowa trawa.",
+    "Skupiska wysokich, jaskrawoniebieskich kryształów stoją wokół brzegów pola: kilka po lewej, rząd wzdłuż góry, trzy duże po prawej i parę wzdłuż dołu.",
+    "W trawie rosną małe, skręcone rośliny, w większości turkusowe, a kilka ciemnoczerwonych.",
+    "W lewym górnym i prawym górnym rogu wzdłuż krawędzi biegną ciemne kamienne mury z cienkimi niebieskimi pęknięciami, a za nimi leży płaska szarobrązowa ziemia.",
+    "Światło jest przyćmione i chłodne, w głębokim błękicie i fiolecie."
+  ],
+  "Map_KingOfGreed": [
+    "Szeroki, otwarty obszar złotego piasku, pokryty rzędami falistych pomarańczowych linii.",
+    "Dwa długie, niskie mury z płowego kamienia biegną wzdłuż lewej górnej i prawej górnej krawędzi.",
+    "Każdy ma rząd łukowatych otworów i płaski chodnik na górze z oliwkowozieloną lamówką.",
+    "Róg trzeciego muru wystaje od lewej krawędzi, niżej.",
+    "Kilka brązowych skał leży do połowy zagrzebanych w piasku.",
+    "Po lewej, zapadnięta w piasek aż po pierś, tkwi duża, ciężka postać w kolorze piasku, z okrągłą twarzą i otwartą dłonią uniesioną z piasku po każdej stronie.",
+    "Blisko dołu z piasku sterczy pojedyncza dłoń, a w prawym dolnym rogu druga na wpół zagrzebana postać leży przechylona na boku.",
+    "Światło jest ciepłe i złote, najjaśniejsze pośrodku."
+  ],
+  "Map_KingOfBlood": [
+    "Jałowa równina z czerwonobrązowej ziemi, z dużym płatem popękanych kamiennych płyt pośrodku.",
+    "Płyty są ciemne, czerwonobrązowe, popękane i nierówne na brzegach, a między nimi rosną małe suche pomarańczowe kępki trawy.",
+    "Kilka pęknięć w jego lewym dolnym rogu żarzy się pomarańczowoczerwono.",
+    "Wokół stoją powykręcane drzewa bez liści, o ciemnych pniach z jaskrawoczerwonymi smugami.",
+    "Cztery stoją po lewej stronie, rząd wzdłuż góry, dwa w prawym górnym rogu i grupa wzdłuż dołu.",
+    "Ciemnoczerwone plamy z pomarańczowymi cętkami leżą na ziemi blisko góry i przy prawej krawędzi, a po lewej jest mały, okrągły dół.",
+    "W lewym górnym i prawym górnym rogu biegną ciemnoczerwone kamienne mury z małymi czaszkami wśród kamieni.",
+    "Światło jest przyćmione i czerwone, a miejsce suche i martwe."
+  ],
+  "Map_KingOfNature": [
+    "Mglista polana w starym lesie, z szerokim płatem bladego niebieskozielonego mchu pośrodku.",
+    "Na brzegach polany rośnie ciemniejsza zielona trawa.",
+    "Wokół stoją duże drzewa z grubymi niebieskoszarymi pniami w pierścieniach i z korzeniami rozpostartymi po ziemi.",
+    "W korze wielu pni osadzone są małe, blade, okrągłe twarze o ciemnych oczach.",
+    "Każde drzewo ma płaską, rozłożystą koronę z jaskrawozielonych liści.",
+    "Drzewa tłoczą się wzdłuż góry i po lewej stronie, a jedno wysokie, cienkie drzewo stoi nieco przed nimi.",
+    "Kilka kolejnych stoi w prawym górnym rogu, a rząd drzew biegnie wzdłuż dołu.",
+    "Światło jest przyćmione, niebieskozielone, a miejsce ciche."
+  ],
+  "Map_KingOfNomads": [
+    "Szeroka, blada równina oszronionej ziemi, usiana dużymi ciemnymi głazami.",
+    "Ziemia jest bladoszaroniebieska, z delikatnymi zaspami i smugami.",
+    "Głazy są ciemnoszarozielone, z wyrzeźbionymi we wzór wirami i z warstewką szronu na wierzchu.",
+    "Duże stoją w lewym górnym rogu, u góry, w prawym górnym rogu i przy prawej krawędzi.",
+    "Mniejsze, zaokrąglone leżą na lewo od środka, w lewym dolnym rogu i wzdłuż dołu, a duży płaski głaz leży pośrodku u dołu.",
+    "Cienka, spiczasta skała stoi na prawo od środka, bliżej góry.",
+    "Przy lewej krawędzi ciemna turkusowa woda wcina się w ląd w dwóch miejscach, a wzdłuż jej brzegu biegną blade pasy.",
+    "Światło jest zimne i blade, najjaśniejsze pośrodku, a w powietrzu unoszą się małe jasne punkciki."
+  ],
+  "Map_KingOfStone": [
+    "Szeroka, blada szara równina pylistej ziemi, otwarta pośrodku.",
+    "Ciemnoszare głazy leżą rozrzucone po jej powierzchni, zaokrąglone i płaskie od góry, większość z nich bliżej brzegów.",
+    "Plamy suchej, kolczastej szarobrązowej trawy leżą tu i ówdzie, niektóre wokół głazów.",
+    "Blisko góry, nieco na prawo od środka, leży niska, okrągła kopuła z ciemnego kamienia, ze stopniowanymi pierścieniami.",
+    "Przy prawej krawędzi trzy okrągłe kamienie o płaskich wierzchach są połączone w skupisko.",
+    "Za równiną, w lewym górnym i prawym górnym rogu oraz w lewym dolnym, leżą stosy dużych, ciemnych, zaokrąglonych skał, rozmyte i przyćmione.",
+    "Światło jest matowe i szare, a miejsce nagie i ciche."
+  ],
+  "Map_KingOfProgress": [
+    "Zakurzona pomarańczowa równina z dużym rombowym płatem bladoróżowej ziemi pośrodku.",
+    "Płat jest pokryty paskami cienkich różowych i kremowych linii.",
+    "Wokół leżą małe brązowe kamienie i blade otoczaki.",
+    "Stosy brązowych worków i skrzyń stoją w obu górnych rogach, w lewym dolnym rogu i wzdłuż dołu.",
+    "Stosy czegoś, co wygląda na duże brązowe metalowe nakrętki, leżą w lewym górnym rogu i po prawej.",
+    "W prawym górnym rogu leży coś, co wygląda na okrągły stos skał: duży blady szary kamień otoczony mniejszymi pomarańczowobeżowymi kamieniami.",
+    "Wygięte ramiona maszyn z pazurami sięgają od lewego górnego rogu, obok tego stosu i przy lewej krawędzi.",
+    "W lewym dolnym rogu cała ciemna maszyna do kopania stoi na pasiastej platformie.",
+    "Światło jest ciepłe i zamglone, pomarańczowe."
+  ],
+  "Map_KingOfTime": [
+    "Podwyższona podłoga z bladofioletowych płytek w drobnej siatce, otwarta pośrodku.",
+    "Jej bliższa krawędź biegnie przez lewą dolną część, gdzie ściana z ciemnych kwadratów siatki opada w czerń.",
+    "Jej dalsza krawędź biegnie wzdłuż prawego górnego rogu, a za nią leży ciemnofioletowe niebo ze słabymi chmurami.",
+    "Duże fioletowe bloki stoją wokół otwartego środka, każdy obrysowany na biało i usiany małymi iskierkami.",
+    "Kilka leży wzdłuż góry, jeden po prawej, parę po lewej i dwa blisko przedniej krawędzi.",
+    "Przy lewej krawędzi i wzdłuż przodu wysokie, wąskie, ciemnofioletowe skrzynie ze spiczastymi wierzchołkami pochylają się pod różnymi kątami.",
+    "Każda ma na froncie świecący biały panel, a wokół niego różową poświatę.",
+    "Światło jest przyćmione i fioletowe, najjaśniejsze pośrodku."
+  ],
+  "Map_MultiplayerEnd": [
+    "Płaska podłoga z gładkiego bladoszarego kamienia, podniesiona nad czarną pustką.",
+    "Wzdłuż lewego górnego rogu długi stopień wznosi się na wyższy poziom, a jego bok jest obłożony szarymi cegłami.",
+    "Wzdłuż prawego górnego rogu niski, podniesiony brzeg biegnie przez całą dalszą krawędź, a za nim jest czerń.",
+    "Bliższa krawędź biegnie przez lewy dół, gdzie podłoga kończy się ciemnym pasem nad czernią.",
+    "Przy krawędziach cienkie kwadratowe płytki leżą wypukło na podłodze, niektóre z małymi pęknięciami, a w niej zapadają się kwadratowe dołki, często obok siebie.",
+    "Otwarty środek jest nagi i gładki.",
+    "Światło jest blade i zimne, najjaśniejsze pośrodku, a ku krawędziom przygasa do ciemnej szarości."
+  ]
+}

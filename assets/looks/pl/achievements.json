@@ -1,0 +1,399 @@
+{
+  "1. HisWinningness": [
+    "Puchar z dwoma zakrzywionymi uchwytami na krótkiej nóżce.",
+    "Stoi na prostokątnej podstawie z małym ciemnym znakiem z przodu, nad cienką belką."
+  ],
+  "10. CrossBoard": [
+    "Coś, co wygląda na kuszę widzianą z boku, z szeroką kolbą skierowaną w lewo.",
+    "Jej zakrzywiony łuk wygina się nad prawym końcem kolby i opada za nią, nad krótką belką."
+  ],
+  "11. Alibaba": [
+    "Zakrzywiony miecz stojący czubkiem do góry, z ostrzem wyginającym się ku czubkowi w prawym górnym rogu.",
+    "U jego podstawy jest krótki jelec, nad obrysowaną rękojeścią."
+  ],
+  "12. DieHard": [
+    "Okrągły znak zakazu: gruby pierścień przecięty belką z lewego górnego rogu do prawego dolnego.",
+    "Za belką jest coś, co wygląda na małą czaszkę."
+  ],
+  "13. Ratticus": [
+    "Głowa gryzonia widziana z przodu, z dwoma dużymi, okrągłymi uszami u góry.",
+    "Ma małe ciemne oczy i cienkie wąsy rozchodzące się na dole."
+  ],
+  "14. DeckedUp": [
+    "Szeroki pas zachodzących na siebie rombów, leżących obok siebie.",
+    "Ich powierzchnie pokrywa ciemna szachownicowa kratka."
+  ],
+  "15. KingOfRecycling": [
+    "Trzy grube strzałki ułożone w luźny pierścień, każda wskazuje na następną."
+  ],
+  "16. Esoteric": [
+    "Pięcioramienna gwiazda, lekko przechylona, tak że jedno ramię wskazuje w górę i trochę w prawo."
+  ],
+  "17. Wonderwall": [
+    "Ceglany mur z sześciu rzędów.",
+    "Cegły w każdym rzędzie są przesunięte względem rzędu powyżej, z ciemnymi szczelinami między nimi."
+  ],
+  "18. JustOneMore": [
+    "Kwadratowa spirala z grubych linii, zwijająca się do środka.",
+    "W środku kończy się krótką, zagiętą strzałką wskazującą w prawo."
+  ],
+  "19. KingsWithoutBorders": [
+    "Koło wypełnione cienkimi, krzyżującymi się liniami.",
+    "Mała korona z ostrymi zębami leży w poprzek jego środka."
+  ],
+  "2. TrueRoyalty": [
+    "Korona z pięcioma ostrymi zębami o nierównej wysokości, środkowy jest najwyższy.",
+    "Pod jej szerokim obręczem biegnie cienka belka."
+  ],
+  "20. Edgelord": [
+    "Para kwadratowych okularów przeciwsłonecznych z ciemno obwiedzionymi szkłami, połączonymi krótkim mostkiem.",
+    "Obie zausznice wznoszą się ukośnie w górę i w lewo."
+  ],
+  "21. OneDollarShort": [
+    "Liczba 29 zapisana grubymi, kanciastymi cyframi.",
+    "Pod każdą cyfrą biegnie cienka belka."
+  ],
+  "22. Meatgrinder": [
+    "Wysoki, zaokrąglony owal z cienką pionową belką wzdłuż lewej strony.",
+    "Trzy równoległe cienkie belki biegną w prawo od jego górnej krawędzi, a potem zakręcają prosto w dół."
+  ],
+  "23. PieceOfCake": [
+    "Klinowaty kawałek ciasta, wskazujący w lewy górny róg.",
+    "Jego skośna góra jest obrysowana, a grubszy koniec ma widoczne ułożone warstwy."
+  ],
+  "24. SuicideSquad": [
+    "Siedem małych, okrągłych bomb, a przynajmniej tak to wygląda, rozrzuconych w luźnych rzędach.",
+    "Każda ma krótki lont wygięty w górę i w lewo od wierzchu."
+  ],
+  "25. NothingLeftToDo": [
+    "Mała korona z trzema zębami u góry.",
+    "Pod nią cienkie kreski tworzą wzruszenie ramion: mała twarz między zakrzywionymi nawiasami, z rękami zgiętymi w górę po obu stronach."
+  ],
+  "26. ToxicRelationship": [
+    "Serce rozdzielone na dwie części wzdłuż postrzępionego pęknięcia.",
+    "Prawa połowa jest przesunięta w górę i oddalona od lewej."
+  ],
+  "27. Crownmaxxing": [
+    "Wysoka korona z pięcioma ostrymi zębami, środkowy jest najwyższy.",
+    "Jej obręcz ma na dole rząd małych ciemnych wcięć, nad linią z kropek."
+  ],
+  "28. FlushKinda": [
+    "Sześć małych, kanciastych elementów ułożonych w luźny owalny pierścień.",
+    "Przerwy oddzielają każdy element od następnego, a jeden element leży samotnie na dole."
+  ],
+  "29. DoubleDragon": [
+    "Dwie rogate głowy obok siebie, widziane z przodu.",
+    "Każda ma dwa krótkie rogi, ciemne oczodoły i wąski pysk z dwiema dziurkami nosa."
+  ],
+  "3. Cheapskate": [
+    "Coś, co wygląda na żarówkę, z dużą okrągłą górą zwężającą się w szyjkę o prostych bokach.",
+    "Cienka belka leży pod jej podstawą."
+  ],
+  "30. MigrationMigraine": [
+    "Okrągły węzełek przywiązany do górnego końca długiego kija.",
+    "Kij biegnie ukośnie w dół w prawy dolny róg, a związane końce węzełka sterczą obok niego."
+  ],
+  "31. MigrationMigraine 1": [
+    "Kanciasty kształt na krótkich nogach, z ciemną szczeliną przez środek.",
+    "Zaokrąglona wypukłość wznosi się w jego prawym górnym rogu, a krótsza wystaje z jego prawej strony."
+  ],
+  "32. Timerelapse": [
+    "Gruba okrągła strzałka biegnąca dookoła pierścienia.",
+    "Kończy się dużym grotem w lewym dolnym rogu, skierowanym w lewo.",
+    "Mniejszy zwinięty kształt znajduje się wewnątrz pierścienia."
+  ],
+  "33. NobelPrize": [
+    "Okrągły medal z małą głową w ciemnym obrysie blisko środka.",
+    "Dwie zakrzywione gałązki wznoszą się wzdłuż jego lewej dolnej i prawej dolnej krawędzi."
+  ],
+  "34. Achievement_MyEnemy": [
+    "Bęben z owalną obręczą na górze.",
+    "Ciemne, krzyżujące się sznury tworzą duże X na przodzie jego okrągłego korpusu."
+  ],
+  "35. KingOfKings": [
+    "Duża korona w zarysie z pięcioma zębami, środkowy jest najwyższy i zakończony ostrym łukiem.",
+    "Rząd kropek biegnie wzdłuż jej obręczy, nad cienką belką."
+  ],
+  "36. YourGrindness": [
+    "Duża sterta wznosząca się ku szczytowi po prawej.",
+    "Po jej lewej stronie stoi mała figurka z kresek, z okrągłą obrysowaną głową, pochylona ku stercie."
+  ],
+  "37. Agnostic": [
+    "Dziewięć małych znaków zapytania rozrzuconych w luźnych rzędach."
+  ],
+  "38. WallStreet": [
+    "Mały kształt domu ze spadzistym dachem i ciemno obrysowanym frontem.",
+    "Po obu jego stronach stoją dwie wysokie, zaokrąglone bryły, a prawa zakrzywia się u góry."
+  ],
+  "39. SuburbanKing": [
+    "Dziewięć małych pięcioramiennych gwiazd ułożonych w romb.",
+    "Rzędy mają od góry do dołu jedną, dwie, trzy, dwie i jedną gwiazdę."
+  ],
+  "4. KingOfTheHill": [
+    "Mała wieża zamkowa z blankami i ciemnym oknem stoi na szczycie szerokiej kopuły.",
+    "Dwa płaskie pasy biegną pod kopułą."
+  ],
+  "40. ForScraps": [
+    "Żebrowany kosz, otwarty u góry, z kupą odpadków wznoszącą się z niego i zakrzywiającą w lewo.",
+    "Mały okrągły kawałek leży przy jego prawym dolnym rogu."
+  ],
+  "41. MehWhatever": [
+    "Słowo MEH z kropką, zapisane wysokimi, kanciastymi wielkimi literami."
+  ],
+  "42. Babylon": [
+    "Schodkowa, spiczasta wieża zwężająca się ku cienkiej iglicy na górze.",
+    "Wznosi się z szerokiej podstawy, pod którą jest płaski pas."
+  ],
+  "43. BoaredToDeath": [
+    "Luźne skupisko zaokrąglonych kształtów i zakrzywionych haczyków.",
+    "Pośród nich są trzy małe pierścienie z ciemnymi środkami, a z dołu wystaje krótka belka skierowana w dół."
+  ],
+  "44. SelfSufficient": [
+    "Dwie grube zakrzywione strzałki tworzą pierścień, z przerwami między nimi po prawej i w lewym dolnym rogu.",
+    "Dolna strzałka kończy się dużym grotem w lewym dolnym rogu."
+  ],
+  "45. Spoiled": [
+    "Zaokrąglone ciało z czterema długimi, cienkimi liniami ciągnącymi się w lewy dół.",
+    "Cienka łodyga wznosi się z jego prawej strony i kończy się małym zawijasem."
+  ],
+  "46. TheSpireSlays": [
+    "Okrągły kształt z krótkimi promieniami rozchodzącymi się wokół.",
+    "Znajduje się nad szerokim, spiczastym kopcem z wąskim szczytem."
+  ],
+  "47. StardewKingdom": [
+    "Pulchny ptak siedzący zwrócony w prawo, z krótkim dziobem i ciemnym okiem.",
+    "Jego ogon jest uniesiony po lewej, a pod spodem widać dwie krótkie stopy."
+  ],
+  "48. GlobalWarmer": [
+    "Okrągły globus z ciemnymi lądami.",
+    "Płomienie wznoszą się z jego górnej krawędzi w rzędzie postrzępionych języków."
+  ],
+  "49. ColdColdHeart": [
+    "Serce z krótkimi kroplami zwisającymi z dolnej krawędzi, niektóre dłuższe od innych."
+  ],
+  "5. TowerDefense": [
+    "Wieża z blankami wznosi się pośrodku.",
+    "Niskie mury rozchodzą się od jej podstawy w lewo i w prawo, zakręcając w kanciaste, labiryntowe zakręty."
+  ],
+  "50. FlashMob": [
+    "Dwie małe postacie obok siebie na płaskiej podstawie.",
+    "Lewa jest wysoka i spiczasta, prawa jest niższa, z okrągłą głową i ciemnymi oczami."
+  ],
+  "51. Adventurer": [
+    "Plecak z zaokrągloną górną klapą oznaczoną małym krzyżykiem i małym pierścieniem.",
+    "Kwadratowa kieszeń zakrywa dolną część przodu."
+  ],
+  "52. BountyHunter": [
+    "Papierowy zwój, zwinięty na górnej i dolnej krawędzi.",
+    "Pokrywają go rzędy ciemnych znaków, z małym pierścieniem blisko prawego dolnego rogu."
+  ],
+  "53. Voyager": [
+    "Stożek leżący na boku, wąski i rozszerzony po lewej.",
+    "Rozszerza się do dużego, okrągłego końca po prawej, oznaczonego owalnym obrysem i kropką."
+  ],
+  "54. TimeBender": [
+    "Krzywa tarcza zegara z nierównym, wybrzuszonym obramowaniem.",
+    "Dwie wskazówki schodzą się pośrodku, a krótkie kreski podziałki biegną wzdłuż krawędzi."
+  ],
+  "55. Collector": [
+    "Prostokątny panel z ciemnym kwadratowym okienkiem blisko góry i krótkimi ciemnymi liniami pod nim.",
+    "Znajduje się w szerszej ramie z zaokrąglonymi elementami po bokach."
+  ],
+  "56. NowWhat": [
+    "Korona z postrzępioną górną krawędzią nad gładką twarzą.",
+    "Dwie krótkie, ukośne kreski tworzą jej oczy, a płaska, zgięta linia usta."
+  ],
+  "57. TheConqueror": [
+    "Mała figurka z kresek stoi obok masztu z flagą powiewającą w prawo.",
+    "Oba stoją na schodkowym podeście nad kilkoma płaskimi liniami."
+  ],
+  "58. UnitedWeLag": [
+    "Mały rycerz złożony z oddzielnych części z przerwami między nimi.",
+    "Ma kwadratowy hełm, miecz skierowany w lewo, tarczę po prawej i dwie zgięte nogi."
+  ],
+  "59. ByAWhisker": [
+    "Ciasto z rzędem cienkich świeczek na wierzchu.",
+    "Ciemny znak jest na jego przodzie, a samo stoi na talerzu nad płaską belką."
+  ],
+  "6. LikeSardines": [
+    "Prostokątna puszka z grubym brzegiem, przechylona na rogu.",
+    "Ryba leży na jej wieczku, głową i kropką oka w prawym górnym rogu, a ogonem w lewym dolnym."
+  ],
+  "60. MasterOfNine": [
+    "Coś, co wygląda na grubą cyfrę 9, z główką w prawym górnym rogu z małym okrągłym otworem.",
+    "Jej ogon zwija się w dół, w poprzek dołu i w górę lewej strony."
+  ],
+  "61. ItsATrap": [
+    "Mała figurka z kresek z rozłożonymi rękami stoi nad długą platformą z ułożonych belek.",
+    "Po prawej rząd krótkich kolców kończy się wyższym słupkiem."
+  ],
+  "62. Smurf": [
+    "Głowa pod dużą, obwisłą czapką, której czubek zawija się w prawo.",
+    "Pod rondem ciemny pas mieści mały nos nad szeroką, zaokrągloną brodą."
+  ],
+  "63. ThisGameSucks": [
+    "Wysoki kosz na śmieci z otwartą owalną górą i cienkim brzegiem.",
+    "Na jego dolnym przodzie jest coś, co wygląda na symbol recyklingu z trzech strzałek."
+  ],
+  "64. Ragequitter": [
+    "Szeroki, postrzępiony kształt przechylony w górę w prawo, z poszarpanymi kolcami wzdłuż dolnej krawędzi.",
+    "Dwie krótkie, ukośne kreski unoszą się nad nim."
+  ],
+  "65. TheFellowship": [
+    "Cztery postacie w kapturach stłoczone razem.",
+    "Trzy stoją z tyłu: środkowa w wysokim, spiczastym kapeluszu, lewa trzyma laskę.",
+    "Niższa postać stoi z przodu."
+  ],
+  "66. ChaoticGood": [
+    "Okrągła twarz z ogromnym, szeroko otwartym uśmiechem.",
+    "Jej oczy są zwężone w wąskie, skośne kształty."
+  ],
+  "67. YoureSoCrazy": [
+    "Okrągła twarz z różnymi oczami: małą kropką po lewej i dużym pierścieniem z źrenicą po prawej.",
+    "Jej uśmiechnięte usta mają wystawiony język."
+  ],
+  "68. BalanceMyA": [
+    "Duża, zaokrąglona postać z małą głową na górze.",
+    "Dłoń spoczywa po jej lewej, a kciuk sterczy w górę po prawej.",
+    "Jej dół to dwie zaokrąglone połowy."
+  ],
+  "69. GamblingProblem": [
+    "Okrągły żeton z pierścieniem krótkich ciemnych kresek rozmieszczonych wokół krawędzi.",
+    "Ciemne koło jest pośrodku."
+  ],
+  "7. SirSpendsALot": [
+    "Okrągły worek związany przy szyi, z rozszerzoną, otwartą górą.",
+    "Małe kwadratowe monety wylatują z niego w lewy górny róg, a cienka belka leży pod spodem."
+  ],
+  "70. SmellsLikeMeta": [
+    "Cienkie promienie rozchodzą się w dół od punktu na górze nad małym, kanciastym robotem.",
+    "Ma kwadratową twarz, szeroki korpus, klockowate ręce i dwie krótkie stopy."
+  ],
+  "71. Sacrilege": [
+    "Mała figurka z kresek ze znakiem zapytania nad głową stoi w lewym dolnym rogu.",
+    "Obok niej stoi wysoki, oprawiony panel z ułożonych belek, pod przerywaną linią."
+  ],
+  "72. BigGuy": [
+    "Duża, masywna postać narysowana zarysem, stojąca przodem.",
+    "Ma małą głowę, szerokie ramiona, długie ręce zwisające po bokach i grube nogi."
+  ],
+  "73. BadMove": [
+    "Dwie proste postacie stoją obok siebie, zwrócone przodem.",
+    "Lewa jest łysa, z kropką oka i uśmiechem.",
+    "Prawa ma długie włosy i ciemną pierś."
+  ],
+  "74. TheGreatUnifier": [
+    "Masywna, kolczasta postać zwrócona przodem.",
+    "Dwa krótkie szpice wznoszą się z jej głowy, która ma małe ciemne oczy.",
+    "Grube ręce sięgają na boki nad dwiema krótkimi nogami."
+  ],
+  "75. GoatFarmer": [
+    "Głowa zwierzęcia o długim pysku widziana z przodu, z dwoma małymi zakrzywionymi rogami i długimi uszami skierowanymi na zewnątrz.",
+    "Jej twarz ma ciemne oczy i ciemny pysk."
+  ],
+  "76. DeathCheater": [
+    "Wysoki, wąski stożek z małym sercem na czubku.",
+    "Cztery małe serca otaczają go, po dwa z każdej strony."
+  ],
+  "77. ItsSuperEffective": [
+    "Dwie grube belki krzyżują się w duże X.",
+    "Małe kapturki w kształcie litery T znajdują się nad górnymi końcami.",
+    "Krótkie słupki z zaokrąglonymi czubkami stoją obok dolnych końców."
+  ],
+  "78. Infestation": [
+    "Duża, zaokrąglona bryła leży pośrodku, a mniejsze wokół niej.",
+    "Wiele małych kwadratowych kropek jest rozsypanych nad stosem."
+  ],
+  "79. BarrenLand": [
+    "Piętrowy tort narysowany zarysem, każde piętro szersze od tego nad nim.",
+    "Mała kopuła leży na wierzchu, a frędzlowany pas biegnie wokół dolnego piętra."
+  ],
+  "8. SpeedRun": [
+    "Coś, co wygląda na stoper: okrągły korpus z krótkim przyciskiem na górze.",
+    "Na jego prawej połowie dwie ciemne wskazówki schodzą się w punkt zwrócony w lewo."
+  ],
+  "80. Roadrunner": [
+    "Cienki ptak w biegu, z długą szyją sięgającą do głowy z czubkiem w prawym górnym rogu.",
+    "Dwie długie nogi z rozłożonymi palcami wyciągają się pod jego ciałem."
+  ],
+  "81. WelcomeToMyCrib": [
+    "Zamek z centralną wieżą główną między dwiema wieżami, wszystkie zwieńczone blankami.",
+    "Wieża główna ma ciemne okno blisko góry i łukowatą bramę poniżej."
+  ],
+  "82. Shrekmate": [
+    "Mała postać z dwiema czułkami stoi na szerokiej desce, prawdopodobnie szachownicy.",
+    "Rzędy małych ciemnych kwadratów pokrywają jej powierzchnię, każdy rząd przesunięty względem następnego."
+  ],
+  "83. AllIn": [
+    "Mały budynek sklepu z rzędem liter wzdłuż dachu.",
+    "Dwa szerokie ciemne okna przecinają jego front, nad drzwiami i trzema małymi oknami."
+  ],
+  "84. EveryonesACritic": [
+    "Małe czworonożne zwierzę z okrągłym ciałem stoi w lewym górnym rogu.",
+    "W prawym dolnym rogu osoba w zapiętym płaszczu ma wykrzyknik nad głową."
+  ],
+  "85. CrossEyed": [
+    "Szeroka uśmiechnięta twarz bez obrysu.",
+    "Dwie płaskie brwi znajdują się nad dwojgiem owalnych oczu z ciężkimi górnymi powiekami, a pod nimi biegnie szeroki, zakrzywiony uśmiech."
+  ],
+  "86. Taylorism": [
+    "Wąska wieża z cienką iglicą stoi po lewej, z rzędami ciemnych okien nisko.",
+    "Długa belka z pionowymi ząbkami biegnie w prawo od jej środka."
+  ],
+  "87. GreatLeap": [
+    "Trzy wysokie budynki obok siebie.",
+    "Lewy ma poziome pasy, środkowy ukośne pasy i antenę, a niższy prawy kolumnę okien."
+  ],
+  "88. Brrrrrrrt": [
+    "Wiele krótkich, poziomych kresek rozsypanych po całym polu, lecących w prawo.",
+    "Kilka dłuższych belek jest po lewej stronie, a jedna kończy się małym pierścieniem."
+  ],
+  "89. Overkill": [
+    "Figurka z kresek kroczy w prawo, trzymając duży klocek uniesiony za głową.",
+    "Małe kropki rozsypują się za nią, a mały kwadrat z ciemną twarzą znajduje się obok."
+  ],
+  "9. BeefedUp": [
+    "Napięte ramię z wypukłym bicepsem w prawym dolnym rogu.",
+    "Przedramię zwija się w górę do pięści na górze, a cienka belka biegnie pod spodem."
+  ],
+  "90. TheDevsRiggedMyRng": [
+    "Kostka do gry widziana z rogu, z trzema widocznymi ściankami.",
+    "Każda widoczna ścianka ma jedno ciemne oczko."
+  ],
+  "91. DesperateMeasures": [
+    "Duży kwadrat wypełniony rzędami małych ciemnych szczelin i belek.",
+    "Kolumna ciemnych kropek biegnie w dół jego lewej części, a krótki zygzak jest blisko góry."
+  ],
+  "92. PlanABAndC": [
+    "Mała figurka z okrągłą obrysowaną głową i zakrzywionymi rękami stoi na dole.",
+    "Nad jej głową ułożone są mała czaszka, kwadratowa spirala i iskra w kształcie gwiazdy."
+  ],
+  "93. RakeItIn": [
+    "Balia na krótkich nóżkach, wypełniona stosem małych belek.",
+    "Belki są ułożone w rzędy, które zwężają się ku szczytowi."
+  ],
+  "94. Cursed": [
+    "Dwa grube półksiężyce zakrzywiają się ku sobie, tworząc otwarty pierścień z przerwą u góry.",
+    "Spoczywają na krótkiej, zakrzywionej podstawce nad małą belką."
+  ],
+  "95. FullService": [
+    "Postać z okrągłą głową i ciemnymi oczami stoi za szerokim stołem na dwóch nogach.",
+    "Małe ciemne kształty ciągną się wzdłuż przodu stołu: kubek, kwadrat i skośna belka."
+  ],
+  "96. TheLastOfUs": [
+    "Postać stoi w rozkroku z obiema rękami uniesionymi.",
+    "Duża, szorstka bryła zakrywa jej głowę i ramiona, a małe kropki rozsypują się nad nią."
+  ],
+  "97. DontYouKnowThatYoureToxic": [
+    "Wysoki, zaokrąglony słój z ciemnym brzegiem u góry.",
+    "Ciemny panel z małą twarzą jest na jego przodzie, nad rozsypanymi ciemnymi kropkami i ciemnym kwadratem."
+  ],
+  "98. ChainChainChainReaction": [
+    "Trzy zaokrąglone kształty w rzędzie, każdy mniejszy i wyżej od poprzedniego, od lewej do prawej.",
+    "Cienkie ogniwa łączą je, a dwa większe stoją na obrysowanych podstawach."
+  ],
+  "99. OneTrickPony": [
+    "Mały koń stojący bokiem, zwrócony w prawo.",
+    "Ma krótką grzywę wzdłuż szyi, zwisający ogon i cztery proste nogi."
+  ]
+}

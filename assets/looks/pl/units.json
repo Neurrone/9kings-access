@@ -1,0 +1,789 @@
+{
+  "Archer 1": [
+    "Malutki łucznik stoi po lewej, zwrócony w prawo, z małym łukiem wyciągniętym przed siebie.",
+    "Głowa jest gładka, w średnim odcieniu, bez twarzy, nad szerszym tułowiem.",
+    "Mały występ sterczy w lewym górnym rogu, obok głowy, prawdopodobnie łokieć naciągającej ręki albo kołczan.",
+    "Dwie ciemne nogi stoją na jasnych stopach.",
+    "Łuk to krótka krzywa wybrzuszona w prawo, a jego końce są zagięte z powrotem w stronę łucznika.",
+    "Strzała leży w poprzek jego środka, wycelowana w prawo."
+  ],
+  "Archer 2": [
+    "Malutki łucznik stoi po lewej, zwrócony w prawo, z łukiem wyciągniętym przed siebie.",
+    "Bardzo jasny czubek na głowie to prawdopodobnie czapka.",
+    "Ciemna plamka z przodu twarzy, a mały występ po lewej stronie głowy to prawdopodobnie łokieć naciągającej ręki albo kołczan.",
+    "Niżej szerszy tułów stoi na dwóch ciemnych nogach z jasnymi stopami.",
+    "Łuk to krzywa wybrzuszona w prawo, z jasnymi końcami u góry i u dołu.",
+    "Strzała leży w poprzek jego środka, wycelowana w prawo."
+  ],
+  "Archer 3": [
+    "Malutki łucznik stoi po lewej, zwrócony w prawo, z wysokim łukiem wyciągniętym przed siebie.",
+    "Trzy bardzo jasne kwadraty tworzą nad głową spiczasty szczyt, prawdopodobnie kaptur albo czapkę.",
+    "Ciemna plamka z przodu twarzy, a mały występ po lewej stronie głowy.",
+    "Niżej szerszy tułów stoi na dwóch ciemnych nogach z jasnymi stopami.",
+    "Łuk jest wyższy od łucznika i wybrzusza się w prawo.",
+    "Strzała leży w poprzek jego środka, a jej bardzo jasny grot jest przy łuku."
+  ],
+  "Ballista 1": [
+    "Mała maszyna oblężnicza na podstawie, widziana z boku, prawdopodobnie duża montowana kusza.",
+    "Jej główną częścią jest długa jasna belka, która opada ukośnie z lewej góry do prawej krawędzi, z ciemnym spodem.",
+    "Ciemna nasadka zakrywa lewy górny koniec belki, a pod nią sterczy krótki jasny element.",
+    "Przy prawym końcu stoi pionowo gruby ciemny słup.",
+    "Pod środkiem jasna noga prowadzi w dół do ciemnej podstawy."
+  ],
+  "Ballista 2": [
+    "Mała maszyna oblężnicza na podstawie, widziana z boku, prawdopodobnie duża montowana kusza.",
+    "Jej główną częścią jest długa jasna belka, która opada ukośnie z lewej góry do prawej krawędzi, z ciemnym spodem.",
+    "Ciemna nasadka zakrywa lewy górny koniec, a pod nią sterczy krótki jasny element.",
+    "Wysoki ciemny słup wznosi się na całą wysokość maszyny przy prawym końcu.",
+    "Pod środkiem jasna noga prowadzi w dół do bardzo ciemnej podstawy."
+  ],
+  "Ballista 3": [
+    "Ciężka maszyna oblężnicza na podstawie, widziana z boku, prawdopodobnie duża montowana kusza.",
+    "Jej główną częścią jest długa jasna belka, która opada ukośnie z lewej góry do prawej krawędzi.",
+    "Ciemne krawędzie biegną wzdłuż jej góry i spodu, dzięki czemu belka jest gruba.",
+    "Krótki jasny element sterczy w lewym dolnym rogu.",
+    "Wysoki ciemny słup wznosi się na całą wysokość maszyny przy prawym końcu.",
+    "Pod środkiem jasna noga prowadzi w dół do długiej, szerokiej, bardzo ciemnej podstawy."
+  ],
+  "Boar Enemy 1": [
+    "Krępy dzik w średnim odcieniu, na czterech krótkich nogach, widziany z boku i zwrócony w prawo.",
+    "Jego grzbiet wznosi się stopniami od niskiego zadu do wysokiego karku i głowy.",
+    "Głowa ma ciemne oko, a pod nim, z przodu pyska, jasny kieł.",
+    "Krótki ogon sterczy w górę z zadu, w lewym górnym rogu.",
+    "Brzuch to jasny pas wzdłuż dolnej części tułowia.",
+    "Cztery nogi są u góry jasne, a przy kopytach zacienione, rozstawione w kroku."
+  ],
+  "Boar Enemy 2": [
+    "Długi, niski dzik w średnim odcieniu, na czterech krótkich nogach, widziany z boku i zwrócony w prawo.",
+    "Jego grzbiet wznosi się stopniami od zadu do wysokiej głowy, z jaśniejszym grzbietem na górze.",
+    "Głowa ma ciemne oko i jasny pas biegnący w dół przedniej części twarzy.",
+    "Z pyska sterczą dwa krótkie jasne kły, jeden wyżej, drugi niżej.",
+    "Cienki ogon skośnie unosi się z zadu, w lewym górnym rogu.",
+    "Brzuch to jasny pas, a nogi są u góry jasne, przy kopytach zacienione, rozstawione w kroku."
+  ],
+  "Boar Enemy 3": [
+    "Długi, niski dzik w średnim odcieniu, na czterech krótkich nogach, widziany z boku i zwrócony w prawo.",
+    "Na czubku jego głowy stoją dwa jasne kolce, a trzeci jasny kolec wznosi się nad środkiem grzbietu.",
+    "Jego grzbiet wznosi się stopniami od zadu do głowy.",
+    "Głowa ma ciemne oko i jasny pas biegnący w dół przedniej części twarzy.",
+    "Dwa długie jasne kły wystają z pyska do przodu, jeden wyżej, drugi niżej.",
+    "Cienki ogon skośnie unosi się z zadu, a cztery nogi są jasne z zacienionymi kopytami."
+  ],
+  "Bomber 1": [
+    "Wąska, bardzo ciemna postać stoi prosto, z rękami wyciągniętymi na boki.",
+    "Jej głowa wznosi się w spiczasty kaptur, a pod szczytem jest uskok w prawo.",
+    "Tułów to wysoka ciemna kolumna.",
+    "Z prawej dłoni unosi się w górę i w prawo jasna spirala, prawdopodobnie dym.",
+    "Dwie krótkie ciemne nogi stoją na jasnych stopach."
+  ],
+  "Bomber 2": [
+    "Wąska, bardzo ciemna postać stoi prosto, z rękami wyciągniętymi na boki.",
+    "Jej głowa wznosi się w spiczasty kaptur, a pod szczytem jest uskok w prawo. Mały ciemny kwadrat wisi w powietrzu na prawo od góry postaci.",
+    "Tułów to wysoka ciemna kolumna.",
+    "Przy każdej dłoni jasna zagięta spirala unosi się w górę i od ciała, prawdopodobnie dym.",
+    "Dwie krótkie ciemne nogi stoją na jasnych stopach."
+  ],
+  "Bomber 3": [
+    "Wąska, bardzo ciemna postać stoi prosto, z rękami wyciągniętymi na boki.",
+    "Głowa ma mały czubek na górze, a pod nią rozchodzą się szerokie ciemne ramiona.",
+    "Tułów to wysoka ciemna kolumna.",
+    "Przy każdej dłoni jasna zagięta spirala unosi się w górę i od ciała, prawdopodobnie dym.",
+    "Mały jasny kwadrat wisi w powietrzu nad każdą spiralą.",
+    "Dwie krótkie ciemne nogi stoją na jasnych stopach."
+  ],
+  "Defender 1": [
+    "Niski, szeroki rycerz widziany z przodu, trzymający po bokach po jednej wysokiej ciemnej tarczy.",
+    "Hełm jest ciemny, wewnątrz niego widać twarz w jasną i średnią szachownicę, a pod nią ciemny nałęcznik.",
+    "Jasne ramiona wystają z barków nad górnymi krawędziami tarcz.",
+    "Tułów jest jasny, z zacienioną piersią.",
+    "Niżej stoją dwie krótkie ciemne nogi.",
+    "Lewa tarcza przylega do ciała, a prawa stoi trochę z boku."
+  ],
+  "Defender 2": [
+    "Niski, szeroki rycerz widziany z przodu, trzymający po bokach po jednej ciemnej tarczy.",
+    "Hełm ma ciemne boki, twarz w jasną i średnią szachownicę, a pod twarzą ciemny nałęcznik.",
+    "Jasne ramiona wystają z barków nad górnymi krawędziami tarcz.",
+    "Tułów jest jasny, z zacienioną piersią i bardzo ciemnym pasem w talii.",
+    "Niżej stoją dwie krótkie ciemne nogi.",
+    "Prawa tarcza jest szersza od lewej."
+  ],
+  "Defender 3": [
+    "Niski, szeroki rycerz widziany z przodu, trzymający po bokach po jednej wysokiej, bardzo ciemnej tarczy.",
+    "Hełm ma bardzo ciemne boki, twarz w szachownicę i bardzo ciemny nałęcznik pod twarzą.",
+    "Jasne ramiona wystają z barków nad górnymi krawędziami tarcz.",
+    "Tułów jest jasny, z zacienioną piersią.",
+    "Szeroki, bardzo ciemny pas przecina talię i łączy się z lewą tarczą.",
+    "Niżej stoją dwie krótkie ciemne nogi, a obie tarcze sięgają aż do ziemi."
+  ],
+  "Demon 1": [
+    "Bardzo ciemny demon widziany z przodu, stoi prosto, z szeroko rozpostartymi skrzydłami po obu stronach.",
+    "Z czubka jego głowy wznoszą się dwa proste ciemne rogi, a między nimi jest jasny pas.",
+    "Tułów to wąska ciemna kolumna pośrodku.",
+    "Każde skrzydło wznosi się stopniami do uniesionego końca u góry i ma bardzo ciemną krawędź, a w środku zacienione i jasne pola.",
+    "Niżej stoją dwie cienkie ciemne nogi, a obok lewej jest kilka małych jasnych plamek."
+  ],
+  "Dragon 1": [
+    "Smok w locie, jego ciało biegnie ukośnie z lewej góry w prawy dół.",
+    "Długa szyja prowadzi do małej głowy w prawym dolnym rogu, która ma ciemne oko, a za nią unosi się cienki jasny kolec.",
+    "Dwa duże skrzydła w średnim odcieniu są rozpostarte, jedno unosi się w prawo w górę, drugie sięga w lewo.",
+    "Bardzo ciemny hak jest z przodu górnego skrzydła.",
+    "Cienka noga zwisa pod ciałem.",
+    "Ciemny ogon ciągnie się w lewą górę, a wzdłuż jego wierzchu biegnie rząd krótkich kolców."
+  ],
+  "Dwarf 1": [
+    "Niski, szeroki krasnolud widziany z przodu, stoi z rękami wyciągniętymi na boki.",
+    "Hełm ma po bokach zakrzywiony ku górze róg, a pośrodku jasną osłonę nosa, między dwojgiem ciemnych oczu.",
+    "Krótka broda w średnim odcieniu kończy się szpicem na piersi.",
+    "Tułów jest bardzo ciemny, z zacienionymi pasami na ramionach i ciemnymi naramiennikami na nich.",
+    "Zacienione ręce kończą się jasnymi dłońmi.",
+    "Prawa dłoń trzyma bardzo ciemny młot, którego trzonek jest poziomo, a głowica stoi pionowo.",
+    "Niżej stoją dwie zacienione nogi."
+  ],
+  "Dwarf 2": [
+    "Niski, szeroki krasnolud widziany z przodu, stoi z rękami wyciągniętymi na boki.",
+    "Hełm ma po bokach zakrzywiony ku górze róg, a pośrodku jasną osłonę nosa, między dwojgiem ciemnych oczu.",
+    "Szeroka broda w średnim odcieniu zakrywa większość piersi i kończy się szpicem przy talii.",
+    "Tułów jest bardzo ciemny, z zacienionymi pasami i dużymi ciemnymi naramiennikami.",
+    "Zacienione ręce kończą się jasnymi dłońmi.",
+    "Prawa dłoń trzyma bardzo ciemny młot, którego trzonek jest poziomo, a głowica stoi pionowo.",
+    "Niżej stoją dwie zacienione nogi."
+  ],
+  "Dwarf 3": [
+    "Niski, szeroki krasnolud widziany z przodu, stoi z rękami wyciągniętymi na boki.",
+    "Hełm ma po bokach wysoki sterczący róg, a na górze jasny grzebień.",
+    "Jasna osłona nosa biegnie pośrodku, między dwojgiem ciemnych oczu.",
+    "Duża broda w średnim odcieniu zakrywa całą pierś i sięga do talii.",
+    "Tułów jest bardzo ciemny, z zacienionymi pasami i dużymi ciemnymi naramiennikami zakończonymi małymi jaśniejszymi szpicami.",
+    "Zacienione ręce kończą się jasnymi dłońmi, a prawa dłoń trzyma wysoki, bardzo ciemny młot.",
+    "Niżej stoją dwie zacienione nogi."
+  ],
+  "Elf 1": [
+    "Wysoki, szczupły łucznik w średnich i jasnych odcieniach, stoi prosto, a po prawej trzyma wysoki ciemny łuk.",
+    "Głowa jest długa i wąska, a na górze kończy się jednym szpicem, prawdopodobnie kapturem.",
+    "Krótki ciemny element zwisa przy lewym boku ciała, prawdopodobnie kołczan.",
+    "Dwie cienkie nogi stoją rozstawione pod tułowiem.",
+    "Strzała biegnie od piersi w poprzek do łuku.",
+    "Łuk ma wysokość całego łucznika, a jego ciemne końce zaginają się ku niemu u góry i u dołu."
+  ],
+  "Elf 2": [
+    "Wysoki, szczupły łucznik w średnich i jasnych odcieniach, stoi prosto, a po prawej trzyma wysoki ciemny łuk.",
+    "Głowa jest długa i wąska, a na górze kończy się jednym szpicem, prawdopodobnie kapturem.",
+    "Pod głową ramiona rozchodzą się na boki, a krótki ciemny element zwisa przy lewym boku ciała, prawdopodobnie kołczan.",
+    "Dwie cienkie nogi stoją rozstawione pod tułowiem.",
+    "Strzała biegnie od piersi w poprzek do łuku.",
+    "Łuk jest ciemny, z jaśniejszymi końcami zaginającymi się ku łucznikowi."
+  ],
+  "Elf 3": [
+    "Wysoki, szczupły łucznik w jasnych i ciemnych odcieniach, stoi prosto, a po prawej trzyma wysoki łuk w paski.",
+    "Głowa jest długa, wąska i bardzo jasna, a na górze kończy się jednym szpicem, prawdopodobnie kapturem.",
+    "Ciemny element zagina się wokół lewego dołu ciała, prawdopodobnie kołczan, a ciemne linie przecinają pierś.",
+    "Dwie ciemne nogi stoją rozstawione pod tułowiem.",
+    "Strzała biegnie od piersi w poprzek do łuku.",
+    "Łuk ma na całej długości ciemne i jaśniejsze paski, a jego jaśniejsze końce zaginają się ku łucznikowi."
+  ],
+  "Executioner 1": [
+    "Postać w kapturze widziana z przodu, trzyma poziomo przy pasie długą, bardzo ciemną broń.",
+    "Kaptur jest wysoki i jasny, z bardzo jasnym pasem w dolnej części, gdzie widać twarz.",
+    "Pod nim pierś jest ciemna, a jasne ramiona rozchodzą się od barków.",
+    "Lewa ręka zwisa wzdłuż ciała.",
+    "Broń to długi, ciężki drąg sięgający w prawo, prawdopodobnie ostrze, z krótką rękojeścią pod jego lewym końcem.",
+    "Dwie ciemne nogi kończą się jasnymi stopami, prawa jest krótsza."
+  ],
+  "Executioner 2": [
+    "Postać w kapturze widziana z przodu, trzyma poziomo przy pasie długą, bardzo ciemną broń.",
+    "Kaptur jest wysoki i jasny, z bardzo jasnym pasem w dolnej części, gdzie widać twarz.",
+    "Pod nim pierś jest ciemna, z jasnymi ramionami i ciemnymi naramiennikami na obu końcach.",
+    "Lewa ręka, ciemna, zwisa wzdłuż ciała.",
+    "Broń to bardzo długi, ciężki drąg sięgający daleko w prawo, prawdopodobnie ostrze, z krótką rękojeścią pod jego lewym końcem.",
+    "Dwie długie ciemne nogi stoją rozstawione."
+  ],
+  "Executioner 3": [
+    "Postać w kapturze widziana z przodu, trzyma poziomo na piersi długą, bardzo ciemną broń.",
+    "Wysoki, jasny kaptur rozszerza się u dołu, z bardzo jasnym pasem, gdzie widać twarz.",
+    "Pod nim pierś jest ciemna, a ciemne naramienniki sterczą po obu stronach.",
+    "Broń to długi drąg sięgający daleko w prawo, gdzie jego koniec skręca prosto w górę, prawdopodobnie głowica topora.",
+    "Krótka rękojeść zwisa pod jego lewym końcem, obok jasnej dłoni.",
+    "Dwie ciemne nogi stoją rozstawione, lewa jest dłuższa."
+  ],
+  "Frog 1": [
+    "Malutka, niska żaba widziana z przodu, szersza niż wysoka.",
+    "Jej ciało to szeroki, ciemny kwadrat pośrodku.",
+    "Dwoje małych jasnych oczu sterczy z góry ciała, po jednym przy każdym rogu, z przerwą między nimi.",
+    "Noga w średnim odcieniu biegnie wzdłuż każdego boku, zaczyna się w połowie wysokości ciała i sięga poniżej niego.",
+    "Przestrzeń pod ciałem, między nogami, jest pusta."
+  ],
+  "Garrison 1": [
+    "Mała, krępa postać zwrócona do przodu, pod szerokim, kopulastym hełmem.",
+    "Jasny hełm zakrywa górną połowę postaci i jest najszerszy przy rondzie.",
+    "Dwa jasne kwadraty leżą wzdłuż ronda, między nimi ciemniejszy kwadrat, a niżej widać wąską twarz.",
+    "Jasny drzewiec przecina ciało ukośnie, od lewego dołu piersi w górę, obok prawego barku, gdzie wystaje w prawo.",
+    "Tułów jest w średnim odcieniu, z małą dłonią po każdej stronie i dwiema jasnymi stopami niżej."
+  ],
+  "Ghost 1": [
+    "Mały, bardzo jasny duch, wyższy niż szeroki, z zaokrągloną górą.",
+    "Dwoje ciemniejszych kwadratowych oczu leży obok siebie blisko czubka głowy.",
+    "Pod nimi ciało biegnie prosto w dół, a przy dole się rozszerza.",
+    "Dolna krawędź jest postrzępiona, przerwy dzielą ją na nierówne pasy, które zwisają w dół.",
+    "Prawa strona ciała jest lekko zacieniona.",
+    "Nie widać rąk ani nóg."
+  ],
+  "Gigafunghi 1": [
+    "Wysoka, ciemna istota grzybowa w piętrach, które rozszerzają się ku dołowi.",
+    "Na górze jest spiczasty kapelusz z dwiema dużymi jasnymi plamami, a jego czubek zwija się w spiralę w prawym górnym rogu.",
+    "Pod szerokim rondem kapelusza jest bardziej zaokrąglone piętro z jasną plamą po każdej stronie.",
+    "Środek zwęża się wokół wysokiego, bardzo ciemnego otworu obramowanego cienkimi jasnymi liniami.",
+    "Niżej ciało rozszerza się w szeroką podstawę z jasnymi plamami.",
+    "Cienkie ciemne korzenie zwijają się w spirale po obu stronach u dołu, a krótkie zwisają w dół."
+  ],
+  "Golem 1": [
+    "Szeroka, ciężka postać, prawie kwadratowa, zwrócona do przodu, na dwóch krótkich ciemnych nogach.",
+    "Na górze siedzi mała, kwadratowa głowa w średnim odcieniu, z ciemnym pasem nad brwiami i dwojgiem jasnych oczu pod nim.",
+    "Szerokie barki w średnim odcieniu rozchodzą się z obu stron głowy, każdy kończy się ciemnym rogiem.",
+    "Pierś i brzuch są bardzo ciemne.",
+    "Grube ciemne ręce zwisają wzdłuż ciała do dużych, kwadratowych pięści w średnim odcieniu na wysokości bioder."
+  ],
+  "Golem 2": [
+    "Szeroka, ciężka postać, szersza niż wysoka, zwrócona do przodu, na dwóch krótkich ciemnych nogach.",
+    "Na górze siedzi mała, kwadratowa głowa w średnim odcieniu, z ciemnym pasem nad brwiami i dwojgiem jasnych oczu pod nim.",
+    "Szerokie barki rozchodzą się z obu stron głowy, a na końcu każdego sterczy w górę i na zewnątrz jasny szpic.",
+    "Pierś i brzuch są bardzo ciemne.",
+    "Grube ciemne ręce zwisają wzdłuż ciała do dużych, kwadratowych pięści w średnim odcieniu na wysokości bioder."
+  ],
+  "Golem 3": [
+    "Szeroka, ciężka, prawie kwadratowa postać, zwrócona do przodu, na dwóch cienkich ciemnych nogach rozstawionych szeroko.",
+    "Na górze siedzi mała, kwadratowa głowa w średnim odcieniu, z ciemnym pasem nad brwiami i dwojgiem jasnych oczu pod nim.",
+    "Szerokie barki rozchodzą się z obu stron głowy, a na zewnętrznym końcu każdego jest duża, schodkowa jasna plama.",
+    "Pierś i brzuch są bardzo ciemne.",
+    "Grube ciemne ręce zwisają do dużych, kwadratowych pięści, a wzdłuż zewnętrznej strony każdej biegnie jasny pasek."
+  ],
+  "Hound 1": [
+    "Mały, ciemny pies stoi bokiem, zwrócony w prawo, z wysoko uniesioną głową.",
+    "Jedno spiczaste ucho stoi na czubku głowy, a pod nim jest bardzo ciemne oko.",
+    "Pysk wystaje w prawo, a pod nim jest jasna plama.",
+    "Tułów jest krótki i poziomy, a krótki ogon sterczy w górę z tyłu, po lewej.",
+    "Widać trzy nogi w średnim odcieniu z ciemnymi łapami: dwie pod tylną połową ciała i jedną pod piersią."
+  ],
+  "Hound 2": [
+    "Długi, niski, ciemny pies stoi bokiem, zwrócony w prawo.",
+    "Wysokie spiczaste ucho stoi z tyłu głowy, a przed nim jest bardzo ciemne oko.",
+    "Jasny pasek biegnie ukośnie w dół przodu głowy do pyska, a pod okiem jest jasna plama.",
+    "Tułów jest długi i poziomy, a krótki ogon sterczy w górę z tyłu, po lewej.",
+    "Pod nim stoją cztery cienkie nogi w średnim odcieniu, trzy z nich mają ciemne łapy."
+  ],
+  "Hound 3": [
+    "Długi, niski, ciemny pies stoi bokiem, zwrócony w prawo, z paskiem w średnim odcieniu wzdłuż grzbietu od ogona do karku.",
+    "Głowa jest przeważnie jasna, z bardzo ciemnym okiem pośrodku i ciemnym uchem stojącym za nim.",
+    "Krawędź w średnim odcieniu biegnie wzdłuż tyłu ucha na kark, a obok niej jest jasny pasek.",
+    "Krótki ogon w średnim odcieniu sterczy w górę z tyłu, po lewej.",
+    "Pod tułowiem stoją cztery cienkie nogi, trzy z nich mają ciemne łapy."
+  ],
+  "Imp 1": [
+    "Mała, bardzo ciemna rogata istota stoi prosto, trzymając po swojej prawej wysoki ciemny drąg.",
+    "Kwadratowa głowa jest w lewym górnym rogu, z krótkim rogiem na czubku.",
+    "Ciemne ramię biegnie prosto w poprzek pod głową ku drągowi.",
+    "Drąg sięga do góry, a blisko jego górnego końca sterczy w prawo krótki hak, prawdopodobnie widły albo włócznia.",
+    "Pod ramieniem dolna część ciała jest jasna, z dwiema krótkimi ciemnymi nogami i szeroką ciemną stopą wzdłuż dołu po lewej."
+  ],
+  "Imp 2": [
+    "Mała, bardzo ciemna rogata istota stoi prosto, trzymając po swojej prawej wysoki ciemny drąg.",
+    "Kwadratowa głowa jest w lewym górnym rogu, z wysokim jasnym rogiem wzdłuż lewego boku i krótkim jasnym rogiem w prawym górnym rogu.",
+    "Ciemne ramię biegnie prosto w poprzek pod głową do drąga, który ma blisko czubka krótki hak, prawdopodobnie widły albo włócznię.",
+    "Pod ramieniem dolna część ciała jest jasna, z dwiema krótkimi ciemnymi nogami i szeroką ciemną stopą wzdłuż dołu po lewej."
+  ],
+  "Imp 3": [
+    "Mała, bardzo ciemna rogata istota stoi prosto, trzymając po swojej prawej wysoki ciemny drąg.",
+    "Trzy wysokie jasne szpice wznoszą się wzdłuż góry.",
+    "Pierwsze dwa to rogi, jeden wzdłuż lewego boku kwadratowej głowy, drugi w jej prawym górnym rogu, a trzeci wieńczy drąg.",
+    "Ciemne ramię biegnie prosto w poprzek pod głową do drąga, który ma blisko czubka krótki hak, prawdopodobnie widły albo włócznię.",
+    "Pod ramieniem dolna część ciała jest jasna, z szeroką ciemną stopą wzdłuż dołu po lewej."
+  ],
+  "Lab Rat 1": [
+    "Małe, długie, niskie zwierzę w jasnym odcieniu stoi bokiem, zwrócone w prawo.",
+    "Jego grzbiet wznosi się w łagodny garb pośrodku i opada ku obu końcom.",
+    "Na prawym końcu głowa ma bardzo ciemne oko, nad nim sterczy jasne ucho, a nos ma ciemny czubek.",
+    "Krótki ciemny koniec ogona wystaje na samym lewym krańcu.",
+    "Pod ciałem stoją dwie krótkie ciemne nogi, jedna blisko środka, druga blisko przodu."
+  ],
+  "Leech 1": [
+    "Gruba istota bez nóg, z niskim, zaokrąglonym ciałem i okrągłym otworem gębowym zwróconym w prawo.",
+    "Ciało jest jasne u góry i w średnim odcieniu u dołu.",
+    "Bardzo ciemna krawędź zakrzywia się wzdłuż tylnego końca po lewej, a ciemny pasek biegnie wzdłuż spodu.",
+    "Na prawym końcu otwór gębowy ma kształt bardzo ciemnego krzyża z bladym zębem w każdym z czterech rogów."
+  ],
+  "Leech 2": [
+    "Gruba istota bez nóg, z długim, niskim, zaokrąglonym ciałem i okrągłym otworem gębowym zwróconym w prawo.",
+    "Ciało jest jasne u góry i w średnim odcieniu u dołu.",
+    "Bardzo ciemna krawędź zakrzywia się wzdłuż tylnego końca po lewej, a ciemny pasek biegnie wzdłuż spodu.",
+    "Na prawym końcu otwór gębowy ma kształt bardzo ciemnego krzyża otoczonego ośmioma bladymi zębami.",
+    "Jeden ząb jest w każdym rogu krzyża, a jeden na końcu każdego ramienia."
+  ],
+  "Leech 3": [
+    "Duża, gruba istota bez nóg, z długim, niskim, zaokrąglonym ciałem i szerokim, okrągłym otworem gębowym zwróconym w prawo.",
+    "Ciało jest jasne u góry i w średnim odcieniu u dołu.",
+    "Bardzo ciemna krawędź zakrzywia się wzdłuż tylnego końca po lewej, a ciemny pasek biegnie wzdłuż spodu.",
+    "Na prawym końcu otwór gębowy to szeroki, bardzo ciemny krążek.",
+    "Blade zęby otaczają jego brzeg, a cztery kolejne leżą wewnątrz, w kwadracie wokół środka."
+  ],
+  "MeatTroll 1": [
+    "Krępa istota z surowego, czerwonego mięsa, zwrócona do przodu, bez szyi i bez wyraźnej twarzy.",
+    "Jej głowa to zaokrąglona kopuła, która przechodzi prosto w szerokie, opadające ramiona.",
+    "Przód jest cętkowany różowoczerwonymi plamami i ciemnoczerwonymi smugami.",
+    "Z każdego ramienia zwisa cienka ręka, odsunięta od ciała i kończąca się ciemniejszym końcem.",
+    "Pod ramionami tułów zwęża się w krótki, gruby kadłub na dwóch przysadzistych nogach.",
+    "Jaśniejszy czerwony pasek biegnie wzdłuż zewnętrznej strony każdej nogi."
+  ],
+  "Mercenary 1": [
+    "Mały żołnierz zwrócony do przodu, z kwadratową tarczą po lewej i wysokim, bardzo ciemnym drągiem stojącym pionowo po prawej, prawdopodobnie włócznią.",
+    "Głowa ma ciemną górę, twarz w średnim odcieniu i bardzo ciemny podbródek.",
+    "Pierś jest jasna, z ciemnym naramiennikiem po lewej.",
+    "Prawa ręka sięga, by chwycić włócznię.",
+    "Tarcza jest w średnim odcieniu, z ciemnym środkiem, i zakrywa dolną część ciała po lewej.",
+    "Dwie ciemne nogi kończą się jasnymi stopami."
+  ],
+  "Mercenary 2": [
+    "Mały żołnierz zwrócony do przodu, z kwadratową tarczą po lewej i wysokim, bardzo ciemnym drągiem po prawej, prawdopodobnie włócznią.",
+    "Głowa ma twarz w średnim odcieniu, ciemny hełm zakrywający górę i prawą stronę oraz bardzo ciemny podbródek.",
+    "Duży ciemny naramiennik zakrywa lewy bark, a pierś jest jasna.",
+    "Prawa ręka trzyma włócznię, która sięga na całą wysokość żołnierza.",
+    "Tarcza ma ciemny środek i jasny dolny róg i zakrywa dolną część ciała.",
+    "Dwie ciemne nogi kończą się ciemnymi stopami."
+  ],
+  "Mercenary 3": [
+    "Mały, szeroki żołnierz zwrócony do przodu, z kwadratową tarczą po lewej i wysokim, bardzo ciemnym drągiem po prawej, prawdopodobnie włócznią.",
+    "Bardzo ciemny hełm zakrywa górę i prawą stronę głowy, zostawiając po lewej małą twarz w średnim odcieniu.",
+    "Szerokie ciemne naramienniki rozchodzą się w lewo, a pierś jest jasna.",
+    "Prawa ręka trzyma włócznię, która sięga na całą wysokość żołnierza.",
+    "Tarcza ma ciemny środek otoczony jasnymi plamkami.",
+    "Dwie ciemne nogi kończą się bardzo ciemnymi stopami."
+  ],
+  "Mob 1": [
+    "Mała osoba w jasnym odcieniu stoi twarzą do przodu, z rękami wyciągniętymi na boki.",
+    "Od czubka głowy do piersi lewa połowa jest w średnim odcieniu, a prawa jasna.",
+    "Lewa dłoń trzyma pionowo krótki ciemny kij.",
+    "Prawa dłoń chwyta wysokie ciemne narzędzie, którego głowica to element w średnim odcieniu z ciemnym czubkiem skierowanym w lewy górny róg.",
+    "Jasny pas przecina dolną część ciała ukośnie, a niżej stoją rozstawione dwie nogi."
+  ],
+  "Mob 2": [
+    "Mała osoba w jasnym odcieniu stoi twarzą do przodu, z rękami wyciągniętymi na boki.",
+    "Ciemne włosy albo ciemna czapka zakrywają czubek głowy.",
+    "Pod nimi, aż do piersi, lewa połowa jest w średnim odcieniu, a prawa jasna.",
+    "Lewa dłoń trzyma pionowo krótki ciemny kij.",
+    "Prawa dłoń chwyta wysokie ciemne widły stojące pionowo, z dwoma zębami na górze.",
+    "Jasny pas przecina dolną część ciała ukośnie, a niżej stoją rozstawione dwie nogi."
+  ],
+  "Mob 3": [
+    "Mała osoba w jasnym odcieniu stoi twarzą do przodu, trzymając w każdej ręce pionowo wysokie narzędzie.",
+    "Ciemne włosy albo ciemna czapka zakrywają czubek głowy, a pod nimi lewa połowa jest w średnim odcieniu, a prawa jasna.",
+    "Lewa dłoń chwyta ciemny kij zakończony elementem w średnim odcieniu i ciemnym czubkiem skierowanym w lewy górny róg, prawdopodobnie motyką albo toporem.",
+    "Prawa dłoń chwyta wysokie ciemne widły z dwoma zębami.",
+    "Jasny pas przecina dolną część ciała ukośnie, a niżej stoją rozstawione dwie nogi."
+  ],
+  "Ogre 1": [
+    "Duży, ciężki osiłek z szerokim, bardzo ciemnym tułowiem i małą głową w średnim odcieniu, zwrócony do przodu.",
+    "Głowa ma dwoje ciemnych oczu, między nimi jasny nos, niżej ciemne usta, a na górze ciemną plamkę.",
+    "Po każdej stronie sterczy małe spiczaste ucho.",
+    "Ciemne barki rozchodzą się szeroko, a krótkie, grube ręce sterczą prosto na boki na wysokości piersi, od góry bardzo ciemne, a od spodu ciemne.",
+    "Tułów stoi na dwóch cienkich ciemnych nogach przy jego zewnętrznych krawędziach."
+  ],
+  "Ogre 2": [
+    "Duży, wysoki osiłek z szerokim, bardzo ciemnym tułowiem i małą głową w średnim odcieniu, zwrócony do przodu.",
+    "Głowa ma dwoje ciemnych oczu, między nimi długi jasny nos, niżej ciemne usta, a na górze ciemną plamkę.",
+    "Po każdej stronie sterczy małe spiczaste ucho.",
+    "Ciemne barki rozchodzą się szeroko, a grube ręce sterczą na boki.",
+    "Każda ręka jest u góry bardzo ciemna, a niżej ciemna, z pięścią w średnim odcieniu zwisającą na końcu.",
+    "Tułów stoi na dwóch cienkich ciemnych nogach przy jego zewnętrznych krawędziach."
+  ],
+  "Ogre 3": [
+    "Duży, szeroki osiłek z rozłożystym, bardzo ciemnym tułowiem i głową w średnim odcieniu, zwrócony do przodu.",
+    "Głowa ma dwoje ciemnych oczu, między nimi szeroki jasny nos, niżej ciemne usta i szeroką szczękę.",
+    "Po każdej stronie sterczy małe spiczaste ucho.",
+    "Ciemne barki rozchodzą się szeroko, każdy kończy się jaśniejszym szpicem.",
+    "Grube ręce sterczą na boki, u góry bardzo ciemne, a niżej ciemne, każda z wielką pięścią w średnim odcieniu.",
+    "Tułów stoi na dwóch cienkich ciemnych nogach przy jego zewnętrznych krawędziach."
+  ],
+  "Orbiter 1": [
+    "Malutka, stojąca prosto postać z uniesionymi obiema dłońmi i krótkim drążkiem unoszącym się po każdej stronie.",
+    "Jej głowa to mały jasny kwadrat z ciemnym paskiem pośrodku.",
+    "Pod głową po każdej stronie wznosi się bardzo ciemna dłoń, a między nimi jest przerwa.",
+    "Tułów pod dłońmi jest bardzo ciemny, z jasnym końcem po każdej stronie i jasną dolną krawędzią.",
+    "Dwie kwadratowe ciemne stopy stoją rozstawione niżej, niepołączone z tułowiem.",
+    "Dwa wąskie ciemne drążki unoszą się na wysokości dolnej części ciała, nie dotykając go."
+  ],
+  "Orbiter 2": [
+    "Malutka, stojąca prosto postać z uniesionymi obiema dłońmi i ciemnym drążkiem unoszącym się po każdej stronie.",
+    "Jej głowa to mały jasny kwadrat z bardzo ciemnym paskiem pośrodku.",
+    "Pod głową po każdej stronie wznosi się bardzo ciemna dłoń, a między nimi jest przerwa.",
+    "Tułów pod dłońmi jest bardzo ciemny, z ciemnym końcem po każdej stronie i ciemną dolną krawędzią.",
+    "Dwie kwadratowe ciemne stopy stoją rozstawione niżej.",
+    "Lewy drążek jest krótki, a prawy sięga czubka tułowia."
+  ],
+  "Orbiter 3": [
+    "Malutka, stojąca prosto postać w ciemnych odcieniach z uniesionymi obiema dłońmi i drążkiem unoszącym się po każdej stronie.",
+    "Jej głowa to bardzo ciemny kwadrat z małym wcięciem w średnim odcieniu pośrodku góry.",
+    "Pod głową po każdej stronie wznosi się bardzo ciemna dłoń, a między nimi jest przerwa.",
+    "Tułów pod dłońmi jest bardzo ciemny, z ciemnymi końcami i ciemną dolną krawędzią.",
+    "Dwie kwadratowe stopy stoją rozstawione niżej, od góry ciemne, a od spodu bardzo ciemne.",
+    "Lewy drążek jest krótki, a wyższy prawy ma bardzo ciemny czubek."
+  ],
+  "Paladin 1": [
+    "Mały opancerzony rycerz zwrócony w prawo, za wysoką tarczą.",
+    "Jego głowa jest gładka i jasna, bez twarzy.",
+    "Ciemny naramiennik zakrywa lewy bark i schodzi stopniem ku tyłowi.",
+    "Tułów jest jasny, z krawędzią w średnim odcieniu po lewej.",
+    "Tarcza zakrywa prawą stronę, ma obrzeże w średnim odcieniu, jasną powierzchnię i stopień w lewym górnym rogu.",
+    "Długi ciemny miecz, trzymany poziomo, przecina dolną część ciała od lewej krawędzi do tarczy.",
+    "Niżej stoją mała stopa i szersza."
+  ],
+  "Paladin 2": [
+    "Mały opancerzony rycerz zwrócony w prawo, za wysoką tarczą.",
+    "Głowę zakrywa ciemny hełm z jasnym otworem w dolnej części przodu.",
+    "Ciemny pas biegnie od hełmu w dół lewej strony do talii.",
+    "Tułów jest jasny, z lewą stroną w średnim odcieniu.",
+    "Tarcza zakrywa prawą stronę, ma obrzeże w średnim odcieniu, jasną powierzchnię i stopień w lewym górnym rogu.",
+    "Długi ciemny miecz, trzymany poziomo, przecina dolną część ciała do tarczy.",
+    "Niżej stoją mała stopa i szersza."
+  ],
+  "Paladin 3": [
+    "Mały opancerzony rycerz zwrócony w prawo, za wysoką tarczą.",
+    "Głowę zakrywa wysoki ciemny hełm z bardzo ciemną kwadratową szczeliną blisko przodu.",
+    "Ciemny pas biegnie wzdłuż lewej strony ciała.",
+    "Tułów jest jasny, z lewą stroną w średnim odcieniu.",
+    "Tarcza zakrywa prawą stronę, ma obrzeże w średnim odcieniu, jasną powierzchnię i stopień w lewym górnym rogu.",
+    "Długi ciemny miecz, trzymany poziomo, przecina dolną część ciała i wystaje z tyłu.",
+    "Niżej stoją mała stopa i szersza."
+  ],
+  "Raptor 1": [
+    "Mały dwunożny gad biegnie w prawo, a jego ciało unosi się ukośnie od ogona do głowy.",
+    "Głowa w prawym górnym rogu jest długa i niska, z ciemnym okiem blisko przodu.",
+    "Ciemny pasek biegnie wzdłuż wierzchu szyi i górnej części grzbietu.",
+    "Tułów jest w średnim odcieniu, z małą jasną łapką sięgającą do przodu pod szyją.",
+    "Długi ogon zwęża się ku lewej stronie w dół i jest blady na końcu.",
+    "Dwie cienkie ciemne nogi sterczą na dole, jedna zgięta do tyłu, druga wykonuje krok do przodu."
+  ],
+  "Raptor 2": [
+    "Mały dwunożny gad biegnie w prawo, a jego ciało unosi się ukośnie od ogona do głowy.",
+    "Ciemny grzebień z dwóch klocków wieńczy głowę, która ma ciemne oko blisko przodu.",
+    "Szeroki ciemny pasek biegnie wzdłuż wierzchu szyi i grzbietu.",
+    "Tułów w średnim odcieniu ma małą jasną łapkę pod szyją i ciemną plamę na piersi.",
+    "Długi ogon zwęża się ku lewej stronie w dół i jest blady na końcu.",
+    "Dwie długie, cienkie ciemne nogi sięgają do tyłu i wykonują krok do przodu."
+  ],
+  "Raptor 3": [
+    "Mały dwunożny gad biegnie w prawo, a jego ciało unosi się ukośnie od ogona do głowy.",
+    "Ciemny grzebień z dwóch klocków wieńczy głowę.",
+    "Pysk ma ciemny czubek i ciemne oko, a ciemna dolna szczęka zawiera jeden blady klocek.",
+    "Ciemne pasy przecinają szyję i grzbiet ukośnie.",
+    "Jasna łapka sięga do przodu pod szyją.",
+    "Długi ogon zwęża się ku lewej stronie w dół i jest blady na końcu.",
+    "Dwie grube nogi, z przodu jasne, z tyłu ciemne, sięgają do tyłu i wykonują krok do przodu."
+  ],
+  "Replicator 1": [
+    "Mała, kwadratowo zbudowana postać stoi prosto, z rękami wyciągniętymi na boki.",
+    "Jej kwadratowa głowa jest w szachownicę: ma jasne rogi, ciemny kwadrat pośrodku każdego boku i jasny środek.",
+    "Tułów ma ciemne i bardzo ciemne pionowe pasy, a dwa zewnętrzne biegną dalej w dół jako nogi.",
+    "Krótka, bardzo ciemna ręka sterczy w lewo.",
+    "Po prawej bardzo ciemna ręka sięga do ciemnej dłoni na swoim końcu.",
+    "Dwie ciemne nogi stoją rozstawione."
+  ],
+  "Replicator 2": [
+    "Mała, kwadratowo zbudowana postać stoi prosto, z rękami wyciągniętymi na boki.",
+    "Jej kwadratowa głowa jest w szachownicę: ma jasne rogi, ciemny kwadrat pośrodku każdego boku i jasny środek.",
+    "Szeroki tułów ma ciemne i bardzo ciemne pionowe pasy, a dwa zewnętrzne biegną dalej w dół jako nogi.",
+    "Bardzo ciemna ręka, wysoka na dwa kwadraty, sterczy w lewo.",
+    "Po prawej krótka ciemna ręka wskazuje na zewnątrz, a ciemna dłoń zwisa poniżej miejsca, gdzie ręka łączy się z tułowiem."
+  ],
+  "Replicator 3": [
+    "Mała, kwadratowo zbudowana postać stoi prosto.",
+    "Jej kwadratowa głowa ma jasne rogi i jasny środek, przecięty ciemnym znakiem plus.",
+    "Ramiona plusa wystają poza głowę, o jeden kwadrat w górę i o jeden kwadrat na każdą stronę.",
+    "Szeroki, wysoki tułów ma ciemne i bardzo ciemne pionowe pasy, a dwa zewnętrzne biegną dalej w dół jako nogi.",
+    "Po prawej krótka ciemna ręka wskazuje na zewnątrz, a ciemna dłoń zwisa poniżej miejsca, gdzie ręka łączy się z tułowiem."
+  ],
+  "Scapegoat 1": [
+    "Małe czworonożne zwierzę z długim, niskim ciałem idzie w prawo.",
+    "Głowa unosi się na krótkiej szyi na prawym końcu, z ciemnym okiem i bladą plamą w dolnej przedniej części twarzy.",
+    "Płaski róg biegnie prosto do tyłu od czubka głowy.",
+    "Grzbiet jest w średnim odcieniu, a brzuch blady.",
+    "Tylna noga odchodzi ukośnie do tyłu, a środkowa sięga w dół, obie mają ciemne kopyta, a pozostałe dwie to ciemne kikuty."
+  ],
+  "Scapegoat 2": [
+    "Małe czworonożne zwierzę z długim, niskim ciałem idzie w prawo.",
+    "Głowa unosi się na krótkiej szyi na prawym końcu, z ciemnym okiem i bladą plamą w dolnej przedniej części.",
+    "Róg biegnie do tyłu od głowy i kończy się małym, zadartym czubkiem.",
+    "Grzbiet wznosi się w niski garb, w średnim odcieniu z jaśniejszymi plamami, a brzuch jest blady.",
+    "Tylna noga odchodzi ukośnie do tyłu, a środkowa sięga w dół, obie mają ciemne kopyta, a pozostałe dwie to ciemne kikuty."
+  ],
+  "Scapegoat 3": [
+    "Małe czworonożne zwierzę z długim, płaskim ciałem idzie w prawo.",
+    "Głowa na prawym końcu ma ciemne oko i bladą plamę pod nim.",
+    "Długi jasny róg biegnie do tyłu od głowy i na końcu skręca w górę.",
+    "Mały blady klocek leży tuż przed brodą i poniżej niej.",
+    "Grzbiet jest w średnim odcieniu z jaśniejszymi plamami, a brzuch blady.",
+    "Tylna noga odchodzi ukośnie do tyłu, a środkowa sięga w dół, obie mają ciemne kopyta, a pozostałe dwie to ciemne kikuty."
+  ],
+  "Shaman 1": [
+    "Mała postać w todze z wysokim spiczastym kapturem, z jedną ręką uniesioną w prawo.",
+    "Kaptur jest blady, z wąskim ciemnym otworem z przodu, a pod nim na piersi jest plama w średnim odcieniu.",
+    "Szata jest jasna po prawej i blada po lewej, gdzie rozszerza się stopniami do szerokiego obrzeża.",
+    "Ciemny pas przecina dolną część szaty.",
+    "Ciemna ręka wysuwa się z prawej strony i zgina ku górze."
+  ],
+  "Shaman 2": [
+    "Mała postać w todze z wysokim spiczastym kapturem, z jedną ręką uniesioną w prawo.",
+    "Dwa małe ciemne kwadraty unoszą się w powietrzu, po jednym z każdej strony czubka kaptura.",
+    "Kaptur jest blady, z wąskim ciemnym otworem z przodu, a pod nim na piersi jest plama w średnim odcieniu.",
+    "Szata jest jasna po prawej i blada po lewej, gdzie rozszerza się stopniami do długiego obrzeża.",
+    "Ciemny pas przecina dolną część szaty.",
+    "Ciemna ręka wysuwa się z prawej strony i zgina ku górze."
+  ],
+  "Shaman 3": [
+    "Mała postać w todze z wysokim spiczastym kapturem, z jedną ręką uniesioną w prawo.",
+    "Mały ciemny element w kształcie litery L stoi po każdej stronie czubka kaptura, bez dotykania go, stopą skierowany na zewnątrz.",
+    "Kaptur jest blady, z wąskim ciemnym otworem z przodu, a pod nim na piersi jest plama w średnim odcieniu.",
+    "Szata jest jasna po prawej i blada po lewej, gdzie opada stopniami do długiego obrzeża.",
+    "Ciemny pas przecina dolną część szaty.",
+    "Ciemna ręka wysuwa się z prawej strony i zgina ku górze."
+  ],
+  "Skeleton 1": [
+    "Prawdopodobnie malutki szkielet stojący twarzą do przodu, zbudowany z osobnych jasnych i bladych kości z przerwami między nimi.",
+    "Czaszka to szeroki jasny pasek na górze, a pod jego środkiem jest blady kwadrat, prawdopodobnie szczęka.",
+    "Niżej dwa jasne kwadraty leżą obok siebie jako barki, a pod przerwą między nimi jest jeden kwadrat oznaczający kręgosłup.",
+    "Szeroki blady pasek przecina środek, prawdopodobnie miednica.",
+    "Pod nim pośrodku wisi jasny kwadrat, a po każdej stronie wystaje jasna dłoń.",
+    "Dwie blade stopy stoją rozstawione na dole."
+  ],
+  "Slime 1": [
+    "Niski, gładki szlam z zaokrągloną górą i płaskim spodem, szerszy niż wysoki.",
+    "Nie ma twarzy ani kończyn.",
+    "Ciało ma jeden odcień średni i wznosi się stopniami od szerokiego środka do wąskiej góry.",
+    "Jasna krawędź biegnie wzdłuż jego prawej górnej strony.",
+    "Dolne rogi są ścięte, więc spód jest trochę węższy niż środek."
+  ],
+  "SmallSlime 1": [
+    "Mały, gładki szlam z kopulastą górą i płaskim spodem, szerszy niż wysoki.",
+    "Nie ma twarzy ani kończyn.",
+    "Ciało ma jeden odcień średni i zwęża się stopniami ku krótkiej, wąskiej górze.",
+    "Jasna krawędź biegnie wzdłuż jego prawej górnej strony.",
+    "Dolne rogi są ścięte, więc spód jest trochę węższy niż środek."
+  ],
+  "Soldier 1": [
+    "Malutki żołnierz stoi prosto, a obok niego po prawej jest długa broń, prawdopodobnie włócznia.",
+    "Jego głowa jest gładka, w średnim odcieniu, bez twarzy, na szerszym tułowiu.",
+    "Dwie ciemne nogi stoją na bladych stopach.",
+    "Włócznia nie dotyka żołnierza.",
+    "Dolnym końcem stoi pionowo, potem skręca ukośnie w prawo w górę, a jej czubek jest na wysokości czubka głowy."
+  ],
+  "Soldier 2": [
+    "Malutki żołnierz stoi prosto, zwrócony w prawo, a obok niego po prawej jest długa broń, prawdopodobnie włócznia.",
+    "Blady grzebień leży w poprzek czubka głowy, bliżej tyłu.",
+    "Głowa jest w średnim odcieniu, z ciemną plamką w dolnej przedniej części.",
+    "Jasny pasek przecina górną część tułowia, prawdopodobnie ramię.",
+    "Dwie ciemne nogi stoją na bladych stopach.",
+    "Włócznia dolnym końcem stoi pionowo, potem skręca ukośnie w prawo w górę, a jej czubek jest na wysokości głowy."
+  ],
+  "Soldier 3": [
+    "Malutki żołnierz stoi prosto, zwrócony w prawo, a obok niego po prawej jest długa broń, prawdopodobnie włócznia.",
+    "Blady pióropusz wznosi się z czubka głowy i biegnie zygzakiem do tyłu, w lewy górny róg.",
+    "Głowa jest w średnim odcieniu, z ciemną plamką w dolnej przedniej części.",
+    "Jasny pasek przecina górną część tułowia, prawdopodobnie ramię.",
+    "Dwie ciemne nogi stoją na bladych stopach.",
+    "Włócznia dolnym końcem stoi pionowo, potem skręca ukośnie w prawo w górę, a wzdłuż skośnej części biegnie blada krawędź."
+  ],
+  "Thief 1": [
+    "Mała, kucająca postać z rozstawionymi nogami, w każdej dłoni trzyma prawdopodobnie jeden blady sztylet.",
+    "Jej głowa jest gładka i jasna, w prawym górnym rogu, bez twarzy.",
+    "Ciemny tułów garbi się za głową i pod nią.",
+    "Lewa ręka sięga w lewo, a jej sztylet wskazuje prosto w górę, tuż nad dłonią i dalej.",
+    "Prawa ręka jest wyciągnięta poziomo, a jej sztylet zwisa prosto w dół z dłoni.",
+    "Niżej stoją rozstawione dwie cienkie nogi z bladymi stopami."
+  ],
+  "Thief 2": [
+    "Mała, kucająca postać z rozstawionymi nogami, w każdej dłoni trzyma prawdopodobnie jeden blady sztylet.",
+    "Głowa jest w prawym górnym rogu, jasna na górze, a ciemna maska zakrywa jej dolną przednią część.",
+    "Ciemny tułów garbi się za głową i pod nią.",
+    "Lewa ręka sięga w lewo, a jej sztylet wskazuje prosto w górę, tuż nad dłonią i dalej.",
+    "Prawa ręka jest wyciągnięta poziomo, a jej sztylet zwisa prosto w dół z dłoni.",
+    "Niżej stoją rozstawione dwie cienkie ciemne nogi z bladymi stopami."
+  ],
+  "Thief 3": [
+    "Mała postać stoi wyprostowana z rozstawionymi nogami, w każdej dłoni trzyma prawdopodobnie jeden blady sztylet.",
+    "Głowa ma ciemną czapkę na górze, pod nią jasną twarz, a przez dół twarzy ciemną maskę.",
+    "Blady pasek biegnie ukośnie przez ciemną pierś.",
+    "Lewa ręka sięga na zewnątrz, a jej sztylet wskazuje prosto w górę, tuż nad dłonią i dalej.",
+    "Prawa ręka jest wyciągnięta poziomo, a jej sztylet zwisa prosto w dół z dłoni.",
+    "Niżej stoją rozstawione dwie długie ciemne nogi."
+  ],
+  "Trapper 1": [
+    "Mała stojąca postać widziana z przodu, z dłońmi wyciągniętymi nisko i szeroko rozstawionymi nogami.",
+    "Na głowie jest ciemny spiczasty kapelusz, którego czubek unosi się po lewej.",
+    "Pod kapeluszem jest jasna twarz, trochę bardziej zacieniona po prawej połowie.",
+    "Szeroki ciemny pas biegnie przez barki.",
+    "Pod nim jasny tułów ma po każdej stronie jasną dłoń, a między nimi przerwę.",
+    "Dwie nogi w średnim odcieniu stoją rozstawione i sięgają do dołu."
+  ],
+  "Trapper 2": [
+    "Mała stojąca postać widziana z przodu, z dłońmi wyciągniętymi nisko i szeroko rozstawionymi nogami.",
+    "Na głowie jest ciemny spiczasty kapelusz, którego czubek unosi się po lewej.",
+    "Kapelusz schodzi na lewą połowę twarzy i widać tylko prawą połowę w średnim odcieniu.",
+    "Szeroki ciemny pas biegnie przez barki.",
+    "Pod nim jasny tułów ma po każdej stronie ciemną dłoń, a między nimi przerwę.",
+    "Dwie nogi w średnim odcieniu kończą się ciemnymi butami."
+  ],
+  "Trapper 3": [
+    "Mała stojąca postać w głębokich, ciemnych odcieniach, widziana z przodu, z dłońmi wyciągniętymi nisko i szeroko rozstawionymi nogami.",
+    "Na głowie jest bardzo ciemny spiczasty kapelusz, którego czubek unosi się po lewej.",
+    "Pod kapeluszem twarz jest ciemna po lewej połowie i w średnim odcieniu po prawej.",
+    "Szeroki, bardzo ciemny pas biegnie przez barki.",
+    "Pod nim ciemny tułów ma po każdej stronie ciemną dłoń, a między nimi przerwę.",
+    "Dwie nogi w średnim odcieniu kończą się ciemnymi butami."
+  ],
+  "Walls 1": [
+    "Wyprostowany, bardzo ciemny bordowy przedmiot w kształcie jajka ze spiczastą górą.",
+    "Blisko góry jest zaokrąglona ciepła szara plama z ciemniejszymi szarymi krawędziami.",
+    "Od dołu tej plamy biegnie w dół cienki ciemnoszary pasek, prawie do dolnej krawędzi.",
+    "Szersza ciemnoszara plama rozciąga się obok paska po jego lewej stronie, z dwiema małymi jaśniejszymi szarymi plamkami wzdłuż lewego boku.",
+    "Prawa połowa przedmiotu jest jednolicie ciemnobordowa."
+  ],
+  "Walls 2": [
+    "Wyprostowany, bardzo ciemny bordowy przedmiot, wysoki, z prostymi bokami oraz zaokrągloną górą i dołem.",
+    "Blisko góry jest ciepły szary krzyż, którego ramiona mają ciemniejsze szare krawędzie.",
+    "Wzdłuż lewej połowy biegnie kolumna trzech ciemnoszarych stopni, jeden pod drugim.",
+    "Każdy stopień opada od górnej lewej części do dolnej prawej.",
+    "Prawa połowa przedmiotu jest jednolicie ciemnobordowa."
+  ],
+  "Walls 3": [
+    "Wyprostowany, bardzo ciemny bordowy przedmiot, wysoki i wąski, z prostymi bokami oraz zaokrągloną górą i dołem.",
+    "Przez górę biegnie szeroka ciepła szara plama, z ciemnoszarymi górnymi rogami i bladymi różowoszarymi dolnymi rogami.",
+    "Dwa blade różowoszare kwadraty zwisają z jej dolnej krawędzi.",
+    "Wzdłuż lewej połowy biegnie kolumna trzech przesuniętych par kwadratów, jeden blady różowoszary i jeden ciemnoszary, schodzących w dół w prawo.",
+    "Prawa połowa przedmiotu jest jednolicie ciemnobordowa."
+  ],
+  "Warlock 1": [
+    "Mała stojąca postać widziana z przodu, trzyma po prawej wysoki kij w średnim odcieniu.",
+    "Na głowie jest mała czapka w średnim odcieniu, a pod nią ciemny pas.",
+    "Twarz ma ciemną plamę po lewej stronie i ciemny podbródek.",
+    "Jedna ręka tułowia w średnim odcieniu sięga w dół po lewej.",
+    "Druga wyciąga się prosto do kija, który stoi od wysokości głowy prawie do ziemi.",
+    "Ciemne nogi rozchodzą się wewnątrz jasnego obrzeża, które rozszerza się na dole."
+  ],
+  "Warlock 2": [
+    "Mała stojąca postać widziana z przodu, trzyma po prawej wysoki kij w średnim odcieniu.",
+    "Kapelusz ma szeroki płaski wierzch nad węższym denkiem.",
+    "Pod nim twarz jest ciemna.",
+    "Jedna ręka tułowia w średnim odcieniu sięga w dół po lewej, a przy jej dłoni lśni mały jasny kwadrat.",
+    "Druga wyciąga się prosto do kija, który ma jasny czubek i sięga prawie do ziemi.",
+    "Ciemne nogi rozchodzą się wewnątrz jasnego obrzeża, które rozszerza się na dole."
+  ],
+  "Warlock 3": [
+    "Mała stojąca postać widziana z przodu, trzyma po prawej wysoki kij.",
+    "Jasny, blady łuk wygina się nad głową w średnim odcieniu, a jego dwa boki schodzą obok niej.",
+    "Twarz i podbródek poniżej są ciemne.",
+    "Jedna ręka tułowia sięga w dół po lewej i trzyma małą jasną iskrę, trzy blade kwadraty ułożone w zygzak.",
+    "Druga wyciąga się prosto do kija, który u góry jest jasny, a niżej w średnim odcieniu.",
+    "Ciemne nogi rozchodzą się wewnątrz jasnego obrzeża na dole."
+  ],
+  "Warlord 1": [
+    "Jeździec na galopującym czworonożnym zwierzęciu, zwrócony w prawo.",
+    "Jeździec, bliżej tyłu, ma płaską, bardzo ciemną czapkę na głowie w średnim odcieniu.",
+    "Ręka unosi się w lewy górny róg, a ciemna noga zwisa w dół.",
+    "Tułów zwierzęcia w średnim odcieniu jest długi i poziomy.",
+    "Jego głowa unosi się w prawym górnym rogu, z ciemnymi krawędziami z przodu i z tyłu oraz jasnym uchem na górze.",
+    "Blady ogon odchodzi ukośnie w lewy dolny róg.",
+    "Cztery ciemne nogi rozchylają się na dole."
+  ],
+  "Warlord 2": [
+    "Jeździec na galopującym czworonożnym zwierzęciu, zwrócony w prawo.",
+    "Jeździec, bliżej tyłu, ma bardzo ciemną spiczastą czapkę na głowie w średnim odcieniu.",
+    "Bardzo ciemny pas biegnie od twarzy w dół przez pierś.",
+    "Ręka unosi się w lewy górny róg, a ciemna noga zwisa w dół.",
+    "Tułów zwierzęcia jest długi i poziomy.",
+    "Jego głowa w prawym górnym rogu jest ciemna, z jasnym uchem i nosem w średnim odcieniu.",
+    "Blady ogon odchodzi ukośnie w lewy dolny róg.",
+    "Cztery ciemne nogi rozchylają się na dole."
+  ],
+  "Warlord 3": [
+    "Jeździec na galopującym czworonożnym zwierzęciu, zwrócony w prawo.",
+    "Jeździec, bliżej tyłu, ma bardzo ciemną spiczastą czapkę, która zakrywa lewą stronę głowy i zostawia jasną twarz.",
+    "Bardzo ciemna ręka sięga w lewy górny róg, a ciemna noga zwisa w dół.",
+    "Tułów zwierzęcia jest długi i poziomy.",
+    "Jego głowa w prawym górnym rogu jest ciemna, z jasnym uchem i nosem w średnim odcieniu.",
+    "Blady ogon odchodzi ukośnie w lewy dolny róg.",
+    "Cztery ciemne nogi rozchylają się na dole."
+  ],
+  "Warlord 4": [
+    "Jeździec na galopującym czworonożnym zwierzęciu, zwrócony w prawo.",
+    "Jeździec, bliżej tyłu, ma bardzo ciemny hełm z krótkim grzebieniem, którego boki obejmują małą jasną twarz.",
+    "Bardzo ciemna ręka jest zgięta, a jej przedramię sterczy prosto w górę, i zwisa ciemna noga.",
+    "Tułów zwierzęcia jest długi i poziomy.",
+    "Jego głowa w prawym górnym rogu jest ciemna, z jasną krawędzią wzdłuż góry i przodu.",
+    "Blady ogon odchodzi ukośnie w lewy dolny róg.",
+    "Cztery ciemne nogi rozchylają się na dole."
+  ],
+  "Warper 1": [
+    "Szczupła stojąca postać widziana z przodu, z ciemnym kapeluszem, szerokimi ciemnymi barkami i długim tułowiem.",
+    "Kapelusz ma niskie kwadratowe denko i szerokie rondo.",
+    "Pod nim jest jasna twarz, z ciemnym pasem przez podbródek.",
+    "Szerokie ciemne barki rozchodzą się po obu stronach piersi w średnim odcieniu.",
+    "Pod każdym barkiem zwisa krótka ciemna ręka, a mała ciemna dłoń jest dalej, przy każdej krawędzi.",
+    "Gładka kolumna w średnim odcieniu biegnie od piersi do dołu, bez osobnych nóg."
+  ],
+  "Warper 2": [
+    "Szczupła stojąca postać widziana z przodu, z wysokim ciemnym kapeluszem, szerokimi ciemnymi barkami i długim tułowiem.",
+    "Kapelusz ma wysokie kwadratowe denko i szerokie rondo.",
+    "Pod nim jest jasna twarz, z ciemnym pasem przez podbródek.",
+    "Szerokie ciemne barki rozchodzą się po obu stronach piersi w średnim odcieniu.",
+    "Pod każdym barkiem zwisa krótka ciemna ręka, a długa ciemna dłoń zwisa dalej, przy każdej krawędzi.",
+    "Gładka kolumna w średnim odcieniu biegnie od piersi do dołu, bez osobnych nóg."
+  ],
+  "Warper 3": [
+    "Szczupła stojąca postać widziana z przodu, z bardzo wysokim ciemnym kapeluszem, szerokimi ciemnymi barkami i długim tułowiem.",
+    "Kapelusz ma bardzo wysokie kwadratowe denko i szerokie rondo.",
+    "Pod nim jest jasna twarz, z ciemnym pasem przez podbródek.",
+    "Barki rozchodzą się wokół małej piersi w średnim odcieniu, a ciemny pas przecina talię.",
+    "Pod każdym barkiem zwisa krótka ciemna ręka, a długa ciemna dłoń zwisa dalej, przy każdej krawędzi.",
+    "Gładka kolumna w średnim odcieniu biegnie od talii do dołu."
+  ],
+  "WarperMinnion 1": [
+    "Niska, szeroka, ciemna istota widziana z przodu, z cienkimi rękami i dwiema krótkimi nogami.",
+    "Jej ciało wznosi się stopniami po obu stronach do płaskiej góry.",
+    "Pośrodku ciała jest mały kwadrat w szachownicę w jasnych i średnich odcieniach.",
+    "Cienkie ręce schodzą ukośnie z boków ciała do małej ciemnej dłoni przy każdej skrajnej krawędzi.",
+    "Ciemny pasek biegnie pod kwadratem w szachownicę, a niżej stoją rozstawione dwie krótkie ciemne nogi."
+  ],
+  "WarperMinnion 2": [
+    "Mała ciemna istota z wysokim, kwadratowym ciałem i krótkimi nogami, widziana z przodu.",
+    "Wąski ciemny pasek biegnie przez górę ciała.",
+    "Przód ciała to duży gładki jasny kwadrat z ciemnymi bokami.",
+    "Z każdego boku, blisko dołu ciała, sterczy bardzo ciemna ręka, a pod nią i dalej jest mała ciemna dłoń.",
+    "Ciemny pasek biegnie pod jasnym kwadratem, a niżej stoją rozstawione dwie ciemne nogi."
+  ],
+  "WarperMinnion 3": [
+    "Niska, szeroka istota widziana z przodu, z rękami i dwiema krótkimi nogami.",
+    "Jej ciemne ciało wznosi się stopniami po obu stronach do wąskiej płaskiej góry.",
+    "Środek ciała jest jasny, przecięty bardzo ciemną zgiętą linią, która biegnie w dół od góry, a potem skręca w prawo.",
+    "Ciemne ręce opadają ukośnie po każdej stronie do małej ciemnej dłoni przy każdej skrajnej krawędzi.",
+    "Pod ciałem stoją rozstawione dwie krótkie ciemne nogi."
+  ],
+  "Wizard 1": [
+    "Mała postać w todze pod dużym, krzywym kapeluszem, z krótkim kijem po prawej.",
+    "Kapelusz w średnim odcieniu jest pochylony, jego czubek wskazuje lewy górny róg, a drugi krótki szpic stoi po jego prawej stronie.",
+    "Rondo sięga w lewo.",
+    "Pod rondem jest ciemna twarz, a niżej broda w średnim odcieniu.",
+    "Ciemna toga ma ciemne ręce zwisające po obu stronach i blady dół rozcięty ciemnymi fałdami.",
+    "Nad prawą dłonią wznosi się krótki pręt z jasnym czubkiem."
+  ],
+  "Wizard 2": [
+    "Mała postać w todze pod dużym, krzywym kapeluszem, z długim kijem po prawej.",
+    "Kapelusz w średnim odcieniu jest pochylony, jego czubek wskazuje lewy górny róg, a drugi krótki szpic stoi po jego prawej stronie.",
+    "Pod rondem jest szeroka ciemna twarz, a niżej broda w średnim odcieniu.",
+    "Ciemna toga ma jaśniejsze barki, ciemne ręce zwisające po obu stronach i blady dół rozcięty ciemnymi fałdami.",
+    "Obok prawej dłoni stoi długi kij z jasnym czubkiem, sięgający ziemi."
+  ],
+  "Wizard 3": [
+    "Mała postać w todze pod wysokim, krzywym kapeluszem, z długim kijem po prawej.",
+    "Kapelusz w średnim odcieniu jest pochylony stopniami, jego czubek sięga lewego górnego rogu, a drugi szpic stoi po jego prawej stronie.",
+    "Pod rondem jest szeroka ciemna twarz, a niżej broda w średnim odcieniu.",
+    "Ciemna toga ma blade barki, ciemne ręce po obu stronach i blady dół rozcięty ciemnymi fałdami.",
+    "Obok prawej dłoni stoi długi kij zwieńczony bladą czteroramienną gwiazdą z jasnym środkiem."
+  ]
+}

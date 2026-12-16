@@ -1,0 +1,572 @@
+{
+  "Admiral": [
+    "Szeroki beżowy kapelusz z długim płaskim rondem i spiczastym denkiem.",
+    "Cienka zakrzywiona linia łukiem biegnie nad jego górą.",
+    "Leży na ciemnobrązowej ośmiokątnej odznace z miedzianą obwódką."
+  ],
+  "Aggressive": [
+    "Dwie bladoniebieskie bronie skrzyżowane w kształcie litery X.",
+    "Ta, która sięga w prawy górny róg, ma szeroką głowicę.",
+    "Leżą na stalowoniebieskiej ośmiokątnej odznace z bladoniebieską obwódką."
+  ],
+  "Agile": [
+    "Dwie jasne amarantowe szewrony skierowane w prawo, jeden za drugim.",
+    "Wokół nich są trzy małe puste kwadraty.",
+    "Odznaka jest ośmiokątna, ciemnofioletowa, z amarantową obwódką."
+  ],
+  "Agricultural": [
+    "Turkusowa strzałka skierowana prosto w górę, wznosząca się z trzech rzędów płaskich bloków na długiej linii podstawy.",
+    "Odznaka jest ośmiokątna, bardzo ciemna, ciemnoturkusowa."
+  ],
+  "Ambitious": [
+    "Blady szarozielony kopiec, szeroki u podstawy, z małym wyniesionym blokiem na szczycie.",
+    "Wokół niego rozsiane są małe kropkowane romby.",
+    "Odznaka jest ciemna szarozielona, z czterema zaokrąglonymi wypustkami."
+  ],
+  "Arcane": [
+    "Jasnoniebieska postać w długiej szacie, z okrągłą głową i szeroko rozłożonymi rękami.",
+    "Cienkie promienie wybiegają z jej ciała na wszystkie strony.",
+    "Odznaka jest ośmiokątna, ciemnogranatowa."
+  ],
+  "Armored": [
+    "Zaokrąglony miedziany hełm z kratą pionowych prętów na przodzie.",
+    "Beżowy refleks biegnie wzdłuż jego lewego boku.",
+    "Leży na ciemnobrązowej ośmiokątnej odznace z miedzianą obwódką."
+  ],
+  "Authoritarian": [
+    "Różowy romb otoczony małymi kropkami w lewym górnym rogu.",
+    "Poniżej, po prawej, dwie cienkie różowe linie krzyżują się pod kątem prostym.",
+    "Odznaka jest ośmiokątna, ciemnośliwkowa."
+  ],
+  "Ballisteer": [
+    "Matowoszary pionowy słup z zaokrąglonym czubkiem i rozszerzoną stopą.",
+    "Stoi na dwóch płaskich listwach.",
+    "Odznaka jest ośmiokątna, grafitowoszara, a jej symbol jest ledwo widoczny."
+  ],
+  "Banisher": [
+    "Duże różowe X.",
+    "Wokół niego rozsiane są małe różowe romby.",
+    "Odznaka jest ośmiokątna, ciemnośliwkowa."
+  ],
+  "Benevolent": [
+    "Dwa turkusowe ptaki zwrócone do siebie, z uniesionymi skrzydłami, każdy stoi na krótkiej żerdzi.",
+    "Nad nimi są małe serce i płaska listwa.",
+    "Odznaka jest ośmiokątna, bardzo ciemna, ciemnoturkusowa."
+  ],
+  "Blighted": [
+    "Pięć jasnoczerwonych pustych kwadratów różnej wielkości, rozsianych od lewego górnego rogu do prawego dolnego.",
+    "Odznaka jest ośmiokątna, ciemna czerwonobrązowa."
+  ],
+  "Brewer": [
+    "Szeroki matowoszary garnek z długą łopatką leżącą ukośnie na jego wierzchu.",
+    "Nad nim unoszą się dwa małe krzyżyki.",
+    "Odznaka jest ośmiokątna, grafitowoszara, a jej symbol jest ledwo widoczny."
+  ],
+  "Brutal": [
+    "Coś, co wygląda na jasną amarantową zaciśniętą pięść, ze zwiniętymi palcami w lewym dolnym rogu.",
+    "Dwa ostre kolce wznoszą się z niej w stronę lewego górnego i prawego górnego rogu.",
+    "Odznaka jest ośmiokątna, ciemnofioletowa, z amarantową obwódką."
+  ],
+  "Butcher": [
+    "Jasnoczerwona kanciasta runa.",
+    "Trzy poprzeczki odchodzą w prawo od wysokiej pionowej kreski, a dwie górne zaginają się na końcach w dół.",
+    "Odznaka jest ośmiokątna, ciemna czerwonobrązowa."
+  ],
+  "Castellan": [
+    "Bladoniebieski zamek ze spiczastą wieżą pośrodku i szerokimi murami po obu stronach.",
+    "U jego podstawy otwiera się łukowa brama.",
+    "Odznaka jest ośmiokątna, ciemna łupkowa."
+  ],
+  "Cold": [
+    "Bladoniebieskie wirujące smugi, poszarpane i przerywane, przecinające pole po przekątnej.",
+    "Odznaka jest ośmiokątna, stalowoniebieska, z bladoniebieską obwódką."
+  ],
+  "Cultist": [
+    "Jasnoczerwona runa z ułożonych jedna na drugiej kanciastych kresek, z małym otwartym pudełkiem u góry i szeroką poprzeczką na dole.",
+    "Odznaka jest ośmiokątna, ciemna czerwonobrązowa."
+  ],
+  "Defensive": [
+    "Coś, co wygląda na bladoniebieską okrągłą tarczę z ciemnym pierścieniem pośrodku.",
+    "Wzdłuż jej górnej krawędzi stoją postrzępione kolce.",
+    "Odznaka jest ośmiokątna, stalowoniebieska, z bladoniebieską obwódką."
+  ],
+  "Destructive": [
+    "Coś, co wygląda na jasnoróżową błyskawicę o postrzępionych krawędziach, zygzakiem w kształcie litery Z.",
+    "Obok niej są dwa małe puste kwadraty.",
+    "Odznaka jest ośmiokątna, ciemnofioletowa, z amarantową obwódką."
+  ],
+  "Diabolical": [
+    "Jasnoczerwony kwadratowy pierścień z małym kwadratem pośrodku.",
+    "Z jego górnej krawędzi wznoszą się dwie pionowe kreski, połączone u podstawy.",
+    "Odznaka jest ośmiokątna, ciemna czerwonobrązowa."
+  ],
+  "Draculian": [
+    "Jasnoczerwona runa: pudełko otwarte u góry z zygzakiem w środku.",
+    "Nad nim wznoszą się trzy kreski, a pod nim wiszą dwie krótkie kreski.",
+    "Odznaka jest ośmiokątna, ciemna czerwonobrązowa."
+  ],
+  "Ecofriendly": [
+    "Jasnozielona spirala nad szerokim zakrzywionym łukiem.",
+    "Rzędy krótkich pionowych zielonych kresek wypełniają miejsce poniżej.",
+    "Odznaka jest ośmiokątna, oliwkowozielona."
+  ],
+  "Eldritch": [
+    "Nieregularne jasnoniebieskie plamy rozsiane od lewego górnego rogu do prawego dolnego.",
+    "Ich brzegi są poszarpane.",
+    "Odznaka jest ośmiokątna, ciemnogranatowa."
+  ],
+  "Electric": [
+    "Postrzępiona, rozwidlająca się jasnoniebieska smuga biegnąca od góry do dołu.",
+    "Wokół niej rozsypane są małe iskry.",
+    "Odznaka jest ośmiokątna, ciemnogranatowa."
+  ],
+  "Elevated": [
+    "Bladoniebieski kształt wznoszący się z płaskiej zakrzywionej podstawy w dwa wysokie zakręcone czubki.",
+    "Po obu stronach sterczą krótkie płaskie kreski.",
+    "Odznaka jest ośmiokątna, ciemna łupkowa."
+  ],
+  "Elven": [
+    "Jasnozielony spiczasty łuk na dwóch wysokich nogach.",
+    "W jego górnych rogach są małe liściaste węzły.",
+    "Odznaka jest ośmiokątna, oliwkowozielona."
+  ],
+  "EmptyPerk": [
+    "Przygaszony niebieskoszary znak zapytania.",
+    "Leży na prawie czarnej ośmiokątnej odznace z szarą obwódką."
+  ],
+  "Entrepreneur": [
+    "Bladoniebieska ośmiokątna moneta z grubą obwódką.",
+    "Na jej awersie jest ukośny krzyż.",
+    "Odznaka jest ośmiokątna, ciemna łupkowa."
+  ],
+  "Exiler": [
+    "Jasnoróżowe kwadraty ułożone w kształt X, z małym pustym pierścieniem pośrodku.",
+    "Odznaka jest ośmiokątna, ciemnofioletowa, z amarantową obwódką."
+  ],
+  "Expander": [
+    "Różowy zaokrąglony kształt z ciemnym dziurką od klucza pośrodku, wewnątrz ośmiokątnej ramki.",
+    "Małe strzałki wskazują w lewo i w prawo, a wokół są drobne romby.",
+    "Odznaka jest ośmiokątna, ciemnośliwkowa."
+  ],
+  "Expansionism": [
+    "Bladoniebieska flaga na cienkim maszcie, skierowana w prawo.",
+    "Maszt stoi na krótkiej płaskiej podstawie.",
+    "Odznaka jest ośmiokątna, ciemna łupkowa."
+  ],
+  "Explosive": [
+    "Jasnoczerwony zaokrąglony garnek z pustym kwadratem pośrodku i pokrywką nad nim.",
+    "Trzy małe puste kwadraty tworzą łuk nad jego górą.",
+    "Odznaka jest ośmiokątna, ciemna czerwonobrązowa."
+  ],
+  "Farsighted": [
+    "Turkusowy haczykowaty kształt po lewej i zakrzywiony łuk przecięty krótkimi kreskami po prawej.",
+    "Oba stoją na dwóch płaskich liniach.",
+    "Odznaka jest ośmiokątna, bardzo ciemna, ciemnoturkusowa."
+  ],
+  "Fixer": [
+    "Pomarańczowo-żółty kształt zbudowany ze skośnych żeber.",
+    "U góry rozdziela się na dwa zaokrąglone czubki, a na dole na dwie krótkie stopy.",
+    "Odznaka jest ośmiokątna, ciemnozłota."
+  ],
+  "Fortifier": [
+    "Bladoniebieska wieża zamkowa z krenelowanym szczytem.",
+    "Na jej ścianie są dwa małe ciemne okna, a u podstawy otwiera się łukowa brama.",
+    "Odznaka jest ośmiokątna, ciemna łupkowa."
+  ],
+  "Gardener": [
+    "Wiele małych jasnozielonych pędów rozsianych po całym polu, gęstszych ku dołowi.",
+    "Odznaka jest ośmiokątna, oliwkowozielona."
+  ],
+  "Goon": [
+    "Pomarańczowo-żółta uśmiechnięta twarz ze złymi, skośnymi brwiami.",
+    "Szeroka paszcza pełna zębów rozciągają się przez jej dolną połowę.",
+    "Odznaka jest ośmiokątna, ciemnozłota."
+  ],
+  "Healer": [
+    "Jasnozielone drzewo z kwadratową, zaokrągloną koroną.",
+    "Jego krótki pień na dole rozdziela się w rozłożyste korzenie.",
+    "Odznaka jest ośmiokątna, oliwkowozielona."
+  ],
+  "Heir": [
+    "Pomarańczowo-żółta korona z wysokim kolcem pośrodku.",
+    "Pod nią są mały kwadrat i znak w kształcie oka.",
+    "Odznaka jest ośmiokątna, ciemnozłota."
+  ],
+  "Holy": [
+    "Mała bladoniebieska postać z okrągłą głową i rozłożonymi rękami.",
+    "Za głową wznosi się pierścień z krótkimi promieniami.",
+    "Odznaka jest ośmiokątna, ciemna łupkowa."
+  ],
+  "Horologist": [
+    "Jasnoróżowy znak zaznaczenia pośrodku.",
+    "Małe różowe znaki tworzą wokół niego pierścień.",
+    "Odznaka jest ośmiokątna, ciemnofioletowa, z amarantową obwódką."
+  ],
+  "Hunter": [
+    "Rząd pięciu krótkich pionowych szarych prętów nad trzema długimi płaskimi liniami.",
+    "Odznaka jest ośmiokątna, grafitowoszara, a jej symbol jest ledwo widoczny."
+  ],
+  "Hurler": [
+    "Trzy szare zaokrąglone kamienie różnej wielkości.",
+    "Mały leży u góry, duży owalny po prawej, a średni w lewym dolnym rogu.",
+    "Odznaka jest ośmiokątna, grafitowoszara."
+  ],
+  "Immigrant": [
+    "Bladoniebieski topór z szeroką zakrzywioną głowicą w lewym górnym rogu.",
+    "Jego stylisko biegnie w dół, ku prawemu dolnemu rogowi.",
+    "Odznaka jest ośmiokątna, stalowoniebieska, z bladoniebieską obwódką."
+  ],
+  "Impervious": [
+    "Trzy pionowe szare płyty, najwyższa po lewej, a najniższa po prawej.",
+    "Stoją w kątowym narożniku w kształcie litery L.",
+    "Odznaka jest ośmiokątna, grafitowoszara."
+  ],
+  "Incendiary": [
+    "Szary płomień z kilkoma ostrymi czubkami wznoszący się z zaokrąglonej podstawy.",
+    "Odznaka jest ośmiokątna, grafitowoszara, a jej symbol jest ledwo widoczny."
+  ],
+  "Ingenious": [
+    "Cztery bladoniebieskie panele z samym obrysem, ułożone w siatkę dwa na dwa.",
+    "W lewym górnym panelu jest znak zaznaczenia, a prawy górny ma ścięty róg.",
+    "Odznaka jest ośmiokątna, ciemna łupkowa."
+  ],
+  "Innovator": [
+    "Beżowo-miedziana żarówka z ciemnym żarnikiem w środku.",
+    "Pod nią jest krótka żebrowana podstawa, a zakrzywione linie okalają jej boki.",
+    "Odznaka jest ośmiokątna, ciemnobrązowa, z miedzianą obwódką."
+  ],
+  "Invoker": [
+    "Postrzępiony jasnoamarantowy kształt rozbity na bloki, szerszy u dołu niż u góry.",
+    "Odznaka jest ośmiokątna, ciemnofioletowa, z amarantową obwódką."
+  ],
+  "Jurassic": [
+    "Poszarpany bladoniebieski kształt zbudowany z przerwanych poziomych pasów, szerszy niż wyższy.",
+    "Odznaka jest ośmiokątna, stalowoniebieska, z bladoniebieską obwódką."
+  ],
+  "Khan": [
+    "Coś, co wygląda na bladoniebieską głowę konia zwróconą w lewo.",
+    "Uszy sterczą w górę, a szyja wygina się w dół ku prawemu dolnemu rogowi.",
+    "Odznaka jest ośmiokątna, stalowoniebieska, z bladoniebieską obwódką."
+  ],
+  "Leader": [
+    "Bladoniebieski sztandar zwisający z wysokiego drzewca.",
+    "Mniejszy zaokrąglony kształt jest w prawym dolnym rogu przy drzewcu.",
+    "Odznaka jest ośmiokątna, stalowoniebieska, z bladoniebieską obwódką."
+  ],
+  "Leftist": [
+    "Różowy stożek, który rozszerza się od lewej do prawej i kończy przy wysokiej pionowej poprzeczce.",
+    "Wokół niego są małe różowe kropki.",
+    "Odznaka jest ośmiokątna, ciemnośliwkowa."
+  ],
+  "Lucky": [
+    "Bladoniebieskie pudełko z samym obrysem, z małą zasuwką z przodu.",
+    "Na nim leży szerszy blok, a nad nim spoczywa trójkąt skierowany w dół.",
+    "Odznaka jest ośmiokątna, ciemna łupkowa."
+  ],
+  "Lunatic": [
+    "Różowy obrys rombu z zaokrąglonym kształtem pośrodku, przeciętym ciemną krzywą.",
+    "W pobliżu jego rogów są drobne romby.",
+    "Odznaka jest ośmiokątna, ciemnośliwkowa."
+  ],
+  "Mad": [
+    "Beżowo-miedziane stworzenie siedzące prosto na płaskiej podstawie, z odchyloną do tyłu głową.",
+    "Krótkie linie biegną od jego głowy w prawo.",
+    "Odznaka jest ośmiokątna, ciemnobrązowa, z miedzianą obwódką."
+  ],
+  "Manipulative": [
+    "Jasnoamarantowy łukowaty kształt z długimi kroplami zwisającymi z dolnej krawędzi.",
+    "Przy jego lewym boku są dwa ciemne otwory.",
+    "Odznaka jest ośmiokątna, ciemnofioletowa, z amarantową obwódką."
+  ],
+  "Martyr": [
+    "Jasnoczerwona postać w kształcie litery T, z kwadratową głową u góry i płaską podstawą na dole.",
+    "Obok jej ramion są małe czerwone kropki.",
+    "Odznaka jest ośmiokątna, ciemna czerwonobrązowa."
+  ],
+  "Mauler": [
+    "Turkusowy romb z poziomych pasków, z jasnozielonym pasem w poprzek środka.",
+    "Odznaka jest ośmiokątna, bardzo ciemna, ciemnoturkusowa."
+  ],
+  "Moderate": [
+    "Coś, co wygląda na różową wagę szalkową, przechyloną.",
+    "Jej słupek stoi na niskim kopcu, a belka wznosi się ukośnie w prawo.",
+    "Pod każdym końcem wisi płaska szalka, lewa niżej.",
+    "Odznaka jest ośmiokątna, ciemnośliwkowa."
+  ],
+  "MultiplayerAuthoritarian": [
+    "Blady szarozielony romb w lewym górnym rogu.",
+    "Poniżej, po prawej, dwie linie krzyżują się pod kątem prostym.",
+    "Odznaka jest ciemna szarozielona, z czterema zaokrąglonymi wypustkami."
+  ],
+  "MultiplayerExpander": [
+    "Blady szarozielony zaokrąglony kształt z ciemną dziurką od klucza pośrodku, wewnątrz ośmiokątnej ramki.",
+    "Odznaka jest ciemna szarozielona, z czterema zaokrąglonymi wypustkami."
+  ],
+  "MultiplayerHardy": [
+    "Blade szarozielone pudełko z ciemnym pasem w poprzek środka i wyniesionym blokiem na wierzchu.",
+    "Odznaka jest ciemna szarozielona, z czterema zaokrąglonymi wypustkami."
+  ],
+  "MultiplayerLeftist": [
+    "Blady szarozielony stożek, który rozszerza się od lewej do prawej i kończy przy wysokiej pionowej poprzeczce.",
+    "Odznaka jest ciemna szarozielona, z czterema zaokrąglonymi wypustkami."
+  ],
+  "MultiplayerModerate": [
+    "Coś, co wygląda na bladą szarozieloną wagę szalkową, przechyloną.",
+    "Jej słupek stoi na niskim kopcu, a belka wznosi się ukośnie w prawo.",
+    "Pod każdym końcem wisi szalka.",
+    "Odznaka jest ciemna szarozielona, z czterema zaokrąglonymi wypustkami."
+  ],
+  "MultiplayerVerticalist": [
+    "Blady szarozielony romb przecięty w połowie szczeliną.",
+    "Jego górna połowa wskazuje w górę, a dolna w dół.",
+    "Odznaka jest ciemna szarozielona, z czterema zaokrąglonymi wypustkami."
+  ],
+  "Mystic": [
+    "Jasnoniebieski kilof ułożony ukośnie od lewego dolnego rogu do prawego górnego.",
+    "Faliste linie zwijają się wokół jego głowicy.",
+    "Odznaka jest ośmiokątna, ciemnogranatowa."
+  ],
+  "Nationalist": [
+    "Różowy prostokąt z ciemnym obrysem rombu pośrodku i jasną kropką w środku.",
+    "Wokół niego są małe różowe krzyżyki.",
+    "Odznaka jest ośmiokątna, ciemnośliwkowa."
+  ],
+  "Nurturer": [
+    "Bladoniebieski zaokrąglony kształt z kropkowanym pierścieniem pośrodku.",
+    "Z jego lewej dolnej krawędzi zwisają krople.",
+    "Odznaka jest ośmiokątna, ciemna łupkowa."
+  ],
+  "Oligarch": [
+    "Duża pomarańczowa postać z wysoko podniesionymi rękami.",
+    "Poniżej niej w dwóch rzędach stoi sześć małych patykowatych postaci.",
+    "Odznaka jest ośmiokątna, ciemnozłota."
+  ],
+  "Opportunist": [
+    "Beżowo-miedziana twarz w oprawie długich prostych włosów.",
+    "Ma ciemne zmrużone oczy i płaskie usta.",
+    "Odznaka jest ośmiokątna, ciemnobrązowa, z miedzianą obwódką."
+  ],
+  "Pagan": [
+    "Jasnoczerwona uniesiona dłoń z czterema rozstawionymi palcami.",
+    "Ciemna szczelina przecina jej wnętrze, a po prawej jest mała kropka.",
+    "Odznaka jest ośmiokątna, ciemna czerwonobrązowa."
+  ],
+  "Patron": [
+    "Dwie pomarańczowe dłonie złożone wokół okrągłej monety z literą S.",
+    "Odznaka jest ośmiokątna, ciemnozłota."
+  ],
+  "Peddler": [
+    "Okrągła pomarańczowo-żółta kula z ciemnymi znakami na powierzchni.",
+    "Stoi na krótkim stojaku z płaską stopą.",
+    "Odznaka jest ośmiokątna, ciemnozłota."
+  ],
+  "Persistent": [
+    "Bladoniebieska kwadratowa pętla narysowana jedną linią.",
+    "Kończy się grotem strzałki skierowanym w prawo w jej prawym dolnym rogu.",
+    "Odznaka jest ośmiokątna, ciemna łupkowa."
+  ],
+  "Physicist": [
+    "Para jasnoamarantowych gogli z dwoma kwadratowymi szkłami.",
+    "Pasek łukiem biegnie nad górą.",
+    "Odznaka jest ośmiokątna, ciemnofioletowa, z amarantową obwódką."
+  ],
+  "Planner": [
+    "Pomarańczowa moneta z samym obrysem, z literą S.",
+    "Spoczywa na dwóch płaskich owalach.",
+    "Odznaka jest ośmiokątna, ciemnozłota."
+  ],
+  "Politician": [
+    "Mała bladoniebieska postać z okrągłą głową stojąca za mównicą.",
+    "Mównica spoczywa na szerokiej płaskiej podstawie.",
+    "Odznaka jest ośmiokątna, ciemna łupkowa."
+  ],
+  "Pollinator": [
+    "Trzy małe jasnozielone postacie z okrągłymi głowami i krótkimi nogami.",
+    "Ta w lewym dolnym rogu jest największa.",
+    "Odznaka jest ośmiokątna, oliwkowozielona."
+  ],
+  "Prodigious": [
+    "Bladoniebieska płytka miska na płaskiej podstawie.",
+    "Cienkie pionowe smugi wznoszą się z niej.",
+    "Odznaka jest ośmiokątna, ciemna łupkowa."
+  ],
+  "Progressive": [
+    "Trzy beżowo-miedziane trójkąty ułożone jeden nad drugim, wszystkie skierowane w górę.",
+    "Odznaka jest ośmiokątna, ciemnobrązowa, z miedzianą obwódką."
+  ],
+  "Protector": [
+    "Turkusowa tarcza z dwoma szpicami wzdłuż górnej krawędzi.",
+    "Paski biegną w poprzek jej dolnej części.",
+    "Odznaka jest ośmiokątna, bardzo ciemna, ciemnoturkusowa."
+  ],
+  "Quick": [
+    "Dwa bladoniebieskie zaokrąglone kształty wznoszące się ukośnie w prawo.",
+    "Każdy ciągnie za sobą po lewej krótkie smugi.",
+    "Odznaka jest ośmiokątna, ciemna łupkowa."
+  ],
+  "Ranger": [
+    "Mała beżowo-miedziana postać w spiczastym kapturze, stojąca z rozstawionymi nogami.",
+    "Wyciąga ręce, trzymając długą tyczkę w poprzek ciała.",
+    "Odznaka jest ośmiokątna, ciemnobrązowa, z miedzianą obwódką."
+  ],
+  "Rebellious": [
+    "Dwa bladoniebieskie zakrzywione ostrza skrzyżowane w kształcie litery X, z rękojeściami na dole.",
+    "Odznaka jest ośmiokątna, stalowoniebieska, z bladoniebieską obwódką."
+  ],
+  "Recruiter": [
+    "Turkusowy haczykowaty kształt i krótkie ostrze spotykają się w literę V.",
+    "Pod nimi jest mała podstawa z listew.",
+    "Odznaka jest ośmiokątna, bardzo ciemna, ciemnoturkusowa."
+  ],
+  "Reptilian": [
+    "Bladoniebieska głowa zwrócona w lewo, ze spiczastym czubkiem i ciemnymi znakami oczu.",
+    "Małe plamki biegną wzdłuż jej prawego boku.",
+    "Odznaka jest ośmiokątna, stalowoniebieska, z bladoniebieską obwódką."
+  ],
+  "Resilient": [
+    "Bladoniebieski kielich z postrzępionym brzegiem.",
+    "Stoi na krótkiej nóżce i szerokiej stopie.",
+    "Odznaka jest ośmiokątna, ciemna łupkowa."
+  ],
+  "Ruthless": [
+    "Postrzępione jasnoniebieskie odłamki rozłożone od góry do dołu, poprzedzielane ciemnymi przerwami.",
+    "Odznaka jest ośmiokątna, ciemnogranatowa."
+  ],
+  "Scavenger": [
+    "Dwa bladoniebieskie ceglane bloki, lewy wyższy.",
+    "Wzdłuż ich wierzchów sterczą nierówne pionowe kolce.",
+    "Odznaka jest ośmiokątna, ciemna łupkowa."
+  ],
+  "Scholar": [
+    "Jasnoniebieski kształt, szeroki i poszarpany u góry, zwężający się na dole w długi szpic.",
+    "Odznaka jest ośmiokątna, ciemnogranatowa."
+  ],
+  "Scientific": [
+    "Coś, co wygląda na beżowo-miedzianą mysz zwróconą w prawo, z dwoma zaokrąglonymi uszami.",
+    "Jej ciało rozciąga się w lewo i kończy cienkim ogonem.",
+    "Odznaka jest ośmiokątna, ciemnobrązowa, z miedzianą obwódką."
+  ],
+  "Scrollmaster": [
+    "Jasnoniebieski rozwinięty zwój ze zwiniętymi brzegami.",
+    "Ciemne linie pisma pokrywają jego powierzchnię.",
+    "Odznaka jest ośmiokątna, ciemnogranatowa."
+  ],
+  "Seasoned": [
+    "Dwa różowe trójkąty ułożone jeden nad drugim, każdy skierowany w górę i oparty na płaskiej listwie.",
+    "Wokół nich są małe romby.",
+    "Odznaka jest ośmiokątna, ciemnośliwkowa."
+  ],
+  "Seer": [
+    "Jasnoniebieska plama ułożona ukośnie od lewego górnego rogu do prawego dolnego.",
+    "Cienkie smugi ciągną się od jej dolnej krawędzi.",
+    "Odznaka jest ośmiokątna, ciemnogranatowa."
+  ],
+  "Sentinel": [
+    "Turkusowy owal otoczony cienkimi liniami.",
+    "Wewnątrz leży strzałka skierowana w prawo.",
+    "Odznaka jest ośmiokątna, bardzo ciemna, ciemnoturkusowa."
+  ],
+  "Smuggler": [
+    "Pomarańczowo-żółta postać w kapeluszu z szerokim rondem i długim płaszczu.",
+    "Stoi za małą tarczą z dwoma znakami w kształcie litery T.",
+    "Odznaka jest ośmiokątna, ciemnozłota."
+  ],
+  "Sorcerous": [
+    "Jasnoniebieskie zakrzywione kreski wirujące w pierścień.",
+    "U góry pośrodku jest kolczasty kształt.",
+    "Odznaka jest ośmiokątna, ciemnogranatowa."
+  ],
+  "Spreader": [
+    "Nieregularne jasnozielone pionowe smugi i plamy.",
+    "Wzdłuż dołu biegnie rząd małych kropek.",
+    "Odznaka jest ośmiokątna, oliwkowozielona."
+  ],
+  "Stubborn": [
+    "Trzy turkusowe kropki w trójkącie po lewej.",
+    "Po ich prawej stoi kwadratowa cyfra 3.",
+    "Odznaka jest ośmiokątna, bardzo ciemna, ciemnoturkusowa."
+  ],
+  "Sturdy": [
+    "Ściana z szarych cegieł w przesuniętych rzędach.",
+    "Odznaka jest ośmiokątna, grafitowoszara, a jej symbol jest ledwo widoczny."
+  ],
+  "Summoner": [
+    "Jasnoczerwona kwadratowa ramka z dwoma małymi pustymi kwadratami w środku.",
+    "Z jej dolnej krawędzi spływają krople.",
+    "Odznaka jest ośmiokątna, ciemna czerwonobrązowa."
+  ],
+  "Swift": [
+    "Bladoniebieski okrągły kształt pośrodku z ciemnym haczykiem w środku.",
+    "Wokół niego krążą przerywane zakrzywione łuki.",
+    "Odznaka jest ośmiokątna, ciemna łupkowa."
+  ],
+  "Tactician": [
+    "Szare pierścienie wokół małej spirali pośrodku.",
+    "Zewnętrzne pierścienie są rozbite na łuki.",
+    "Odznaka jest ośmiokątna, grafitowoszara, a jej symbol jest ledwo widoczny."
+  ],
+  "Tamer": [
+    "Jasnozielone plamy rozchodzą się wokół małego pierścienia pośrodku.",
+    "Ich brzegi są poszarpane.",
+    "Odznaka jest ośmiokątna, oliwkowozielona."
+  ],
+  "Tenacious": [
+    "Jasnozielone kanciaste kształty w dwóch rzędach.",
+    "W lewym górnym rogu jest mały znak w kształcie kubka.",
+    "Odznaka jest ośmiokątna, oliwkowozielona."
+  ],
+  "Thorough": [
+    "Coś, co wygląda na bladoniebieski młot, przechylony.",
+    "Jego głowica biegnie w poprzek góry od lewego górnego rogu w prawo, a stylisko opada ukośnie w lewy dolny róg.",
+    "Odznaka jest ośmiokątna, ciemna łupkowa."
+  ],
+  "Toxic": [
+    "Jasnozielona żaba widziana z przodu, z okrągłym ciałem pokrytym ciemnymi plamkami.",
+    "Dwoje dużych oczu w kształcie pierścieni wybrzusza się z góry jej głowy.",
+    "Odznaka jest ośmiokątna, oliwkowozielona."
+  ],
+  "Trashy": [
+    "Grudkowaty beżowo-miedziany stos z kilkoma ciemnymi plamkami.",
+    "Wokół niego rozsiane są drobne kropki.",
+    "Odznaka jest ośmiokątna, ciemnobrązowa, z miedzianą obwódką."
+  ],
+  "Tycoon": [
+    "Coś, co wygląda na twarz bogacza: przechylony żółty kapelusz z szerokim rondem, pod nim kwadratowe binokle i zakręcony pomarańczowy wąs.",
+    "Po jej prawej stoi cienka laska.",
+    "Odznaka jest ośmiokątna, ciemnozłota."
+  ],
+  "Vain": [
+    "Blada szarozielona owalna ramka z twarzą o ciemnych oczach i otwartych ustach.",
+    "Wokół niej są małe kropkowane romby.",
+    "Odznaka jest ciemna szarozielona, z czterema zaokrąglonymi wypustkami."
+  ],
+  "Valiant": [
+    "Coś, co wygląda na turkusowy but stojący pionowo, z czubkiem skierowanym w lewo.",
+    "Krótkie poziome linie ciągną się za nim po prawej i pod nim.",
+    "Odznaka jest ośmiokątna, bardzo ciemna, ciemnoturkusowa."
+  ],
+  "Verticalist": [
+    "Różowy romb przecięty w połowie szczeliną.",
+    "Jego górna połowa wskazuje w górę, a dolna w dół, a wokół są małe kropki.",
+    "Odznaka jest ośmiokątna, ciemnośliwkowa."
+  ],
+  "Vigilant": [
+    "Duża blada szarozielona zaokrąglona tarcza obrysowana ciemniejszymi kropkami.",
+    "Wokół niej są małe kropkowane romby.",
+    "Odznaka jest ciemna szarozielona, z czterema zaokrąglonymi wypustkami."
+  ],
+  "Warden": [
+    "Szara wieża z krenelowanym szczytem, stojąca na szerokiej płaskiej podstawie.",
+    "Odznaka jest ośmiokątna, grafitowoszara, a jej symbol jest ledwo widoczny."
+  ],
+  "Wise": [
+    "Zaokrąglony jasnoamarantowy kształt z łukowatą górą.",
+    "Wycięto w nim małe kwadratowe otwory, dwa blisko góry i dwa poniżej.",
+    "Odznaka jest ośmiokątna, ciemnofioletowa, z amarantową obwódką."
+  ],
+  "Wrathful": [
+    "Bladoniebieski ptak z oboma skrzydłami uniesionymi wysoko.",
+    "Stoi na krótkiej płaskiej podstawie.",
+    "Odznaka jest ośmiokątna, ciemna łupkowa."
+  ]
+}
