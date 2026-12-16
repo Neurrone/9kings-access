@@ -1,0 +1,789 @@
+{
+  "Archer 1": [
+    "Een kleine boogschutter links, naar rechts gekeken, met een kleine boog naar voren gestoken.",
+    "Het hoofd is vlak en middentoon, zonder gezicht, boven een bredere romp.",
+    "Linksboven, naast het hoofd, steekt een klein uitsteeksel uit, waarschijnlijk de elleboog van de trekkende arm of een pijlkoker.",
+    "Twee donkere benen staan op bleke voeten.",
+    "De boog is een korte bocht die naar rechts uitbolt, met de uiteinden naar de boogschutter teruggebogen.",
+    "Een pijl ligt over het midden van de boog en wijst naar rechts."
+  ],
+  "Archer 2": [
+    "Een kleine boogschutter links, naar rechts gekeken, met een boog naar voren gestoken.",
+    "Een heel bleke punt zit boven op het hoofd, waarschijnlijk een muts.",
+    "Een donkere stip zit voor op het gezicht, en links van het hoofd steekt een klein uitsteeksel uit, waarschijnlijk de elleboog van de trekkende arm of een pijlkoker.",
+    "Daaronder staat een bredere romp op twee donkere benen met bleke voeten.",
+    "De boog is een bocht die naar rechts uitbolt, met lichte uiteinden boven en onder.",
+    "Een pijl ligt over het midden van de boog en wijst naar rechts."
+  ],
+  "Archer 3": [
+    "Een kleine boogschutter links, naar rechts gekeken, met een hoge boog naar voren gestoken.",
+    "Drie heel bleke vierkantjes vormen een spitse top boven het hoofd, waarschijnlijk een kap of muts.",
+    "Een donkere stip zit voor op het gezicht, en links van het hoofd steekt een klein uitsteeksel uit.",
+    "Daaronder staat een bredere romp op twee donkere benen met bleke voeten.",
+    "De boog is hoger dan de boogschutter en bolt naar rechts uit.",
+    "Een pijl ligt over het midden van de boog, met de heel bleke punt bij de boog."
+  ],
+  "Ballista 1": [
+    "Een kleine oorlogsmachine op een onderstel, van opzij gezien, waarschijnlijk een grote opgestelde kruisboog.",
+    "Het hoofdonderdeel is een lange bleke balk die van linksboven naar de rechterrand naar beneden loopt, met een donkere onderkant.",
+    "Een donkere dop bedekt het linkerbovenuiteinde van de balk, en daaronder steekt een kort bleek stuk uit.",
+    "Dicht bij het rechteruiteinde staat een dikke donkere paal rechtop.",
+    "Onder het midden leidt een bleke poot naar beneden naar een donkere voet."
+  ],
+  "Ballista 2": [
+    "Een kleine oorlogsmachine op een onderstel, van opzij gezien, waarschijnlijk een grote opgestelde kruisboog.",
+    "Het hoofdonderdeel is een lange bleke balk die van linksboven naar de rechterrand naar beneden loopt, met een donkere onderkant.",
+    "Een donkere dop bedekt het linkerbovenuiteinde, en daaronder steekt een kort bleek stuk uit.",
+    "Een hoge donkere paal rijst aan het rechteruiteinde over de hele hoogte van de machine op.",
+    "Onder het midden leidt een bleke poot naar beneden naar een zeer donkere voet."
+  ],
+  "Ballista 3": [
+    "Een zware oorlogsmachine op een onderstel, van opzij gezien, waarschijnlijk een grote opgestelde kruisboog.",
+    "Het hoofdonderdeel is een lange bleke balk die van linksboven naar de rechterrand naar beneden loopt.",
+    "Donkere randen lopen langs de bovenkant en de onderkant, zodat de balk dik is.",
+    "Linksonder steekt een kort bleek stuk uit.",
+    "Een hoge donkere paal rijst aan het rechteruiteinde over de hele hoogte van de machine op.",
+    "Onder het midden leidt een bleke poot naar beneden naar een lange, brede, zeer donkere voet."
+  ],
+  "Boar Enemy 1": [
+    "Een gedrongen everzwijn in een middentoon, op vier korte poten, van opzij gezien en naar rechts gekeken.",
+    "De rug stijgt in trappen van een laag achterwerk naar een hoge schouder en kop.",
+    "De kop heeft een donker oog, en daaronder, voor aan de snuit, zit een bleke slagtand.",
+    "Een korte staart steekt linksboven uit het achterwerk omhoog.",
+    "De buik is een bleke band langs de onderkant van het lijf.",
+    "De vier poten zijn boven bleek en bij de voeten gearceerd, en staan uit elkaar in een stap."
+  ],
+  "Boar Enemy 2": [
+    "Een lang, laag everzwijn in een middentoon, op vier korte poten, van opzij gezien en naar rechts gekeken.",
+    "De rug stijgt in trappen van het achterwerk naar een hoge kop, met een lichtere rand langs de bovenkant.",
+    "De kop heeft een donker oog en een bleke band over de voorkant van het gezicht.",
+    "Twee korte bleke slagtanden steken uit de snuit, een hoge en een lage.",
+    "Een dunne staart loopt linksboven schuin omhoog uit het achterwerk.",
+    "De buik is een bleke band, en de poten zijn boven bleek en bij de voeten gearceerd, uit elkaar in een stap."
+  ],
+  "Boar Enemy 3": [
+    "Een lang, laag everzwijn in een middentoon, op vier korte poten, van opzij gezien en naar rechts gekeken.",
+    "Twee bleke punten staan op de kop, en een derde bleke punt steekt boven het midden van de rug uit.",
+    "De rug stijgt in trappen van het achterwerk naar de kop.",
+    "De kop heeft een donker oog en een bleke band over de voorkant van het gezicht.",
+    "Twee lange bleke slagtanden wijzen vanaf de snuit naar voren, een hoge en een lage.",
+    "Een dunne staart loopt schuin omhoog uit het achterwerk, en de vier poten zijn bleek met gearceerde voeten."
+  ],
+  "Bomber 1": [
+    "Een smalle, zeer donkere figuur die rechtop staat, met de armen recht opzij gestrekt.",
+    "Het hoofd loopt omhoog uit in een puntige kap, met een uitstapje naar rechts onder de punt.",
+    "Het lijf is een hoge, donkere kolom.",
+    "Vanaf de rechterhand stijgt een bleke krul omhoog en naar rechts, waarschijnlijk rook.",
+    "Twee korte donkere benen staan op bleke voeten."
+  ],
+  "Bomber 2": [
+    "Een smalle, zeer donkere figuur die rechtop staat, met de armen recht opzij gestrekt.",
+    "Het hoofd loopt omhoog uit in een puntige kap, met een uitstapje naar rechts onder de punt, en een klein donker vierkantje hangt in de lucht rechtsboven ervan.",
+    "Het lijf is een hoge, donkere kolom.",
+    "Bij elke hand stijgt een bleke gehaakte krul omhoog en van het lijf af, waarschijnlijk rook.",
+    "Twee korte donkere benen staan op bleke voeten."
+  ],
+  "Bomber 3": [
+    "Een smalle, zeer donkere figuur die rechtop staat, met de armen recht opzij gestrekt.",
+    "Het hoofd heeft een kleine punt bovenop, en daaronder spreiden brede donkere schouders zich uit.",
+    "Het lijf is een hoge, donkere kolom.",
+    "Bij elke hand stijgt een bleke gehaakte krul omhoog en van het lijf af, waarschijnlijk rook.",
+    "Boven elke krul hangt een klein bleek vierkantje in de lucht.",
+    "Twee korte donkere benen staan op bleke voeten."
+  ],
+  "Defender 1": [
+    "Een kleine, brede ridder van voren gezien, met aan elke kant een hoog donker schild.",
+    "De helm is donker, met daarin een geblokt gezicht in licht en middentoon en daaronder een donkere kinbeschermer.",
+    "Lichte armen steken bij de schouders uit over de bovenkant van de schilden.",
+    "Het lijf is licht, met een gearceerde borst.",
+    "Daaronder staan twee korte donkere benen.",
+    "Het linkerschild rust tegen het lijf, en het rechter staat een stukje ervan af."
+  ],
+  "Defender 2": [
+    "Een kleine, brede ridder van voren gezien, met aan elke kant een donker schild.",
+    "De helm heeft donkere zijkanten, een geblokt gezicht in licht en middentoon, en onder het gezicht een donkere kinbeschermer.",
+    "Lichte armen steken bij de schouders uit over de bovenkant van de schilden.",
+    "Het lijf is licht, met een gearceerde borst en een zeer donkere riem om het middel.",
+    "Daaronder staan twee korte donkere benen.",
+    "Het rechterschild is breder dan het linker."
+  ],
+  "Defender 3": [
+    "Een kleine, brede ridder van voren gezien, met aan elke kant een hoog, zeer donker schild.",
+    "De helm heeft zeer donkere zijkanten, een geblokt gezicht en onder het gezicht een zeer donkere kinbeschermer.",
+    "Lichte armen steken bij de schouders uit over de bovenkant van de schilden.",
+    "Het lijf is licht, met een gearceerde borst.",
+    "Een brede, zeer donkere riem loopt om het middel en sluit aan op het linkerschild.",
+    "Daaronder staan twee korte donkere benen, en beide schilden reiken tot op de grond."
+  ],
+  "Demon 1": [
+    "Een zeer donkere demon van voren gezien, rechtop staand, met brede vleugels naar beide kanten uitgespreid.",
+    "Twee rechte donkere hoorns rijzen op van de bovenkant van het hoofd, met een lichte band ertussen.",
+    "Het lijf is een smalle donkere kolom in het midden.",
+    "Elke vleugel loopt in trappen omhoog naar een verhoogde punt bovenaan en heeft een zeer donkere rand, met gearceerde en lichte vlakken erbinnen.",
+    "Daaronder staan twee dunne donkere benen, met naast het linker een paar kleine bleke vlekjes."
+  ],
+  "Dragon 1": [
+    "Een draak in vlucht, met het lijf schuin van linksboven naar rechtsonder.",
+    "Een lange hals leidt naar de kleine kop rechtsonder, die een donker oog heeft en een dunne lichte punt die erachter omhoogsteekt.",
+    "Twee grote vleugels in een middentoon spreiden zich uit, een omhoog naar rechtsboven en een naar links.",
+    "Een zeer donkere haak zit voor aan de bovenste vleugel.",
+    "Een dun been hangt onder het lijf.",
+    "De donkere staart loopt naar linksboven uit, met een rij korte stekels langs de bovenkant."
+  ],
+  "Dwarf 1": [
+    "Een kleine, brede dwerg van voren gezien, staand met de armen opzij.",
+    "De helm heeft aan elke kant een omhoogbuigende hoorn en een lichte beschermer in het midden, tussen twee donkere ogen.",
+    "Een korte baard in een middentoon loopt op de borst uit in een punt.",
+    "Het lijf is zeer donker, met gearceerde banden over de schouders en daarbovenop donkere schouderstukken.",
+    "Gearceerde armen eindigen in lichte handen.",
+    "De rechterhand houdt een zeer donkere hamer vast, met de steel horizontaal en de kop rechtop.",
+    "Daaronder staan twee gearceerde benen."
+  ],
+  "Dwarf 2": [
+    "Een kleine, brede dwerg van voren gezien, staand met de armen opzij.",
+    "De helm heeft aan elke kant een omhoogbuigende hoorn en een lichte beschermer in het midden, tussen twee donkere ogen.",
+    "Een brede baard in een middentoon bedekt het grootste deel van de borst en loopt bij het middel uit in een punt.",
+    "Het lijf is zeer donker, met gearceerde banden en grote donkere schouderstukken.",
+    "Gearceerde armen eindigen in lichte handen.",
+    "De rechterhand houdt een zeer donkere hamer vast, met de steel horizontaal en de kop rechtop.",
+    "Daaronder staan twee gearceerde benen."
+  ],
+  "Dwarf 3": [
+    "Een kleine, brede dwerg van voren gezien, staand met de armen opzij.",
+    "De helm heeft aan elke kant een hoge hoorn die omhoogrijst, en bovenop een lichte kam.",
+    "Een lichte beschermer loopt in het midden tussen twee donkere ogen.",
+    "Een grote baard in een middentoon bedekt de hele borst en reikt tot het middel.",
+    "Het lijf is zeer donker, met gearceerde banden en grote donkere schouderstukken met kleine lichtere punten.",
+    "Gearceerde armen eindigen in lichte handen, en de rechterhand houdt een hoge, zeer donkere hamer vast.",
+    "Daaronder staan twee gearceerde benen."
+  ],
+  "Elf 1": [
+    "Een lange, dunne boogschutter in middentonen en lichte tonen, rechtop staand, met een hoge donkere boog rechts vastgehouden.",
+    "Het hoofd is lang en smal en loopt bovenaan uit in een enkele punt, waarschijnlijk een kap.",
+    "Links aan het lijf hangt een kort donker stuk, waarschijnlijk een pijlkoker.",
+    "Twee dunne benen staan uit elkaar onder het lijf.",
+    "Een pijl loopt van de borst naar de boog.",
+    "De boog is even hoog als de boogschutter, en de donkere uiteinden buigen boven en onder naar hem terug."
+  ],
+  "Elf 2": [
+    "Een lange, dunne boogschutter in middentonen en lichte tonen, rechtop staand, met een hoge donkere boog rechts vastgehouden.",
+    "Het hoofd is lang en smal en loopt bovenaan uit in een enkele punt, waarschijnlijk een kap.",
+    "Onder het hoofd spreiden schouders zich naar beide kanten uit, en links aan het lijf hangt een kort donker stuk, waarschijnlijk een pijlkoker.",
+    "Twee dunne benen staan uit elkaar onder het lijf.",
+    "Een pijl loopt van de borst naar de boog.",
+    "De boog is donker, met lichtere uiteinden die naar de boogschutter terugbuigen."
+  ],
+  "Elf 3": [
+    "Een lange, dunne boogschutter in lichte en donkere tonen, rechtop staand, met een hoge gestreepte boog rechts vastgehouden.",
+    "Het hoofd is lang, smal en heel bleek en loopt bovenaan uit in een enkele punt, waarschijnlijk een kap.",
+    "Een donker stuk buigt om de linkeronderkant van het lijf, waarschijnlijk een pijlkoker, en donkere lijnen kruisen de borst.",
+    "Twee donkere benen staan uit elkaar onder het lijf.",
+    "Een pijl loopt van de borst naar de boog.",
+    "De boog heeft donkere en lichtere strepen over zijn lengte, met lichtere uiteinden die naar de boogschutter terugbuigen."
+  ],
+  "Executioner 1": [
+    "Een figuur met kap, van voren gezien, die een lang, zeer donker wapen horizontaal voor zijn middel houdt.",
+    "De kap is hoog en licht, met een heel bleke strook over het onderste deel waar het gezicht zichtbaar is.",
+    "Daaronder is de borst donker, en lichte armen steken bij de schouders uit.",
+    "De linkerarm hangt langs de zijkant naar beneden.",
+    "Het wapen is een lange, zware staaf die naar rechts reikt, waarschijnlijk een kling, met een kort handvat onder het linkeruiteinde.",
+    "Twee donkere benen eindigen in lichte voeten, het rechter korter."
+  ],
+  "Executioner 2": [
+    "Een figuur met kap, van voren gezien, die een lang, zeer donker wapen horizontaal voor zijn middel houdt.",
+    "De kap is hoog en licht, met een heel bleke strook over het onderste deel waar het gezicht zichtbaar is.",
+    "Daaronder is de borst donker, met lichte armen en donkere schouderbeschermers aan beide uiteinden.",
+    "De linkerarm hangt donker langs de zijkant naar beneden.",
+    "Het wapen is een zeer lange, zware staaf die ver naar rechts reikt, waarschijnlijk een kling, met een kort handvat onder het linkeruiteinde.",
+    "Twee lange donkere benen staan uit elkaar daaronder."
+  ],
+  "Executioner 3": [
+    "Een figuur met kap, van voren gezien, die een lang, zeer donker wapen horizontaal voor zijn borst houdt.",
+    "De hoge, lichte kap wordt onderaan breder, met een heel bleke strook erover waar het gezicht zichtbaar is.",
+    "Daaronder is de borst donker, met donkere schouderbeschermers die aan beide kanten uitsteken.",
+    "Het wapen is een lange staaf die ver naar rechts reikt, waar het uiteinde recht omhoog buigt, waarschijnlijk de kop van een bijl.",
+    "Een kort handvat hangt onder het linkeruiteinde, naast een lichte hand.",
+    "Twee donkere benen staan uit elkaar daaronder, het linker langer."
+  ],
+  "Frog 1": [
+    "Een kleine, lage kikker van voren gezien, breder dan hij hoog is.",
+    "Het lijf is een breed, donker vierkant in het midden.",
+    "Twee kleine bleke ogen steken boven uit het lijf omhoog, een bij elke hoek, met een tussenruimte ertussen.",
+    "Aan elke kant loopt een middentoon-poot naar beneden, beginnend halverwege het lijf en tot onder het lijf reikend.",
+    "De ruimte onder het lijf, tussen de poten, is open."
+  ],
+  "Garrison 1": [
+    "Een kleine, gedrongen figuur die naar voren kijkt onder een brede, bolle helm.",
+    "De lichte helm bedekt de bovenste helft van de figuur en is het breedst bij de rand.",
+    "Twee bleke vierkantjes zitten langs de rand met een donkerder vierkantje ertussen, en daaronder is een smal gezicht te zien.",
+    "Een bleke schacht kruist het lijf schuin, van linksonder op de borst omhoog langs de rechterschouder, waar hij naar rechts uitsteekt.",
+    "Het lijf is middentoon, met aan elke kant een kleine hand en daaronder twee bleke voeten."
+  ],
+  "Ghost 1": [
+    "Een kleine, zeer bleke geest, hoger dan breed, met een afgeronde bovenkant.",
+    "Twee donkerdere vierkante ogen zitten naast elkaar bovenin het hoofd.",
+    "Daaronder loopt het lijf recht naar beneden en wordt dan breder bij de onderkant.",
+    "De onderrand is rafelig, door gaten opgedeeld in ongelijke stroken die naar beneden hangen.",
+    "De rechterkant van het lijf is licht gearceerd.",
+    "Er zijn geen armen of benen te zien."
+  ],
+  "Gigafunghi 1": [
+    "Een hoog, donker paddenstoelwezen in lagen die naar onderen breder worden.",
+    "Bovenop zit een puntige hoed met twee grote lichte vlekken, waarvan de top rechtsboven in een spiraal krult.",
+    "Onder de brede rand van de hoed zit een rondere laag met aan elke kant een lichte vlek.",
+    "Het midden wordt smaller rond een hoge, zeer donkere opening met dunne lichte lijnen langs de rand.",
+    "Daaronder loopt het lijf breed uit in een brede basis met lichte plekken.",
+    "Dunne donkere wortels krullen onderaan aan beide kanten in spiralen, en korte hangen naar beneden."
+  ],
+  "Golem 1": [
+    "Een brede, zware figuur, bijna vierkant, van voren gezien, op twee korte donkere benen.",
+    "Een klein vierkant hoofd in middentoon zit bovenop, met een donkere band over het voorhoofd en daaronder twee felle ogen.",
+    "Brede schouders in middentoon spreiden zich uit aan beide kanten van het hoofd, elk eindigend in een donkere hoek.",
+    "De borst en de buik zijn zeer donker.",
+    "Dikke donkere armen hangen langs het lijf naar grote, vierkante vuisten in middentoon ter hoogte van de heupen."
+  ],
+  "Golem 2": [
+    "Een brede, zware figuur, breder dan hoog, van voren gezien, op twee korte donkere benen.",
+    "Een klein vierkant hoofd in middentoon zit bovenop, met een donkere band over het voorhoofd en daaronder twee felle ogen.",
+    "Brede schouders spreiden zich uit aan beide kanten van het hoofd, elk met aan het uiteinde een felle punt die omhoog en naar buiten steekt.",
+    "De borst en de buik zijn zeer donker.",
+    "Dikke donkere armen hangen langs het lijf naar grote, vierkante vuisten in middentoon ter hoogte van de heupen."
+  ],
+  "Golem 3": [
+    "Een brede, zware, bijna vierkante figuur, van voren gezien, op twee dunne donkere benen die ver uit elkaar staan.",
+    "Een klein vierkant hoofd in middentoon zit bovenop, met een donkere band over het voorhoofd en daaronder twee felle ogen.",
+    "Brede schouders spreiden zich uit aan beide kanten van het hoofd, elk aan de buitenkant bedekt met een grote, getrapte felle vlek.",
+    "De borst en de buik zijn zeer donker.",
+    "Dikke donkere armen hangen naar grote, vierkante vuisten, elk met een felle strook langs de buitenkant."
+  ],
+  "Hound 1": [
+    "Een kleine, donkere hond die van opzij staat, naar rechts gekeken, met de kop omhoog.",
+    "Een enkel puntig oor staat rechtop bovenop de kop, en daaronder zit een zeer donker oog.",
+    "De snuit steekt naar rechts uit, met een lichte vlek eronder.",
+    "Het lijf is kort en horizontaal, en achter, links, steekt een korte staart omhoog.",
+    "Drie poten zijn te zien, in middentoon met donkere voeten: twee onder de achterste helft en een onder de borst."
+  ],
+  "Hound 2": [
+    "Een lange, lage, donkere hond die van opzij staat, naar rechts gekeken.",
+    "Een hoog puntig oor staat rechtop achter op de kop, met een zeer donker oog ervoor.",
+    "Een lichte streep loopt schuin over de voorkant van de kop naar de snuit, en onder het oog zit een lichte vlek.",
+    "Het lijf is lang en horizontaal, met achter, links, een korte staart die omhoogsteekt.",
+    "Vier dunne poten in middentoon staan eronder, drie ervan met donkere voeten."
+  ],
+  "Hound 3": [
+    "Een lange, lage, donkere hond die van opzij staat, naar rechts gekeken, met een streep in middentoon langs de rug van staart tot nek.",
+    "De kop is grotendeels licht, met in het midden een zeer donker oog en erachter een donker oor dat rechtop staat.",
+    "Een rand in middentoon loopt langs de achterkant van het oor naar de nek, met een lichte streep ernaast.",
+    "Achter, links, steekt een korte staart in middentoon omhoog.",
+    "Vier dunne poten staan onder het lijf, drie ervan met donkere voeten."
+  ],
+  "Imp 1": [
+    "Een klein, zeer donker wezen met hoorns, rechtop staand, dat rechts een hoge donkere paal vastgrijpt.",
+    "Het vierkante hoofd zit linksboven, met een korte hoorn die uit de bovenkant omhoogsteekt.",
+    "Een donkere arm loopt onder het hoofd recht naar de paal.",
+    "De paal rijst op tot bovenaan, met vlak onder het bovenuiteinde een korte haak die naar rechts uitsteekt, waarschijnlijk een hooivork of speer.",
+    "Onder de arm is het onderlijf licht, met twee korte donkere benen en onderaan links een brede donkere voet."
+  ],
+  "Imp 2": [
+    "Een klein, zeer donker wezen met hoorns, rechtop staand, dat rechts een hoge donkere paal vastgrijpt.",
+    "Het vierkante hoofd zit linksboven, met langs de linkerkant een hoge lichte hoorn en rechtsboven een korte lichte hoorn.",
+    "Een donkere arm loopt onder het hoofd recht naar de paal, die vlak bij de top een korte haak heeft, waarschijnlijk een hooivork of speer.",
+    "Onder de arm is het onderlijf licht, met twee korte donkere benen en onderaan links een brede donkere voet."
+  ],
+  "Imp 3": [
+    "Een klein, zeer donker wezen met hoorns, rechtop staand, dat rechts een hoge donkere paal vastgrijpt.",
+    "Drie hoge lichte punten rijzen langs de bovenkant op.",
+    "De eerste twee zijn hoorns, een langs de linkerkant van het vierkante hoofd en een rechtsboven, en de derde zit boven op de paal.",
+    "Een donkere arm loopt onder het hoofd recht naar de paal, die vlak bij de top een korte haak heeft, waarschijnlijk een hooivork of speer.",
+    "Onder de arm is het onderlijf licht, met onderaan links een brede donkere voet."
+  ],
+  "Lab Rat 1": [
+    "Een klein, lang, laag dier in lichte tint, dat van opzij staat, naar rechts gekeken.",
+    "De rug maakt in het midden een lichte bult en loopt naar beide uiteinden af.",
+    "Aan het rechteruiteinde heeft de kop een zeer donker oog, daarboven een licht oor dat rechtop staat, en een donker puntje aan de neus.",
+    "Uiterst links steekt een kort donker staartpuntje uit.",
+    "Twee korte donkere poten staan onder het lijf, een bij het midden en een bij de voorkant."
+  ],
+  "Leech 1": [
+    "Een dik wezen zonder poten, met een laag, rond lijf en een ronde bek die naar rechts wijst.",
+    "Het lijf is bovenlangs licht en onderlangs middentoon.",
+    "Een zeer donkere rand buigt langs het achteruiteinde links, en een donkere strook loopt langs de onderkant.",
+    "Aan het rechteruiteinde is de bek een zeer donker kruis met in elk van de vier hoeken een bleke tand."
+  ],
+  "Leech 2": [
+    "Een dik wezen zonder poten, met een lang, laag, rond lijf en een ronde bek die naar rechts wijst.",
+    "Het lijf is bovenlangs licht en onderlangs middentoon.",
+    "Een zeer donkere rand buigt langs het achteruiteinde links, en een donkere strook loopt langs de onderkant.",
+    "Aan het rechteruiteinde is de bek een zeer donker kruis, omringd door acht bleke tanden.",
+    "In elke hoek van het kruis zit een tand en aan de punt van elke arm een."
+  ],
+  "Leech 3": [
+    "Een groot, dik wezen zonder poten, met een lang, laag, rond lijf en een brede ronde bek die naar rechts wijst.",
+    "Het lijf is bovenlangs licht en onderlangs middentoon.",
+    "Een zeer donkere rand buigt langs het achteruiteinde links, en een donkere strook loopt langs de onderkant.",
+    "Aan het rechteruiteinde is de bek een brede, zeer donkere schijf.",
+    "Bleke tanden vormen een ring langs de rand, en vier andere staan in een vierkant erbinnen, rond het midden."
+  ],
+  "MeatTroll 1": [
+    "Een gedrongen wezen van rauw rood vlees, van voren gezien, zonder nek en zonder duidelijk gezicht.",
+    "Het hoofd is een afgeronde koepel die recht overgaat in brede, aflopende schouders.",
+    "De voorkant is gevlekt met roze rode plekken en donkerrode strepen.",
+    "Aan elke schouder hangt een dunne arm naar beneden, van het lijf af gehouden en eindigend in een donkerder punt.",
+    "Onder de schouders wordt het lijf smaller tot een korte, dikke romp op twee stompe benen.",
+    "Een lichtere rode streep loopt langs de buitenkant van elk been."
+  ],
+  "Mercenary 1": [
+    "Een kleine soldaat die naar voren kijkt, met links een vierkant schild en rechts een hoge, zeer donkere paal die rechtop staat, waarschijnlijk een speer.",
+    "Het hoofd heeft een donkere bovenkant, een gezicht in middentoon en een zeer donkere kin.",
+    "De borst is licht, met links een donkere schouderbeschermer.",
+    "De rechterarm reikt naar voren om de speer vast te grijpen.",
+    "Het schild is middentoon met een donker midden en bedekt links het onderlijf.",
+    "Twee donkere benen eindigen in lichte voeten."
+  ],
+  "Mercenary 2": [
+    "Een kleine soldaat die naar voren kijkt, met links een vierkant schild en rechts een hoge, zeer donkere paal, waarschijnlijk een speer.",
+    "Het hoofd heeft een gezicht in middentoon, met een donkere helm die de bovenkant en de rechterkant bedekt, en een zeer donkere kin.",
+    "Een grote donkere schouderbeschermer bedekt de linkerschouder, en de borst is licht.",
+    "De rechterarm grijpt de speer vast, die over de hele hoogte van de soldaat oprijst.",
+    "Het schild heeft een donker midden en een lichte hoek onderaan en bedekt het onderlijf.",
+    "Twee donkere benen eindigen in donkere voeten."
+  ],
+  "Mercenary 3": [
+    "Een kleine, brede soldaat die naar voren kijkt, met links een vierkant schild en rechts een hoge, zeer donkere paal, waarschijnlijk een speer.",
+    "Een zeer donkere helm bedekt de bovenkant en de rechterkant van het hoofd, en laat links een klein gezicht in middentoon vrij.",
+    "Brede donkere schouderbeschermers spreiden zich naar links uit, en de borst is licht.",
+    "De rechterarm grijpt de speer vast, die over de hele hoogte van de soldaat oprijst.",
+    "Het schild heeft een donker midden met lichte vlekjes eromheen.",
+    "Twee donkere benen eindigen in zeer donkere voeten."
+  ],
+  "Mob 1": [
+    "Een kleine persoon in lichte tint, van voren gezien, met beide armen opzij gestoken.",
+    "Van de bovenkant van het hoofd tot de borst is de linkerhelft middentoon en de rechterhelft licht.",
+    "De linkerhand houdt een korte donkere stok rechtop vast.",
+    "De rechterhand grijpt een hoog donker gereedschap vast, met als kop een stuk in middentoon met een donkere punt die naar linksboven wijst.",
+    "Een bleke riem kruist het onderlijf schuin, en daaronder staan twee benen uit elkaar."
+  ],
+  "Mob 2": [
+    "Een kleine persoon in lichte tint, van voren gezien, met beide armen opzij gestoken.",
+    "Donker haar of een donkere muts bedekt de bovenkant van het hoofd.",
+    "Daaronder, tot aan de borst, is de linkerhelft middentoon en de rechterhelft licht.",
+    "De linkerhand houdt een korte donkere stok rechtop vast.",
+    "De rechterhand grijpt een hoge donkere hooivork vast die rechtop staat, met twee tanden bovenaan.",
+    "Een bleke riem kruist het onderlijf schuin, en daaronder staan twee benen uit elkaar."
+  ],
+  "Mob 3": [
+    "Een kleine persoon in lichte tint, van voren gezien, die in elke hand een hoog gereedschap rechtop houdt.",
+    "Donker haar of een donkere muts bedekt de bovenkant van het hoofd, en daaronder is de linkerhelft middentoon en de rechterhelft licht.",
+    "De linkerhand grijpt een donkere stok met bovenop een stuk in middentoon en een donkere punt die naar linksboven wijst, waarschijnlijk een schoffel of een bijl.",
+    "De rechterhand grijpt een hoge donkere hooivork met twee tanden.",
+    "Een bleke riem kruist het onderlijf schuin, en daaronder staan twee benen uit elkaar."
+  ],
+  "Ogre 1": [
+    "Een groot, zwaar gedrocht met een breed, zeer donker lijf en een klein hoofd in middentoon, van voren gezien.",
+    "Het hoofd heeft twee donkere ogen, daartussen een lichte neus, daaronder een donkere mond en bovenop een donkere vlek.",
+    "Aan elke kant steekt een klein puntig oor uit.",
+    "Donkere schouders spreiden zich breed uit, en korte, dikke armen steken op borsthoogte recht opzij, bovenop zeer donker en eronder donker.",
+    "Het lijf staat op twee dunne donkere benen aan de buitenranden."
+  ],
+  "Ogre 2": [
+    "Een groot, lang gedrocht met een breed, zeer donker lijf en een klein hoofd in middentoon, van voren gezien.",
+    "Het hoofd heeft twee donkere ogen, daartussen een lange lichte neus, daaronder een donkere mond en bovenop een donkere vlek.",
+    "Aan elke kant steekt een klein puntig oor uit.",
+    "Donkere schouders spreiden zich breed uit, en dikke armen steken opzij uit.",
+    "Elke arm is bovenaan zeer donker en onderaan donker, met aan het uiteinde een vuist in middentoon die naar beneden hangt.",
+    "Het lijf staat op twee dunne donkere benen aan de buitenranden."
+  ],
+  "Ogre 3": [
+    "Een groot, breed gedrocht met een breed, zeer donker lijf en een hoofd in middentoon, van voren gezien.",
+    "Het hoofd heeft twee donkere ogen, daartussen een brede lichte neus, daaronder een donkere mond en een brede kaak.",
+    "Aan elke kant steekt een klein puntig oor uit.",
+    "Donkere schouders spreiden zich breed uit, elk eindigend in een lichtere punt.",
+    "Dikke armen steken opzij uit, bovenaan zeer donker en onderaan donker, elk met een grote vuist in middentoon.",
+    "Het lijf staat op twee dunne donkere benen aan de buitenranden."
+  ],
+  "Orbiter 1": [
+    "Een kleine rechtopstaande figuur met beide handen omhoog en aan elke kant een korte staaf die in de lucht hangt.",
+    "Het hoofd is een klein licht vierkant met een donkere streep in het midden.",
+    "Onder het hoofd wijst aan elke kant een zeer donkere hand omhoog, met een tussenruimte ertussen.",
+    "Het lijf onder de handen is zeer donker, met aan elke kant een licht uiteinde en een lichte onderrand.",
+    "Twee vierkante donkere voeten staan uit elkaar daaronder, los van het lijf.",
+    "De twee smalle donkere staven hangen in de lucht ter hoogte van het onderlijf, zonder het aan te raken."
+  ],
+  "Orbiter 2": [
+    "Een kleine rechtopstaande figuur met beide handen omhoog en aan elke kant een donkere staaf die in de lucht hangt.",
+    "Het hoofd is een klein licht vierkant met een zeer donkere streep in het midden.",
+    "Onder het hoofd wijst aan elke kant een zeer donkere hand omhoog, met een tussenruimte ertussen.",
+    "Het lijf onder de handen is zeer donker, met aan elke kant een donker uiteinde en een donkere onderrand.",
+    "Twee vierkante donkere voeten staan uit elkaar daaronder.",
+    "De linkerstaaf is kort, en de rechter reikt tot de bovenkant van het lijf."
+  ],
+  "Orbiter 3": [
+    "Een kleine rechtopstaande figuur in donkere tinten, met beide handen omhoog en aan elke kant een staaf die in de lucht hangt.",
+    "Het hoofd is een zeer donker vierkant met bovenaan in het midden een kleine inkeping in middentoon.",
+    "Onder het hoofd wijst aan elke kant een zeer donkere hand omhoog, met een tussenruimte ertussen.",
+    "Het lijf onder de handen is zeer donker, met donkere uiteinden en een donkere onderrand.",
+    "Twee vierkante voeten staan uit elkaar daaronder, bovenop donker en eronder zeer donker.",
+    "De linkerstaaf is kort, en de hogere rechter heeft een zeer donkere top."
+  ],
+  "Paladin 1": [
+    "Een kleine geharnaste ridder die naar rechts kijkt, achter een hoog schild.",
+    "Het hoofd is vlak en licht, zonder gezicht.",
+    "Een donkere schouderbeschermer bedekt de linkerschouder en loopt in een trede naar achteren af.",
+    "Het lijf is licht, met links een rand in middentoon.",
+    "Het schild bedekt de rechterkant, met een rand in middentoon, een licht oppervlak en linksboven een trede.",
+    "Een lang donker zwaard, horizontaal gehouden, kruist het onderlijf van de linkerrand naar het schild.",
+    "Daaronder staan een kleine voet en een bredere."
+  ],
+  "Paladin 2": [
+    "Een kleine geharnaste ridder die naar rechts kijkt, achter een hoog schild.",
+    "Het hoofd is een donkere helm met voor onderaan een lichte opening.",
+    "Een donkere streep loopt van de helm langs de linkerkant naar de taille.",
+    "Het lijf is licht, met een linkerkant in middentoon.",
+    "Het schild bedekt de rechterkant, met een rand in middentoon, een licht oppervlak en linksboven een trede.",
+    "Een lang donker zwaard, horizontaal gehouden, kruist het onderlijf naar het schild.",
+    "Daaronder staan een kleine voet en een bredere."
+  ],
+  "Paladin 3": [
+    "Een kleine geharnaste ridder die naar rechts kijkt, achter een hoog schild.",
+    "Het hoofd is een hoge donkere helm met voor een zeer donkere vierkante spleet.",
+    "Een donkere streep loopt langs de linkerkant van het lijf.",
+    "Het lijf is licht, met een linkerkant in middentoon.",
+    "Het schild bedekt de rechterkant, met een rand in middentoon, een licht oppervlak en linksboven een trede.",
+    "Een lang donker zwaard, horizontaal gehouden, kruist het onderlijf en steekt achter uit.",
+    "Daaronder staan een kleine voet en een bredere."
+  ],
+  "Raptor 1": [
+    "Een klein reptiel op twee benen dat naar rechts rent, met het lijf dat van staart naar kop schuin omhoog loopt.",
+    "De kop, rechtsboven, is lang en laag, met voor een donker oog.",
+    "Een donkere streep loopt langs de bovenkant van de nek en de bovenrug.",
+    "Het lijf is middentoon, met onder de nek een kleine lichte arm die naar voren reikt.",
+    "Een lange staart loopt naar links taps toe naar beneden, aan de punt bleek.",
+    "Twee dunne donkere benen steken naar onderen uit, een naar achteren gebogen en een die naar voren stapt."
+  ],
+  "Raptor 2": [
+    "Een klein reptiel op twee benen dat naar rechts rent, met het lijf dat van staart naar kop schuin omhoog loopt.",
+    "Een donkere kam van twee blokken zit boven op de kop, die voor een donker oog heeft.",
+    "Een brede donkere streep loopt langs de bovenkant van de nek en de rug.",
+    "Het lijf in middentoon heeft onder de nek een kleine lichte arm en op de borst een donkere vlek.",
+    "Een lange staart loopt naar links taps toe naar beneden, aan de punt bleek.",
+    "Twee lange, dunne donkere benen reiken naar achteren en stappen naar voren."
+  ],
+  "Raptor 3": [
+    "Een klein reptiel op twee benen dat naar rechts rent, met het lijf dat van staart naar kop schuin omhoog loopt.",
+    "Een donkere kam van twee blokken zit boven op de kop.",
+    "De snuit heeft een donkere punt en een donker oog, en de donkere onderkaak bevat een bleek blok.",
+    "Donkere strepen kruisen de nek en de rug schuin.",
+    "Een lichte arm reikt onder de nek naar voren.",
+    "Een lange staart loopt naar links taps toe naar beneden, aan de punt bleek.",
+    "Twee dikke benen, voor licht en achter donker, reiken naar achteren en stappen naar voren."
+  ],
+  "Replicator 1": [
+    "Een kleine, vierkant gebouwde figuur die rechtop staat met de armen opzij gestoken.",
+    "Het vierkante hoofd is geblokt, met lichte hoeken, een donker vierkantje in het midden van elke zijde en een licht midden.",
+    "Het lijf heeft donkere en zeer donkere rechtopstaande strepen, en de twee buitenste strepen lopen door als de benen.",
+    "Een korte, zeer donkere arm steekt naar links uit.",
+    "Rechts reikt een zeer donkere arm naar een donkere hand aan het uiteinde.",
+    "De twee donkere benen staan uit elkaar."
+  ],
+  "Replicator 2": [
+    "Een kleine, vierkant gebouwde figuur die rechtop staat met de armen opzij gestoken.",
+    "Het vierkante hoofd is geblokt, met lichte hoeken, een donker vierkantje in het midden van elke zijde en een licht midden.",
+    "Het brede lijf heeft donkere en zeer donkere rechtopstaande strepen, en de twee buitenste strepen lopen door als de benen.",
+    "Een zeer donkere arm, twee vierkantjes hoog, steekt naar links uit.",
+    "Rechts wijst een korte donkere arm naar buiten, met onder de plek waar hij het lijf raakt een donkere hand die naar beneden hangt."
+  ],
+  "Replicator 3": [
+    "Een kleine, vierkant gebouwde figuur die rechtop staat.",
+    "Het vierkante hoofd heeft lichte hoeken en een licht midden, doorkruist door een donker plusteken.",
+    "De armen van het plusteken steken buiten het hoofd uit, een vierkantje omhoog en een vierkantje naar buiten aan elke kant.",
+    "Het brede, hoge lijf heeft donkere en zeer donkere rechtopstaande strepen, en de twee buitenste strepen lopen door als de benen.",
+    "Rechts wijst een korte donkere arm naar buiten, met onder de plek waar hij het lijf raakt een donkere hand die naar beneden hangt."
+  ],
+  "Scapegoat 1": [
+    "Een klein dier op vier poten met een lang, laag lijf, dat naar rechts loopt.",
+    "De kop rijst op aan het rechteruiteinde op een korte nek, met een donker oog en een bleke vlek onderaan voor op het gezicht.",
+    "Een platte hoorn loopt vanaf de bovenkant van de kop recht naar achteren.",
+    "De rug is middentoon en de buik bleek.",
+    "De achterpoot steekt schuin naar achteren en een middelste poot reikt naar beneden, beide met donkere hoeven, en de andere twee zijn donkere stompjes."
+  ],
+  "Scapegoat 2": [
+    "Een klein dier op vier poten met een lang, laag lijf, dat naar rechts loopt.",
+    "De kop rijst op aan het rechteruiteinde op een korte nek, met een donker oog en een bleke vlek onderaan voor.",
+    "Een hoorn loopt vanaf de kop naar achteren en eindigt in een klein omhoogwijzend puntje.",
+    "De rug stijgt in een lage bult, middentoon met lichtere plekken, en de buik is bleek.",
+    "De achterpoot steekt schuin naar achteren en een middelste poot reikt naar beneden, beide met donkere hoeven, en de andere twee zijn donkere stompjes."
+  ],
+  "Scapegoat 3": [
+    "Een klein dier op vier poten met een lang, plat lijf, dat naar rechts loopt.",
+    "De kop aan het rechteruiteinde heeft een donker oog en daaronder een bleke vlek.",
+    "Een lange lichte hoorn loopt vanaf de kop naar achteren en buigt aan de punt omhoog.",
+    "Een klein bleek blokje zit net voor en onder de kin.",
+    "De rug is middentoon met lichtere plekken, en de buik is bleek.",
+    "De achterpoot steekt schuin naar achteren en een middelste poot reikt naar beneden, beide met donkere hoeven, en de andere twee zijn donkere stompjes."
+  ],
+  "Shaman 1": [
+    "Een kleine figuur in een gewaad met een hoge, puntige kap, met een arm omhoog naar rechts.",
+    "De kap is bleek, met voor een smalle donkere opening en daaronder op de borst een plek in middentoon.",
+    "Het gewaad is rechts licht en links bleek, waar het zich in trappen uitspreidt tot een brede zoom.",
+    "Een donkere band kruist het onderste deel van het gewaad.",
+    "Een donkere arm reikt vanaf de rechterkant naar buiten en buigt omhoog."
+  ],
+  "Shaman 2": [
+    "Een kleine figuur in een gewaad met een hoge, puntige kap, met een arm omhoog naar rechts.",
+    "Twee kleine donkere vierkantjes zweven erboven, een aan elke kant van de punt van de kap.",
+    "De kap is bleek, met voor een smalle donkere opening en op de borst een plek in middentoon.",
+    "Het gewaad is rechts licht en links bleek, waar het zich in trappen uitspreidt tot een lange zoom.",
+    "Een donkere band kruist het onderste deel van het gewaad.",
+    "Een donkere arm reikt vanaf de rechterkant naar buiten en buigt omhoog."
+  ],
+  "Shaman 3": [
+    "Een kleine figuur in een gewaad met een hoge, puntige kap, met een arm omhoog naar rechts.",
+    "Een klein donker stuk in de vorm van een L staat aan elke kant van de punt van de kap, zonder die te raken, met de voet naar buiten gedraaid.",
+    "De kap is bleek, met voor een smalle donkere opening en op de borst een plek in middentoon.",
+    "Het gewaad is rechts licht en links bleek, en loopt in trappen uit tot een lange zoom.",
+    "Een donkere gordel kruist het onderste deel van het gewaad.",
+    "Een donkere arm reikt vanaf de rechterkant naar buiten en buigt omhoog."
+  ],
+  "Skeleton 1": [
+    "Wat lijkt op een klein skelet dat van voren gezien staat, opgebouwd uit losse lichte en bleke botten met openingen ertussen.",
+    "De schedel is een brede lichte balk bovenaan, met onder het midden een bleek vierkantje, waarschijnlijk de kaak.",
+    "Daaronder zitten twee lichte vierkantjes naast elkaar als schouders, met onder de opening ertussen een enkel vierkantje voor de ruggengraat.",
+    "Een brede bleke balk kruist het midden, waarschijnlijk het bekken.",
+    "Daaronder hangt in het midden een licht vierkantje, met aan elke kant een lichte hand die naar buiten steekt.",
+    "Onderaan staan twee bleke voeten uit elkaar."
+  ],
+  "Slime 1": [
+    "Een lage, gewone slijmerige massa met een afgeronde bovenkant en een platte onderkant, breder dan hoog.",
+    "Hij heeft geen gezicht of ledematen.",
+    "Het lijf heeft een enkele middentoon en stijgt in trappen van een breed midden naar een smalle top.",
+    "Een lichte rand loopt langs de rechterbovenkant naar beneden.",
+    "De onderhoeken zijn afgesneden, zodat de onderkant iets smaller is dan het midden."
+  ],
+  "SmallSlime 1": [
+    "Een kleine, gewone slijmerige massa met een bolle bovenkant en een platte onderkant, breder dan hoog.",
+    "Hij heeft geen gezicht of ledematen.",
+    "Het lijf heeft een enkele middentoon en loopt in trappen taps toe naar een korte, smalle top.",
+    "Een lichte rand loopt langs de rechterbovenkant naar beneden.",
+    "De onderhoeken zijn afgesneden, zodat de onderkant iets smaller is dan het midden."
+  ],
+  "Soldier 1": [
+    "Een kleine soldaat die rechtop staat, met rechts naast zich een lang wapen, waarschijnlijk een speer.",
+    "Het hoofd is vlak en middentoon, zonder gezicht, op een bredere romp.",
+    "Twee donkere benen staan op bleke voeten.",
+    "De speer raakt de soldaat niet.",
+    "Hij staat onderaan rechtop en loopt dan schuin omhoog naar rechts, met de top op gelijke hoogte met de bovenkant van het hoofd."
+  ],
+  "Soldier 2": [
+    "Een kleine soldaat die rechtop staat en naar rechts kijkt, met rechts naast zich een lang wapen, waarschijnlijk een speer.",
+    "Een bleke kam ligt over de bovenkant van het hoofd, naar achteren toe.",
+    "Het hoofd is middentoon, met onderaan voor een donkere vlek.",
+    "Een lichte streep kruist het bovenlijf, waarschijnlijk een arm.",
+    "Twee donkere benen staan op bleke voeten.",
+    "De speer staat onderaan rechtop en loopt dan schuin omhoog naar rechts, met de top op gelijke hoogte met het hoofd."
+  ],
+  "Soldier 3": [
+    "Een kleine soldaat die rechtop staat en naar rechts kijkt, met rechts naast zich een lang wapen, waarschijnlijk een speer.",
+    "Een bleke pluim rijst op van de bovenkant van het hoofd en loopt in een zigzag naar linksboven naar achteren.",
+    "Het hoofd is middentoon, met onderaan voor een donkere vlek.",
+    "Een lichte streep kruist het bovenlijf, waarschijnlijk een arm.",
+    "Twee donkere benen staan op bleke voeten.",
+    "De speer staat onderaan rechtop en loopt dan schuin omhoog naar rechts, met een bleke rand langs het schuine deel."
+  ],
+  "Thief 1": [
+    "Een kleine figuur die gehurkt zit, met de benen uit elkaar, en in elke hand wat lijkt op een bleke dolk.",
+    "Het hoofd is vlak en licht, rechtsboven, zonder gezicht.",
+    "Een donker lijf zit gebogen achter en onder het hoofd.",
+    "De linkerarm reikt naar links, en de dolk wijst recht omhoog, net boven en voorbij de hand.",
+    "De rechterarm strekt zich horizontaal uit, en de dolk hangt recht naar beneden vanaf de hand.",
+    "Twee dunne benen staan uit elkaar daaronder, met bleke voeten."
+  ],
+  "Thief 2": [
+    "Een kleine figuur die gehurkt zit, met de benen uit elkaar, en in elke hand wat lijkt op een bleke dolk.",
+    "Het hoofd zit rechtsboven, bovenaan licht, met een donker masker dat de onderkant van het gezicht bedekt.",
+    "Een donker lijf zit gebogen achter en onder het hoofd.",
+    "De linkerarm reikt naar links, en de dolk wijst recht omhoog, net boven en voorbij de hand.",
+    "De rechterarm strekt zich horizontaal uit, en de dolk hangt recht naar beneden vanaf de hand.",
+    "Twee dunne donkere benen staan uit elkaar daaronder, met bleke voeten."
+  ],
+  "Thief 3": [
+    "Een kleine figuur die rechtop staat met de benen uit elkaar, en in elke hand wat lijkt op een bleke dolk.",
+    "Het hoofd heeft bovenop een donkere muts, daaronder een licht gezicht, en over de onderkant van het gezicht een donker masker.",
+    "Een bleke band loopt schuin over de donkere borst.",
+    "De linkerarm reikt naar buiten, en de dolk wijst recht omhoog, net boven en voorbij de hand.",
+    "De rechterarm strekt zich horizontaal uit, en de dolk hangt recht naar beneden vanaf de hand.",
+    "Twee lange donkere benen staan uit elkaar daaronder."
+  ],
+  "Trapper 1": [
+    "Een kleine staande figuur, van voren gezien, met de handen laag naar buiten gestoken en de benen wijd uit elkaar.",
+    "Een donkere puntmuts zit op het hoofd, met de punt omhoog aan de linkerkant.",
+    "Onder de muts zit een licht gezicht, rechts iets meer gearceerd.",
+    "Een brede donkere band loopt over de schouders.",
+    "Daaronder heeft het lichte lijf aan elke kant een lichte hand die naar buiten steekt, met een tussenruimte ertussen.",
+    "Twee benen in middentoon staan uit elkaar en reiken tot onderaan."
+  ],
+  "Trapper 2": [
+    "Een kleine staande figuur, van voren gezien, met de handen laag naar buiten gestoken en de benen wijd uit elkaar.",
+    "Een donkere puntmuts zit op het hoofd, met de punt omhoog aan de linkerkant.",
+    "De muts komt over de linkerhelft van het gezicht, en alleen de rechterhelft in middentoon is te zien.",
+    "Een brede donkere band loopt over de schouders.",
+    "Daaronder heeft het lichte lijf aan elke kant een donkere hand die naar buiten steekt, met een tussenruimte ertussen.",
+    "Twee benen in middentoon eindigen in donkere laarzen."
+  ],
+  "Trapper 3": [
+    "Een kleine staande figuur in diepe, donkere tinten, van voren gezien, met de handen laag naar buiten gestoken en de benen wijd uit elkaar.",
+    "Een zeer donkere puntmuts zit op het hoofd, met de punt omhoog aan de linkerkant.",
+    "Onder de muts is het gezicht links donker en rechts middentoon.",
+    "Een brede, zeer donkere band loopt over de schouders.",
+    "Daaronder heeft het donkere lijf aan elke kant een donkere hand die naar buiten steekt, met een tussenruimte ertussen.",
+    "Twee benen in middentoon eindigen in donkere laarzen."
+  ],
+  "Walls 1": [
+    "Een rechtopstaand, zeer donker bruinrood voorwerp, eivormig met een puntige top.",
+    "Bij de top zit een afgeronde warmgrijze plek met donkerdere grijze randen.",
+    "Vanaf de onderkant van die plek loopt een dunne donkergrijze strook naar beneden, bijna tot de onderrand.",
+    "Links naast de strook ligt een bredere donkergrijze plek, met langs de linkerkant twee kleine lichtgrijze vlekjes.",
+    "De rechterhelft van het voorwerp is egaal donker bruinrood."
+  ],
+  "Walls 2": [
+    "Een rechtopstaand, zeer donker bruinrood voorwerp, hoog met rechte zijkanten en een afgeronde boven- en onderkant.",
+    "Bij de top zit een warmgrijs kruis, met armen met een donkerdere grijze rand.",
+    "Langs de linkerhelft loopt een kolom van drie donkergrijze treden, onder elkaar.",
+    "Elke trede loopt af van zijn linkerbovendeel naar zijn rechteronderdeel.",
+    "De rechterhelft van het voorwerp is egaal donker bruinrood."
+  ],
+  "Walls 3": [
+    "Een rechtopstaand, zeer donker bruinrood voorwerp, hoog en smal met rechte zijkanten en een afgeronde boven- en onderkant.",
+    "Over de bovenkant ligt een brede warmgrijze plek, met donkergrijze bovenhoeken en bleke roze grijze onderhoeken.",
+    "Twee bleke roze grijze vierkantjes hangen aan de onderrand.",
+    "Langs de linkerhelft loopt een kolom van drie verspringende paren vierkantjes, een bleek roze grijs en een donkergrijs, die naar rechts omlaag lopen.",
+    "De rechterhelft van het voorwerp is egaal donker bruinrood."
+  ],
+  "Warlock 1": [
+    "Een kleine staande figuur, van voren gezien, die rechts een hoge staf in middentoon vasthoudt.",
+    "Een kleine muts in middentoon zit op het hoofd, met daaronder een donkere band.",
+    "Het gezicht heeft aan de linkerkant een donkere plek en een donkere kin.",
+    "Een arm van het lijf in middentoon reikt links naar beneden.",
+    "De andere strekt zich recht uit naar de staf, die van hoofdhoogte bijna tot de grond reikt.",
+    "Donkere benen gaan uit elkaar binnen een lichte zoom die onderaan wijder wordt."
+  ],
+  "Warlock 2": [
+    "Een kleine staande figuur, van voren gezien, die rechts een hoge staf in middentoon vasthoudt.",
+    "De hoed heeft een brede platte bovenkant boven een smallere kruin.",
+    "Daaronder is het gezicht donker.",
+    "Een arm van het lijf in middentoon reikt links naar beneden, en bij de hand gloeit een klein fel vierkantje.",
+    "De andere strekt zich recht uit naar de staf, die een felle punt heeft en bijna tot de grond reikt.",
+    "Donkere benen gaan uit elkaar binnen een lichte zoom die onderaan wijder wordt."
+  ],
+  "Warlock 3": [
+    "Een kleine staande figuur, van voren gezien, die rechts een hoge staf vasthoudt.",
+    "Een felle bleke boog welft zich over het hoofd in middentoon, met de twee zijden die ernaast naar beneden komen.",
+    "Het gezicht en de kin eronder zijn donker.",
+    "Een arm van het lijf reikt links naar beneden en houdt een kleine felle vonk vast, drie bleke vierkantjes in een zigzag.",
+    "De andere strekt zich recht uit naar de staf, die aan het bovenste uiteinde fel is en eronder middentoon.",
+    "Donkere benen gaan uit elkaar binnen een lichte zoom onderaan."
+  ],
+  "Warlord 1": [
+    "Een ruiter op een galopperend dier op vier poten, naar rechts gekeken.",
+    "De ruiter, naar achteren, heeft een platte, zeer donkere muts op een hoofd in middentoon.",
+    "Een arm steekt omhoog naar linksboven, en een donker been hangt naar beneden.",
+    "Het lijf van het dier is middentoon, lang en horizontaal.",
+    "De kop rijst rechtsboven op, met donkere randen voor en achter en bovenop een licht oor.",
+    "Een bleke staart loopt schuin naar linksonder.",
+    "Vier donkere poten spreiden zich daaronder uit."
+  ],
+  "Warlord 2": [
+    "Een ruiter op een galopperend dier op vier poten, naar rechts gekeken.",
+    "De ruiter, naar achteren, heeft een zeer donkere puntmuts op een hoofd in middentoon.",
+    "Een zeer donkere streep loopt van het gezicht over de borst naar beneden.",
+    "Een arm steekt omhoog naar linksboven, en een donker been hangt naar beneden.",
+    "Het lijf van het dier is lang en horizontaal.",
+    "De kop rechtsboven is donker, met een licht oor en een neus in middentoon.",
+    "Een bleke staart loopt schuin naar linksonder.",
+    "Vier donkere poten spreiden zich daaronder uit."
+  ],
+  "Warlord 3": [
+    "Een ruiter op een galopperend dier op vier poten, naar rechts gekeken.",
+    "De ruiter, naar achteren, draagt een zeer donkere puntmuts die de linkerkant van het hoofd bedekt en een licht gezicht vrijlaat.",
+    "Een zeer donkere arm reikt omhoog naar linksboven, en een donker been hangt naar beneden.",
+    "Het lijf van het dier is lang en horizontaal.",
+    "De kop rechtsboven is donker, met een licht oor en een neus in middentoon.",
+    "Een bleke staart loopt schuin naar linksonder.",
+    "Vier donkere poten spreiden zich daaronder uit."
+  ],
+  "Warlord 4": [
+    "Een ruiter op een galopperend dier op vier poten, naar rechts gekeken.",
+    "De ruiter, naar achteren, draagt een zeer donkere helm met een korte kam, waarvan de zijkanten een klein licht gezicht omlijsten.",
+    "Een zeer donkere arm is gebogen met de onderarm recht omhoog, en een donker been hangt naar beneden.",
+    "Het lijf van het dier is lang en horizontaal.",
+    "De kop rechtsboven is donker, met een lichte tint langs de bovenkant en de voorkant.",
+    "Een bleke staart loopt schuin naar linksonder.",
+    "Vier donkere poten spreiden zich daaronder uit."
+  ],
+  "Warper 1": [
+    "Een dunne staande figuur, van voren gezien, met een donkere hoed, brede donkere schouders en een lang lijf.",
+    "De hoed heeft een korte vierkante kruin en een brede rand.",
+    "Daaronder zit een licht gezicht, met een donkere band over de kin.",
+    "Brede donkere schouders spreiden zich uit aan beide kanten van een borst in middentoon.",
+    "Onder elke schouder hangt een korte donkere arm, en verder naar buiten zit aan elke rand een kleine donkere hand.",
+    "Een egale kolom in middentoon loopt van de borst naar beneden, zonder aparte benen."
+  ],
+  "Warper 2": [
+    "Een dunne staande figuur, van voren gezien, met een hoge donkere hoed, brede donkere schouders en een lang lijf.",
+    "De hoed heeft een hoge vierkante kruin en een brede rand.",
+    "Daaronder zit een licht gezicht, met een donkere band over de kin.",
+    "Brede donkere schouders spreiden zich uit aan beide kanten van een borst in middentoon.",
+    "Onder elke schouder hangt een korte donkere arm, en verder naar buiten hangt aan elke rand een lange donkere hand.",
+    "Een egale kolom in middentoon loopt van de borst naar beneden, zonder aparte benen."
+  ],
+  "Warper 3": [
+    "Een dunne staande figuur, van voren gezien, met een zeer hoge donkere hoed, brede donkere schouders en een lang lijf.",
+    "De hoed heeft een zeer hoge vierkante kruin en een brede rand.",
+    "Daaronder zit een licht gezicht, met een donkere band over de kin.",
+    "De schouders spreiden zich uit rond een kleine borst in middentoon, en een donkere band kruist het middel.",
+    "Onder elke schouder hangt een korte donkere arm, en verder naar buiten hangt aan elke rand een lange donkere hand.",
+    "Een egale kolom in middentoon loopt van het middel naar beneden."
+  ],
+  "WarperMinnion 1": [
+    "Een klein, breed, donker wezen van voren gezien, met dunne armen en twee korte benen.",
+    "Het lijf stijgt aan beide kanten in trappen naar een platte bovenkant.",
+    "In het midden van het lijf zit een klein vierkant, geblokt in lichte en middentonen.",
+    "Dunne armen lopen vanaf de zijkanten van het lijf schuin naar beneden naar een kleine donkere hand aan elke buitenrand.",
+    "Een donkere strook loopt onder het geblokte vierkant, en daaronder staan twee korte donkere benen uit elkaar."
+  ],
+  "WarperMinnion 2": [
+    "Een klein donker wezen met een hoog, vierkant lijf en korte benen, van voren gezien.",
+    "Een smalle donkere strook loopt over de bovenkant van het lijf.",
+    "De voorkant van het lijf is een groot, egaal licht vierkant, met donkere zijkanten.",
+    "Aan elke kant, vlak boven de onderkant van het lijf, steekt een zeer donkere arm uit, met daaronder en daarbuiten een kleine donkere hand.",
+    "Een donkere strook loopt onder het lichte vierkant, en daaronder staan twee donkere benen uit elkaar."
+  ],
+  "WarperMinnion 3": [
+    "Een klein, breed wezen van voren gezien, met armen en twee korte benen.",
+    "Het donkere lijf stijgt aan beide kanten in trappen naar een smalle platte bovenkant.",
+    "Het midden van het lijf is licht, doorkruist door een zeer donkere geknikte lijn die vanaf de bovenkant naar beneden loopt en dan naar rechts afbuigt.",
+    "Donkere armen lopen aan elke kant schuin naar beneden naar een kleine donkere hand aan elke buitenrand.",
+    "Onder het lijf staan twee korte donkere benen uit elkaar."
+  ],
+  "Wizard 1": [
+    "Een kleine figuur in een gewaad onder een grote, kromme hoed, met rechts een korte staf.",
+    "De hoed in middentoon buigt om, met de punt naar linksboven en rechts een tweede korte punt die omhoogstaat.",
+    "De rand reikt naar links.",
+    "Onder de rand zit een donker gezicht, met daaronder een baard in middentoon.",
+    "Het donkere gewaad heeft donkere armen die aan beide kanten hangen en een bleke zoom die door donkere plooien wordt gesplitst.",
+    "Boven de rechterhand rijst een korte staaf met een felle punt op."
+  ],
+  "Wizard 2": [
+    "Een kleine figuur in een gewaad onder een grote, kromme hoed, met rechts een lange staf.",
+    "De hoed in middentoon buigt om, met de punt naar linksboven en rechts een tweede korte punt die omhoogstaat.",
+    "Onder de rand zit een breed donker gezicht, met daaronder een baard in middentoon.",
+    "Het donkere gewaad heeft lichtere schouders, donkere armen die aan beide kanten hangen en een bleke zoom die door donkere plooien wordt gesplitst.",
+    "Naast de rechterhand staat een lange staf met een felle punt, die tot de grond reikt."
+  ],
+  "Wizard 3": [
+    "Een kleine figuur in een gewaad onder een hoge, kromme hoed, met rechts een lange staf.",
+    "De hoed in middentoon buigt in trappen om, met de punt tot in de linkerbovenhoek, en rechts staat een tweede punt.",
+    "Onder de rand zit een breed donker gezicht, met daaronder een baard in middentoon.",
+    "Het donkere gewaad heeft bleke schouders, donkere armen aan beide kanten en een bleke zoom die door donkere plooien wordt gesplitst.",
+    "Een lange staf staat naast de rechterhand, met bovenop een bleke vierpuntige ster met een felle kern."
+  ]
+}

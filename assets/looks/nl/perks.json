@@ -1,0 +1,572 @@
+{
+  "Admiral": [
+    "Een brede lichtbruine hoed met een lange, platte rand en een puntige kop.",
+    "Een dunne gebogen lijn boogt over de bovenkant.",
+    "Het staat op een donkerbruin achthoekig embleem met een koperen rand."
+  ],
+  "Aggressive": [
+    "Twee lichtblauwe wapens die in een X over elkaar liggen.",
+    "Het wapen dat naar rechtsboven reikt, heeft een brede kop.",
+    "Ze liggen op een staalblauw achthoekig embleem met een lichtblauwe rand."
+  ],
+  "Agile": [
+    "Twee felmagenta punthaken die naar rechts wijzen, de ene achter de andere.",
+    "Drie kleine holle vierkantjes staan eromheen.",
+    "Het embleem is een donkerpaarse achthoek met een magenta rand."
+  ],
+  "Agricultural": [
+    "Een cyaanblauwe pijl die recht omhoog wijst en uit drie rijen platte blokken op een lange grondlijn oprijst.",
+    "Het embleem is een zeer donkere blauwgroene achthoek."
+  ],
+  "Ambitious": [
+    "Een bleek grijsgroene heuvel, breed aan de voet, met een klein verhoogd blokje op de top.",
+    "Kleine gestippelde ruitjes liggen verspreid eromheen.",
+    "Het embleem is donker grijsgroen en heeft vier ronde lobben."
+  ],
+  "Arcane": [
+    "Een felblauwe figuur in een lang gewaad, met een ronde kop en wijd gespreide armen.",
+    "Dunne stralen schieten in alle richtingen uit het lichaam.",
+    "Het embleem is een donkere marineblauwe achthoek."
+  ],
+  "Armored": [
+    "Een ronde koperen helm met een rooster van verticale staven over de voorkant.",
+    "Een lichtbruine glans loopt langs de linkerkant naar beneden.",
+    "Het staat op een donkerbruin achthoekig embleem met een koperen rand."
+  ],
+  "Authoritarian": [
+    "Een roze ruit, omringd door kleine stippen, linksboven.",
+    "Rechtsonder daarvan kruisen twee dunne roze lijnen elkaar in een rechte hoek.",
+    "Het embleem is een donkere pruimkleurige achthoek."
+  ],
+  "Ballisteer": [
+    "Een doffe grijze rechtopstaande paal met een ronde top en een verbrede voet.",
+    "Hij staat op twee platte staven.",
+    "Het embleem is een antracietgrijze achthoek, het symbool is vaag."
+  ],
+  "Banisher": [
+    "Een grote roze X.",
+    "Kleine roze ruitjes liggen verspreid eromheen.",
+    "Het embleem is een donkere pruimkleurige achthoek."
+  ],
+  "Benevolent": [
+    "Twee cyaanblauwe vogels kijken elkaar aan met opgeheven vleugels, elk staand op een korte stok.",
+    "Een klein hartje en een platte balk zitten erboven.",
+    "Het embleem is een zeer donkere blauwgroene achthoek."
+  ],
+  "Blighted": [
+    "Vijf felrode holle vierkanten van verschillende grootte, verspreid van linksboven naar rechtsonder.",
+    "Het embleem is een donker roodbruine achthoek."
+  ],
+  "Brewer": [
+    "Een brede doffe grijze pot met een lange spaan schuin over de bovenkant.",
+    "Twee kleine kruisjes zweven erboven.",
+    "Het embleem is een antracietgrijze achthoek, het symbool is vaag."
+  ],
+  "Brutal": [
+    "Wat lijkt op een felmagenta gebalde vuist, met de gekrulde vingers linksonder.",
+    "Twee scherpe punten steken eruit omhoog, naar linksboven en rechtsboven.",
+    "Het embleem is een donkerpaarse achthoek met een magenta rand."
+  ],
+  "Butcher": [
+    "Een felrode hoekige rune.",
+    "Drie balken lopen naar rechts vanaf een hoge rechte streep, en de bovenste twee buigen aan hun uiteinde naar beneden.",
+    "Het embleem is een donker roodbruine achthoek."
+  ],
+  "Castellan": [
+    "Een lichtblauw kasteel met een puntige toren in het midden en brede muren aan weerszijden.",
+    "Aan de voet zit een gewelfde deuropening.",
+    "Het embleem is een donkere leigrijze achthoek."
+  ],
+  "Cold": [
+    "Lichtblauwe wervelende strepen, gebroken en rafelig, die diagonaal over het vlak lopen.",
+    "Het embleem is een staalblauwe achthoek met een lichtblauwe rand."
+  ],
+  "Cultist": [
+    "Een felrode rune van op elkaar gestapelde hoekige strepen, met een klein open vakje bovenaan en een brede balk onderaan.",
+    "Het embleem is een donker roodbruine achthoek."
+  ],
+  "Defensive": [
+    "Wat lijkt op een lichtblauw rond schild met een donkere ring in het midden.",
+    "Langs de bovenrand staan scherpe punten.",
+    "Het embleem is een staalblauwe achthoek met een lichtblauwe rand."
+  ],
+  "Destructive": [
+    "Wat lijkt op een felroze bliksemschicht met scherpe randen, in zigzag in de vorm van een Z.",
+    "Twee kleine holle vierkantjes staan ernaast.",
+    "Het embleem is een donkerpaarse achthoek met een magenta rand."
+  ],
+  "Diabolical": [
+    "Een felrode vierkante ring met een klein vierkantje in het midden.",
+    "Twee rechte strepen steken omhoog uit de bovenkant, aan de onderkant met elkaar verbonden.",
+    "Het embleem is een donker roodbruine achthoek."
+  ],
+  "Draculian": [
+    "Een felrode rune: een bovenaan open vak met een zigzag erin.",
+    "Drie strepen steken erboven uit en twee korte streepjes hangen eronder.",
+    "Het embleem is een donker roodbruine achthoek."
+  ],
+  "Ecofriendly": [
+    "Een lichtgroene spiraal boven een brede gebogen boog.",
+    "Rijen korte rechtopstaande groene streepjes vullen de ruimte eronder.",
+    "Het embleem is een olijfgroene achthoek."
+  ],
+  "Eldritch": [
+    "Onregelmatige felblauwe vlekken, verspreid van linksboven naar rechtsonder.",
+    "Hun randen zijn rafelig.",
+    "Het embleem is een donkere marineblauwe achthoek."
+  ],
+  "Electric": [
+    "Een gekartelde, vertakkende felblauwe streep van boven naar beneden.",
+    "Kleine vonken spatten eromheen.",
+    "Het embleem is een donkere marineblauwe achthoek."
+  ],
+  "Elevated": [
+    "Een lichtblauwe vorm die uit een vlakke gebogen voet oprijst tot twee hoge krullende punten.",
+    "Aan weerszijden steken korte platte streepjes uit.",
+    "Het embleem is een donkere leigrijze achthoek."
+  ],
+  "Elven": [
+    "Een lichtgroene spitsboog op twee lange poten.",
+    "Kleine bladerknopen zitten in de bovenhoeken.",
+    "Het embleem is een olijfgroene achthoek."
+  ],
+  "EmptyPerk": [
+    "Een vaag blauwgrijs vraagteken.",
+    "Het staat op een bijna zwart achthoekig embleem met een grijze rand."
+  ],
+  "Entrepreneur": [
+    "Een lichtblauwe achthoekige munt met een dikke rand.",
+    "Een diagonaal kruis staat op het vlak.",
+    "Het embleem is een donkere leigrijze achthoek."
+  ],
+  "Exiler": [
+    "Felroze vierkantjes in een X, met een kleine holle ring in het midden.",
+    "Het embleem is een donkerpaarse achthoek met een magenta rand."
+  ],
+  "Expander": [
+    "Een roze afgeronde vorm met een donker sleutelgat in het midden, binnen een achthoekig kader.",
+    "Kleine pijlen wijzen naar links en rechts, en piepkleine ruitjes staan eromheen.",
+    "Het embleem is een donkere pruimkleurige achthoek."
+  ],
+  "Expansionism": [
+    "Een lichtblauwe vlag aan een dunne paal, met de vlag naar rechts wijzend.",
+    "De paal staat op een korte platte voet.",
+    "Het embleem is een donkere leigrijze achthoek."
+  ],
+  "Explosive": [
+    "Een felrode ronde pot met een hol vierkant in het midden en een deksel erboven.",
+    "Drie kleine holle vierkantjes staan in een boog over de bovenkant.",
+    "Het embleem is een donker roodbruine achthoek."
+  ],
+  "Farsighted": [
+    "Een cyaanblauwe haakvorm links en een gebogen boog rechts, doorsneden door korte lijnen.",
+    "Beide staan op twee platte lijnen.",
+    "Het embleem is een zeer donkere blauwgroene achthoek."
+  ],
+  "Fixer": [
+    "Een oranje en gele vorm van schuine ribben.",
+    "Bovenaan splitst hij zich in twee ronde punten en onderaan in twee korte voeten.",
+    "Het embleem is een donkergouden achthoek."
+  ],
+  "Fortifier": [
+    "Een lichtblauwe kasteeltoren met een gekerfde top.",
+    "Twee kleine donkere ramen zitten in de voorkant, en aan de voet zit een gewelfde deuropening.",
+    "Het embleem is een donkere leigrijze achthoek."
+  ],
+  "Gardener": [
+    "Veel kleine lichtgroene scheuten, verspreid over het hele vlak en dichter naar beneden toe.",
+    "Het embleem is een olijfgroene achthoek."
+  ],
+  "Goon": [
+    "Een oranje en geel grijnzend gezicht met boze schuine wenkbrauwen.",
+    "Een brede mond vol tanden strekt zich uit over de onderste helft.",
+    "Het embleem is een donkergouden achthoek."
+  ],
+  "Healer": [
+    "Een lichtgroene boom met een vierkante, afgeronde kroon.",
+    "De korte stam splitst zich onderaan in zich uitspreidende wortels.",
+    "Het embleem is een olijfgroene achthoek."
+  ],
+  "Heir": [
+    "Een oranje en gele kroon met een hoge punt in het midden.",
+    "Een klein vierkantje en een oogvormig teken zitten eronder.",
+    "Het embleem is een donkergouden achthoek."
+  ],
+  "Holy": [
+    "Een kleine lichtblauwe figuur met een ronde kop en gespreide armen.",
+    "Een ring met korte stralen erom heen staat achter het hoofd.",
+    "Het embleem is een donkere leigrijze achthoek."
+  ],
+  "Horologist": [
+    "Een felroze vinkje in het midden.",
+    "Kleine roze tekens vormen er een ring omheen.",
+    "Het embleem is een donkerpaarse achthoek met een magenta rand."
+  ],
+  "Hunter": [
+    "Een rij van vijf korte rechtopstaande grijze staafjes boven drie lange platte lijnen.",
+    "Het embleem is een antracietgrijze achthoek, het symbool is vaag."
+  ],
+  "Hurler": [
+    "Drie grijze ronde stenen van verschillende grootte.",
+    "Een kleine zit bovenaan, een grote ovale rechts en een middelgrote linksonder.",
+    "Het embleem is een antracietgrijze achthoek."
+  ],
+  "Immigrant": [
+    "Een lichtblauwe bijl met een brede gebogen kop linksboven.",
+    "De steel loopt naar rechtsonder.",
+    "Het embleem is een staalblauwe achthoek met een lichtblauwe rand."
+  ],
+  "Impervious": [
+    "Drie rechtopstaande grijze platen, de hoogste links en de laagste rechts.",
+    "Ze staan in een L-vormige hoek.",
+    "Het embleem is een antracietgrijze achthoek."
+  ],
+  "Incendiary": [
+    "Een grijze vlam met een paar scherpe punten die uit een ronde voet oprijst.",
+    "Het embleem is een antracietgrijze achthoek, het symbool is vaag."
+  ],
+  "Ingenious": [
+    "Vier lichtblauw omlijnde panelen in een raster van twee bij twee.",
+    "Het paneel linksboven bevat een vinkje, en het paneel rechtsboven heeft een afgesneden hoek.",
+    "Het embleem is een donkere leigrijze achthoek."
+  ],
+  "Innovator": [
+    "Een lichtbruine en koperen gloeilamp met een donkere gloeidraad erin.",
+    "Een korte geribbelde voet zit eronder, en gebogen lijnen omlijsten de zijkanten.",
+    "Het embleem is een donkerbruine achthoek met een koperen rand."
+  ],
+  "Invoker": [
+    "Een gekartelde felmagenta vorm, opgebroken in blokken, breder onderaan dan bovenaan.",
+    "Het embleem is een donkerpaarse achthoek met een magenta rand."
+  ],
+  "Jurassic": [
+    "Een rafelige lichtblauwe vorm van gebroken horizontale banden, breder dan hij hoog is.",
+    "Het embleem is een staalblauwe achthoek met een lichtblauwe rand."
+  ],
+  "Khan": [
+    "Wat lijkt op een lichtblauwe paardenkop die naar links kijkt.",
+    "De oren wijzen bovenaan omhoog, en de hals buigt naar rechtsonder.",
+    "Het embleem is een staalblauwe achthoek met een lichtblauwe rand."
+  ],
+  "Leader": [
+    "Een lichtblauw spandoek dat aan een hoge paal hangt.",
+    "Een kleinere ronde vorm zit rechtsonder aan de paal.",
+    "Het embleem is een staalblauwe achthoek met een lichtblauwe rand."
+  ],
+  "Leftist": [
+    "Een roze kegel die van links naar rechts breder wordt en eindigt bij een hoge rechtopstaande balk.",
+    "Kleine roze stippen omringen hem.",
+    "Het embleem is een donkere pruimkleurige achthoek."
+  ],
+  "Lucky": [
+    "Een lichtblauw omlijnde kist met een klein slotje aan de voorkant.",
+    "Een breder blok ligt erbovenop, en een driehoek met de punt omlaag rust daarboven.",
+    "Het embleem is een donkere leigrijze achthoek."
+  ],
+  "Lunatic": [
+    "Een roze ruitvormige omtrek met een ronde vorm in het midden, getekend met een donkere bocht.",
+    "Piepkleine ruitjes zitten bij de hoeken.",
+    "Het embleem is een donkere pruimkleurige achthoek."
+  ],
+  "Mad": [
+    "Een lichtbruin en koperen wezen dat rechtop op een platte voet zit, met het hoofd achterover.",
+    "Korte lijnen stromen vanaf het hoofd naar rechts.",
+    "Het embleem is een donkerbruine achthoek met een koperen rand."
+  ],
+  "Manipulative": [
+    "Een felmagenta gewelfde vorm met lange druipers die aan de onderrand hangen.",
+    "Twee donkere gaten zitten bij de linkerkant.",
+    "Het embleem is een donkerpaarse achthoek met een magenta rand."
+  ],
+  "Martyr": [
+    "Een felrode figuur in de vorm van een T, met een vierkant hoofd erboven en een platte voet eronder.",
+    "Kleine rode stippen zitten naast de armen.",
+    "Het embleem is een donker roodbruine achthoek."
+  ],
+  "Mauler": [
+    "Een cyaanblauwe ruit van horizontale strepen, met een felgroene band over het midden.",
+    "Het embleem is een zeer donkere blauwgroene achthoek."
+  ],
+  "Moderate": [
+    "Wat lijkt op een roze weegschaal, scheefgezakt.",
+    "De stijl staat op een lage heuvel, en de balk loopt schuin omhoog naar rechts.",
+    "Onder elk uiteinde hangt een platte schaal, de linker lager.",
+    "Het embleem is een donkere pruimkleurige achthoek."
+  ],
+  "MultiplayerAuthoritarian": [
+    "Een bleek grijsgroene ruit linksboven.",
+    "Rechtsonder daarvan kruisen twee lijnen elkaar in een rechte hoek.",
+    "Het embleem is donker grijsgroen en heeft vier ronde lobben."
+  ],
+  "MultiplayerExpander": [
+    "Een bleek grijsgroene afgeronde vorm met een donker sleutelgat in het midden, binnen een achthoekig kader.",
+    "Het embleem is donker grijsgroen en heeft vier ronde lobben."
+  ],
+  "MultiplayerHardy": [
+    "Een bleek grijsgroene doos met een donkere band over het midden en een verhoogd blok erbovenop.",
+    "Het embleem is donker grijsgroen en heeft vier ronde lobben."
+  ],
+  "MultiplayerLeftist": [
+    "Een bleek grijsgroene kegel die van links naar rechts breder wordt en eindigt bij een hoge rechtopstaande balk.",
+    "Het embleem is donker grijsgroen en heeft vier ronde lobben."
+  ],
+  "MultiplayerModerate": [
+    "Wat lijkt op een bleek grijsgroene weegschaal, scheefgezakt.",
+    "De stijl staat op een lage heuvel, en de balk loopt schuin omhoog naar rechts.",
+    "Onder elk uiteinde hangt een schaal.",
+    "Het embleem is donker grijsgroen en heeft vier ronde lobben."
+  ],
+  "MultiplayerVerticalist": [
+    "Een bleek grijsgroene ruit die in het midden door een spleet is gesplitst.",
+    "De bovenste helft wijst omhoog en de onderste helft wijst omlaag.",
+    "Het embleem is donker grijsgroen en heeft vier ronde lobben."
+  ],
+  "Mystic": [
+    "Een felblauw houweel die schuin van linksonder naar rechtsboven loopt.",
+    "Golvende krullen kronkelen om de kop.",
+    "Het embleem is een donkere marineblauwe achthoek."
+  ],
+  "Nationalist": [
+    "Een roze rechthoek met een donkere ruitvormige omtrek in het midden en een heldere stip erin.",
+    "Kleine roze kruisjes omringen hem.",
+    "Het embleem is een donkere pruimkleurige achthoek."
+  ],
+  "Nurturer": [
+    "Een lichtblauwe afgeronde vorm met een gestippelde ring in het midden.",
+    "Druipers hangen aan de linkeronderrand.",
+    "Het embleem is een donkere leigrijze achthoek."
+  ],
+  "Oligarch": [
+    "Een grote oranje figuur met hoog opgeheven armen.",
+    "Zes kleine streepfiguurtjes staan in twee rijen eronder.",
+    "Het embleem is een donkergouden achthoek."
+  ],
+  "Opportunist": [
+    "Een lichtbruin en koperen gezicht omlijst door lang recht haar.",
+    "Het heeft donkere samengeknepen ogen en een vlakke mond.",
+    "Het embleem is een donkerbruine achthoek met een koperen rand."
+  ],
+  "Pagan": [
+    "Een felrode opgeheven hand met vier gespreide vingers.",
+    "Een donkere gleuf loopt over de handpalm, en een kleine stip zit rechts ervan.",
+    "Het embleem is een donker roodbruine achthoek."
+  ],
+  "Patron": [
+    "Twee oranje handen die zich om een ronde munt met een S sluiten.",
+    "Het embleem is een donkergouden achthoek."
+  ],
+  "Peddler": [
+    "Een ronde oranje en gele wereldbol met donkere tekens erover.",
+    "Hij staat op een korte standaard met een platte voet.",
+    "Het embleem is een donkergouden achthoek."
+  ],
+  "Persistent": [
+    "Een lichtblauwe vierkante lus, als één lijn getekend.",
+    "Hij eindigt in een pijlpunt die naar rechts wijst, bij de hoek rechtsonder.",
+    "Het embleem is een donkere leigrijze achthoek."
+  ],
+  "Physicist": [
+    "Een felmagenta bril met twee vierkante glazen.",
+    "Een band boogt over de bovenkant.",
+    "Het embleem is een donkerpaarse achthoek met een magenta rand."
+  ],
+  "Planner": [
+    "Een oranje omlijnde munt met een S.",
+    "Hij rust op twee platte ovalen.",
+    "Het embleem is een donkergouden achthoek."
+  ],
+  "Politician": [
+    "Een kleine lichtblauwe figuur met een ronde kop die achter een katheder staat.",
+    "Het katheder rust op een brede platte voet.",
+    "Het embleem is een donkere leigrijze achthoek."
+  ],
+  "Pollinator": [
+    "Drie kleine lichtgroene figuren met ronde koppen en korte benen.",
+    "Degene linksonder is de grootste.",
+    "Het embleem is een olijfgroene achthoek."
+  ],
+  "Prodigious": [
+    "Een lichtblauwe ondiepe kom op een platte voet.",
+    "Dunne rechtopstaande strepen rijzen eruit op.",
+    "Het embleem is een donkere leigrijze achthoek."
+  ],
+  "Progressive": [
+    "Drie lichtbruine en koperen driehoeken boven elkaar gestapeld, allemaal met de punt omhoog.",
+    "Het embleem is een donkerbruine achthoek met een koperen rand."
+  ],
+  "Protector": [
+    "Een cyaanblauw schild met twee punten langs de bovenrand.",
+    "Strepen lopen over het onderste deel.",
+    "Het embleem is een zeer donkere blauwgroene achthoek."
+  ],
+  "Quick": [
+    "Twee lichtblauwe afgeronde vormen die schuin omhoog naar rechts lopen.",
+    "Elk laat korte strepen achter zich aan de linkerkant.",
+    "Het embleem is een donkere leigrijze achthoek."
+  ],
+  "Ranger": [
+    "Een kleine lichtbruine en koperen figuur in een puntkap, met gespreide benen.",
+    "De armen reiken naar voren om een lange staaf voor het lichaam te houden.",
+    "Het embleem is een donkerbruine achthoek met een koperen rand."
+  ],
+  "Rebellious": [
+    "Twee lichtblauwe gebogen bladen die in een X over elkaar liggen, met de heften onderaan.",
+    "Het embleem is een staalblauwe achthoek met een lichtblauwe rand."
+  ],
+  "Recruiter": [
+    "Een cyaanblauwe haakvorm en een kort lemmet komen samen in een V.",
+    "Eronder zit een kleine voet van staven.",
+    "Het embleem is een zeer donkere blauwgroene achthoek."
+  ],
+  "Reptilian": [
+    "Een lichtblauwe kop die naar links kijkt, met een puntige bovenkant en donkere ogen.",
+    "Kleine spikkels lopen langs de rechterkant naar beneden.",
+    "Het embleem is een staalblauwe achthoek met een lichtblauwe rand."
+  ],
+  "Resilient": [
+    "Een lichtblauwe beker met een gekartelde rand.",
+    "Hij staat op een korte steel en een brede voet.",
+    "Het embleem is een donkere leigrijze achthoek."
+  ],
+  "Ruthless": [
+    "Gekartelde felblauwe scherven verspreid van boven naar beneden, onderbroken door donkere gaten.",
+    "Het embleem is een donkere marineblauwe achthoek."
+  ],
+  "Scavenger": [
+    "Twee lichtblauwe bakstenen blokken, het linker hoger.",
+    "Ongelijke rechtopstaande punten steken langs de bovenkant omhoog.",
+    "Het embleem is een donkere leigrijze achthoek."
+  ],
+  "Scholar": [
+    "Een felblauwe vorm, breed en rafelig bovenaan en smaller wordend tot een lange punt onderaan.",
+    "Het embleem is een donkere marineblauwe achthoek."
+  ],
+  "Scientific": [
+    "Wat lijkt op een lichtbruine en koperen muis die naar rechts kijkt, met twee ronde oren.",
+    "Het lichaam strekt zich naar links uit en eindigt in een dunne staart.",
+    "Het embleem is een donkerbruine achthoek met een koperen rand."
+  ],
+  "Scrollmaster": [
+    "Een felblauwe uitgerolde perkamentrol met omgekrulde randen.",
+    "Donkere regels tekst bedekken het vlak.",
+    "Het embleem is een donkere marineblauwe achthoek."
+  ],
+  "Seasoned": [
+    "Twee roze driehoeken boven elkaar, elk met de punt omhoog en rustend op een platte balk.",
+    "Kleine ruitjes omringen ze.",
+    "Het embleem is een donkere pruimkleurige achthoek."
+  ],
+  "Seer": [
+    "Een felblauwe vlek die schuin van linksboven naar rechtsonder loopt.",
+    "Dunne strepen hangen aan de onderrand.",
+    "Het embleem is een donkere marineblauwe achthoek."
+  ],
+  "Sentinel": [
+    "Een cyaanblauw ovaal omringd door dunne lijnen.",
+    "Een pijl die naar rechts wijst, ligt erin.",
+    "Het embleem is een zeer donkere blauwgroene achthoek."
+  ],
+  "Smuggler": [
+    "Een oranje en gele figuur in een hoed met brede rand en een lange jas.",
+    "Hij staat achter een klein schild met twee T-vormen.",
+    "Het embleem is een donkergouden achthoek."
+  ],
+  "Sorcerous": [
+    "Felblauwe gebogen strepen die in een ring wervelen.",
+    "Een stekelige vorm zit boven in het midden.",
+    "Het embleem is een donkere marineblauwe achthoek."
+  ],
+  "Spreader": [
+    "Onregelmatige lichtgroene rechtopstaande strepen en vlekken.",
+    "Een rij kleine stippen loopt langs de onderkant.",
+    "Het embleem is een olijfgroene achthoek."
+  ],
+  "Stubborn": [
+    "Drie cyaanblauwe stippen in een driehoek links.",
+    "Een vierkant cijfer 3 staat rechts ervan.",
+    "Het embleem is een zeer donkere blauwgroene achthoek."
+  ],
+  "Sturdy": [
+    "Een muur van grijze bakstenen in verspringende rijen.",
+    "Het embleem is een antracietgrijze achthoek, het symbool is vaag."
+  ],
+  "Summoner": [
+    "Een felrood vierkant kader met twee kleine holle vierkantjes erin.",
+    "Druipers lopen naar beneden vanaf de onderrand.",
+    "Het embleem is een donker roodbruine achthoek."
+  ],
+  "Swift": [
+    "Een lichtblauwe ronde vorm in het midden met een donkere haak erin.",
+    "Gebroken gebogen bogen cirkelen eromheen.",
+    "Het embleem is een donkere leigrijze achthoek."
+  ],
+  "Tactician": [
+    "Grijze ringen rond een kleine spiraal in het midden.",
+    "De buitenste ringen zijn in bogen opgebroken.",
+    "Het embleem is een antracietgrijze achthoek, het symbool is vaag."
+  ],
+  "Tamer": [
+    "Lichtgroene vlekken verspreid rond een kleine ring in het midden.",
+    "Hun randen zijn rafelig.",
+    "Het embleem is een olijfgroene achthoek."
+  ],
+  "Tenacious": [
+    "Lichtgroene blokvormen in twee rijen.",
+    "Een klein bekervormig teken zit linksboven.",
+    "Het embleem is een olijfgroene achthoek."
+  ],
+  "Thorough": [
+    "Wat lijkt op een lichtblauwe hamer, schuin.",
+    "De kop loopt bovenaan van linksboven naar rechts, en de steel loopt schuin omlaag naar linksonder.",
+    "Het embleem is een donkere leigrijze achthoek."
+  ],
+  "Toxic": [
+    "Een lichtgroene kikker van voren gezien, met een ronde buik vol donkere vlekken.",
+    "Twee grote ringvormige ogen puilen uit bovenop de kop.",
+    "Het embleem is een olijfgroene achthoek."
+  ],
+  "Trashy": [
+    "Een klonterige lichtbruine en koperen hoop met een paar donkere vlekken.",
+    "Kleine spikkels liggen verspreid eromheen.",
+    "Het embleem is een donkerbruine achthoek met een koperen rand."
+  ],
+  "Tycoon": [
+    "Wat lijkt op het gezicht van een rijke man: een schuine gele hoed op een brede rand, een vierkant monocle eronder en een gekrulde oranje snor.",
+    "Een dunne wandelstok staat rechts ervan.",
+    "Het embleem is een donkergouden achthoek."
+  ],
+  "Vain": [
+    "Een bleek grijsgroen ovaal kader met een gezicht met donkere ogen en een open mond.",
+    "Kleine gestippelde ruitjes omringen het.",
+    "Het embleem is donker grijsgroen en heeft vier ronde lobben."
+  ],
+  "Valiant": [
+    "Wat lijkt op een cyaanblauwe laars die rechtop staat, met de neus naar links.",
+    "Korte horizontale lijnen lopen rechts en onder de laars naar buiten.",
+    "Het embleem is een zeer donkere blauwgroene achthoek."
+  ],
+  "Verticalist": [
+    "Een roze ruit die in het midden door een spleet is gesplitst.",
+    "De bovenste helft wijst omhoog en de onderste helft wijst omlaag, en kleine stippen omringen hem.",
+    "Het embleem is een donkere pruimkleurige achthoek."
+  ],
+  "Vigilant": [
+    "Een groot bleek grijsgroen rond schild, omlijnd met donkerdere stippen.",
+    "Kleine gestippelde ruitjes staan eromheen.",
+    "Het embleem is donker grijsgroen en heeft vier ronde lobben."
+  ],
+  "Warden": [
+    "Een grijze toren met een gekerfde top, staand op een brede platte voet.",
+    "Het embleem is een antracietgrijze achthoek, het symbool is vaag."
+  ],
+  "Wise": [
+    "Een afgeronde felmagenta vorm met een gewelfde bovenkant.",
+    "Kleine vierkante gaten zijn erin uitgesneden, twee bovenaan en twee eronder.",
+    "Het embleem is een donkerpaarse achthoek met een magenta rand."
+  ],
+  "Wrathful": [
+    "Een lichtblauwe vogel met beide vleugels hoog opgeheven.",
+    "Hij staat op een korte platte voet.",
+    "Het embleem is een donkere leigrijze achthoek."
+  ]
+}

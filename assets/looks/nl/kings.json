@@ -1,0 +1,375 @@
+{
+ "Blood backdrop": [
+  "Een kale rode vlakte onder een rode lucht.",
+  "Kronkelige, kale zwarte bomen met donkerrode strepen staan verspreid over roodbruine grond, de grootste vooraan links en rechts.",
+  "Erachter loopt over de volle breedte een lage strook donkere, struikachtige bosjes.",
+  "Daarboven is de lucht gelaagd in golvende wolkenbanden, felrood en oranje bij de horizon en donkerder rood hoger op.",
+  "Bovenaan wordt ze donker roodbruin, met kleine donkerrode wolken langs de bovenrand.",
+  "Het licht is heet en rood, en de plek is droog en levenloos."
+ ],
+ "Blood card": [
+  "Een rode speelkaart met een zwarte K en een zwarte ruit in de hoeken linksboven en rechtsonder.",
+  "In het midden staat een magere rode koning, naar voren gebogen en naar links gedraaid.",
+  "Zijn gezicht is smal en benig, met ronde zwarte oogkassen die elk een kleine oranje stip bevatten.",
+  "Een zwarte kroon met punten zit op zijn hoofd, en lang rood en oranje haar waait er naar rechts van achteren uit.",
+  "Zijn dunne armen hebben ringvormige richels, en zijn benen zijn zwart.",
+  "Met beide handen grijpt hij een lange paal vast die schuin van linksboven naar de onderkant van de kaart loopt.",
+  "Aan het onderste uiteinde zit een groot sikkelvormig blad met een witte omlijning, waarvan één punt naar links omhoog haakt.",
+  "De achtergrond is rood met donkerrode vlekken."
+ ],
+ "Blood face": [
+  "Een rond portret in rood en zwart, van dichtbij op een koning met een schedelgezicht.",
+  "Een zwarte kroon met punten loopt over de bovenkant van de cirkel, schuin naar links.",
+  "Daaronder is het gezicht donkerrood en met dikke zwarte lijnen omrand.",
+  "Twee ronde zwarte oogkassen bevatten elk een kleine oranje stip, en een feloranje plek zit aan de linkerkant van het gezicht.",
+  "Oranje haarlokken komen aan de rechterrand in beeld.",
+  "De achtergrond is felrood."
+ ],
+ "Blood rebellion": [
+  "Een beschadigde donkerrode speelkaart, met ronde inkepingen in de bovenrand en beide zijkanten, en een rond gat rechtsonder.",
+  "De hoek linksboven is donker uitgesmeerd en de K en de ruit zijn bijna verdwenen.",
+  "Een zwarte K en ruit zijn nog te zien in de hoek rechtsonder.",
+  "In het midden staat een magere rode koning, naar voren gebogen en naar links gedraaid.",
+  "Zwarte verticale krassen lopen over zijn zwarte kroon met punten en zijn gezicht, waardoor het grotendeels schuilgaat.",
+  "Lang rood en oranje haar waait naar rechts.",
+  "Met beide handen grijpt hij een lange paal vast die schuin naar de onderkant van de kaart loopt.",
+  "Aan het onderste uiteinde zit een groot sikkelvormig blad met een bleekgrijze omlijning.",
+  "Donkere vlekken bevuilen de rand en de hoeken."
+ ],
+ "Greed backdrop": [
+  "Een wijd stuk glooiende felgele en bruine grond onder een amberkleurige lucht.",
+  "Langs de horizon loopt een lange rij oranje stenen zuilen onder platte daken, in vier stukken met openingen ertussen.",
+  "Een felgele gloed stijgt op uit het midden van de horizon, en bleke stralen waaieren erboven uit.",
+  "Dikke amberkleurige wolken vullen de bovenhoeken van de lucht.",
+  "Dichterbij liggen bruine duinen achter gladde golven van felgeel.",
+  "Gouden schatkisten zitten half in het geel, twee links en één rechts.",
+  "Twee open handen steken eruit omhoog, één links en één net rechts van het midden.",
+  "Rechtsonder zit een zware, grijnzende man met een hoge puntige kroon tot aan zijn borst in het geel.",
+  "Het licht is warm en goudkleurig."
+ ],
+ "Greed card": [
+  "Een goudoranje speelkaart met een donkerbruine K en ruit in de hoeken linksboven en rechtsonder.",
+  "In het midden zit een grote, zware koning met een breed rond gezicht, grijnzend.",
+  "Op zijn hoofd staat een hoge puntige kroon met een rond embleem op de voorkant.",
+  "Een donkere doek zit om zijn nek en schouders, en een fel gouden ketting hangt over zijn borst.",
+  "Daaronder is zijn lijf een breed, rond gewaad.",
+  "Aan zijn zij, aan de rechterkant van de kaart, houdt hij een gouden schatkist vast met een witte omlijning en een klein slot op de voorkant.",
+  "Hij zit op een stapel donkere schatkisten die de onderkant van de kaart vult.",
+  "Vage oranje ringen staan als stippen op de achtergrond."
+ ],
+ "Greed face": [
+  "Een rond portret in oranje en donkerbruin, van dichtbij op het gezicht van een zware koning.",
+  "Hij grijnst breed, met volle wangen en een brede neus.",
+  "Boven zijn voorhoofd zit het onderste deel van een kroon, met een ringvormig embleem bovenaan in het midden.",
+  "Donkere plooien omlijsten zijn gezicht aan beide kanten, en een donkere doek bedekt zijn nek onder zijn kin.",
+  "Een effen oranje achtergrond is zichtbaar aan de linkerkant."
+ ],
+ "Greed rebellion": [
+  "Een beschadigde goudoranje speelkaart, met gekartelde inkepingen uit de bovenrand en beide zijkanten gescheurd.",
+  "Donkerrode vlekken verspreiden zich rond de rand en klimmen op langs de hoek rechtsonder.",
+  "De K en de ruit linksboven zijn verdwenen, en een donkerbruine K en ruit zijn nog te zien in de hoek rechtsonder.",
+  "In het midden zit een grote, zware koning met een hoge puntige kroon met een rond embleem op de voorkant.",
+  "Donkere verticale lijnen lopen over zijn gezicht, waardoor het schuilgaat, en verder over zijn gewaad naar beneden.",
+  "Een donkere doek zit om zijn schouders en een gouden ketting loopt over zijn borst.",
+  "Aan zijn zij houdt hij een gouden schatkist vast met een bleekgrijze omlijning, met donkerrood dat eronder naar beneden loopt.",
+  "Hij zit op een stapel donkere schatkisten.",
+  "De kleuren zijn dof en verbleekt."
+ ],
+ "Joker backdrop": [
+  "Een mistig grijs woestenijlandschap van ruïnes onder een bleekgrijze lucht.",
+  "Ver weg staan gebroken torens en stenen bogen in de nevel, en laag in het midden van de horizon gloeit een helder licht.",
+  "Speelkaarten zweven in de lucht: een grote scheve kaart met een K links, een rechtopstaande kaart rechts, en kleinere verspreid over de lucht.",
+  "Op de voorgrond ligt een hoop puin en geblokte vloertegels.",
+  "Links daarvan rijst een lage stenen pilaar op achter een bal met een grijnzend gezicht.",
+  "In het midden liggen een scheef donker kader en een grote klokwijzerplaat.",
+  "Rechts daarvan zijn een tweede grijnzende bal, nog een lage pilaar en een kroon met punten die in een bolletje eindigen, rustend op een stenen blok.",
+  "Een lange staaf ligt rechtsonder, naast een tandwiel in de hoek."
+ ],
+ "Joker card": [
+  "Een bleekgrijze speelkaart met het woord JOKER in grijze letters langs de linker- en rechterrand naar beneden.",
+  "Er staat geen K of kaartsymbool op.",
+  "In het midden zit een nar met beide armen wijd omhoog.",
+  "Zijn muts heeft aan elke kant gekrulde punten, elk eindigend in een klein bolletje.",
+  "Zijn gezicht is bleek, met een brede, golvende mond, en een grote geplooide kraag omringt zijn nek.",
+  "Boven hem zweven negen kleine vierkante bleekblauwe kaarten in een boog, elk met een stip in het midden.",
+  "Onder zijn middel ligt een donkere hoop voorwerpen: een grote ronde schijf, een platte doos, een klokwijzerplaat linksonder, een schedel rechts en een kleine halve maan.",
+  "Donkere gebogen lijnen omcirkelen de hoop."
+ ],
+ "Joker face": [
+  "Een rond portret in bleekgrijs, lichtblauw en donker marineblauw, van dichtbij op een nar.",
+  "Zijn muts heeft gekrulde punten die naar links en rechts hangen, elk eindigend in een klein bolletje, waarbij de rechterkant in diepe schaduw ligt.",
+  "Zijn gezicht is bleek, met een brede, golvende mond in lichtblauw.",
+  "Daaronder vult een dikke geplooide kraag van bleke en grijze plooien de onderkant van de cirkel."
+ ],
+ "Joker rebellion": [
+  "Een beschadigde, verdonkerde grijze speelkaart, met ronde inkepingen in de hoek linksboven, de bovenrand en de rechterkant.",
+  "Het woord JOKER langs de linker- en rechterrand is verbleekt en deels verdwenen.",
+  "In het midden zit een nar met beide armen wijd omhoog.",
+  "Hij heeft een muts met gekrulde punten die in een bolletje eindigen, een bleek gezicht en een grote geplooide kraag.",
+  "Boven hem zweven negen kleine vierkante blauwgrijze kaarten in een boog, elk met een stip in het midden.",
+  "Een hoog, effen grijs vlak met een puntige top bedekt het midden van de onderste kaart en verbergt het grootste deel van een donkere hoop voorwerpen onder de nar.",
+  "Een schedel is rechts ervan zichtbaar en een deel van een platte doos links.",
+  "Donkere vlekken vertroebelen de rand."
+ ],
+ "Nature backdrop": [
+  "Een donker bos bij nacht, gezien vanaf de rand van een grazige open plek.",
+  "Een rij van zes ronde, bladerrijke bomen staat over het midden, groen verlicht tegen diepe schaduw.",
+  "Erachter en ertussen verdwijnen dunne zwarte stammen in het donker onder een zwartgroen bladerdak.",
+  "Paren kleine witte ogen gloeien in het donker tussen de stammen.",
+  "Aan de voet van vier van de bomen staan kleine groene figuren tegen de stammen, elk met een rond gloeiend hoofd en dunne takjesarmen.",
+  "Vooraan strekt een open plek van mos en gras in groene en olijfkleurige vlekken zich uit tot de onderkant, met bleke blauwgroene plukjes.",
+  "Het tafereel is zwak verlicht en stil."
+ ],
+ "Nature card": [
+  "Een groene speelkaart met een zwarte K en ruit in de hoeken linksboven en rechtsonder.",
+  "In het midden zit een koning van donkergroen hout met gekruiste benen op een kluwen van kronkelende wortels.",
+  "Zijn hoofd is een boomstam met een gezicht: wijd opengesperde ogen met lichtgroene middens, een platte neus en een wijd open mond.",
+  "Dunne twijgen steken uit de bovenkant van zijn hoofd omhoog, en dikke takken spreiden zich van achter zijn hoofd naar beide kanten uit en vormen een bladerdak over de bovenkant van de kaart.",
+  "Zijn lijf is een stam met ringvormige richels.",
+  "Zijn armen reiken naar de zijkanten en eindigen in gebogen klauwen.",
+  "Twee witte krullende sliertjes stijgen op aan weerszijden van zijn gekruiste wortels.",
+  "De achtergrond is groen met olijfkleurige vlekken."
+ ],
+ "Nature face": [
+  "Een rond portret in groen en zwart, van dichtbij op een gezicht van hout.",
+  "Twee wijd opengesperde ogen met felgroene middens staren recht vooruit onder een zware, geribbelde wenkbrauwboog.",
+  "De neus is breed en plat, en eronder gaapt de mond open, wijd en donker.",
+  "Diepe zwarte groeven snijden door de wangen en rond het gezicht, en donkergroene takken vullen de boven- en zijkanten."
+ ],
+ "Nature rebellion": [
+  "Een beschadigde groene speelkaart, met kleine inkepingen uit de bovenrand en beide zijkanten gescheurd.",
+  "Donker roodbruine vlekken bedekken de rand en verspreiden zich omhoog vanuit de hoek rechtsonder.",
+  "De K en de ruit linksboven zijn verdwenen, en een zwarte K en ruit zijn nog te zien in de hoek rechtsonder.",
+  "In het midden zit een koning van donkergroen hout met gekruiste benen op kronkelende wortels.",
+  "Dikke takken spreiden zich van achter zijn hoofd naar beide kanten uit over de bovenkant.",
+  "Zwarte verticale strepen lopen over zijn gezicht, waardoor het grotendeels schuilgaat, en een roodbruine veeg bevuilt de linkerkant van zijn hoofd.",
+  "Zijn lijf is een stam met richels, en zijn armen reiken naar de zijkanten en eindigen in gebogen klauwen.",
+  "Twee bleekgrijze krullende sliertjes stijgen op aan weerszijden van zijn wortels."
+ ],
+ "Nomads backdrop": [
+  "Een kamp op een bleke, open plek bij nacht.",
+  "Drie gestreepte tenten staan erop, één links en twee rechts, waarbij de verste kleiner is.",
+  "Elke tent heeft donkere en bleke verticale strepen, een puntdak met een paal bovenop en een witte geschulpte rand onder het dak.",
+  "Zwaarden steken in de grond bij de tenten.",
+  "Achter de open plek rijst een lange keten van donkere, grillige bergen op.",
+  "Erboven schijnt een volle maan in het midden van een blauwe nachtelijke lucht tussen donkere wolken.",
+  "Kleine bleke gevleugelde draken vliegen door de lucht, twee links en één rechts.",
+  "Het licht is koud en blauw."
+ ],
+ "Nomads card": [
+  "Een blauwe speelkaart met een donker marineblauwe K en ruit in de hoeken linksboven en rechtsonder.",
+  "In het midden staat een man met een baard en zijn armen gekruist over zijn borst.",
+  "Hij draagt een afgeronde helm met een bleke band over het voorhoofd, en een lange bleke baard valt op zijn borst.",
+  "Een rij korte bleke streepjes loopt over zijn middel boven een riem met een gesp.",
+  "Een lange mantel valt in plooien tot de onderkant van de kaart.",
+  "Achter hem, linksboven, krult een donkere draak met open, wit omrande kaken om zijn hoofd.",
+  "Rechtsboven reikt een donkere hand met klauwen naar beneden.",
+  "Donkere krullen met een witte rand kronkelen door de bleekblauwe achtergrond links en in de onderhoeken."
+ ],
+ "Nomads face": [
+  "Een rond portret in tinten blauw, van dichtbij op het gezicht van een man.",
+  "Hij draagt een afgeronde helm met een witte vlek bovenop en een bleke band over zijn voorhoofd, met een ingekeepte onderrand.",
+  "Onder de band ligt zijn gezicht in de schaduw, met rechts een kleine heldere glinstering.",
+  "Een lange bleke baard met donkere strengen vult de onderkant van de cirkel."
+ ],
+ "Nomads rebellion": [
+  "Een beschadigde speelkaart in dof grijsblauw, met kleine inkepingen uit de bovenrand en beide zijkanten gescheurd.",
+  "Donkerrode vlekken verspreiden zich over de hoeken en over de figuur.",
+  "De hoek linksboven is verdonkerd en de K is bijna verdwenen, terwijl een donkere K en ruit nog te zien zijn in de hoek rechtsonder.",
+  "In het midden staat een man met een baard en zijn armen gekruist over zijn borst, met een afgeronde helm op zijn hoofd en een lange mantel die in plooien tot onderaan valt.",
+  "Donkere verticale strepen lopen over zijn gezicht, waardoor het grotendeels schuilgaat.",
+  "Een rij korte bleke streepjes loopt over zijn middel boven een riem.",
+  "Achter hem, linksboven, krult een donkere draak met open kaken om zijn hoofd, en rechtsboven reikt een donkere hand met klauwen naar beneden."
+ ],
+ "Nothing backdrop": [
+  "Een groene vallei aan de voet van drie besneeuwde bergen.",
+  "Dennenbomen staan op het gras langs de linker- en rechterrand, groot vooraan en kleiner verderop.",
+  "Midden in de vallei ligt een klein blauw meer, met een dunne beek die ervan naar voren loopt.",
+  "Een paar kleine dennen staan dicht bij de oever.",
+  "Achter het meer strekt zich over de hele breedte een donker dennenbos uit.",
+  "Boven het bos rijzen drie grijze bergen met witte toppen op, één links, één in het midden en één rechts.",
+  "Bleke wolken verzamelen zich rond de toppen.",
+  "De lucht erboven is effen, gedempt groen.",
+  "De plek is rustig en stil, helemaal in zachtgroen en groenblauw."
+ ],
+ "Nothing card": [
+  "Een bleekgroene speelkaart met een donkergrijze K en ruit in de hoeken linksboven en rechtsonder.",
+  "In het midden staat een koning in een lange, donker groenblauwe mantel die tot op de grond reikt.",
+  "Zijn kroon is een hoge band met vierkante inkepingen langs de bovenrand, omlijnd in bleekblauw.",
+  "Donker haar valt tot op zijn schouders aan beide kanten van zijn gezicht.",
+  "Een lichtblauwe sluiting zit op de schouder rechts.",
+  "In de elleboogsholte van de arm links houdt hij een opengeslagen boek met bleekblauwe bladzijden, met de randen omlijnd in wit.",
+  "Achter zijn hoofd en schouders bedekt een grote grijze spiraal met stekelige punten langs de rand de groene achtergrond.",
+  "De rand van de kaart is gevlekt met lichtere groene plekken."
+ ],
+ "Nothing face": [
+  "Een rond portret van het hoofd en de schouders van een koning.",
+  "Zijn kroon is een hoge band met vierkante inkepingen langs de bovenrand, omlijnd in bleekblauw.",
+  "Donker haar hangt aan beide kanten van een gezicht dat groen is geschaduwd.",
+  "Daaronder bedekt een donker groenblauwe mantel zijn schouders, met een lichtblauwe sluiting aan de rechterkant.",
+  "Grijze en groene krullen vullen de achtergrond rond hem."
+ ],
+ "Nothing rebellion": [
+  "Een gescheurde bleekgroene speelkaart, bespat met donkerrode vlekken, met een donkergrijze K en ruit in de hoek rechtsonder.",
+  "Rode vlekken bedekken de hoek linksboven.",
+  "De randen zijn rafelig, met openingen in de boven-, linker- en rechterkant.",
+  "In het midden staat een koning in een lange, donker groenblauwe mantel die tot op de grond reikt.",
+  "Zijn kroon is een hoge band met vierkante inkepingen langs de bovenrand, omlijnd in bleekblauw.",
+  "Donkere strepen lopen over zijn gezicht, en een ronde rode vlek zit ernaast.",
+  "In de elleboogsholte van de arm links houdt hij een opengeslagen boek met bleekblauwe bladzijden.",
+  "Een grijze spiraal met stekelige punten vult de ruimte achter hem.",
+  "Ronde rode druppels zijn over zijn mantel gespat, en dikke rode vlekken verspreiden zich langs de onderrand."
+ ],
+ "Progress backdrop": [
+  "Een stoffige oranje vlakte voor een lange hoop opgestapelde banden.",
+  "De autobanden zijn donkerbruin, opgestapeld in een lage muur die over de hele breedte loopt.",
+  "Op de voorgrond liggen losse banden verspreid over de droge, onregelmatige grond.",
+  "Links ligt wat een ronde hoop rotsen lijkt te zijn: een grote bleekgrijze steen omringd door kleinere oranjebruine stenen.",
+  "Aan de rechterrand heft een kleine donkere graafmachine op rupsbanden een lange gebogen arm op voor de bandenstapel.",
+  "De lucht is bleekoranje, met zachte wolken langs de bovenkant.",
+  "Het licht is warm en wazig, en alles is in tinten oranje en bruin."
+ ],
+ "Progress card": [
+  "Een oranjebruine speelkaart met een zwarte K en ruit in de hoeken linksboven en rechtsonder.",
+  "In het midden staat een gespierde man met ontbloot bovenlijf in een donkere kap en masker.",
+  "Het masker heeft één rond muntgroen oog en een lange, puntige snavel die schuin naar rechts omlaag wijst.",
+  "Zijn borst en buik zijn lichtbruin, met grote, duidelijk afgetekende spieren.",
+  "Een dikke donkere riem zit om zijn middel.",
+  "De arm links is gebogen, met een rond kussentje op de schouder.",
+  "Zijn andere arm hangt naar beneden aan de rechterkant, met muntgroen licht langs de onderarm en op de vuist.",
+  "Twee golvende buizen, donkerbruin met een muntgroene rand, stijgen achter zijn schouders op tot de bovenkant van de kaart.",
+  "Een donkere autoband ligt linksonder.",
+  "De achtergrond achter hem is donkerbruin."
+ ],
+ "Progress face": [
+  "Een rond portret van een hoofd met kap en masker op een oranje achtergrond.",
+  "De kap is donkerbruin en bedekt het hele hoofd.",
+  "Midden op het masker zit één rond muntgroen oog.",
+  "Onder het oog wijst een lange, bleekbruine snavel naar rechts omlaag, met een muntgroene rand langs de bovenkant.",
+  "Een donkere buis met een muntgroene rand buigt langs de rechterkant naar beneden.",
+  "Donkere schouders vullen de onderkant van de cirkel."
+ ],
+ "Progress rebellion": [
+  "Een gescheurde oranjebruine speelkaart, bevlekt met donkerrood, met een zwarte K en ruit in de hoek rechtsonder.",
+  "Rode vlekken bedekken de hoek linksboven, en de randen zijn rafelig, met openingen in de boven-, linker- en rechterkant.",
+  "In het midden staat een gespierde man met ontbloot bovenlijf in een donkere kap en masker.",
+  "Het masker heeft één rond muntgroen oog en een lange, puntige snavel die schuin naar rechts omlaag wijst.",
+  "Donkerrode druppels lopen over zijn kap en zijn lichtbruine borst naar beneden.",
+  "Een dikke donkere riem zit om zijn middel.",
+  "Eén arm is gebogen, en de andere hangt naar beneden aan de rechterkant met muntgroen licht langs de onderarm.",
+  "Twee golvende buizen met een muntgroene rand stijgen achter zijn schouders op.",
+  "Een donkere autoband ligt linksonder, en rode vlekken verspreiden zich langs de onderranden."
+ ],
+ "Spells backdrop": [
+  "Een grazig veld bij nacht onder een grote volle maan.",
+  "De maan staat hoog in het midden van de lucht, bleekviolet en met kraters.",
+  "Donkere wolken hangen in de linkerbovenhoek en de rechterbovenhoek, met zachtere violette wolken lager.",
+  "Over het midden van het veld loopt een lange, lage rotsige rug.",
+  "Grote bleke kristallen steken schuin omhoog van erachter, sommige alleen en sommige in groepen.",
+  "Stekelige donkere planten groeien aan hun voet.",
+  "Op de voorgrond steken kleine blauwe kristallen uit het donkere gras links en rechts omhoog.",
+  "Alles is in diepblauw en paars, en het licht is koel en stil."
+ ],
+ "Spells card": [
+  "Een blauwviolette speelkaart met een donker marineblauwe K en ruit in de hoeken linksboven en rechtsonder.",
+  "In het midden zit een oude koning, naar voren gekeerd.",
+  "Hij draagt een hoge kroon met een platte bovenkant en een klein knopje erop.",
+  "Zijn ogen zijn klein en felblauw, en een lange, bleke baard valt over zijn borst.",
+  "Achter zijn schouders rijzen wat twee grote gevederde vleugels lijken te zijn.",
+  "Hij draagt een donker, zwaar gewaad.",
+  "Eén hand, bij zijn middel, grijpt een lange staf vast met een witte omlijning.",
+  "De staf loopt schuin over zijn lijf van linksonder naar rechtsboven, en de top is een bobbelige, ronde knop."
+ ],
+ "Spells face": [
+  "Een rond portret van een oude koning, omlijnd in donkerrood.",
+  "Hij draagt een kroon met een kleine punt bovenop.",
+  "Twee kleine, felblauwe ogen kijken onder de kroon vandaan.",
+  "Een lange, bleekviolette baard bedekt de onderste helft van zijn gezicht, met lichtere strepen erin.",
+  "Een kap met een donkerrode rand omlijst zijn hoofd aan beide kanten.",
+  "De achtergrond is blauwviolet."
+ ],
+ "Spells rebellion": [
+  "Een gescheurde blauwviolette speelkaart, bevlekt met donkerrood, met een donker marineblauwe K en ruit in de hoek rechtsonder.",
+  "Rode vlekken bedekken de hoek linksboven, en de randen zijn rafelig, met openingen in de boven-, linker- en rechterkant.",
+  "In het midden zit een oude koning met een hoge kroon met een platte bovenkant en een donker, zwaar gewaad.",
+  "Donkerrode druppels lopen van zijn kroon over zijn gezicht en baard naar beneden en verbergen ze.",
+  "Ronde rode vlekken bevuilen de ruimte naast zijn hoofd en de linkerkant van zijn borst.",
+  "Achter zijn schouders rijzen wat twee grote gevederde vleugels lijken te zijn.",
+  "Eén hand grijpt een lange staf vast met een witte omlijning, die van linksonder loopt tot een bobbelige knop rechtsboven.",
+  "Rode vlekken verspreiden zich langs de onderrand."
+ ],
+ "Stone backdrop": [
+  "Een troosteloze grijze vlakte voor een rij hoge rotspilaren met een platte top.",
+  "De pilaren zijn donkergrijs, met donkerrode strepen die langs hun zijkanten naar beneden lopen.",
+  "Lagere, gebroken rotsen vullen de openingen ertussen.",
+  "Voor de pilaren loopt een donkerrode lijn van links naar rechts over de grond.",
+  "Ronde grijze steenkoepels steken links en rechts uit de grond omhoog, met ondiepe donkerrode kuilen ernaast.",
+  "Onderaan in het midden verspreidt zich een donkere plek met scheuren over de grijze grond.",
+  "De lucht is effen bleekgrijs, met dunne sliertjes wolk langs de bovenkant.",
+  "Het licht is dof en de plek is leeg."
+ ],
+ "Stone card": [
+  "Een grijze speelkaart met een donkergrijze K en ruit in de hoeken linksboven en rechtsonder.",
+  "In het midden zit een enorme, donkergrijze stenen reus voorovergebogen, met zeer lange armen.",
+  "Een kroon van ruwe stenen rijst op uit zijn bovenkant: een hoge afgeronde plaat met een witte scheur erin, kleine knoppen en scherpe punten.",
+  "Onder de kroon markeert een kleine witte Y-vormige scheur het midden van zijn hoofd.",
+  "Zijn schouders zijn breed en zwaar.",
+  "De arm links buigt naar beneden tot een grote vuist bij de onderkant van de kaart.",
+  "De andere arm reikt langs de rechterkant naar beneden tot een hand bij de onderkant.",
+  "Een dunne witte lijn omlijnt de buitenranden van beide armen.",
+  "Donkere puntige rotsen rijzen op tussen zijn benen op de achtergrond."
+ ],
+ "Stone face": [
+  "Een ronde close-up van een donkergrijs stenen hoofd.",
+  "Bovenaan staat een hoge donkere steen rechtop, met een witte grillige scheur over de voorkant.",
+  "Een kleinere ronde steen staat links ervan en een vierkante steen rechts.",
+  "Daaronder bestaat het hoofd uit ruwe, schuine platen, met een witte Y-vormige scheur in het midden.",
+  "Laag aan de linkerkant zit wat een rond uitgehouwen oog lijkt te zijn.",
+  "Een bleekgrijze achtergrond is zichtbaar bovenaan."
+ ],
+ "Stone rebellion": [
+  "Een gescheurde grijze speelkaart, bevlekt met donkerrood, met een vage grijze K in de hoek rechtsonder.",
+  "Rode vlekken bedekken de hoek linksboven, en de randen zijn rafelig, met openingen in de boven-, linker- en rechterkant.",
+  "In het midden zit een enorme, donkergrijze stenen reus voorovergebogen, met zeer lange armen.",
+  "Een kroon van ruwe stenen en punten rijst op uit zijn bovenkant.",
+  "Donkerrode druppels lopen over zijn hoofd naar beneden, en ronde rode vlekken bevuilen zijn hoofd en borst.",
+  "De arm links buigt naar beneden tot een grote vuist, en de andere reikt langs de rechterkant naar beneden tot een hand.",
+  "Een dunne bleke lijn omlijnt de buitenranden van beide armen.",
+  "Dikke rode vlekken verspreiden zich langs de onder- en rechterrand."
+ ],
+ "Time backdrop": [
+  "Een vlakke, bleekpaarse rastervloer die zich naar achteren uitstrekt onder een donkere nachtelijke lucht.",
+  "Roze en paarse dozen met witte omlijning en kleine glinsteringen staan op de vloer, twee grote vooraan links en rechts en kleinere erachter.",
+  "Voorbij de vloer ligt een bank van paarse wolken.",
+  "Drie kleine donkere zandlopers in schuine kaders zweven boven de wolken, het zand in elk gloeiend wit.",
+  "In de donkere lucht erboven zijn vage cirkels met wijzers, kleine ruitjes en piepkleine roze sterren verspreid.",
+  "Het licht is zwak en paars."
+ ],
+ "Time card": [
+  "Een paarse speelkaart met een donkere K en ruit in de hoeken linksboven en rechtsonder.",
+  "In het midden staat een lange figuur met een hoge hoed en een lange jas, met een klok als hoofd.",
+  "De hoge hoed is donkerpaars, met een bleekroze band en een kleine kroonvorm op de voorkant.",
+  "Onder de rand is het hoofd een ronde roze klokwijzerplaat met twee wijzers, één die omhoog wijst en één naar links.",
+  "Roze druppels hangen aan de onderkant van de klok.",
+  "De donkere jas heeft één knoop en een rafelige, gescheurde zoom.",
+  "In de hand links houdt hij een wandelstok met een witte omlijning, met bovenop een kleine klokwijzerplaat.",
+  "Zijn andere hand rust bij zijn heup, en een rond stuk is aan die mouw vastgemaakt."
+ ],
+ "Time face": [
+  "Een ronde close-up van een hoofd met een klok als gezicht onder een hoge hoed.",
+  "De hoge hoed is donkerpaars met een brede bleekroze band.",
+  "De brede rand loopt over het midden van de cirkel.",
+  "Daaronder zit een ronde roze klokwijzerplaat met een donkerpaarse rand, met twee zwarte wijzers, één die omhoog wijst en één naar links.",
+  "Een donkere schaduw valt langs de rechterkant naar beneden."
+ ],
+ "Time rebellion": [
+  "Een gescheurde paarse speelkaart met een donkere K en ruit in de hoek rechtsonder.",
+  "Donkerpaarse vlekken bedekken de hoeken, en grote openingen zijn in de boven-, linker- en rechterrand gesneden.",
+  "In het midden staat een lange figuur met een hoge hoed en een lange jas, met een klok als hoofd.",
+  "De hoge hoed is donkerpaars met een bleekroze band, en donkere klauwkrassen lopen over de voorkant.",
+  "Onder de rand is de ronde roze klokwijzerplaat doorsneden door donkere verticale krassen, en druppels hangen aan de onderkant.",
+  "De donkere jas heeft één knoop en een rafelige zoom.",
+  "In de hand links houdt hij een wandelstok met bovenop een kleine, bekraste klokwijzerplaat.",
+  "Zijn andere hand rust bij zijn heup."
+ ]
+}
