@@ -1,0 +1,1267 @@
+{
+  "Amplifier 1": [
+    "Uma pequena antena parabólica roxa sobre uma base baixa em forma de losango, inclinada para o alto à direita.",
+    "A base é uma laje plana vista de quina, com bordas marrom-escuras quase pretas e laterais roxo-escuras.",
+    "Listras magenta correm pelo topo dela em direção à quina da frente.",
+    "Uma haste escura e curta, atrás da laje, sustenta a antena.",
+    "A antena é redonda e magenta, com a borda roxo-escura.",
+    "Um pequeno botão roxo-escuro fica perto do centro.",
+    "Um brilho largo rosa-claro cobre a parte superior direita, com um pequeno quadrado rosa-claro mais abaixo."
+  ],
+  "Amplifier 2": [
+    "Uma grande antena parabólica roxa, em pé sobre uma base baixa em forma de losango, com a face virada para o alto à direita.",
+    "A base é uma laje plana vista de quina, com bordas marrom-escuras quase pretas e laterais roxo-escuras, e listras magenta correm pelo topo em direção à quina da frente.",
+    "A antena sobe do fundo da laje e ocupa quase todo o espaço acima dela.",
+    "A face é magenta, com uma borda rosa-clara ao longo da esquerda e da parte de baixo.",
+    "Um botão redondo de contorno roxo-escuro fica no centro.",
+    "Pequenas marcas rosa-claras pontilham o alto à esquerda da face, e uma faixa larga rosa-clara desce pelo alto à direita.",
+    "Uma linha roxo-escura contorna a antena inteira."
+  ],
+  "Amplifier 3": [
+    "Uma grande antena parabólica roxo-escura sobre uma base baixa e quadrada, com a face curva virada para o alto à direita.",
+    "A base é uma laje plana vista de quina, roxo-escura, com bordas marrom-escuras quase pretas, e uma fileira de listras magenta corre ao longo das bordas da frente.",
+    "A antena sobe do fundo da laje e tem o topo abaulado.",
+    "Do meio da face sai para a direita um chifre curto e pontudo.",
+    "O chifre é roxo, com contorno escuro e um brilho branco ao longo da borda de cima.",
+    "Um sombreado rosa-claro desce pelo lado esquerdo da antena, e brilhos brancos e fortes marcam o topo."
+  ],
+  "Bastion 1": [
+    "Uma construção roxa, baixa e larga, em forma de bloco, vista de quina, sobre um piso escuro em forma de losango, com um telhado baixo de quatro águas.",
+    "O piso é marrom-escuro quase preto, com ladrilhos roxo-escuros ao longo das bordas.",
+    "Portas escuras, altas e estreitas se abrem ao longo da parte de baixo das duas paredes da frente, e linhas escuras dividem as paredes em painéis.",
+    "Acima das portas, cada parede tem um mostrador de relógio redondo com ponteiros escuros: rosa-claro na parede esquerda, mais escura, e branco brilhante na parede direita, magenta.",
+    "O telhado sobe até uma ponta baixa nos fundos.",
+    "Uma forma escura de estrela de quatro pontas está afundada no topo, e pequenos traços rosa-claros descem pelas inclinações."
+  ],
+  "Bastion 2": [
+    "Uma construção roxa alta, em forma de cubo, vista de quina, sobre um piso em forma de losango com ladrilhos xadrez.",
+    "Os ladrilhos do piso alternam marrom-escuro quase preto e roxo-escuro.",
+    "Ao longo da parte de baixo de cada parede da frente, duas aberturas escuras e altas ficam entre pilares estreitos.",
+    "A parede esquerda está na sombra, roxo-escura, e a parede direita é magenta brilhante.",
+    "Perto do topo de cada parede há um mostrador de relógio redondo com ponteiros escuros: rosa-claro à esquerda, branco brilhante à direita.",
+    "O topo plano tem uma borda larga rosa-clara em volta de um quadrado afundado, que desce em declive até uma grade escura."
+  ],
+  "Bastion 3": [
+    "Uma torre roxa alta, em forma de bloco, vista de quina, sobre um piso em forma de losango com ladrilhos xadrez.",
+    "Os ladrilhos alternam marrom-escuro quase preto e magenta.",
+    "Aberturas escuras e altas ocupam a parte de baixo das duas paredes, entre pilares estreitos cor-de-rosa e roxos.",
+    "Mostradores de relógio redondos com ponteiros escuros cobrem as partes altas das paredes.",
+    "A parede esquerda, na sombra, tem três relógios rosa-claros em fileira perto do topo, o do meio o maior, e um abaixo deles.",
+    "A parede direita, magenta, tem um grande relógio branco no meio, um pequeno relógio branco à esquerda dele, um rosa-claro na borda extrema da direita e um mais embaixo.",
+    "O topo plano tem uma borda larga rosa-clara em volta de um quadrado afundado com uma grade escura."
+  ],
+  "Bastion 4": [
+    "Uma torre roxa alta, em forma de bloco, vista de quina, sobre um piso largo de ladrilhos xadrez.",
+    "O piso é roxo-escuro e marrom-escuro quase preto, com a borda da frente à direita elevada e rosa-clara e finos trilhos escuros nos fundos.",
+    "Três aberturas escuras e altas ocupam a parte de baixo de cada parede, entre pilares cor-de-rosa e roxos.",
+    "Mostradores de relógio com ponteiros escuros cobrem as partes altas das paredes.",
+    "A parede esquerda, na sombra, tem três relógios rosa-claros em fileira, o do meio o maior, e um abaixo.",
+    "A parede direita, magenta, tem um grande relógio branco, um pequeno relógio branco à esquerda dele, um cor-de-rosa na extrema direita e um branco abaixo.",
+    "O topo plano tem uma borda rosa-clara em volta de uma grade afundada."
+  ],
+  "Beacon 1": [
+    "Uma formação rochosa marrom e irregular que sobe em duas pontas altas e finas, lado a lado.",
+    "Embaixo, pedras marrom-escuras e cheias de calombos se espalham para a esquerda e para a direita, com um calombo arredondado na frente, à direita.",
+    "Dessa base, a rocha se estreita para cima até as duas pontas, que sobem retas, com uma fenda estreita entre elas.",
+    "Rachaduras marrom-escuras quase pretas atravessam a rocha inteira.",
+    "Riscos amarelos e laranja brilhantes marcam a rocha em alguns pontos: ao longo das bordas internas das pontas, pelo meio e nas pedras de baixo."
+  ],
+  "Beacon 2": [
+    "Uma torre de rocha marrom sobre uma base larga de topo plano, que sobe em duas pontas altas com uma esfera branca brilhante entre elas.",
+    "A base é uma laje larga e áspera de rocha marrom-escura com bordas laranja, mais larga à direita.",
+    "Riscos amarelos brilhantes descem pelas faces da frente, perto da parte de baixo.",
+    "Do meio da base sobe uma coluna grossa de rocha que se divide em duas pontas finas.",
+    "Onde elas se separam, o entalhe em forma de U entre elas tem a borda amarela, e uma pequena esfera branca de borda amarelo-clara flutua nele.",
+    "Riscos amarelos marcam as bordas internas das duas pontas."
+  ],
+  "Beacon 3": [
+    "Uma torre de rocha marrom sobre uma base larga com uma ala de borda dourada de cada lado, que sobe em duas pontas altas com uma esfera branca brilhante entre elas.",
+    "Na frente, uma escada de degraus marrons com sulcos desce do centro da base.",
+    "À esquerda e à direita, a base se alarga em plataformas amplas douradas e laranja, cada uma com a borda de cima amarela e brilhante e uma abertura escura em arco na frente.",
+    "Do meio sobe uma coluna grossa de rocha que se divide em duas pontas finas.",
+    "No entalhe em forma de U entre elas, uma borda amarela se curva sob uma pequena esfera branca de borda amarelo-clara.",
+    "Riscos amarelos marcam as bordas internas das duas pontas."
+  ],
+  "Blacksmith 1": [
+    "O que parece ser uma bigorna escura com o topo azul-claro, em pé no chão, com duas pequenas ferramentas por perto.",
+    "O corpo é cinza-carvão, estreito no meio e se alargando no pé, com uma faixa verde-azulada na cintura.",
+    "O topo comprido sobe em diagonal da esquerda para o alto à direita.",
+    "A face de cima é azul-clara, com bordas verde-azuladas e uma ponta azul mais escura à esquerda.",
+    "Uma névoa cinza e fraca, provavelmente fumaça, sai dela para o alto à esquerda.",
+    "Uma pequena ferramenta fica embaixo à esquerda da bigorna e outra à direita.",
+    "Cada uma tem um cabo escuro com faixas verde-azuladas e uma cabeça curta azul-clara apontando para fora."
+  ],
+  "Blacksmith 2": [
+    "Uma grande construção azul-escura quase preta, em forma de caixa, com o topo inclinado subindo para o alto à direita, e alguns objetos pequenos ao redor.",
+    "Um painel verde-azulado riscado de azul-claro cobre a parte superior direita da frente.",
+    "Abaixo do painel, perto do centro da parte de baixo, fica uma pequena bigorna azul-clara, larga em cima, com a cintura estreita e dois pés curtos.",
+    "Um chão listrado de verde-azulado se estende do canto inferior esquerdo da construção e ao longo do lado direito.",
+    "À direita da construção fica uma pequena pedra arredondada, escura embaixo e verde-azulada em cima.",
+    "Uma pequena ferramenta azul-clara está no chão, na frente dela."
+  ],
+  "Blacksmith 3": [
+    "Uma grande construção escura: um salão principal alto, azul-escuro quase preto, à esquerda, com um telhado longo e mais baixo que desce inclinado para a direita.",
+    "Riscos verde-azulados correm pelas paredes do salão principal.",
+    "A parede direita dele tem uma porta alta e escura, com batentes listrados de verde-azulado.",
+    "Uma pequena espada azul-clara está em pé, com a ponta para cima, na quina da frente, ao lado da porta.",
+    "Sob o telhado inclinado pendem dois escudos redondos azul-claros, um com o centro quadrado e outro com um sinal de mais, e uma pequena espada entre eles.",
+    "No chão, na frente, fica o que parece ser uma pequena bigorna azul-clara.",
+    "Embaixo à esquerda, uma barra azul-clara está sobre um banco listrado de verde-azulado."
+  ],
+  "BonePile 1": [
+    "Um monte baixo de ossos pretos riscados de vermelho, com ossos soltos espalhados pelo chão ao redor.",
+    "O monte é largo e arredondado, mais alto um pouco à esquerda do centro.",
+    "Os ossos ficam amontoados, pretos com marcas vermelho-vivas e vermelho-escuras, mais vivas perto do topo.",
+    "Um osso comprido se estende para fora, a partir da parte de baixo à direita do monte.",
+    "Outros cinco ficam separados dele, no chão: um no alto à direita, um na extrema esquerda, um na extrema direita, um pequeno embaixo à esquerda e um mais comprido e dobrado no centro, embaixo.",
+    "Cada osso solto é comprido e fino, com pontas nodosas, preto com faixas vermelho-escuras."
+  ],
+  "Camp 1": [
+    "Duas pequenas tendas em forma de pirâmide lado a lado, a da esquerda um pouco mais ao fundo que a da direita.",
+    "Cada tenda tem quatro lados inclinados que se encontram numa ponta no alto.",
+    "Os lados voltados para a esquerda são azul-marinho e cinza-azulados, e os voltados para a direita são azul-vivos com riscos brancos.",
+    "Uma costura branca desce pela quina da frente de cada tenda.",
+    "Cordas finas azul-claras vão das quinas até o chão, e uma pequena estaca azul-clara fica perto da frente de cada tenda."
+  ],
+  "Camp 2": [
+    "Duas tendas em forma de pirâmide lado a lado, com uma pequena fogueira no chão entre elas.",
+    "A tenda da esquerda fica um pouco mais ao fundo que a da direita.",
+    "Cada uma tem quatro lados inclinados que se encontram numa ponta.",
+    "Os lados da esquerda são azul-marinho, e os da direita são azul-vivos com riscos brancos.",
+    "Uma linha xadrez de quadrados escuros e brancos desce pela borda superior direita de cada telhado.",
+    "Uma pequena bandeira azul-clara tremula no alto de cada tenda, apontando para a direita.",
+    "Cordas finas azul-claras vão das quinas até o chão.",
+    "O fogo entre as tendas, perto da frente, é um anel de pedras azul-escuras em volta de uma chama branca e azul-clara."
+  ],
+  "Camp 3": [
+    "Uma grande tenda em forma de pirâmide vista de quina, com uma bandeira azul-clara tremulando no pico.",
+    "Os lados da esquerda são azul-marinho, e os da direita são azul-vivos com largos riscos brancos.",
+    "Uma costura branca desce do pico pela quina da frente.",
+    "Cordas longas, finas e escuras se estendem da quina da esquerda e da frente até o chão.",
+    "Um pequeno poste azul-claro fica na quina da esquerda e um branco na quina da direita.",
+    "Perto da quina da frente e perto da quina da direita, dois postes brancos e curtos, dobrados no alto, ficam sobre uma tábua azul-escura deitada no chão."
+  ],
+  "Castle 1": [
+    "Um pequeno forte de pedra cinza visto de quina, com uma torre central alta, um poste curto em cada quina e uma bandeira verde no alto.",
+    "As duas paredes da frente se encontram numa ponta embaixo.",
+    "A parede da esquerda é de pedra cinza-azulada clara, e a da direita é azul-marinho.",
+    "Trepadeiras verdes crescem ao longo da parte de baixo das duas paredes.",
+    "Os postes ficam nas quinas da esquerda, da direita e da frente, e cada um tem um quadrado azul-vivo no topo.",
+    "O poste da frente é o mais baixo e sobe um pouco acima do ponto onde as paredes se encontram.",
+    "Atrás dele, a torre central sobe em cinza-ardósia e termina num mastro fino e escuro com uma pequena bandeira verde apontando para a direita."
+  ],
+  "Castle 2": [
+    "Um castelo de pedra escura em duas partes: um pátio baixo cercado por muros, na frente à esquerda, e um bloco de torre mais alto atrás dele, à direita.",
+    "O pátio é um quadrado de muros de pedra cinza visto de quina, aberto no meio.",
+    "Pedras cinza-azuladas claras cobrem o topo dos muros, com pequenas luzes azul-vivas ao longo das bordas internas e na quina da esquerda.",
+    "Atrás dele, o bloco da torre, cinza-ardósia escuro, sobe com o topo irregular e recortado.",
+    "Um mastro fino com uma pequena bandeira escura fica no ponto mais alto.",
+    "Uma saliência de pedra clara com três luzes azul-vivas corre pela frente, perto do topo, e uma faixa estreita verde-escura desce pela face da esquerda."
+  ],
+  "Castle 3": [
+    "Um castelo quadrado de pedra visto de quina: uma muralha externa com uma torre em cada quina, em volta de uma torre de menagem escura.",
+    "A muralha da frente à esquerda é cinza-azulada clara, com uma porta de madeira marrom perto da ponta esquerda e luzes azul-vivas ao longo do topo.",
+    "A muralha da frente à direita é cinza-ardósia escura, com uma porta alta e escura perto da ponta direita.",
+    "Torres quadradas de pedra sobem um pouco acima da muralha nas quinas da esquerda, da frente e da direita.",
+    "Dentro fica a torre de menagem, com um pilar alto à esquerda, um telhado inclinado de degraus de pedra com sulcos e janelas estreitas e escuras.",
+    "Uma torre redonda de topo recortado fica à direita dela, e um mastro fino com uma pequena bandeira sobe do pico do telhado."
+  ],
+  "Castle 4": [
+    "Uma torre de menagem quadrada de pedra, vista de quina, com torres redondas nas quinas, sobre um piso de pedra xadrez.",
+    "O piso é um losango de ladrilhos cinza-claros e cinza-ardósia escuros, com uma pequena bandeira azul-viva num mastro nas quinas da esquerda, da direita e da frente.",
+    "A parede esquerda da torre de menagem é cinza-azulada clara, com uma porta de madeira marrom na parte de baixo, no meio.",
+    "A parede direita é cinza-ardósia escura, com uma janela escura perto do topo.",
+    "Três torres redondas e escuras ficam nas quinas da esquerda, da direita e da frente, cada uma com os lados sulcados e o topo recortado.",
+    "No alto da torre de menagem, um telhado escuro em forma de pirâmide sobe até uma ponta que leva um mastro com uma bandeira azul-viva."
+  ],
+  "Cauldron 1": [
+    "Um grande caldeirão roxo-escuro de barriga redonda, sobre uma pilha baixa de pedras cinza.",
+    "As pedras se espalham em forma de losango em volta da base.",
+    "A barriga do caldeirão é mais larga perto do topo e se estreita para baixo.",
+    "O corpo é roxo-fosco, contornado de marrom-avermelhado muito escuro, com uma borda grossa no alto.",
+    "A boca aberta é pequena e contém um líquido cinza-claro.",
+    "Pintas magenta contornam a beira do líquido, com brilhos cor de creme ao longo da borda de baixo."
+  ],
+  "Cauldron 2": [
+    "Um grande caldeirão roxo-escuro de barriga redonda, sobre uma pilha baixa de pedras cinza, com a boca larga e aberta.",
+    "As pedras se espalham em forma de losango em volta da base.",
+    "Na frente da base, uma pequena abertura quadrada, escura por dentro, é emoldurada de verde-água claro e roxo.",
+    "A barriga do caldeirão é mais larga perto do topo e se estreita para baixo.",
+    "O corpo é roxo-fosco, contornado de marrom-avermelhado muito escuro.",
+    "A boca larga no alto está cheia de líquido cinza-claro com pedaços escuros.",
+    "Um anel magenta com pintas cor de creme corre em volta da beira do líquido.",
+    "Uma haste escura com pontas cor de creme está deitada atravessada na parte de trás da borda."
+  ],
+  "Cauldron 3": [
+    "Um caldeirão roxo-escuro muito grande, de barriga redonda, sobre uma pilha baixa de pedras cinza, com a boca larga e aberta.",
+    "As pedras se espalham em forma de losango em volta da base.",
+    "Na frente da base, uma abertura quadrada, escura por dentro, é emoldurada de verde-água claro e roxo.",
+    "A barriga do caldeirão é larga e arredondada, se estreitando para baixo, e uma borda grossa e escura circunda o topo.",
+    "O corpo é roxo-fosco, contornado de marrom-avermelhado muito escuro.",
+    "A boca está cheia de líquido cinza-claro.",
+    "Uma grande bolha cor de creme fica no centro, cercada de magenta, com bolhas menores cor de creme em volta."
+  ],
+  "Cemetery 1": [
+    "Um pequeno cemitério: quatro cruzes de túmulo dentro de uma cerca de madeira quebrada.",
+    "A cerca é fina e marrom-escura.",
+    "Ela corre ao longo dos fundos em trechos separados, com pedaços curtos na extrema esquerda e na extrema direita.",
+    "A maior cruz fica no centro, ao fundo.",
+    "É preta com riscos vermelho-escuros e uma ponta vermelha, e seu braço largo se inclina para baixo à direita, com realces cor de areia nas duas pontas.",
+    "Uma cruz menor, das mesmas cores, fica no centro, na frente, com o braço inclinado do mesmo jeito.",
+    "À esquerda, uma cruz curta e quebrada está inclinada, e à direita fica uma cruz vermelha e curta.",
+    "Marcas marrom-escuras se espalham pelo chão ao pé de cada cruz."
+  ],
+  "Cemetery 2": [
+    "Um pequeno cemitério com seis lápides vermelhas de topo arredondado, dentro de uma cerca de madeira quebrada.",
+    "A cerca é fina e marrom-escura.",
+    "Ela corre em trechos desiguais ao longo dos fundos, com postes tortos e um poste mais alto no centro, ao fundo.",
+    "As lápides ficam dispostas num oval solto, com chão livre no meio.",
+    "Cada uma é uma laje alta de topo arredondado, vermelho-escura, com marcas vermelho-vivas na face.",
+    "Um realce cor de areia e creme corre ao longo da borda superior esquerda de cada uma, e pequenos fragmentos vermelhos ficam no chão ao pé dela."
+  ],
+  "Cemetery 3": [
+    "Um cemitério com três grandes muros de pedra preta, quebrados, atravessando os fundos, e túmulos vermelhos na frente.",
+    "O muro da esquerda sobe em degraus irregulares até uma ponta no alto à direita.",
+    "O do centro é alto, com o topo pontudo e ombros escalonados.",
+    "O da direita se curva para a esquerda no alto, em forma de gancho, e depois desce inclinado para a direita.",
+    "Os três são riscados de vermelho-escuro e vermelho-vivo.",
+    "Na frente ficam dois túmulos vermelhos compridos, cada um com uma lápide arredondada e uma laje baixa diante dela.",
+    "Uma única lápide vermelha em pé fica à direita.",
+    "Pequenas cruzes pretas e vermelhas ficam ao fundo, à esquerda do centro, e na frente, no centro."
+  ],
+  "Citadel 1": [
+    "Uma fortaleza roxo-escura com três torres, cada uma coroada por uma cúpula arredondada com um espigão fino no alto.",
+    "A torre mais alta fica no centro, com as outras duas à esquerda e à direita.",
+    "Muros ligam as torres e se encontram numa ponta na frente, formando um V.",
+    "Uma coluna alta, de roxo mais claro, desce pelo centro da frente.",
+    "As torres laterais têm sulcos estreitos na vertical.",
+    "As cúpulas são quase pretas, com um curto risco lavanda em cada uma.",
+    "Realces lavanda-claros e rosa-claros correm ao longo das bordas de cima dos muros, dos dois lados."
+  ],
+  "Citadel 2": [
+    "Uma fortaleza roxo-escura com uma torre central alta, duas torres mais baixas ao lado dela e três pequenas torres separadas ao redor.",
+    "A torre central é a mais alta.",
+    "É uma coluna estreita, de roxo mais claro, coroada por uma cúpula arredondada com um espigão fino.",
+    "As duas torres dos lados têm topos mais achatados, cercados de faixas, cada um com um espigão.",
+    "Muros ligam essas três torres e se encontram num V na frente.",
+    "Realces lavanda-claros correm ao longo das bordas de cima dos muros.",
+    "Fora do prédio principal, três torres redondas e baixas, com topos de faixas e espigões curtos, ficam isoladas: duas à esquerda, uma acima da outra, e uma à direita."
+  ],
+  "Citadel 3": [
+    "Uma fortaleza larga, roxo-escura, com sete torres, cinco ao longo dos fundos e duas na frente.",
+    "A torre mais alta fica no centro, ao fundo, entre duas um pouco mais baixas.",
+    "Cada uma dessas três tem uma cúpula arredondada com um espigão fino e um risco lavanda.",
+    "Duas torres menores, com topos de faixas e espigões, ficam na extrema esquerda e na extrema direita.",
+    "Muros ligam as torres em ziguezagues, com realces lavanda-claros ao longo das bordas de cima.",
+    "Uma coluna de roxo mais claro desce pelo centro do muro da frente.",
+    "Na frente, duas torres redondas e baixas, com topos de faixas, ficam embaixo à esquerda e embaixo à direita, com o corpo de um roxo mais claro."
+  ],
+  "Citadel 4": [
+    "Uma grande fortaleza roxo-escura: uma torre de menagem quadrada vista de quina, com torres de cúpula ao redor e torres redondas e baixas ao longo da base.",
+    "As duas paredes da frente da torre de menagem se encontram num pilar escuro, e cada uma tem uma janela alta em arco com um peitoril lavanda.",
+    "O telhado é um losango plano com borda lavanda, com uma cúpula arredondada e um espigão que sobem da quina dos fundos.",
+    "Quatro torres altas com cúpulas arredondadas e espigões finos ficam ao redor da torre de menagem, as duas dos fundos mais altas que as dos lados.",
+    "Ao longo da parte de baixo, três torres redondas e baixas com topos de faixas ficam agrupadas de cada lado.",
+    "Realces lavanda-claros marcam o alto da parede direita."
+  ],
+  "Codex 1": [
+    "Um pilar estreito vermelho-escuro com o topo largo e irregular, em pé sobre uma ampla base de seis lados.",
+    "A base é baixa e plana, e suas bordas são guarnecidas de pequenas marcas douradas, verdes e azuis.",
+    "Do meio dela sobe o pilar, cuja frente é um painel azul alto com uma faixa verde descendo pelo lado esquerdo.",
+    "No alto do pilar fica uma laje larga e plana, em duas camadas desiguais, mais larga que a base à esquerda.",
+    "As bordas da laje são riscadas de azul, verde e dourado.",
+    "A maior parte da construção é vermelho-escura."
+  ],
+  "Codex 2": [
+    "Uma grande construção quadrada vermelho-escura, vista de quina, com um telhado em forma de losango que sobe até uma ponta baixa.",
+    "A parede esquerda está iluminada, com largas manchas douradas e verdes.",
+    "Um painel azul alto desce pela quina da frente, entre as duas paredes.",
+    "A parede direita é vermelho-escura, com pequenos quadrados azuis em fileiras e uma faixa azul e verde descendo pela borda direita.",
+    "Faixas azuis correm ao longo das quinas de cima, onde as paredes encontram o telhado.",
+    "O telhado é vermelho-escuro, cruzado por finas listras inclinadas douradas, verdes e azuis."
+  ],
+  "Codex 3": [
+    "Uma grande construção quadrada vermelho-escura, vista de quina, sob um telhado largo e plano em forma de losango que se projeta além das paredes.",
+    "A parede esquerda está iluminada, com largas manchas douradas e verdes e uma fina linha dourada descendo pela borda direita.",
+    "Um painel azul alto desce pela quina da frente, entre as duas paredes.",
+    "A parede direita é vermelho-escura, com pequenos quadrados azuis em fileiras e uma faixa verde descendo pela borda direita.",
+    "Faixas azuis correm ao longo das quinas de cima, sob o telhado.",
+    "O telhado é vermelho-escuro, com muitas listras inclinadas douradas e verdes que chegam a pontas à esquerda e à direita."
+  ],
+  "Codex_Broken 1": [
+    "Uma ruína baixa, vermelho-escura e quebrada, com pedaços soltos espalhados ao redor.",
+    "A parte de baixo é um bloco curto e largo, vermelho-escuro, com algumas marcas douradas e verdes ao longo da borda esquerda.",
+    "Um painel azul alto com uma faixa verde desce pelo meio da frente.",
+    "No alto fica uma laje inclinada e irregular, remendada de azul e verde e marcada com alguns pontos dourados.",
+    "Uma viga fina, azul e vermelha, sai do lado direito, inclinada para o alto à direita.",
+    "Pequenos fragmentos azuis e vermelho-escuros ficam no chão, à esquerda, à direita e na frente."
+  ],
+  "Concabulator 1": [
+    "Um tambor baixo e redondo, laranja-cobre, com uma tampa marrom-escura, sobre uma base larga marrom-escura.",
+    "A base se abre baixa embaixo, com postes escuros e curtos saindo à esquerda e à direita.",
+    "O corpo do tambor é laranja-cobre brilhante, com realces cor de pêssego claro perto das quinas de cima.",
+    "As bordas da esquerda e da direita são verde-menta claras.",
+    "Pequenas marcas marrom-escuras pontilham a parte de baixo da frente.",
+    "A tampa no alto é marrom-escura e afunda até uma ponta na frente, com um pequeno entalhe na borda de trás."
+  ],
+  "Concabulator 2": [
+    "Um tambor redondo laranja-cobre com uma tampa abaulada marrom-escura, sobre uma base marrom-escura de onde saem longos cabos enrolados.",
+    "A base é baixa e larga.",
+    "Um cabo fino e escuro faz uma volta para a esquerda e para baixo, e outro se enrola para cima e para a direita.",
+    "O corpo do tambor é laranja-cobre, com realces cor de pêssego claro e faixas verde-menta claras ao longo das bordas da esquerda e da direita.",
+    "Uma marca escura em espiral fica no meio da frente, com pequenas peças escuras de cada lado.",
+    "A tampa abaulada no alto tem um pequeno anel de cobre encaixado no centro."
+  ],
+  "Concabulator 3": [
+    "Um tambor alto e redondo, laranja-cobre, sob uma tampa larga, plana e marrom-escura, com finos cabos escuros enrolados saindo da base.",
+    "A base é um anel marrom-escuro que se estreita até uma ponta na frente.",
+    "Um cabo se enrola para baixo, diante da frente, e outro faz uma volta para cada lado.",
+    "O corpo do tambor é laranja-cobre com realces cor de pêssego claro.",
+    "Faixas verde-menta claras descem pelas bordas da esquerda e da direita, e algumas pequenas pintas verde-menta ficam na frente.",
+    "Uma barra escura desce pelo centro da frente até uma peça redonda escura com o centro cor de pêssego claro.",
+    "Canos e peças marrom-escuros se aglomeram na parte de baixo da frente.",
+    "A tampa plana tem um anel de cobre no centro."
+  ],
+  "Concabulator_Broken 1": [
+    "Um tambor marrom-escuro quebrado sob uma tampa larga e plana, com finos cabos escuros enrolados saindo da base.",
+    "A base é um anel marrom-escuro que se estreita até uma ponta na frente.",
+    "Um cabo se enrola para baixo, diante da frente, e outro faz uma volta para cada lado.",
+    "As paredes do tambor estão estilhaçadas.",
+    "Faixas finas, verde-azuladas e foscas, ficam nas bordas da esquerda e da direita, e cacos pontudos verde-azulados cruzam a frente em ziguezague.",
+    "Atrás dos cacos há lajes quebradas marrom-escuras e cobre fosco.",
+    "A tampa plana no alto é marrom-escura, com um anel de cobre fosco no centro."
+  ],
+  "Converter 1": [
+    "Um tanque redondo laranja-cobre sobre três pernas finas e escuras.",
+    "As pernas se abrem sob o tanque, uma para a esquerda, uma para a direita e uma reta no meio.",
+    "O tanque é laranja-cobre à direita e marrom-escuro à esquerda.",
+    "Uma mancha cor de pêssego claro perto do alto à direita tem uma pequena pinta verde-menta.",
+    "Uma haste curta cor de pêssego claro sai para a esquerda, da parte de baixo do tanque.",
+    "Bem à esquerda fica uma haste fina, marrom-escura e separada, com o topo em gancho."
+  ],
+  "Converter 2": [
+    "Um tanque laranja-cobre erguido sobre uma estrutura escura, acima de um trilho em forma de losango no chão.",
+    "O trilho é um contorno marrom com barras mais claras ao longo dele, aberto no lado direito, onde uma pequena peça solta fica afastada.",
+    "Vigas escuras e grossas descem inclinadas do tanque até as quinas da esquerda e da direita do trilho.",
+    "Três pernas finas e escuras e um poste escuro central descem do tanque até o meio do trilho.",
+    "O tanque é redondo, laranja-cobre à direita e marrom-escuro à esquerda, com uma mancha cor de pêssego claro embaixo à direita.",
+    "Um pequeno bico cor de pêssego claro no alto termina numa pequena ponta verde-menta."
+  ],
+  "Converter 3": [
+    "Um tanque laranja-cobre sobre um poste central escuro, em pé numa grande plataforma quadrada de madeira vista de quina.",
+    "A plataforma tem uma borda elevada laranja-cobre, com cor de pêssego claro ao longo das bordas da frente.",
+    "O piso é feito de tábuas em listras marrom-escuras e laranja-cobre.",
+    "Do meio sobe até o tanque um poste escuro com faixas de cobre.",
+    "O tanque é redondo, laranja-cobre à direita e marrom-escuro à esquerda.",
+    "No lado esquerdo, uma mancha bege-clara tem riscos verde-menta brilhantes que saem dela.",
+    "Um pequeno bico cor de pêssego claro no alto sustenta um pequeno botão com um brilho verde-menta."
+  ],
+  "Demon's Altar 1": [
+    "Uma plataforma quadrada, baixa e plana, vista de quina, com um pequeno ladrilho em forma de losango de cada lado.",
+    "Os lados da plataforma são vermelho-escuros.",
+    "O topo é laranja, estampado com losangos encaixados um dentro do outro, em faixas laranja-claras e laranja-avermelhadas.",
+    "Um espigão laranja e curto fica na quina dos fundos, e espigões menores ficam nas quinas da esquerda e da direita.",
+    "Uma listra escura desce pela quina da frente da plataforma.",
+    "Os dois ladrilhos laterais ficam afastados, à esquerda e à direita, vermelho-escuros com manchas laranja e laranja-claras."
+  ],
+  "Demon's Altar 2": [
+    "Uma plataforma quadrada e alta, vermelho-escura, com o topo laranja estampado, vista de quina, com um pequeno ladrilho em forma de losango em cada quina da frente.",
+    "Os lados são vermelho muito escuro à esquerda e vermelho-escuro à direita.",
+    "Alguns finos riscos laranja-avermelhados descem pelo lado direito.",
+    "O topo é laranja, estampado com losangos encaixados um dentro do outro, em faixas laranja-claras e laranja-avermelhadas.",
+    "Um espigão laranja e curto fica na quina dos fundos, com espigões menores nas quinas da esquerda e da direita.",
+    "Os dois pequenos ladrilhos ficam no chão, embaixo à esquerda e embaixo à direita, vermelho-escuros com manchas laranja e laranja-claras."
+  ],
+  "Demon's Altar 3": [
+    "Uma ampla pirâmide vermelho-escura de ponta cortada, vista de quina, coroada por um quadrado laranja estampado e plano.",
+    "Os lados inclinados se abrem largos embaixo.",
+    "O lado esquerdo é vermelho muito escuro e o direito é um vermelho-escuro mais claro.",
+    "Os dois lados são cobertos de linhas sinuosas entalhadas, e curtos riscos laranja-avermelhados cruzam o lado direito.",
+    "O topo plano é laranja, estampado com losangos encaixados um dentro do outro, em faixas laranja-claras e laranja-avermelhadas.",
+    "Um espigão laranja e curto fica na quina dos fundos do topo, com espigões menores nas quinas da esquerda e da direita."
+  ],
+  "Dispenser 1": [
+    "Um canhão marrom-escuro, baixo e largo, sobre uma base pesada e escalonada, com um único cano apontando para baixo à direita.",
+    "A base é quase preta, e tábuas curtas marrom-alaranjadas correm em fileiras inclinadas pelo lado esquerdo.",
+    "No alto fica a traseira quadrada do canhão, com a face de cima iluminada, marrom-alaranjada, e uma borda amarela brilhante.",
+    "Na frente dela, um colar laranja e curvo, de borda amarela, envolve a base do cano.",
+    "O cano é curto e marrom-escuro, com uma listra dourada e amarela ao longo do topo."
+  ],
+  "Dispenser 2": [
+    "Um pesado canhão marrom-escuro de dois canos, sobre uma grande base escalonada, com os dois canos apontando para baixo à direita.",
+    "A base é quase preta, e tábuas curtas marrom-alaranjadas correm em fileiras inclinadas pelo lado esquerdo, formando degraus.",
+    "No alto fica a traseira quadrada do canhão, com a face de cima iluminada, marrom-alaranjada, e uma borda amarela brilhante.",
+    "Na frente dela, um colar laranja e curvo, de borda amarela, envolve a base dos canos.",
+    "Os dois canos saem um acima do outro, cada um com uma listra dourada e amarela ao longo do topo e uma ponta aberta e escura."
+  ],
+  "Dispenser 3": [
+    "Um canhão marrom-escuro de dois canos sobre uma base escalonada, no meio de uma grande moldura quadrada vista de quina.",
+    "A moldura fica deitada no chão e tem aberturas nas quinas da esquerda e da direita.",
+    "A base escalonada sobe no meio, com a face esquerda guarnecida de tábuas curtas, inclinadas e marrom-alaranjadas.",
+    "Finas linhas laranja marcam os degraus na frente.",
+    "No alto fica a traseira quadrada do canhão, com a face de cima laranja e uma borda amarela brilhante.",
+    "Um colar laranja e curvo envolve a base dos canos.",
+    "Os dois canos apontam para a direita, um acima do outro, cada um com uma listra amarela brilhante e uma ponta aberta e escura."
+  ],
+  "Doomstower 1": [
+    "Uma torre baixa e redonda, vermelho-escura, com o topo largo e redondo, que sobe de um monte escuro que se alarga.",
+    "O monte é vermelho-escuro com pequenas marcas azuis e se estende mais para a direita.",
+    "A torre está iluminada no lado esquerdo, com faixas douradas, amarelo-claras e verdes.",
+    "O meio é verde e azul, e o lado direito é vermelho-escuro com pintas azuis.",
+    "O topo redondo é mais largo que a torre, com a borda recortada, azul e vermelho-escura.",
+    "Dentro dele, um crescente dourado contorna a metade de baixo, emoldurado de verde.",
+    "O centro é um buraco redondo e escuro com uma pequena marca em cruz, azul e verde."
+  ],
+  "Doomstower 2": [
+    "Uma torre redonda vermelho-escura com o topo largo e redondo, que sobe de um monte largo, irregular e escuro.",
+    "O monte se alarga dos dois lados, vermelho-escuro com marcas azuis ao longo das bordas.",
+    "A torre está iluminada no lado esquerdo, com faixas douradas e amarelo-claras.",
+    "O meio é verde, cruzado por finas linhas azuis, e o lado direito é vermelho-escuro com pintas azuis.",
+    "O topo redondo é mais largo que a torre, com a borda recortada, azul, verde e vermelho-escura.",
+    "Dentro dele, um grosso crescente dourado contorna a metade de baixo.",
+    "O centro é um conjunto de anéis escuros e azuis em volta de um pequeno meio dourado e verde."
+  ],
+  "Doomstower 3": [
+    "Uma torre redonda, alta e vermelho-escura, com o topo largo e redondo, que sobe de um monte largo, irregular e escuro.",
+    "O monte se alarga bastante, vermelho-escuro com marcas azuis e pequenas pintas douradas.",
+    "A torre está iluminada no lado esquerdo, com faixas douradas e amarelo-claras.",
+    "O meio é verde, cruzado por linhas azuis, com uma abertura escura a meia altura, na frente.",
+    "O lado direito é vermelho-escuro com pintas azuis.",
+    "O topo redondo é mais largo que a torre, com a borda recortada, azul, verde e vermelho-escura.",
+    "Dentro dele, um grosso crescente dourado contorna anéis escuros e azuis.",
+    "O que parece ser uma chama amarelo-clara e dourada sobe do meio em direção ao fundo do topo."
+  ],
+  "Dragon's Den 1": [
+    "Um monte largo e acidentado de rocha azul, que sobe até um pico perto do alto, no meio.",
+    "O lado esquerdo está na sombra, azul-marinho escuro, com cavidades fundas, a maior perto do canto inferior esquerdo.",
+    "No meio, a rocha se parte em lajes angulosas de azul médio e cinza-azulado.",
+    "O lado direito está iluminado, com faces cinza-azuladas claras e quase brancas.",
+    "Uma pequena pedra azul-ardósia fica no chão, embaixo à esquerda."
+  ],
+  "Dragon's Den 2": [
+    "Um monte alto e acidentado de rocha azul, com o pico logo à direita do centro.",
+    "O lado esquerdo está na sombra, azul-marinho escuro, com cavidades fundas, a maior perto da parte de baixo.",
+    "No meio, a rocha se parte em lajes angulosas de azul médio e cinza-azulado.",
+    "O lado direito está iluminado, com faces cinza-azuladas claras e brancas brilhantes que vão do pico até a base.",
+    "Pequenas pedras azul-ardósia ficam no chão, embaixo à esquerda e embaixo à direita."
+  ],
+  "Dragon's Den 3": [
+    "Uma massa alta e estreita de rocha azul, com dois picos ásperos no alto.",
+    "O lado esquerdo está na sombra, azul-marinho escuro, com uma grande cavidade escura perto da parte de baixo.",
+    "No meio, a rocha se parte em lajes angulosas de azul médio e cinza-azulado.",
+    "O lado direito está iluminado, com faces cinza-azuladas claras e brancas brilhantes de cima a baixo.",
+    "Uma pequena rocha azul-ardósia com o topo azul-claro fica no chão, de cada lado da base."
+  ],
+  "Farm 1": [
+    "Quatro pequenos canteiros em forma de losango, de terra cinza, dispostos num losango maior, com três postes escuros ao redor.",
+    "Cada canteiro é cinza-ardósia com a borda azul-escura, com brotos verdes em forma de V espalhados por ele.",
+    "Pedaços curtos de cerca escura ficam atrás à esquerda, atrás à direita e na quina da frente.",
+    "Um poste escuro e curto fica atrás do canteiro dos fundos, com uma tampa azul-clara marcada por pontas azul-vivas.",
+    "Postes escuros mais altos ficam na extrema esquerda e na extrema direita, cada um com a face verde-acinzentada.",
+    "Os topos inclinados deles são azul-claros, com pontas azul-vivas."
+  ],
+  "Farm 2": [
+    "Três longas faixas de terra cinza, lado a lado, num campo em forma de losango, com três torres escuras ao redor.",
+    "As faixas vão do fundo à esquerda até a frente à direita, cinza-ardósia com bordas azul-escuras.",
+    "Pequenos pontos verdes de plantas as cobrem em tufos.",
+    "Pedaços de cerca escura correm ao longo da borda dos fundos, à esquerda.",
+    "A maior torre fica à esquerda, um bloco escuro e largo com manchas verde-acinzentadas e um topo inclinado azul-claro marcado por pontas azul-vivas.",
+    "Uma torre mais estreita fica atrás do campo, e outra à direita.",
+    "As duas têm a frente verde-acinzentada e o topo azul-claro com pontas azul-vivas."
+  ],
+  "Farm 3": [
+    "Um moinho de vento no meio de um único campo grande em forma de losango, de terra cinza.",
+    "A terra é cinza-ardósia com a borda azul-escura, com tufos de grama verde perto da esquerda, da direita e da frente.",
+    "Pedaços de cerca escura ficam nas quinas da esquerda, da direita e dos fundos à direita.",
+    "O moinho é cinza-esverdeado escuro, largo embaixo e se estreitando à medida que sobe.",
+    "Perto do topo, quatro pás escuras se abrem em X.",
+    "Um disco redondo azul-claro pontilhado de azul-vivo fica no lado de cima, à esquerda, perto de onde as pás se cruzam."
+  ],
+  "Flametower 1": [
+    "Uma torre escura, baixa e quadrada, vista de quina, com o topo plano e cinza e três pequenas peças redondas na base.",
+    "As paredes são marrom-escuras, com uma linha cinza descendo pela quina da frente.",
+    "Manchas mais escuras marcam as paredes de baixo.",
+    "Uma peça fica em cada quina de baixo: esquerda, frente e direita.",
+    "Cada uma é um pequeno anel cinza com um realce creme claro.",
+    "O topo plano é um losango cinza com um padrão escuro em cruz."
+  ],
+  "Flametower 2": [
+    "Uma torre escura, alta e quadrada, vista de quina, com o topo plano e estampado e três peças redondas na base.",
+    "Uma peça fica em cada quina de baixo: esquerda, frente e direita.",
+    "Cada uma é um anel cinza com um realce creme claro.",
+    "As paredes são marrom-escuras, com uma linha cinza descendo pela quina da frente.",
+    "Duas faixas cinza envolvem a torre, uma a meia altura e outra perto do topo.",
+    "O topo plano é um losango cinza com um padrão escuro em cruz, contornado por linhas creme claras."
+  ],
+  "Flametower 3": [
+    "Uma torre escura, alta e quadrada, vista de quina, com muitas faixas em volta da metade de cima e três peças redondas na base.",
+    "As peças das quinas da esquerda, da frente e da direita são largos anéis escuros com bordas cinza e realces creme.",
+    "As paredes são marrom-escuras.",
+    "Uma linha creme clara sobe pela quina da frente e outra pela borda esquerda.",
+    "Fileiras de faixas cinza envolvem de perto a metade de cima, com pontas cor de creme que se projetam à direita.",
+    "O topo plano é um losango de listras cinza e creme com um padrão escuro em cruz."
+  ],
+  "Forest 1": [
+    "Um pedaço de terreno em forma de losango visto de cima, com uma clareira aberta no meio e tufos de folhas ao longo das bordas.",
+    "A clareira é verde-clara, pontilhada de pequenas pintas de um verde mais escuro.",
+    "Tufos arredondados de folhagem azul-esverdeada ficam nas quinas dos fundos, da esquerda, da direita e da frente.",
+    "Os topos deles são verde-claros, iluminados.",
+    "Uma vegetação verde mais escura, com sombras profundas, preenche os espaços entre os tufos e a clareira.",
+    "Uma fina borda verde-escura corre ao longo da parte de baixo do terreno."
+  ],
+  "Forest 2": [
+    "Um pedaço de terreno em forma de losango, de folhagem espessa azul-esverdeada, visto de cima, com uma clareira verde-clara no meio.",
+    "A clareira fica um pouco elevada, cercada de sombra escura.",
+    "A folhagem ao redor é azul-esverdeada, com manchas verde-claras e cavidades verde-escuras.",
+    "Cerca de dez pequenas flores amarelo-vivas, cada uma com quatro pétalas, estão espalhadas pela folhagem.",
+    "Uma fina borda verde-escura corre ao longo da parte de baixo do terreno."
+  ],
+  "Forest 3": [
+    "Um pedaço de terreno em forma de losango, de folhagem espessa azul-esverdeada, visto de cima, com um pequeno lago numa clareira no centro.",
+    "A clareira é verde-clara e cercada de sombra escura.",
+    "O lago ocupa a metade esquerda dela, ciano brilhante com bordas azul-claras.",
+    "A folhagem ao redor é azul-esverdeada, com manchas verde-claras e cavidades verde-escuras.",
+    "Mais de uma dúzia de pequenas flores estão espalhadas por ela, cada uma com pétalas verde-claras em volta de um centro amarelo.",
+    "Uma fina borda verde-escura corre ao longo da parte de baixo do terreno."
+  ],
+  "Gacha 1": [
+    "Um grande globo verde encaixado no alto de uma base quadrada e baixa vista de quina, de modo que a base termina numa ponta embaixo.",
+    "O globo ocupa a metade de cima.",
+    "Pequenas pintas douradas e curtas faixas douradas ficam em volta da borda superior, com uma marca dourada bem no topo.",
+    "Pedaços verde-amarelados claros aparecem ao longo da borda de baixo, onde ele encontra a base.",
+    "Listras envolvem a base e descem em V na quina da frente.",
+    "A listra de cima é azul-escura, depois vem uma listra verde-amarelada clara e, por fim, uma larga, dourada.",
+    "Uma fina borda verde contorna a ponta de baixo."
+  ],
+  "Gacha 2": [
+    "Um grande globo verde sobre uma base quadrada e alta vista de quina, arredondado no alto e pontudo embaixo.",
+    "Uma fina borda dourada contorna o globo, com algumas faixas douradas atravessando o topo.",
+    "A borda se alarga à esquerda e à direita, onde o globo encontra a base.",
+    "Listras envolvem a base e descem em V na quina da frente.",
+    "Primeiro vem uma faixa azul-escura, depois uma listra verde-amarelada clara.",
+    "A parte de baixo, a maior, é dourada, cruzada por finas linhas verdes em forma de V, e se estreita até uma ponta embaixo."
+  ],
+  "Gacha 3": [
+    "Um grande globo verde no alto de uma base quadrada e alta vista de quina, de modo que a base se estreita até uma ponta embaixo.",
+    "Uma borda dourada contorna o globo, mais larga nos lados de baixo, com algumas faixas douradas atravessando o topo.",
+    "Uma fina linha azul-escura desce pela quina da frente da base até a ponta de baixo.",
+    "A face esquerda tem uma larga faixa verde-amarelada clara, inclinada para baixo em direção à quina, com azul-escuro acima dela e dourado liso abaixo.",
+    "A face direita é azul-escura, coberta por um padrão xadrez de pequenos quadrados dourados.",
+    "Um acabamento verde-amarelado claro sobe pela borda externa esquerda e contorna o pé do globo."
+  ],
+  "Gacha_Broken 1": [
+    "O que parece ser um globo verde quebrado no alto de uma base quadrada e alta vista de quina, de modo que a base se estreita até uma ponta embaixo.",
+    "Só resta a parte de baixo do globo.",
+    "Pontas irregulares verdes e douradas sobem da borda quebrada, e a mais alta, no meio, é verde.",
+    "Abaixo delas, uma faixa verde-amarelada clara se estende pelo topo da base.",
+    "Uma fina linha azul-escura desce pela quina da frente da base até a ponta de baixo.",
+    "A face esquerda tem uma larga faixa verde-amarelada clara, inclinada para baixo em direção à quina, com dourado liso abaixo dela.",
+    "A face direita é azul-escura, com um padrão xadrez de pequenos quadrados dourados."
+  ],
+  "Great Hall 1": [
+    "Um pequeno trono dourado entre quatro colunas redondas e esbeltas, sem paredes nem telhado.",
+    "O trono fica no centro, sobre um pequeno trecho de piso azul-escuro e verde.",
+    "O encosto alto sobe à esquerda, emoldurado de creme claro, com um painel dourado e acabamento verde por dentro.",
+    "O assento se projeta para baixo à direita, sobre pernas douradas e curtas.",
+    "Duas colunas ficam à esquerda, uma na frente da outra, e mais duas ficam no alto à direita.",
+    "Cada coluna é verde na metade esquerda e dourada na direita, com o topo creme claro.",
+    "Todas as partes têm contorno marrom-avermelhado escuro."
+  ],
+  "Great Hall 2": [
+    "Um trono dourado sobre um tapete azul-escuro em forma de losango, com três colunas ao redor.",
+    "O tapete tem uma borda verde em ziguezague e se estende para a direita e para baixo do trono.",
+    "O encosto alto do trono sobe à esquerda, emoldurado de creme claro, com um painel dourado de acabamento verde.",
+    "O assento se projeta para baixo à direita, sobre pernas douradas.",
+    "Uma coluna fica na extrema esquerda, uma na extrema direita, e uma mais alta sobe atrás do trono.",
+    "Cada coluna é redonda, verde do lado esquerdo e dourada do direito.",
+    "Cada uma tem um capitel largo creme claro no alto e um pé alargado, verde e dourado.",
+    "Linhas marrom-avermelhadas escuras contornam tudo."
+  ],
+  "Great Hall 3": [
+    "Um trono dourado sobre um tapete azul-escuro em forma de losango, entre três grossas colunas quadradas.",
+    "O tapete tem uma borda verde em ziguezague e se estende para os dois lados, abaixo do trono.",
+    "O encosto alto do trono sobe à esquerda, emoldurado de creme claro, com um painel dourado de acabamento verde.",
+    "O assento se projeta para baixo à direita, sobre pernas douradas.",
+    "Uma coluna fica na extrema esquerda, uma na extrema direita, e uma mais alta sobe atrás do trono.",
+    "Cada coluna tem o topo plano, creme claro, em forma de losango.",
+    "Seus lados são verdes à esquerda e dourados à direita, cortados por sulcos escuros, e ela fica sobre uma base escalonada.",
+    "Linhas marrom-avermelhadas escuras contornam tudo."
+  ],
+  "Hourglass 1": [
+    "Uma ampulheta roxa sobre um pedestal quadrado e escuro.",
+    "O pedestal é quase preto, com o topo escalonado.",
+    "Algumas listras roxas descem pelo lado direito, ao lado de uma porta escura em arco na parte de baixo.",
+    "A ampulheta repousa nele, entre dois postes escuros.",
+    "O bulbo de baixo é roxo-claro em cima e roxo mais escuro embaixo.",
+    "O bulbo de cima é roxo-claro e se estreita para baixo até um gargalo escuro, onde as duas metades se encontram.",
+    "Uma larga tampa redonda roxo-clara, com marcas de um roxo mais escuro, cobre o topo.",
+    "Tudo é contornado de marrom-arroxeado muito escuro."
+  ],
+  "Hourglass 2": [
+    "Uma ampulheta roxa e alta, com bulbos brilhantes, sobre um pedestal quadrado e escuro.",
+    "O pedestal é quase preto, com bordas roxas ao longo do topo escalonado.",
+    "Curtas linhas roxas cruzam a face esquerda.",
+    "Sulcos descem pela face direita, ao lado de uma porta escura em arco na parte de baixo.",
+    "A ampulheta fica numa base redonda roxa, presa entre dois postes roxo-escuros.",
+    "Os dois bulbos de vidro brilham em branco e rosa-claro, com redemoinhos de roxo-claro, e se juntam num gargalo estreito no meio.",
+    "Uma larga tampa redonda roxo-clara, com um anel mais escuro, cobre o topo."
+  ],
+  "Hourglass 3": [
+    "Uma ampulheta roxa com bulbos brilhantes, sobre um pedestal quadrado, largo e baixo.",
+    "O pedestal é um bloco roxo-escuro com uma borda elevada em volta do topo plano, contornada de roxo-claro.",
+    "Curtas linhas horizontais marcam o lado esquerdo.",
+    "No lado direito, dois sulcos estreitos descem ao lado de uma porta escura em arco.",
+    "A ampulheta fica numa base redonda sobre o pedestal, presa entre postes escuros e finos.",
+    "Os dois bulbos de vidro brilham em branco e rosa-claro, riscados de roxo-claro, e se juntam num gargalo estreito no meio.",
+    "Uma larga tampa redonda roxo-clara, com um anel mais escuro, cobre o topo."
+  ],
+  "Library 1": [
+    "Quatro estantes separadas, dispostas num arco raso, com três pequenos tapetes no chão, na frente.",
+    "Duas estantes altas ficam no centro, ao fundo, inclinadas uma para a outra.",
+    "Uma mais baixa fica na extrema esquerda e outra na extrema direita.",
+    "Cada estante é marrom-escura, forrada de finas lombadas de livros marrom-avermelhadas.",
+    "Algumas pintas roxas e lavanda-claras ficam ao longo da borda de cima de cada uma.",
+    "Um tapete em forma de losango fica na frente do par central, e um na frente de cada estante das pontas.",
+    "Os tapetes são magenta, com um pequeno padrão xadrez em roxo mais escuro."
+  ],
+  "Library 2": [
+    "Dois longos muros de estantes se encontrando numa quina ao fundo, formando um V aberto para a frente.",
+    "Um muro desce para a esquerda, o outro desce para a direita.",
+    "Os dois são altos e marrom-escuros, forrados de finas lombadas de livros marrom-avermelhadas em fileiras desiguais.",
+    "Um poste marrom mais claro marca a quina onde eles se encontram.",
+    "Algumas pintas roxas e lavanda-claras ficam ao longo da borda de cima de cada muro.",
+    "Um longo tapete magenta acompanha o pé dos dois muros, no mesmo formato de V.",
+    "Ele tem bordas rosa-claras e uma listra roxa mais escura ao longo do meio."
+  ],
+  "Library 3": [
+    "O canto de uma sala: dois muros de estantes se encontrando ao fundo, com um grande tapete no chão, na frente.",
+    "Juntos formam um contorno de seis lados.",
+    "Os dois muros são marrom-escuros, cheios de fileiras de finas lombadas de livros marrom-avermelhadas.",
+    "Uma linha de prateleira marrom mais clara cruza cada muro a certa altura.",
+    "Algumas lombadas roxas estão espalhadas pelos dois muros, e pintas lavanda-claras ficam ao longo das bordas de cima.",
+    "O tapete é um grande losango magenta que ocupa o piso entre os muros.",
+    "Seu padrão roxo mais escuro tem um anel no centro, com quatro braços que se estendem em direção às quinas e pequenas marcas entre eles."
+  ],
+  "Mangler 1": [
+    "Uma máquina preta, baixa e redonda, com um largo funil vermelho em cima e um bico embaixo à esquerda.",
+    "O corpo é preto, com algumas listras vermelho-escuras na frente e um largo painel vermelho-escuro no lado direito.",
+    "O funil no alto é vermelho-vivo, com sombreado vermelho mais escuro.",
+    "Dentro da abertura há barras pretas separadas por tiras laranja e laranja-claras.",
+    "Embaixo, no lado esquerdo, um bico redondo e curto se projeta para baixo à esquerda.",
+    "A ponta aberta é um buraco preto contornado de laranja e laranja-claro."
+  ],
+  "Mangler 2": [
+    "Uma máquina baixa e larga, preta e vermelho-escura, com um funil vermelho em cima, um tambor à esquerda e uma carcaça preta e irregular à direita.",
+    "O corpo central tem painéis vermelho-escuros e marrom-escuros, divididos por linhas pretas que descem pela frente.",
+    "O funil no alto é vermelho-vivo, com uma abertura preta e funda e um brilho laranja-claro ao longo do lábio da frente.",
+    "Embaixo à esquerda fica um tambor mais baixo, com o topo vermelho.",
+    "A face da frente tem uma abertura preta e redonda, contornada de laranja, com pequenos quadrados vermelho-escuros abaixo.",
+    "À direita, a carcaça preta se projeta, cravejada de placas vermelho-vivas e de uma única luz laranja."
+  ],
+  "Mangler 3": [
+    "Uma grande máquina preta e vermelha com um largo funil em cima, um grande tambor à esquerda e uma carcaça preta e irregular à direita.",
+    "O centro é marrom-escuro com emendas pretas, e uma pequena cruz vermelho-viva fica perto do meio.",
+    "O funil tem o interior vermelho-escuro e um brilho laranja-claro ao longo do lábio da frente.",
+    "À esquerda, um tambor redondo está deitado de lado, com o topo vermelho e laranja.",
+    "A face da frente tem um anel laranja em volta de um centro brilhante vermelho e laranja.",
+    "A carcaça preta à direita é cravejada de placas vermelho-vivas e luzes laranja.",
+    "Ela termina embaixo à direita numa abertura redonda e preta, contornada de laranja."
+  ],
+  "Mothership 1": [
+    "Uma estrutura de pedra marrom-escura com o topo pontudo, entre duas torres redondas e baixas, acima de uma sombra oval escura.",
+    "A parte principal sobe num pico áspero, rachado por linhas cor de pêssego claro.",
+    "Uma larga faixa verde-menta brilhante cruza o meio, e finos riscos verde-menta descem dela pela frente.",
+    "A parte de baixo se estreita até uma ponta escura.",
+    "Uma torre redonda e baixa fica de cada lado, marrom-escura, com listras cor de pêssego descendo pela frente.",
+    "Cada torre tem uma pequena marca verde-menta perto do topo.",
+    "Pintas marrom-alaranjadas estão espalhadas pela pedra."
+  ],
+  "Mothership 2": [
+    "Uma pirâmide de pedra marrom-escura sobre um largo bloco quadrado, com três torres redondas e baixas nas quinas e uma sombra oval escura embaixo.",
+    "Uma faixa verde-menta brilhante contorna a borda de cima do bloco, e finos riscos verde-menta escorrem pelas paredes.",
+    "Linhas cor de pêssego claro cruzam as paredes numa grade de rachaduras.",
+    "Uma torre fica na quina da esquerda, uma na da direita e uma na da frente, cada uma com faixas cor de pêssego.",
+    "A pirâmide sobe do centro do bloco, com as faces marcadas por linhas cor de pêssego.",
+    "Um pequeno ponto verde-menta fica na ponta, com uma pequena moldura quadrada cor de pêssego logo abaixo."
+  ],
+  "Mothership 3": [
+    "Uma pirâmide de pedra marrom-escura sobre um bloco quadrado, cercada por cinco torres redondas, cada uma com uma bola verde-menta brilhante na ponta.",
+    "Uma faixa verde-menta brilhante corre ao longo da borda de cima do bloco, com finos riscos verde-menta escorrendo pelas paredes.",
+    "Linhas cor de pêssego claro cruzam a pedra.",
+    "Três torres baixas ficam nas quinas da esquerda, da direita e da frente.",
+    "Duas torres mais altas sobem atrás da pirâmide, no alto à esquerda e no alto à direita.",
+    "Cada torre é marrom-escura, com listras cor de pêssego e uma bola verde-menta no alto.",
+    "Cada uma das duas faces da frente da pirâmide tem uma moldura cor de pêssego em forma de losango, com um quadrado verde-menta dentro.",
+    "Um pequeno ponto verde-menta marca a ponta."
+  ],
+  "Mothership 4": [
+    "Uma alta pirâmide de pedra marrom-escura sobre um bloco quadrado de dois níveis, com torres redondas e baixas em três quinas.",
+    "O nível de baixo é largo, e arcos cor de pêssego contornam painéis escuros ao longo das paredes.",
+    "Uma torre baixa fica nas quinas da esquerda, da direita e da frente, cada uma coroada por uma bola verde-menta brilhante.",
+    "O nível de cima é mais estreito.",
+    "Uma faixa verde-menta brilhante corre ao longo da borda de cima de cada nível, com finos riscos verde-menta escorrendo pelas paredes.",
+    "A pirâmide sobe do nível de cima, com as faces listradas de curtas linhas cor de pêssego.",
+    "Perto da ponta fica uma pequena moldura quadrada cor de pêssego, e um ponto verde-menta marca o topo."
+  ],
+  "Orchard 1": [
+    "Um tronco de árvore escuro e retorcido, com alguns galhos finos, cercado por fios curvos soltos no chão.",
+    "O tronco se estufa embaixo e se curva para cima e para trás, em direção ao alto à esquerda, em forma de gancho.",
+    "É quase preto, com riscos de verde escuro e médio ao longo da parte de baixo da frente e na curva do topo.",
+    "Galhos finos e escuros saem do alto do tronco, no alto à esquerda.",
+    "Vários fios curvos, finos e verde-escuros ficam em volta dele, separados do tronco: um à esquerda, dois à direita e um embaixo."
+  ],
+  "Orchard 2": [
+    "Um tronco de árvore grosso, escuro e retorcido, com galhos que se abrem, cercado por fios curvos no chão.",
+    "O tronco se estufa embaixo e se retorce para cima, em direção à esquerda.",
+    "É quase preto, com riscos verde-vivos ao longo da parte de baixo da frente e da curva de cima.",
+    "No alto, vários galhos finos se bifurcam para o alto à esquerda e para o alto à direita.",
+    "Um curto galho lateral sai para a direita, perto da parte de baixo.",
+    "Fios curvos, finos e verde-escuros ficam separados do tronco, à esquerda, à direita e embaixo dele."
+  ],
+  "Orchard 3": [
+    "Um tronco de árvore grosso, escuro e retorcido, com galhos largos, cercado por fios curvos brilhantes.",
+    "O tronco se estufa embaixo e se retorce para cima.",
+    "É quase preto, com riscos verde-vivos descendo pela parte de baixo da frente e ao longo da curva de cima, e alguns realces brancos.",
+    "No alto, galhos finos se bifurcam bem longe, para o alto à esquerda e para o alto à direita.",
+    "Em volta dele ficam vários fios curvos que brilham em branco, com bordas verde-vivas.",
+    "Dois se curvam pelo lado esquerdo, um sobe à direita e dois curtos ficam abaixo do tronco."
+  ],
+  "Pagoda 1": [
+    "Uma torre vermelho-escura com três telhados empilhados, cada um com as pontas curvadas para cima.",
+    "Os telhados ficam mais largos de cima para baixo, e a seção de baixo se estreita até uma ponta.",
+    "A torre é de um vermelho tão escuro que é quase preto, com um vermelho mais vivo nos lados voltados para a direita.",
+    "Curtas linhas laranja correm ao longo das bordas de cada telhado.",
+    "Pequenas pintas cor de pêssego claro marcam a quina da frente de cada telhado.",
+    "Uma fina listra vermelha desce pelo lado direito da seção mais baixa.",
+    "Um pequeno espigão bifurcado, de ponta laranja, fica bem no topo."
+  ],
+  "Pagoda 2": [
+    "Uma torre vermelho-escura com três telhados empilhados e um alto mastro no topo.",
+    "O telhado de baixo é muito largo, com as pontas curvadas para cima na extrema esquerda e na extrema direita.",
+    "Acima dele sobem dois telhados menores, cada um com as pontas voltadas para cima.",
+    "A torre é de um vermelho quase preto, com um vermelho mais vivo nos lados voltados para a direita e curtas linhas laranja ao longo das bordas dos telhados.",
+    "Pequenas pintas cor de pêssego claro marcam a quina da frente de cada telhado.",
+    "A seção mais baixa se estreita até uma ponta embaixo, com uma fina listra vermelha descendo pelo lado direito.",
+    "No topo, um mastro escuro sustenta uma flâmula escura que flui para a direita e termina numa cauda bifurcada."
+  ],
+  "Pagoda 3": [
+    "Uma torre vermelho-escura, alta e estreita, com cinco telhados empilhados, cada um com as pontas curvadas para cima.",
+    "Os telhados diminuem aos poucos, do largo de baixo até um pequeno pico no alto.",
+    "A torre é de um vermelho quase preto, com um vermelho mais vivo nos lados voltados para a direita.",
+    "Curtas linhas laranja correm ao longo das bordas dos telhados, e pequenas pintas cor de pêssego claro marcam a quina da frente de cada telhado.",
+    "Uma fina listra vermelha desce pelo lado direito da seção mais baixa, que se estreita até uma ponta embaixo.",
+    "Um único espigão fino sobe do telhado de cima."
+  ],
+  "Pagoda 4": [
+    "Um grande templo vermelho-escuro: uma torre central alta, com quatro telhados empilhados e uma bandeira no topo, entre dois prédios laterais menores.",
+    "Os telhados da torre central têm as pontas voltadas para cima e ficam mais largos para baixo.",
+    "Um prédio menor, com o próprio telhado inclinado, fica encostado no lado esquerdo, e outro no direito.",
+    "Tudo é de um vermelho quase preto, com um vermelho mais vivo nas águas dos telhados voltadas para a direita.",
+    "Fileiras de linhas laranja correm ao longo dos telhados, e pequenas pintas cor de pêssego claro marcam as quinas da frente de vários telhados.",
+    "A parte de baixo se estreita até uma ponta.",
+    "No topo, um mastro curto sustenta uma flâmula vermelha que flui para a direita."
+  ],
+  "Palace 1": [
+    "Um salão marrom, baixo e em forma de caixa, com um telhado inclinado e uma porta de moldura dourada na quina da frente, à direita.",
+    "A cumeeira do telhado vai da esquerda, subindo, até a direita, e suas pontas se enrolam em pontas finas no alto e no alto à direita.",
+    "As paredes e o telhado são marrom-escuros com bordas marrom-alaranjadas, divididos em painéis por linhas quase pretas.",
+    "Uma marca amarelo-viva fica no lado direito do telhado.",
+    "Ornamentos amarelos e curvos ficam na parede esquerda, um no alto e um embaixo.",
+    "Na frente, à direita, uma porta escura em arco é emoldurada por postes amarelos e dourados, sob um remate dourado."
+  ],
+  "Palace 2": [
+    "Um salão marrom, longo e baixo, com um telhado inclinado, que se estende da esquerda até uma porta de moldura dourada na ponta da direita.",
+    "O telhado é marrom-escuro, com pontas finas que se enrolam para cima no alto e na ponta da esquerda.",
+    "Na água da esquerda ficam dois ornamentos dourados em forma de losango, lado a lado.",
+    "Uma peça dourada de ponta enrolada fica na ponta direita do telhado.",
+    "A longa parede da esquerda é listrada de faixas marrom-alaranjadas e marrom-escuras que descem inclinadas.",
+    "Um acabamento dourado corre ao longo das bordas do telhado, acima da quina da frente, e um pequeno ornamento dourado fica ao pé dessa quina.",
+    "Na ponta da direita, uma porta escura em arco é emoldurada de amarelo-vivo e dourado."
+  ],
+  "Palace 3": [
+    "Um salão marrom com um telhado inclinado e alto, uma porta de moldura dourada e dois pilares dourados listrados do lado de fora.",
+    "A cumeeira do telhado sobe da esquerda para a direita, e suas pontas se enrolam em finas pontas em forma de chifre, na esquerda, no alto e na direita.",
+    "As paredes são marrons, divididas por faixas marrom-alaranjadas e quase pretas.",
+    "Um ornamento amarelo e curvo fica na quina da esquerda do telhado.",
+    "Na frente, à direita, uma porta escura em arco é emoldurada de amarelo-vivo e dourado, com um brasão dourado acima.",
+    "Um pilar fica na quina da frente e outro no lado direito.",
+    "Cada um é feito de faixas douradas e amarelas empilhadas, com o topo pontudo em forma de losango."
+  ],
+  "Palace 4": [
+    "Um grande salão marrom com um telhado longo e alto, uma porta de moldura dourada e quatro pilares dourados listrados ao redor.",
+    "A cumeeira do telhado vai da esquerda, subindo, até a direita, com borda dourada, e suas pontas se enrolam em finas pontas na esquerda, no alto e na direita.",
+    "As paredes são painéis de marrom mais claro, emoldurados por faixas mais escuras.",
+    "Um ornamento amarelo e curvo fica na quina da esquerda do telhado.",
+    "Na frente, à direita, uma porta escura em arco é emoldurada de amarelo e dourado, sob um brasão dourado.",
+    "Um pilar fica na quina da esquerda, dois lado a lado na quina da frente e um à direita.",
+    "Cada um é feito de faixas douradas e amarelas empilhadas."
+  ],
+  "Portal 1": [
+    "Um arco roxo pela metade, entre duas armações escuras, com duas setas no chão.",
+    "O arco é uma faixa grossa e curva que sobe de uma base baixa roxo-escura.",
+    "O lado esquerdo sobe alto até uma ponta irregular e quebrada, e o lado direito alcança só metade dessa altura.",
+    "O arco é violeta-vivo ao longo da borda interna e roxo mais escuro no resto.",
+    "Uma fina escada escura fica em pé atrás da ponta direita.",
+    "À esquerda, uma armação escura e alta, com fileiras de aberturas quadradas, repousa no chão.",
+    "À direita, uma armação escura e mais baixa está parcialmente preenchida de pedra roxa.",
+    "Duas setas escuras estão no chão, embaixo à esquerda e embaixo à direita, ambas apontando para o alto à direita."
+  ],
+  "Portal 2": [
+    "Um alto anel roxo de pé sobre a borda, numa plataforma de pedra baixa e plana.",
+    "A plataforma é uma larga laje retangular de lados escuros e topo roxo marcado por uma grade de linhas finas.",
+    "O anel sobe do meio da laje, uma faixa grossa e curva que quase fecha um círculo.",
+    "Uma abertura o interrompe à direita, onde as duas pontas terminam em bordas irregulares, uma perto do topo e outra mais ou menos na metade da altura.",
+    "O meio do anel está vazio.",
+    "A faixa é rosa-clara e violeta ao longo do lado externo esquerdo e roxo mais escuro para dentro, contornada de quase preto."
+  ],
+  "Portal 3": [
+    "Um alto anel oval roxo de pé sobre a borda, numa plataforma de pedra baixa e plana, com uma superfície brilhante preenchendo o meio.",
+    "A plataforma é uma larga laje retangular de lados escuros e topo roxo marcado por uma grade de linhas finas.",
+    "O anel sobe do meio da laje como uma faixa grossa e contínua.",
+    "É rosa-claro e violeta no lado esquerdo e roxo mais escuro no resto, contornado de quase preto.",
+    "Dentro do anel brilha uma superfície lavanda-clara.",
+    "Três riscos brancos e curvos giram em espiral em volta do centro, e algumas pequenas marcas violeta ficam logo abaixo do centro."
+  ],
+  "Quarry 1": [
+    "Pedaços quebrados de pedra cinza espalhados pelo chão, com duas pequenas picaretas entre eles.",
+    "O maior pedaço é um grosso bloco quadrado à direita, com o topo cinza-claro cortado por rachaduras escuras e os lados quase pretos.",
+    "À esquerda ficam várias lajes e tocos de pedra em pé, cinza-claros em cima e escuros nos lados.",
+    "A mais alta sobe no alto à esquerda, com um pedaço quebrado ao lado dela, na extrema esquerda.",
+    "Cada picareta tem a cabeça escura e curva e um cabo fino e escuro, com uma pinta verde onde os dois se encontram.",
+    "A que fica perto do alto à esquerda tem o cabo inclinado para baixo à direita.",
+    "A do meio tem o cabo inclinado para baixo à esquerda."
+  ],
+  "Quarry 2": [
+    "Um grupo de grandes blocos de pedra cinza, partido por uma fenda funda e escura no meio.",
+    "À esquerda fica um bloco largo de topo cinza-claro e lados escuros, com um bloco menor empilhado atrás dele.",
+    "À direita sobe um bloco mais alto e mais comprido, com o topo claro cruzado por rachaduras escuras e o lado comprido cinza-escuro.",
+    "Entre as duas metades, uma laje estreita se inclina para dentro, nos fundos, e um pequeno bloco plano fica na frente da metade direita.",
+    "A fenda entre elas cai numa sombra quase preta.",
+    "Uma pequena picareta escura repousa no topo do bloco de trás, à esquerda, com uma pinta verde onde a cabeça encontra o cabo."
+  ],
+  "Quarry 3": [
+    "Uma grande massa de blocos de pedra cinza em volta de uma fenda escura no centro, com entulho escuro amontoado atrás.",
+    "Na frente, à esquerda, um bloco largo de topo cinza-claro, cortado por marcas escuras, fica diante de um bloco mais alto, atrás, à esquerda.",
+    "À direita, um bloco longo e alto se estende para trás, com um bloco de topo plano na frente dele.",
+    "A fenda está cheia de sombra quase preta, e o entulho cinza-escuro sobe acima dela, nos fundos.",
+    "Três pequenas picaretas escuras repousam nas pedras: uma no bloco de trás, à esquerda, uma no entulho e uma no bloco de trás, à direita.",
+    "Cada uma tem uma pequena pinta verde e uma pequena pinta roxa onde a cabeça encontra o cabo."
+  ],
+  "Reactor 1": [
+    "Uma gaiola redonda de faixas de metal que se cruzam, em volta de um pequeno brilho branco, sobre uma base vermelho-escura.",
+    "A base é uma tigela arredondada vermelho-escura, com uma fina faixa azul-escura ao longo da borda curva de baixo e um curto poste azul que sobe do meio.",
+    "Sobre o poste fica a gaiola, uma bola de faixas curvas azul-escuras, verdes e douradas que passam umas sobre as outras.",
+    "Várias faixas estão quebradas perto do topo e do alto à esquerda, deixando aberturas e pontas soltas.",
+    "Uma grossa faixa dourada cruza o meio, e um anel dourado se curva em volta do centro.",
+    "No centro fica um pequeno núcleo em meia-lua, dourado em cima e brilhando em branco embaixo."
+  ],
+  "Reactor 2": [
+    "Uma gaiola redonda de faixas de metal que se cruzam, em volta de um núcleo branco e brilhante, sobre uma base vermelho-escura.",
+    "A base é uma tigela arredondada vermelho-escura, com uma fina faixa azul-escura ao longo da borda curva de baixo e um curto poste azul que sobe do meio.",
+    "Sobre o poste fica a gaiola, uma bola de faixas curvas azul-escuras, verdes e douradas que passam umas sobre as outras.",
+    "Só algumas pequenas quebras aparecem ao longo da borda de cima.",
+    "Uma grossa faixa dourada cruza o meio, e dois anéis dourados se curvam em volta do centro.",
+    "O núcleo é uma forma branca e brilhante, larga em cima e pontuda embaixo, cercada de pequenos pontos dourados."
+  ],
+  "Reactor 3": [
+    "Uma gaiola redonda de faixas de metal cruzadas ao redor de um núcleo branco grande e brilhante, sobre uma base vermelho-escura.",
+    "A base é uma tigela arredondada vermelho-escura, com uma faixa fina azul-escura ao longo da borda curva de baixo e um pilar azul curto que sobe do meio.",
+    "Sobre o pilar fica a gaiola, uma bola fechada de faixas curvas azul-escuras, verdes e douradas que se cruzam.",
+    "Um anel dourado contínuo contorna toda a borda externa, e uma faixa dourada grossa cruza o meio.",
+    "O núcleo é uma forma branca grande e brilhante, arredondada e um pouco irregular, com dourado aparecendo nas bordas."
+  ],
+  "Recycler 1": [
+    "Uma plataforma marrom, baixa e quadrada, com um único braço de máquina ao fundo e um pequeno pedaço escuro de sucata no chão de cada lado.",
+    "A plataforma está apoiada sobre uma quina, com laterais marrons e o topo marrom cruzado por linhas escuras.",
+    "Listras laranja correm ao longo de algumas bordas do topo.",
+    "Ao fundo, um pilar marrom alto sobe da plataforma, com uma tira laranja descendo pela frente.",
+    "Ao lado dele, um braço sobe inclinado para a direita e termina numa garra aberta em forma de C, com pontas laranja.",
+    "No extremo esquerdo há um calombo redondo escuro e maciço, e no extremo direito um anel escuro com uma pequena mancha marrom dentro."
+  ],
+  "Recycler 2": [
+    "Uma plataforma marrom larga com dois braços de garra ao fundo, um saco à esquerda e anéis escuros no chão.",
+    "A plataforma está apoiada sobre uma quina, com laterais marrons e listras laranja ao longo das bordas da frente do topo.",
+    "Dois pilares sobem ao fundo, cada um com uma tira laranja descendo pela frente.",
+    "Do alto de cada um sai um braço que termina numa garra aberta em forma de C, com pontas laranja, uma virada para a esquerda e outra para a direita.",
+    "Um saco marrom redondo, com o gargalo amarrado e aberto na ponta, fica encostado no lado esquerdo.",
+    "Um anel escuro fica à direita e outro abaixo da quina da frente, cada um com um pequeno entalhe triangular na borda interna de cima."
+  ],
+  "Recycler 3": [
+    "Uma plataforma marrom grande com uma máquina alta em forma de caixa ao fundo, sacos dos dois lados e anéis escuros no chão, na frente.",
+    "A plataforma está apoiada sobre uma quina, com laterais marrons e uma longa listra laranja atravessando o topo.",
+    "Ao fundo fica um bloco marrom alto, com o topo inclinado contornado de laranja.",
+    "Marcas redondas laranja aparecem nas laterais do bloco, e uma garra aberta em forma de C, com pontas laranja, se estende da parte de cima à direita.",
+    "Um saco marrom redondo está encostado no lado esquerdo, e outro no lado direito.",
+    "Na frente da plataforma há dois anéis escuros, cada um com um pequeno entalhe triangular na borda interna de cima, e um calombo redondo escuro e maciço."
+  ],
+  "Reflector 1": [
+    "Provavelmente um espelho oval em pé, numa moldura áspera e irregular, com o vidro todo verde.",
+    "A borda externa da moldura é vermelho-escura, recortada em pequenas pontas e entalhes por toda a volta.",
+    "Dentro dessa borda, a moldura é uma faixa mista de verde e azul-escuro.",
+    "O vidro, no meio, é verde liso, com um pequeno traço dourado inclinado no alto à esquerda.",
+    "Perto da parte de baixo, o vidro se desfaz em pequenos quadrados azuis e verdes que avançam para dentro da moldura."
+  ],
+  "Reflector 2": [
+    "Uma moldura oval em pé, de borda áspera e irregular, com um espelho dourado.",
+    "A borda externa é vermelho-escura, recortada em pequenas pontas e entalhes por toda a volta.",
+    "Dentro dela, a moldura é uma faixa verde com pequenas manchas azul-escuras.",
+    "O espelho ocupa a parte de cima e do meio do oval, num dourado brilhante, com um traço amarelo-esverdeado claro ao longo da borda superior esquerda.",
+    "Na direção do canto inferior direito, o dourado se desfaz em pequenos pontos dourados espalhados sobre o verde."
+  ],
+  "Reflector 3": [
+    "Um espelho oval dourado numa moldura verde áspera, montado sobre um pedestal vermelho-escuro e baixo.",
+    "O pedestal tem um pé largo e aberto e um corpo reto, listrado com linhas finas azul-escuras e verdes na vertical.",
+    "Um colar estreito no alto segura o espelho.",
+    "A moldura é uma faixa de manchas verdes e azul-escuras, com a borda externa vermelho-escura e irregular.",
+    "O espelho preenche quase todo o oval, num dourado brilhante, com um traço largo amarelo-esverdeado claro no alto à esquerda.",
+    "Ao longo da borda inferior direita, o dourado se desfaz numa fileira xadrez de dourado e verde."
+  ],
+  "Scout Tower 1": [
+    "Uma torre quadrada e baixa, em tons de azul-escuro, com um telhado baixo e pontudo, presa por duas cordas fincadas no chão.",
+    "A parte de baixo é uma caixa fechada, com uma face lisa cinza-ardósia escura à esquerda e uma face verde-azulada à direita, cruzada por finos travessões.",
+    "Acima dela, um andar aberto tem postes escuros nos cantos e painéis verde-azulados nas duas faces da frente, com vãos entre os postes.",
+    "O telhado é uma pirâmide baixa e larga de tábuas manchadas, azul-escuras e cinza-azuladas claras.",
+    "Uma corda escura e fina desce de cada lado do andar aberto até uma pequena estaca quadrada no chão.",
+    "A torre inteira é contornada de quase preto."
+  ],
+  "Scout Tower 2": [
+    "Uma torre quadrada, alta e estreita, em tons de azul-escuro, com um telhado piramidal inclinado e uma pequena biruta no topo.",
+    "As paredes de baixo são feitas de ripas escuras na vertical, com finos traços verde-azulados.",
+    "A face inferior direita é aberta e mostra um cinza-ardósia escuro por dentro.",
+    "Acima, um andar aberto tem postes escuros nos cantos e painéis verde-azulados nas duas faces da frente.",
+    "O telhado sobe até uma ponta aguda, escuro no lado direito e remendado de verde-azulado no esquerdo.",
+    "No pico fica uma haste escura e fina com pequenas travessas e uma ponta de seta no alto à direita.",
+    "A torre é contornada de quase preto."
+  ],
+  "Scout Tower 3": [
+    "Uma torre alta e maciça de pedra azul-escura, vista de frente, com quatro torreões quadrados no alto e janelas azuis brilhantes.",
+    "A base é larga, com um degrau largo na frente e um painel elevado acima dele.",
+    "Acima disso, uma porta escura fica no meio da frente, com uma marca azul brilhante acima dela e outra abaixo.",
+    "Blocos grossos se projetam dos dois lados, cobertos por pedra cinza-azulada clara na altura dos ombros.",
+    "Mais acima, a frente se estreita num bloco com duas janelas azuis brilhantes e uma fresta escura entre elas.",
+    "Cada um dos dois torreões de fora tem uma janela azul brilhante perto do topo, e os quatro torreões têm tampas de pedra cinza-azulada clara."
+  ],
+  "Shrine 1": [
+    "Um pequeno santuário de dois blocos quadrados e um suporte estreito, em vermelho-escuro, verde, azul e dourado.",
+    "Na frente, à esquerda, fica um bloco de faces verdes com bordas azul-escuras, coberto por uma forma dourada, plana e de quatro pontas.",
+    "Um bloco igual fica ao fundo, à direita.",
+    "Entre eles sobe um suporte estreito vermelho-escuro, com acabamento azul-escuro.",
+    "Sobre ele há dois triângulos amarelo-esverdeados claros, com a ponta para baixo, um acima do outro, e um pequeno bloco branco brilhante entre os dois.",
+    "Uma tampa arredondada vermelho-escura cobre o alto."
+  ],
+  "Shrine 2": [
+    "Um santuário comprido e baixo, apoiado sobre uma quina, com uma barra na frente, dois blocos quadrados e um suporte estreito ao fundo.",
+    "A barra da frente vai do canto inferior esquerdo até a direita, com lados verdes e azuis e uma longa tira dourada em cima.",
+    "Atrás dela, um bloco à esquerda e um bloco mais alto ao fundo, à direita, têm faces verdes com bordas azul-escuras e um topo dourado, plano e de quatro pontas.",
+    "Entre eles sobe um suporte estreito vermelho-escuro, com acabamento azul-escuro.",
+    "Sobre ele há dois triângulos amarelo-esverdeados claros, com a ponta para baixo, um acima do outro, e um pequeno bloco branco brilhante entre os dois.",
+    "Uma tampa arredondada vermelho-escura cobre o alto."
+  ],
+  "Shrine 3": [
+    "Um santuário grande, em degraus, de blocos quadrados empilhados em vermelho-escuro, verde, azul e dourado.",
+    "Na frente, um bloco alto de faces verdes e azul-escuras sobe de uma base larga vermelho-escura, coberto por uma forma dourada e plana.",
+    "Mais três blocos de topo dourado ficam ao redor e atrás dele: à esquerda, à direita e ao fundo, à direita.",
+    "O lado direito do santuário é coberto por uma grade de pequenos painéis verdes e azuis.",
+    "Ao fundo, um suporte estreito vermelho-escuro, com acabamento azul-escuro, sobe mais alto que tudo.",
+    "Sobre ele há dois triângulos amarelo-esverdeados claros, com a ponta para baixo, um acima do outro, e um pequeno bloco branco brilhante entre os dois.",
+    "Uma tampa arredondada vermelho-escura cobre o alto."
+  ],
+  "Spire 1": [
+    "Uma torre roxo-escura, alta e estreita, com uma base larga e aberta e uma bola azul-escura no alto.",
+    "A base se alarga num montinho baixo e arredondado, com manchas lilás-claras na frente.",
+    "Dela sobe um pescoço fino, que atravessa um anel lilás-claro e um colar com sulcos.",
+    "Uma haste fina fica no alto do colar e segura a bola.",
+    "A bola é azul-marinho escuro, com um brilho azul-claro no alto à esquerda e um crescente violeta embaixo, à direita."
+  ],
+  "Spire 2": [
+    "Uma torre roxo-escura com uma base larga e aberta e uma bola azul-escura grande apoiada numa taça no alto.",
+    "A base se alarga num montinho baixo e arredondado, com manchas lilás-claras na frente.",
+    "Três pequenas pedras azuis ficam ao redor da borda, uma à esquerda, uma à direita e uma na frente.",
+    "Dela sobe um pescoço grosso, com uma faixa lilás-clara perto de baixo e um colar com sulcos acima.",
+    "Sobre o colar fica uma taça larga e rasa, que segura a bola.",
+    "A bola é azul-marinho escuro, com um brilho azul-claro no alto à esquerda e um crescente violeta embaixo, à direita."
+  ],
+  "Spire 3": [
+    "Uma torre roxo-escura com uma base aberta e uma bola azul-escura grande no alto, rodeada por quatro laços escuros.",
+    "A base se alarga num montinho baixo e arredondado, com manchas lilás-claras na frente.",
+    "Seis pequenas pedras azuis alinham-se na borda da frente.",
+    "Dela sobe um pescoço grosso, com uma faixa lilás-clara e um colar com sulcos.",
+    "Sobre o colar fica uma taça larga e rasa que segura a bola.",
+    "Os quatro laços finos saem da taça em forma de X, dois subindo ao lado da bola e dois descendo inclinados para os lados.",
+    "A bola é azul-marinho escuro, com um brilho azul-claro no alto à esquerda e um crescente violeta embaixo, à direita."
+  ],
+  "Spore 1": [
+    "Um pequeno grupo de quatro cogumelos verdes, um médio ao fundo e três pequenos ao redor.",
+    "Cada um tem um caule curto, quase preto, e um chapéu verde arredondado.",
+    "O cogumelo do meio tem um chapéu largo salpicado de verde-escuro e verde-oliva, com uma mancha verde-clara brilhante na frente.",
+    "Os três pequenos ficam separados, à esquerda, à direita e na frente, à esquerda.",
+    "Os chapéus deles são verde-escuros, com pintas verde-oliva ao longo da borda de cima."
+  ],
+  "Spore 2": [
+    "Um grupo de quatro cogumelos verdes: dois grandes lado a lado ao fundo, um médio na frente, entre eles, e um pequeno na frente, à esquerda.",
+    "Cada um tem um caule curto, quase preto, e um chapéu arredondado.",
+    "Os dois chapéus grandes são largos e verde-escuros, com três lóbulos verde-claros brilhantes na frente de cada um, separados por sulcos verde-oliva e verde-escuros.",
+    "Os caules grossos deles ficam juntos, embaixo.",
+    "O cogumelo médio tem um chapéu menor, salpicado de verde-oliva, e uma mancha verde-clara brilhante na frente.",
+    "O pequeno tem um chapéu verde-escuro com pintas verde-oliva."
+  ],
+  "Spore 3": [
+    "Um cogumelo grande, de caule grosso e quase preto, no meio de um círculo de seis cogumelos menores.",
+    "O chapéu dele se abre largo acima do caule, quase preto e com sulcos no alto.",
+    "Na frente do chapéu, três lóbulos verdes brilhantes ficam entre faixas verde-oliva, um grande no meio e um menor de cada lado.",
+    "Três cogumelos médios ficam no alto à esquerda, embaixo à esquerda e à direita, cada um com um chapéu arredondado, verde-claro brilhante na frente.",
+    "Três pequenos, de chapéu verde-escuro, ficam no extremo direito, ao lado do caule grande, na frente, e sob a borda esquerda do chapéu grande.",
+    "Todos os caules pequenos são quase pretos."
+  ],
+  "Stronghold 1": [
+    "Um forte de pedra baixo e quadrado, apoiado sobre uma quina, com muralhas compridas que se estendem para a esquerda e para a direita.",
+    "As muralhas são de pedra cinza-escura em fileiras, contornadas de vermelho-escuro.",
+    "Na quina da frente, um pilar quadrado cinza desce até o chão, com faixas de pedra mais escura perto do pé.",
+    "Na face direita do bloco principal, um arco cinza emoldura uma porta escura.",
+    "O teto cinza e plano é contornado por uma borda creme, recortada em pequenas ameias.",
+    "Uma faixa creme corre ao longo do topo de cada muralha lateral."
+  ],
+  "Stronghold 2": [
+    "Um forte de pedra quadrado, apoiado sobre uma quina, com muralhas compridas que se estendem para a esquerda e para a direita e um bloco curto no teto.",
+    "As muralhas são de pedra cinza-escura em fileiras, contornadas de vermelho-escuro.",
+    "Na quina da frente, um pilar quadrado cinza desce até o chão, com faixas de pedra mais escura perto do pé.",
+    "Na face direita, um arco cinza emoldura uma porta escura.",
+    "O teto é plano e cinza, com ameias cremes nas bordas externas.",
+    "No meio dele sobe um bloco quadrado e curto de pedra escura, com o topo cinza e acabamento creme."
+  ],
+  "Stronghold 3": [
+    "Um forte de pedra alto e quadrado, apoiado sobre uma quina, com uma torre quadrada saindo do teto e muralhas compridas que se estendem para a esquerda e para a direita.",
+    "As muralhas são de pedra cinza-escura em fileiras, contornadas de vermelho-escuro.",
+    "Na quina da frente, um pilar quadrado cinza desce até o chão, marcado por faixas mais escuras.",
+    "Na face direita do bloco principal, um arco cinza alto emoldura uma porta escura.",
+    "Ameias cremes correm ao longo das bordas do teto e do topo das muralhas laterais.",
+    "A torre do meio tem paredes de pedra escura e uma abertura escura, alta e em arco, na face direita.",
+    "O topo cinza e plano dela é rodeado de ameias cremes."
+  ],
+  "Stronghold 4": [
+    "Um forte de pedra alto e quadrado, apoiado sobre uma quina, com uma torre quadrada alta no teto e muralhas curtas à esquerda e à direita.",
+    "As muralhas são de pedra cinza-escura em fileiras, contornadas de vermelho-escuro.",
+    "Na quina da frente, um pilar cinza largo, feito de blocos de pedra clara, desce do teto até o chão.",
+    "Na face direita, um arco cinza emoldura uma porta escura e alta.",
+    "Ameias cremes correm ao longo de todas as bordas do teto.",
+    "A torre sobe alto no meio do teto, com paredes de pedra escura e uma abertura em arco, emoldurada de cinza, na face direita.",
+    "O topo cinza e plano dela é rodeado de ameias cremes."
+  ],
+  "Stronghold Tower 1": [
+    "Uma torre redonda de pedra escura, vista de cima em ângulo, com o topo plano.",
+    "O topo é um oval cinza-claro, cruzado por duas linhas escuras que formam um X.",
+    "Abaixo dele, a parede redonda desce até uma borda curva embaixo.",
+    "A metade esquerda da parede é cinza-escura, e a direita é mais escura, quase marrom-preta.",
+    "Cinco pequenas janelas quadradas estão espalhadas pela parede, cada uma escura, com uma tira cinza-clara acima.",
+    "Algumas pedras cinza-claras se projetam da parede, e uma delas sai além da borda esquerda."
+  ],
+  "Stronghold Tower 2": [
+    "Uma torre redonda de pedra escura, vista de cima em ângulo, com o topo plano.",
+    "O topo é um oval cinza-claro cruzado por um X escuro.",
+    "Pedras cremes contornam a borda dele na frente, atrás e dos dois lados.",
+    "Abaixo dele, a parede redonda tem a metade esquerda cinza-escura e a metade direita mais escura, quase marrom-preta.",
+    "Várias pequenas janelas escuras de bordas em degraus estão espalhadas pela parede, cada uma com uma saliência cinza-clara acima.",
+    "Pedras cinza-claras se projetam dos dois lados, e duas pedras cremes se projetam à esquerda.",
+    "A parede termina numa borda curva embaixo."
+  ],
+  "Stronghold Tower 3": [
+    "Uma torre redonda de pedra escura, vista de cima em ângulo, com o topo plano.",
+    "O topo é um oval cinza-claro cruzado por um X escuro, com muitas pedras cremes ao redor da borda e sobre a superfície.",
+    "Logo abaixo da borda, entalhes escuros cortam a parede dos dois lados.",
+    "A parede tem a metade esquerda cinza-escura e a metade direita mais escura, quase marrom-preta.",
+    "Muitas pequenas janelas escuras de bordas em degraus a cobrem, cada uma com uma saliência cinza-clara acima.",
+    "Pedras cinza-claras se projetam dos dois lados, e duas pedras cremes se projetam à esquerda.",
+    "A parede termina numa borda curva embaixo."
+  ],
+  "Temple 1": [
+    "Uma pirâmide larga, vista de cima em ângulo, com uma quina apontada para quem olha.",
+    "O topo é um losango verde e plano, contornado de azul-escuro.",
+    "A face esquerda é vermelho-escura, cruzada por pequenas linhas azul-escuras em fileiras inclinadas.",
+    "A face direita é azul-escura, com pequenos blocos verdes dispostos em degraus na parte de cima.",
+    "Embaixo, na face direita, há uma abertura vermelho-escura emoldurada por postes verdes e finos.",
+    "Uma viga amarelo-esverdeada clara corta o alto da abertura na diagonal.",
+    "Manchas vermelho-escuras marcam a borda inferior direita da pirâmide."
+  ],
+  "Temple 2": [
+    "Uma pirâmide larga, vista de cima em ângulo, com uma quina apontada para quem olha.",
+    "No pico fica um pequeno losango amarelo-esverdeado claro, contornado de verde.",
+    "Abaixo dele, uma faixa verde larga atravessa o topo em forma de V, com vermelho-escuro entre a faixa e o pico.",
+    "A face esquerda é vermelho-escura, cruzada por pequenas linhas azul-escuras em fileiras inclinadas.",
+    "A face direita é azul-escura, com pequenos blocos verdes dispostos em degraus.",
+    "Embaixo, na face direita, há uma abertura vermelho-escura emoldurada por postes verdes e finos.",
+    "Uma viga larga amarelo-esverdeada clara corta o alto da abertura na diagonal.",
+    "Manchas vermelho-escuras marcam a borda inferior direita da pirâmide."
+  ],
+  "Temple 3": [
+    "Uma pirâmide larga, vista de cima em ângulo, com uma quina apontada para quem olha.",
+    "Um quadrado grande, plano e amarelo-esverdeado claro está inclinado sobre o pico, cruzado por fileiras de pontos dourados.",
+    "Abaixo dele, uma faixa verde larga atravessa o topo em forma de V.",
+    "A face esquerda é vermelho-escura, com pequenas linhas azul-escuras em fileiras inclinadas, e um pequeno anel azul-escuro de centro vermelho-escuro fica no meio dela.",
+    "A face direita é azul-escura, com pequenos blocos verdes dispostos em degraus.",
+    "Embaixo nela há uma abertura vermelho-escura emoldurada por postes verdes e finos.",
+    "Uma viga amarelo-esverdeada clara com pontos dourados corta o alto da abertura na diagonal, e dois pilares amarelo-esverdeados claros ficam dentro dela."
+  ],
+  "Trashmaker 1": [
+    "Um prédio baixo e largo, visto de cima em ângulo, com um telhado inclinado e uma pequena ala baixa na quina da frente, à direita.",
+    "O telhado é coberto de telhas xadrez verdes e azuis.",
+    "Na cumeeira fica uma pequena torre vermelho-escura de topo pontudo, e um painel verde na frente da torre tem uma janela dourada.",
+    "A parede esquerda é azul-escura, com pequenas janelas douradas em fileiras inclinadas.",
+    "A parede direita é vermelho-escura.",
+    "Nela há uma janela dourada alta, emoldurada de verde e dividida ao meio por uma barra verde.",
+    "A ala baixa tem uma parede azul e um telhado xadrez verde e vermelho-escuro que desce inclinado para o canto inferior direito."
+  ],
+  "Trashmaker 2": [
+    "Um prédio alto, visto de cima em ângulo: um bloco alto ao fundo, um bloco mais baixo na frente e uma pequena ala na frente, à direita.",
+    "Os dois blocos têm telhados de telhas xadrez verdes e azuis.",
+    "No bloco do fundo fica uma pequena torre vermelho-escura de topo pontudo, com um painel verde que tem uma janela dourada.",
+    "Um painel verde igual, com uma janela dourada, fica no telhado mais baixo.",
+    "A parede esquerda do bloco da frente é azul-escura, com pequenas janelas douradas em fileiras inclinadas.",
+    "A parede direita dele é vermelho-escura, pontilhada de pequenos quadrados azuis, e tem uma janela dourada alta, emoldurada de verde.",
+    "A ala baixa tem uma parede azul e um telhado xadrez verde e vermelho-escuro."
+  ],
+  "Trashmaker 3": [
+    "Um grupo largo de três prédios: um bloco alto no meio e uma ala mais baixa de cada lado, vistos de cima em ângulo.",
+    "Os telhados são de telhas xadrez verdes e azuis.",
+    "Seis pequenas torres pontudas vermelho-escuras ficam sobre os telhados, cada uma com uma janela dourada num painel verde.",
+    "Três estão no bloco do meio, duas na ala esquerda e uma na direita.",
+    "O bloco central tem a frente vermelho-escura, com fileiras de frestas azuis estreitas.",
+    "Grandes janelas douradas emolduradas de verde ficam embaixo, à esquerda e à direita dele.",
+    "A parede azul da ala esquerda tem pequenas janelas douradas em fileiras inclinadas.",
+    "Duas rampas xadrez verdes e vermelho-escuras descem da frente."
+  ],
+  "Treant 1": [
+    "Uma árvore baixa e larga, de raízes e madeira escuras e emaranhadas, coberta por folhas verdes brilhantes.",
+    "As folhas formam cinco tufos arredondados: um no alto, dois numa fileira do meio e dois embaixo, com manchas verde-oliva entre eles.",
+    "Abaixo das folhas, o tronco é quase preto, com traços verde-escuros e verdes brilhantes que o atravessam.",
+    "Raízes grossas se espalham da base para a esquerda, para a direita e para baixo, com pequenos vãos entre elas."
+  ],
+  "Treant 2": [
+    "Um tronco alto e escuro de madeira emaranhada, coberto por um grupo de folhas verdes brilhantes.",
+    "As folhas formam cinco tufos arredondados: um pequeno no alto, dois nos lados de cima e dois maiores embaixo, com manchas verde-oliva entre eles.",
+    "O tronco, abaixo, é quase preto e retorcido, com traços verdes e algumas manchas verde-oliva e verdes brilhantes.",
+    "Raízes se enrolam para fora da base.",
+    "Uma longa se estende para a esquerda, e outras se espalham para baixo e para a direita."
+  ],
+  "Treant 3": [
+    "Um tronco largo e escuro sob uma copa verde em forma de cúpula, com raízes longas que se espalham para os dois lados.",
+    "A copa é feita de quatro grandes placas verdes curvas ao redor de um pequeno botão verde no alto.",
+    "Linhas escuras correm entre as placas, e pintas verde-oliva ficam ao longo das bordas delas.",
+    "Sob a copa, o tronco é quase preto, com uma mancha verde-oliva perto do alto.",
+    "Linhas verdes, claras e escuras, descem curvas pela frente dele.",
+    "Na base, raízes escuras e finas se estendem longe para a esquerda e para a direita e correm ao longo da parte de baixo."
+  ],
+  "Treant 4": [
+    "Um tronco alto e escuro sob uma copa verde em forma de cúpula, com raízes que se enrolam para fora na parte de baixo.",
+    "A copa é feita de quatro placas verdes curvas ao redor de um botão redondo verde-menta claro no alto, marcado por pintinhas verdes mais escuras.",
+    "Pintas verde-oliva ficam ao longo das bordas das placas.",
+    "Abaixo da copa, o tronco é comprido e quase preto, com linhas verdes finas que descem retas por ele.",
+    "Perto da base, as linhas se abrem e se curvam para fora.",
+    "Raízes escuras e finas se enrolam para a esquerda e para a direita, e uma faz uma volta para baixo, no centro da base."
+  ],
+  "Trebuchet 1": [
+    "Uma máquina de vigas bege-claras em duas partes: um braço longo em cima e uma pequena base embaixo.",
+    "O braço é uma viga longa bege-clara, com contorno escuro, que desce inclinada do alto à esquerda para a direita.",
+    "Perto da ponta direita, um bloco escuro com duas aberturas está preso por baixo dele.",
+    "Da ponta esquerda de cima pende uma haste curta e clara que segura três bolas redondas bege-claras, uma grande e duas pequenas.",
+    "Abaixo do braço e separado dele, um único poste claro se inclina para cima a partir da base, com um painel triangular cinza atrás.",
+    "A base fica sobre um losango de lajes de pedra cinza-escura."
+  ],
+  "Trebuchet 2": [
+    "Uma máquina de vigas bege-claras em duas partes: um braço longo em cima e uma base com armação embaixo.",
+    "O braço é uma viga longa bege-clara, com contorno escuro, que desce inclinada do alto à esquerda para a direita.",
+    "Perto da ponta direita, um bloco escuro com duas aberturas está preso por baixo dele.",
+    "Da ponta esquerda de cima pende uma haste curta e clara que segura três bolas redondas bege-claras, uma grande e duas pequenas.",
+    "A base é uma armação escura com dois postes bege-claros que se cruzam em X na frente.",
+    "Do lado esquerdo fica um bloco arredondado bege-claro, com sombreado cinza.",
+    "A base fica sobre um losango de lajes de pedra cinza-escura."
+  ],
+  "Trebuchet 3": [
+    "Uma máquina de vigas bege-claras em duas partes: um braço longo em cima e uma base grande com armação embaixo.",
+    "O braço é uma viga bege-clara, com contorno escuro, que desce inclinada do alto à esquerda para a direita.",
+    "Da ponta esquerda pende uma haste curta que segura três bolas redondas bege-claras, uma grande e duas pequenas.",
+    "Da ponta direita, uma correia escura e curva cai até o chão, embaixo à direita, e termina numa malha cruzada.",
+    "A base é uma armação escura com dois postes bege-claros que se cruzam em X na frente.",
+    "Atrás deles fica um grande bloco oval bege-claro, com sombreado cinza de um lado.",
+    "Tudo isso repousa sobre lajes largas de pedra cinza-escura."
+  ],
+  "Vault 1": [
+    "Um prédio irregular dourado e marrom, visto de cima em ângulo, feito de várias partes em forma de caixa, de alturas diferentes.",
+    "À esquerda fica um bloco baixo de paredes marrom-escuras e topo dourado e plano, e um fino gancho dourado se enrola para cima no canto do extremo esquerdo.",
+    "No meio, uma parte da frente, mais baixa, tem um telhado dourado com manchas amarelas brilhantes.",
+    "À direita fica um bloco dourado mais alto, com uma porta escura na frente e uma listra amarela brilhante descendo pela borda direita.",
+    "Um gancho amarelo brilhante se enrola para cima no canto superior direito dele.",
+    "Atrás do meio, um bloco alto marrom-escuro com o topo laranja e dourado sobe mais que tudo."
+  ],
+  "Vault 2": [
+    "Um cubo dourado, visto de cima em ângulo, com uma quina apontada para quem olha e um telhado baixo e pontudo.",
+    "O telhado é dourado, com um losango amarelo brilhante no centro e uma faixa amarela brilhante ao longo das duas bordas da frente.",
+    "Uma ponta curta sobe do pico, e finos ganchos se enrolam para cima nos cantos da esquerda e da direita.",
+    "A parede esquerda é marrom-alaranjada e está na sombra.",
+    "A parede direita é dourada, com uma pequena janela escura perto do alto e uma porta escura e alta embaixo dela.",
+    "Linhas amarelas brilhantes descem pela quina da frente e pela borda direita.",
+    "Ao longo da base, uma borda xadrez marrom-escura e dourada forma um degrau baixo."
+  ],
+  "Vault 3": [
+    "Um prédio dourado, comprido e baixo, visto de cima em ângulo, sob um telhado largo marrom-escuro.",
+    "O telhado sobe inclinado até um topo plano, e quatro ganchos escuros e finos se enrolam para cima a partir de suas bordas, o mais alto no topo.",
+    "Quadrados dourados e amarelos brilhantes enfeitam a borda da frente, à direita, do telhado.",
+    "Na ponta esquerda, a parede dourada tem uma porta escura e alta, num batente dourado.",
+    "A parede comprida da frente tem quatro aberturas escuras em arco, em fila, separadas por pilares amarelos brilhantes.",
+    "Uma tira amarela brilhante corre ao longo da base da frente, e uma plataforma amarela brilhante se projeta no canto inferior direito.",
+    "Degraus marrom-escuros contornam a parte de baixo."
+  ],
+  "WallMaker 1": [
+    "Uma torre de pedra quebrada, vista de cima em ângulo, com materiais de construção espalhados ao redor.",
+    "O topo da torre é um oco cinza-escuro dentro de uma borda irregular cinza-clara.",
+    "A frente é cinza-escura, com listras escuras na vertical.",
+    "Embaixo, à esquerda, há três toras escuras lado a lado, com as pontas cortadas, redondas e cinza-claras, viradas para o canto inferior esquerdo.",
+    "À direita fica um pilar escuro quebrado, com dois estilhaços pontudos cinza-claros saindo do topo.",
+    "Na frente, duas barras escuras e finas estão deitadas, inclinadas, no chão.",
+    "Entre elas repousa uma pequena picareta escura, com uma mancha verde onde a cabeça encontra o cabo.",
+    "Uma segunda pintinha verde, minúscula, fica entre as toras e a torre."
+  ],
+  "WallMaker 2": [
+    "Uma torre quadrada de pedra, vista de cima em ângulo, com uma quina apontada para quem olha e um bloco baixo de cada lado.",
+    "O topo plano da torre é cinza, contornado por uma borda cinza-clara.",
+    "As paredes são feitas de blocos de pedra cinza-escuros e quase pretos.",
+    "Na quina da frente, um degrau escuro e curto se projeta embaixo.",
+    "Os blocos baixos da esquerda e da direita são quase pretos, e cada um tem duas pedras cinza-claras em cima.",
+    "Uma muralha curta cinza-escura liga a torre ao bloco da direita.",
+    "Depois do bloco da esquerda, um pequeno quadrado escuro e um calombo redondo escuro ficam afastados do resto."
+  ],
+  "WallMaker 3": [
+    "Uma torre de pedra quadrada e alta, vista de cima em ângulo, com uma muralha comprida saindo de cada lado em direção ao fundo.",
+    "O topo plano da torre é um quadrado cinza-claro dentro de uma borda escura.",
+    "As paredes são de tijolo cinza-escuro com listras cinza-claras, e uma porta escura em arco fica embaixo, na face direita.",
+    "Uma base larga de pedra cinza-escura se abre sob a frente.",
+    "A muralha da esquerda se estende para o alto à esquerda, e a da direita, para o alto à direita.",
+    "As duas são de tijolo escuro, com fileiras de listras cinza-claras.",
+    "Tampas redondas cremes ficam em fila no topo de cada muralha, cinco na esquerda e quatro na direita."
+  ],
+  "Warehouse 1": [
+    "Um prédio em forma de caixa, visto de cima em ângulo, com uma quina voltada para quem olha, sob um telhado alto e pontudo.",
+    "O telhado é coberto de pequenos quadrados vermelho-escuros, verdes e azul-escuros, com uma borda verde.",
+    "Uma linha dourada vai do pico até a borda direita do telhado, depois segue pela borda da frente e desce reta pela quina da parede.",
+    "Uma tira amarelo-esverdeada clara corre ao longo da parte de baixo da borda direita do telhado.",
+    "As paredes são vermelho-escuras, com finas listras azul-escuras e verdes na vertical.",
+    "Pequenas tiras inclinadas de quadrados azul-escuros e vermelho-escuros estão no chão, duas à esquerda do prédio e uma à direita."
+  ],
+  "Warehouse 2": [
+    "Um prédio alto em forma de caixa, visto de cima em ângulo, com uma quina voltada para quem olha, sob um telhado íngreme.",
+    "O telhado é coberto de pequenos quadrados vermelho-escuros, verdes e azul-escuros, e um acabamento dourado o contorna, descendo em V pela frente.",
+    "Uma tira amarelo-esverdeada clara desce pela borda direita.",
+    "As paredes são vermelho-escuras, com finas listras na vertical azul-escuras, verdes e douradas.",
+    "Uma grande porta vermelho-escura ocupa boa parte da parede direita.",
+    "No canto inferior esquerdo, um painel de listras verdes, douradas e azuis está encostado na parede.",
+    "Tiras de quadrados azul-escuros e vermelho-escuros estão no chão, na frente, à esquerda e à direita."
+  ],
+  "Warehouse 3": [
+    "Um prédio em forma de caixa com telhado íngreme, visto de cima em ângulo, com o que parecem três barris baixos ao redor.",
+    "O telhado é coberto de pequenos quadrados vermelho-escuros, verdes e azul-escuros, com bordas douradas e um V dourado na frente.",
+    "As paredes são vermelho-escuras, com finas listras azuis, verdes e douradas, emolduradas de dourado.",
+    "Uma grande porta escura fica no alto da parede esquerda, e outra na direita.",
+    "Uma tira de quadrados azul-escuros e vermelho-escuros está no canto inferior direito.",
+    "Dois barris ficam embaixo, à esquerda, e um à direita.",
+    "Cada um tem seis lados, listras azuis, verdes e douradas, e uma estrela vermelho-escura de quatro pontas no topo azul."
+  ]
+}
