@@ -1,0 +1,671 @@
+{
+  "Challenge_AgainstTheVoid": [
+    "Két sereg néz szembe egymással nyílt, narancssárga homokon, ferdén felülről nézve.",
+    "Bal felül sötétbarna palota áll lépcsőzetes, piramis alakú tetővel, a közepe körül fehér korláttal, és mindegyik sarkán egy kerek toronnyal.",
+    "Körülötte körülbelül hetven kis homokbarna katona áll laza sorokban, sokuknál fekete pajzs van.",
+    "A jobb alsó részen jóval több mint száz kis kékeszöld lény zsúfolódik ferde sorokban.",
+    "Halvány rózsaszín, csíkos burkolat húzódik át a bal felső sarkon, és rövid, kerek barna csövekből álló halom van jobb felül.",
+    "A fény meleg, narancsos."
+  ],
+  "Challenge_Arboretum": [
+    "Rombusz alakú mezőkből álló nagy rács kékesszürke, kockakővel burkolt talajon, ferdén felülről nézve, vékony fehér vonalakkal körülvéve.",
+    "Majdnem minden mezőn, összesen körülbelül tizennyolcon, lombtalan fa nő, csavarodott sötétzöld törzzsel.",
+    "Néhány mellett fehéresen zöld csíkok világítanak.",
+    "A középső mezőn sötétzöld lény ül, kerek fején világító zöld karélyokkal, alatta kusza gyökerekkel.",
+    "Fent sötét kékeszöld fű emelkedik vastag, kékesszürke fatörzsekig, az egyiken apró fehér koponyák vannak.",
+    "Lombos zöld bokrok töltik ki az alsó sarkokat.",
+    "A fény tompa és hűvös."
+  ],
+  "Challenge_Battlecamp": [
+    "Katonai tábor halványkék jégen, ferdén felülről nézve, rombusz alakú mezők rácsán, amelyet fehér és sötétzöld vonalak szegélyeznek.",
+    "Tizenhat kék sátor áll párosával, csúcsos, négyoldalú tetővel, nyolc a rács bal oldalán és nyolc a jobb oldalán.",
+    "A tetejük sötétkék, halványkék szélekkel.",
+    "A nyitott középső részen körülbelül hét kis kék lovas áll laza csoportban.",
+    "Fehér hópelyhek pöttyözik a jeget.",
+    "A felső szélen sötét kékeszöld szikla nyúlik be, kunkorodó jelekkel.",
+    "A fény hideg és halvány."
+  ],
+  "Challenge_BeaconValley": [
+    "Rombusz alakú mezőkből álló kereszt alakú csoport aranyszínű homokon, ferdén felülről nézve, sötét kékeszöld vonalakkal körülvéve.",
+    "Középen alacsony, sötétbarna épület áll arany díszítéssel és boltíves arany ajtónyílással.",
+    "Hat sötétbarna torony veszi körül: kettő fölötte, kettő alatta, egy egészen balra és egy egészen jobbra.",
+    "Mindegyiknek tömbszerű alapja és két magas, hegyes tornya van, közöttük világító sárga fénnyel.",
+    "Alacsony, boltíves kőfalak futnak a felső sarkok mentén, a tetejükön zöld mohával.",
+    "Mohás szikla fekszik bal felül, és mohás domb áll félig elásva alul.",
+    "A fény meleg és aranyszínű."
+  ],
+  "Challenge_Blitz": [
+    "Nagyon sötét lila képernyő, alul majdnem fekete, mögötte egy királyság halvány körvonalával.",
+    "Jobb felül fehér, digitális számok olvashatók: 00:09:00.",
+    "A sötétség mögött a királyság csak halvány, sötétvörös körvonalként látszik.",
+    "Mindkét oldalon magas fatorony áll létrafokokkal.",
+    "Középen nagy, U alakú keret áll egy lapos tömbön, és mellette két kis nyíl mutat felfelé és jobbra.",
+    "Egy mezőrács vékony, átlós vonalai keresztezik az alsó felét.",
+    "Sötétvörös sáv fut a felső szélen.",
+    "A hangulat sötét és csendes."
+  ],
+  "Challenge_BloodMoney": [
+    "Két nagy sereg nyílt, aranyszínű homokon, ferdén felülről nézve, mezők nélkül.",
+    "Bal felül körülbelül kétszáz kis homokbarna katona áll összezsúfolva, rombusz alakú tömbben.",
+    "Sötétvörös, kis szarvú alakokból álló nagyobb, sűrűbb tömb tölti ki a jobb oldalt, az elején fekete alakok vékony sorával.",
+    "A két sereg között mohás zöld szikla fekszik.",
+    "Két oszlop egymásra rakott barna szikla emelkedik bal alul.",
+    "Boltíves kőfal, a tetején zöld mohával, keresztezi a jobb felső sarkot.",
+    "A fény meleg és aranyszínű."
+  ],
+  "Challenge_BloodRevolt": [
+    "Egy sereg néz szembe egy nagy, sötét tömeggel vörösesbarna talajon, ferdén felülről nézve.",
+    "Bal felül körülbelül száz kis fekete, vörös szélű alak áll ferde sorokban, köztük hat nagyobb, sötétvörös, szárnyas lénnyel.",
+    "Fekete és sötétszürke alakokból álló, több száz fős sűrű tömeg tölti ki a jobb oldalt.",
+    "Az élén nagy szürke alak áll, és oldalra tart egy arannyal szegett fekete fegyvert.",
+    "Csavarodott, lombtalan fák állnak sötét törzzsel, amelyet élénkvörös csíkok tarkítanak, bal felül és alul.",
+    "Törött, sötétvörös lap fekszik jobb felül.",
+    "A fény meleg és vörös."
+  ],
+  "Challenge_BloodTotalWar": [
+    "Két sereg vörösesbarna talajon, ferdén felülről nézve.",
+    "Bal felül körülbelül száz kis fekete, vörös szélű alak áll ferde sorokban, köztük hat nagyobb, sötétvörös, szárnyas lénnyel.",
+    "Jobbra és lent hatalmas sereg terül el hosszú, ferde színes sávokban.",
+    "Jobb felülről bal alulra a sávok színe szürke, sötétvörös, arany, zöld, kékeszöld, kék, sötétkék és lila, mindegyikben több száz kis alakkal.",
+    "Csavarodott, lombtalan fák állnak sötét törzzsel, amelyet élénkvörös csíkok tarkítanak, bal felül és alul.",
+    "A fény meleg és vörös."
+  ],
+  "Challenge_Boarnanza": [
+    "Rombusz alakú mezőkből álló kis rács kékesszürke, kockakővel burkolt talajon, ferdén felülről nézve, vékony fehér vonalakkal körülvéve.",
+    "A legbaloldalibb mezőn sötétzöld lény ül, kerek fején világító zöld karélyokkal, alatta kusza gyökerekkel.",
+    "A mellette lévő mezőt sűrű sorokban sötétzöld, lombos növények borítják.",
+    "Három mező emelt fűfolt, mohás kövek gyűrűjével, az egyiken apró sárga virágokkal.",
+    "A többi mező üres.",
+    "Fent sötét kékeszöld fű emelkedik vastag, kékesszürke fatörzsekig, amelyeken apró fehér koponyák vannak, és lombos bokrok állnak az alsó sarkokban.",
+    "A fény tompa és hűvös."
+  ],
+  "Challenge_Bombermen": [
+    "Rombusz alakú mezőkből álló kis rács lazacvörös, kockakővel burkolt talajon, ferdén felülről nézve, fehér és sötétzöld vonalakkal körülvéve.",
+    "A bal oldali mezőn sötétvörös pagoda áll három egymásra rakott tetővel, amelyek a sarkokon felkunkorodnak, élénkvörös csíkokkal.",
+    "Három másik mezőt, tőle jobbra és alatta, magas, vékony, fekete cölöpök sűrű sorai töltenek meg, rövid oldaltüskékkel, az alapjuknál sötétvörösek.",
+    "A rács többi része üres.",
+    "A rács fölött és alatt csavarodott, lombtalan fák állnak sötét törzzsel, amelyet élénkvörös csíkok tarkítanak.",
+    "A fény meleg és vörös."
+  ],
+  "Challenge_BreakEven": [
+    "Rombusz alakú mezőkből álló rács aranyszínű homokon, ferdén felülről nézve, sötét kékeszöld vonalakkal körülvéve.",
+    "A bal oldal közelében sötétbarna épület áll arany díszítéssel és boltíves arany ajtónyílással.",
+    "Hét alacsony épület zöld és kék ládákból, sárga fedéllel áll más mezőkön, mindegyik tetején valószínűleg fehér tölcsér sötét karimával.",
+    "Körülbelül hat további mezőn kis homokbarna katonák sűrű tömege áll, mezőnként nagyjából ötven.",
+    "Boltíves kőfalak futnak a felső sarkok mentén, a tetejükön zöld mohával.",
+    "Mohás domb áll félig elásva alul.",
+    "A fény meleg és aranyszínű."
+  ],
+  "Challenge_BrokeAsHell": [
+    "Kis királyság sötétzöld fenyőerdőben, ferdén felülről nézve, rombusz alakú mezők rácsán, amelyet vékony fehér vonalak szegélyeznek.",
+    "A rács bal sarkában szürke kővár áll sötét kékesszürke tetőkkel, kis zászlóval és vörös ajtóval.",
+    "Két kis narancssárga erőd áll a tőle jobbra lévő mezőkön, fogazott mellvéddel és sárga lángokkal a sarkaikon.",
+    "A rács többi része üres fű.",
+    "Sötétzöld fenyők zsúfolódnak körös-körül, alul a legsűrűbben.",
+    "Szürke kőfal fut a bal felső szél mentén, két kis, világító, kékeszöld kristály mellett.",
+    "A fény hűvös és zöldes."
+  ],
+  "Challenge_Caravan": [
+    "Kék csapatok hét rombusz alakú mezőből álló rácson, halványkék jégen, ferdén felülről nézve, fehér és sötétzöld vonalakkal körülvéve.",
+    "A felső és az alsó mezőn mindenütt három ferde sorban kék négylábú állatok vannak.",
+    "A bal és a bal alsó mezőn mindenütt körülbelül húsz kis kék alakból álló tömeg áll.",
+    "A jobb és a jobb alsó mezőn magas, vékony, kék alakok sorai állnak hosszú lándzsákkal.",
+    "A középső mezőn körülbelül hét kék lovas áll laza csoportban.",
+    "Sötét szürkészöld sziklák nyúlnak be balról, és hópelyhek sodródnak át a képen.",
+    "A fény hideg és halvány."
+  ],
+  "Challenge_Chasm": [
+    "Rombusz alakú mezőkből álló rács halvány szürke, köves talajon, ferdén felülről nézve, a legtöbb mély gödrökbe süllyedve.",
+    "Hét mező négyzet alakú lyuk sötétbarna falakkal, amelyek egy pontba lejtenek.",
+    "Jobbra két mező marad szilárd talajon, fehér és sötétzöld vonalakkal körülvéve.",
+    "Az elsőn kis sötétvörös kőépület áll fehér fogazott mellvéddel, mellette halványsárga füstfelhőkkel.",
+    "A második, amelyet a kép széle részben levág, valószínűleg fa katapultot tart egy halvány, kerek kő fölött.",
+    "Sötét, kerek kövek vannak barna, repedezett kráterekben fent és lent.",
+    "A fény lapos és szürke."
+  ],
+  "Challenge_CoinAge": [
+    "Két sereg levendulaszínű, burkolt padlón, finom rombuszmintával, ferdén felülről nézve.",
+    "Bal felül körülbelül száz kis lila alak áll rombusz alakú tömbben, magas, magenta, hegyes kalapos alakok és alacsony, kerek, sötét alakok vegyesen.",
+    "A jobb alsó részen körülbelül százötven kis aranybarna alak áll összezsúfolva egy másik tömbben.",
+    "Nagy, világító magenta kockák, fehér szegéllyel és vékony ciánkék vonalakkal jelölve, lebegnek közvetlenül a padló fölött jobb felül és bal alul.",
+    "A jobb felső sarok sötétségbe vész.",
+    "A fény hűvös és lila."
+  ],
+  "Challenge_Colorfoe": [
+    "Egyszerű, foltos sötétzöld háttér, az alsó felében egy kis kerek arcképpel.",
+    "Az arckép egy lila kör, benne egy koronás lény feje, valószínűleg békáé, narancssárga, zöld, sötétkék és sötétvörös színekben.",
+    "Halványsárga, háromcsúcsú korona van a fején.",
+    "A korona alatt két nagy, kerek szem, vagy védőszemüveg dülled ki, mindegyik narancssárga gyűrű zöld közepén.",
+    "Alattuk ívelt narancssárga száj vigyorog egy halványzöld arc mellett, halványzöld és kékeszöld levelekből álló gallér fölött.",
+    "Kis halványsárga szikra fénylik a kör bal felső részén, és halvány kékeszöld háromszög fekszik a jobb alsó részén kívül."
+  ],
+  "Challenge_Crossroads": [
+    "Rombusz alakú mezőkből álló nagy rács lazacvörös, kockakővel burkolt talajon, ferdén felülről nézve, a legtöbb mély fekete gödrökbe süllyedve.",
+    "Szilárd mezők két sora keresztezi egymást X alakban a közepén, az egyik bal felülről jobb alulra, a másik jobb felülről bal alulra.",
+    "Ahol találkoznak, kis sötétvörös pagoda áll egymásra rakott tetőkkel, amelyek a sarkokon felkunkorodnak, egy fehér és sötétzöld vonalakkal szegélyezett mezőn.",
+    "Minden más mező négyzet alakú lyuk sötét, lejtős falakkal.",
+    "Csavarodott, lombtalan fák állnak élénkvörös csíkokkal a rács alatt és a sarkokban.",
+    "A fény meleg és vörös."
+  ],
+  "Challenge_Deforestation": [
+    "Rombusz alakú mezőkből álló nagy rombusz, sűrű zöld erdővel borítva, aranyszínű homokon, ferdén felülről nézve.",
+    "Középen egy kis csupasz homokfolton sötétbarna épület áll arany díszítéssel és boltíves arany ajtónyílással, az elülső sarkain egy-egy rövid, csíkos arany oszloppal.",
+    "Körülötte vastag lombkoronák veszik körül a kis füves tisztásokat, amelyeket apró sárga szikrák pöttyöznek.",
+    "Az épület közelében négy tisztáson világító, élénk ciánkék kristályok kis halmai vannak.",
+    "Boltíves kőfalak futnak a felső sarkok mentén, a tetejükön zöld mohával, és mohás szikla fekszik bal felül.",
+    "A fény meleg és aranyszínű."
+  ],
+  "Challenge_Elftopia": [
+    "Rombusz alakú mezőkből álló rács kékesszürke, kockakővel burkolt talajon, ferdén felülről nézve, vékony fehér vonalakkal körülvéve.",
+    "Három mező az alsó közép mentén kis zöld íjászoknak ad helyet, mindegyik az oldalánál tartja az íját.",
+    "A bal alsó mezőn körülbelül hét áll, a középsőn körülbelül tizenkettő, a jobboldalin körülbelül nyolc.",
+    "A fölöttük lévő mezők üresek.",
+    "A felső szél mentén lágy, kékeszöld, lombos növények sorai nőnek, és sötétebb kékeszöld levelek csomója látszik, amelyet a jobb felső sarok levág.",
+    "A talaj többi része nyílt kockakő, kék és kékeszöld színben.",
+    "A fény hűvös és nyugodt."
+  ],
+  "Challenge_Farmlands": [
+    "Mezőgazdasági királyság fenyőerdőben, ferdén felülről nézve, rombusz alakú mezők rácsán, fehér vonalakkal szegélyezve.",
+    "A bal sarkon kis szürke kővár áll zászlóval és halványkék tornyokkal a tetején.",
+    "Öt mező gazdaság, kereszt alakban elrendezve: egy fent, három a közepén és egy alul.",
+    "Mindegyik sötét szürkéskék föld zöld termések soraival, a sarkain rövid, sötét tornyokkal halványkék tetővel, és hátul sötét fészerrel.",
+    "Sötétzöld fenyők állnak körös-körül.",
+    "A fény hűvös és zöldes."
+  ],
+  "Challenge_FeebleArmy": [
+    "Rombusz alakú mezőkből álló rács halvány lila kőburkolat foltján, ferdén felülről nézve, lila fűvel körülvéve.",
+    "Középen kis sötét lila vár áll három toronnyal, amelyeket sötét hagyma alakú kupolák koronáznak.",
+    "A sarkain lévő négy mezőn kis sötétkék alakok tömegei állnak, mindegyiken körülbelül huszonöt.",
+    "A többi mező üres, és a burkolat a szélein repedezett és törött.",
+    "Két csomó kék levél halványrózsaszín virágokkal nő a felső sarkokban, és kis, kunkorodó, kékeszöld és vörös hajtások pöttyözik a füvet.",
+    "A fény lágy és lila."
+  ],
+  "Challenge_Fugitive": [
+    "Közeli kép aranyszínű homokról, hosszú kőfallal és két játékjelzővel bal felül.",
+    "Bal felül kis narancssárga, rombusz alakú drágakő van a fehér 930-as szám mellett.",
+    "Alatta kerek kékeszöld érme van dollárjellel, kis fekete címkével, amelyen 9x áll.",
+    "Az alsó részen kőfal fut sötét, boltíves nyílásokkal és mohás sétánnyal a tetején, bal alulról a jobb szélig.",
+    "A fal alatt, jobb alul barna kéz nyúlik ki a homokból zöld csíkokkal.",
+    "A fény meleg és homályos."
+  ],
+  "Challenge_Furnaces": [
+    "Zsúfolt királyság fenyőerdőben, ferdén felülről nézve, sötétvörös fa cölöpökből álló, rombusz alakú kerítésen belül.",
+    "Kis szürke kővár zászlóval áll a kilenc mezője közepe táján.",
+    "Körülötte két zömök, sötét kékeszöld épület áll, mindegyik elején fehér koponyával, egy magas, sötétkék torony világító kék ablakokkal, két sötétkék, csúcsos tetejű kunyhó és egy sötét, boltíves épület.",
+    "Jobbra és lent két kis sötétvörös kunyhó áll, mindegyik rönkhalom és halvány fa cölöpök mellett.",
+    "Fenyők állnak a kerítésen belül és kívül.",
+    "A fény hűvös és zöldes."
+  ],
+  "Challenge_Futurists": [
+    "Kis királyság halvány rózsaszín, csíkos deszkákból álló széles emelvényen, narancssárga sivatagban, ferdén felülről nézve.",
+    "Kilenc, sötét kékeszöld vonalakkal szegélyezett rombusz alakú mezőből álló rács borítja az emelvényt.",
+    "A középső mezőn kerek, sötétbarna épület áll csúcsos tetővel, mindkét oldalán egy-egy alacsony, kerek toronnyal, és az elején világító krémszínű vonalakkal.",
+    "A felső, az alsó, a bal és a jobb oldali mezőn mindenütt két zöld, sárga fedelű láda van valószínűleg egy fehér tölcsér mellett, sötét karimával.",
+    "A sarkokban lévő mezők üresek.",
+    "Barna sziklák hevernek szétszórva a homokon.",
+    "A fény meleg és narancsos."
+  ],
+  "Challenge_Gigantafield": [
+    "Kilenc rombusz alakú mezőből álló rács halvány lila kőburkolaton, ferdén felülről nézve, lila fűvel körülvéve.",
+    "Balra kis sötét lila vár áll vékony tornyokkal, amelyeket sötét hagyma alakú kupolák koronáznak.",
+    "Mellette körülbelül ötven kis sötétkék alak zsúfolódik.",
+    "A középső mezőn széles vörös domb van, élénk és sötétvörös kockás mintával, amely túlnyúlik a mező szélein, feketén nyíló részekkel és sötétvörös bordákkal az alapja körül.",
+    "Tőle jobbra sötét lila állvány tart egy kerek, sötétkék gömböt.",
+    "Rózsaszín virágos kék levelek csomói nőnek a fűben fent.",
+    "A fény lágy és lila."
+  ],
+  "Challenge_Goats": [
+    "Kilenc rombusz alakú mezőből álló rács aranyszínű homokon, ferdén felülről nézve, vékony, sötét kékeszöld vonalakkal körülvéve.",
+    "A bal oldali mezőn sötétbarna épület áll arany díszítéssel és boltíves arany ajtónyílással.",
+    "Három másik mezőn, jobb felül, bal alul és jobb alul, mindenütt körülbelül tizenkét kis vörös négylábú állat áll sorokban.",
+    "A rács többi része üres homok.",
+    "A homokot hullámos narancssárga vonalak jelölik körös-körül.",
+    "Mohás barna szikla fekszik bal felül, a bal felső szélen pedig egy sötétbarna építmény sarka látszik.",
+    "A fény meleg és aranyszínű."
+  ],
+  "Challenge_GreatLibrary": [
+    "Kilenc rombusz alakú mezőből álló rács halvány lila kőburkolaton, ferdén felülről nézve, lila fűvel körülvéve.",
+    "A bal oldali mezőn kis sötét lila vár áll három toronnyal, amelyeket sötét hagyma alakú kupolák koronáznak.",
+    "Három másik mezőn magas, sötétvörös, fa könyvespolcok állnak rózsaszín padlón.",
+    "Jobb felül két polcfal találkozik egy sarokban, egy mintás rózsaszín szőnyeg körül.",
+    "Bal alul két polc L alakot alkot, jobb alul pedig négy alacsony polc áll gyűrűben.",
+    "Kunkorodó kékeszöld és vörös hajtások és nagy kékeszöld kristályok pöttyözik a füvet fent.",
+    "A fény lágy és lila."
+  ],
+  "Challenge_GreedRevolt": [
+    "Két sereg néz szembe egymással aranyszínű homokon, ferdén felülről nézve.",
+    "Balra néhány száz kis barna katonából álló tömb áll szoros sorokban.",
+    "Jobbra nagy szürke óriás emelkedik ki egy fekete tócsából, kopasz fejjel és csupasz mellkassal, szélesre tárt karokkal.",
+    "Körülbelül kétszáz kis sötétszürke katona zsúfolódik sorokban alatta.",
+    "Mohás barna szikla fekszik a seregek között.",
+    "Hullámos narancssárga vonalak jelölik a homokot, jobb felül egy homokbarna fal egy része áll boltíves nyílással, és bal alul barna kéz nyúlik ki.",
+    "A fény meleg és aranyszínű."
+  ],
+  "Challenge_GreedTotalWar": [
+    "Két sereg néz szembe egymással aranyszínű homokon, ferdén felülről nézve.",
+    "Bal felül néhány száz kis barna katonából álló tömb áll szoros sorokban.",
+    "Jobbra lent sokkal nagyobb sereg fekszik katonák, lovasok és fenevadak hosszú, átlós sávjaiban, mindegyik sáv egyszínű.",
+    "Jobb felülről bal alulra a színük szürke, sötétvörös, barna, sárga, zöld, kékeszöld, kék, sötétkék, lila és magenta.",
+    "Mohás barna szikla fekszik a seregek között.",
+    "Hullámos narancssárga vonalak jelölik a homokot, és jobb felül egy homokbarna fal egy része áll.",
+    "A fény meleg és aranyszínű."
+  ],
+  "Challenge_HuntingGame": [
+    "Kis királyság zöld erdei tisztáson, ferdén felülről nézve, vékony fehér vonalakkal jelölt, rombusz alakú mezők rácsán.",
+    "A bal oldal közelében az egyik mezőn kis szürkéskék kővár áll világító kék ablakokkal és vékony rúddal a tetején.",
+    "Körülbelül nyolc mezőt zöld bokrokból álló, emelt ágyások borítanak.",
+    "Kettőn jobbra sárga virágok vannak, és egyiknek bal alul ciánkék fény ragyog a közepén.",
+    "A többi csupasz fű.",
+    "Sötétzöld fenyők állnak a rács körül, és szürke kőfal fut fent.",
+    "A fény hűvös és zöldes."
+  ],
+  "Challenge_Imperium": [
+    "Nagy királyság vörösesbarna földön, ferdén felülről nézve, körülbelül két tucat mezőből álló rombuszrács fut ki mindkét oldalon.",
+    "Minden mezőt szoros sorokban kis fekete, vörössel jelölt katonák töltenek meg.",
+    "A felső és az alsó mezőn magasabb, sötétvörös, tüskés tetejű alakok vannak.",
+    "A középső mezőn sötétvörös torony áll két sor ívelt tetővel.",
+    "Csavarodott sötét fák élénkvörös csíkokkal állnak fent és az alsó sarkokban.",
+    "Ívelt vörös tüskék emelkednek a talajból jobb felül.",
+    "A fény tompa és vörös."
+  ],
+  "Challenge_Incantation": [
+    "Kis királyság rombusz alakú mezők rácsán, halvány lila kővel burkolva, ferdén felülről nézve, lilás kék fűvel körülvéve.",
+    "Bal felül sötét lila vár áll hegyes tornyokkal, két vörösesbarna fa sarokfal között.",
+    "Tőle jobbra egy mezőn körülbelül negyven kék lándzsás áll, és egy első mezőn körülbelül húsz további.",
+    "Alul négy levágott kártyából álló sor fut.",
+    "Egy kék kártyán Fros áll, halvány félholddal, és egy vörösön Carna, vörös arccal.",
+    "Egy barna kártyán Precis áll, gyűrűs szemmel, és egy lilán egy fehér alak egy része látszik."
+  ],
+  "Challenge_Infertility": [
+    "Kis királyság narancssárga sivatagban, ferdén felülről nézve, rombusz alakú mezők rácsa csíkos, rózsaszínesbarna talaj foltján.",
+    "A középső mezőn kerek, sötétbarna épület áll világító krémszínű tetővel, mindkét oldalán kis tartályokkal.",
+    "A rács szélén körülbelül tíz mező mindegyikén kerek narancssárga kapszula áll három vékony fekete lábon.",
+    "A köztük lévő mezők csupaszok.",
+    "Barna sziklák pöttyözik a homokot, jobb felül szikladarabok halmával.",
+    "A fény meleg és párás."
+  ],
+  "Challenge_Landfill": [
+    "Kis királyság narancssárga sivatagban, ferdén felülről nézve, rombusz alakú mezők rácsa csíkos, rózsaszínesbarna talaj foltján.",
+    "A középtől balra magas, sötétbarna épület áll két szinttel és krémszínű díszítéssel.",
+    "A tetején sötét fedelű üvegedény áll, benne barna darabokkal.",
+    "Hét ilyen edény áll még a körülötte lévő mezőkön, háromot levág a bal szél, mindegyik sötét talapzaton, kunkorodó fülekkel.",
+    "Barna sziklák pöttyözik a homokot, jobb felül szikladarabok halmával.",
+    "A fény meleg és párás."
+  ],
+  "Challenge_LastStand": [
+    "Lila padló rombuszmintával, ferdén felülről nézve, a bal oldalán lefelé kerek, színes jelvények oszlopával.",
+    "Mindegyik jelvényen fekete címke van, amelyen 2x áll.",
+    "Fentről lefelé a színük lila, arany egy kunkorral, vörös halvány koponyával, zöld apró alakok sorával, sötétszürke halvány toronnyal, világoskék és narancssárga.",
+    "Mögöttük sötét lila doboz áll, világító rózsaszín és kékeszöld vonallal körülvéve.",
+    "Két keskeny, sötét lila kő áll a padlón, mindegyik előlapján rózsaszín szélű mélyedéssel.",
+    "Sötét fal ereszkedik le bal alul, és a fény tompa és lila."
+  ],
+  "Challenge_Minefield": [
+    "Kis királyság lapos szürke talajon, ferdén felülről nézve, rombusz alakú mezők rácsának egy részével bal felül.",
+    "Két mező mindegyikén körülbelül húsz kis fekete katona áll kinyújtott karokkal.",
+    "A többi mező csupasz.",
+    "Körülbelül hetven kis fehér korongból álló széles sáv, sötét középpel, valószínűleg aknák, fut bal alulról a jobb szél felé, középen sűrűn, a végein szétszórva.",
+    "Megperzselt kráter, benne sötét sziklatömbbel, van bal alul, és néhány sötét szikla áll jobb felül és alul.",
+    "A fény lapos és szürke."
+  ],
+  "Challenge_Mycotocracy": [
+    "Kis királyság halvány kékeszöld, mohás talajon, ferdén felülről nézve, vékony fehér vonalakkal jelölt, rombusz alakú mezők rácsán.",
+    "A középső mezőn sötétzöld lény áll élénkzöld, karélyos fejjel és sötét, kunkorodó gyökerekkel.",
+    "A felső és az alsó mezőn mindenütt három nagy zöld gomba áll.",
+    "A középső körüli négy mező mindegyikén egy közepes és három apró gomba áll.",
+    "Nagy zöld gombák állnak egészen balra és jobbra, a szélek levágják őket.",
+    "Sötétzöld fű és halvány arcokkal díszített fatörzs szegélyezi a felső részt, és a fény hűvös és kékeszöld."
+  ],
+  "Challenge_NatureRevolt": [
+    "Két sereg néz szembe egymással halvány kékeszöld, mohás talajon, ferdén felülről nézve.",
+    "Bal felül néhány száz fős zöld sereg áll ferde sorokban, hátul magas, vékony alakokkal, elöl négylábú fenevadakkal.",
+    "Jobbra sötétszürke sereg áll fenevadakból és katonákból, hosszú, ferde sorokban.",
+    "Előtte nagy, sötétszürke óriás lépked, széles, göcsörtös felső résszel és vastag lábakkal.",
+    "Fent halvány arcokkal díszített törzsű fák állnak körülbelül húsz kis halvány gomba fölött, és zöld koronájú fák állnak alul.",
+    "A fény hűvös és kékeszöld."
+  ],
+  "Challenge_NatureTotalWar": [
+    "Két sereg néz szembe egymással halvány kékeszöld, mohás talajon, ferdén felülről nézve.",
+    "Bal felül néhány száz fős zöld sereg áll ferde sorokban, hátul magas, vékony alakokkal, elöl négylábú fenevadakkal.",
+    "Jobbra lent sokkal nagyobb sereg fekszik hosszú, ferde sávokban, mindegyik sáv egyszínű.",
+    "Jobb felülről bal alulra a színük szürke, sötétvörös, barna, sárga, zöld, kékeszöld, kék, sötétkék, lila és magenta.",
+    "Fent halvány arcokkal díszített törzsű fák állnak körülbelül húsz kis halvány gomba fölött.",
+    "A fény hűvös és kékeszöld."
+  ],
+  "Challenge_Necropolis": [
+    "Temetői királyság vörösesbarna földön, ferdén felülről nézve, körülbelül egy tucat mezőből álló rombuszrács, vékony, sötét fakerítésekkel körülvéve.",
+    "A bal sarokban sötétvörös torony áll két sor ívelt tetővel és zászlóval a tetején.",
+    "Négy mező mindegyikén körülbelül hat lekerekített vörös sírkő áll sorokban.",
+    "A köztük lévő mezőkön vörös szövettel körbetekert, sötét fakeresztek állnak kis vörös hajtásokkal.",
+    "Csavarodott sötét fák, vörös csíkokkal, állnak fent és alul, és ívelt vörös tüskék emelkednek a felső rész közelében.",
+    "A fény tompa és vörös."
+  ],
+  "Challenge_NomadsRevolt": [
+    "Két sereg néz szembe egymással halvány, zúzmarás síkságon, ferdén felülről nézve.",
+    "Bal felül körülbelül kétszáz kis katonából álló kék sereg áll ferde sorokban.",
+    "Fölötte nagy kék sárkány repül hosszú, széles szárnyakkal és csipkés farokkal.",
+    "Jobbra sötét sereg áll hosszú, ferde sorokban.",
+    "Előtte nagy, szürke és fekete fenevad áll két lábon, a hátán tüskékkel és nehéz farokkal.",
+    "Sötét szikla fekszik a felső rész közelében.",
+    "Kis fehér pöttyök lebegnek a levegőben, és a fény hideg és halványkék."
+  ],
+  "Challenge_NomadsTotalWar": [
+    "Két sereg néz szembe egymással halvány, zúzmarás síkságon, ferdén felülről nézve.",
+    "Bal felül körülbelül kétszáz kis katonából álló kék sereg áll ferde sorokban.",
+    "Fölötte nagy kék sárkány repül hosszú, széles szárnyakkal és csipkés farokkal.",
+    "Jobbra lent sokkal nagyobb sereg fekszik hosszú, ferde sávokban, mindegyik sáv egyszínű.",
+    "Jobb felülről bal alulra a színük szürke, sötétvörös, barna, sárga, zöld, kékeszöld, kék, sötétkék, lila és magenta.",
+    "Kis fehér pöttyök lebegnek a levegőben, és a fény hideg és halványkék."
+  ],
+  "Challenge_Northlands": [
+    "Két sereg néz szembe egymással sötét lilás kék mezőn, ferdén felülről nézve.",
+    "Bal felül kis sötét tengerészkék katonákból álló sereg áll körülbelül egy tucat ferde sorban.",
+    "Jobb alul élénkkék katonákból és négylábú fenevadakból álló nagyobb sereg áll hosszú sorokban, elöl a legsűrűbben.",
+    "Halvány lila burkolat fekszik a bal felső sarokban.",
+    "Élénkkék kristályok magas csoportja áll jobb felül, és kékeszöld, kunkorodó növények pöttyözik a füvet.",
+    "A fény tompa és hűvös, mély kék és lila színekben."
+  ],
+  "Challenge_NothingRevolt": [
+    "Két sereg néz szembe egymással zöld réten, ferdén felülről nézve.",
+    "Bal felül kékesszürke sereg áll ferde sorokban, hátul kis íjászokkal, elöl nagy, tömbszerű pajzsosokkal.",
+    "Jobbra sötétszürke katonák sűrű tömege tölti ki a szélét.",
+    "Előtte nagy fekete lovag áll szarvas sisakban, két fehér szemrésszel, és széles kardot emel.",
+    "Sötétzöld fenyők állnak fent és alul.",
+    "A fény lágy és zöld."
+  ],
+  "Challenge_NothingTotalWar": [
+    "Két sereg néz szembe egymással zöld réten, ferdén felülről nézve.",
+    "Bal felül kékesszürke sereg áll ferde sorokban, hátul kis íjászokkal, elöl nagy, tömbszerű pajzsosokkal.",
+    "Jobbra lent sokkal nagyobb sereg fekszik hosszú, ferde sávokban, mindegyik sáv egyszínű.",
+    "Jobb felülről bal alulra a színük szürke, sötétvörös, barna, sárga, zöld, kékeszöld, kék, sötétkék, lila és magenta.",
+    "Sötétzöld fenyők állnak fent és alul.",
+    "A fény lágy és zöld."
+  ],
+  "Challenge_Nowhereland": [
+    "Két sereg néz szembe egymással halvány, zúzmarás síkságon, ferdén felülről nézve.",
+    "Bal felül körülbelül százötven kis katonából álló kék sereg áll ferde sorokban, mindegyiknek mindkét karja felemelve.",
+    "Jobb alul sokkal nagyobb, sötét kékeszöld sereg áll, sűrű, rombusz alakú tömegben, hátul rendezett sorokkal.",
+    "Sötét szikla fekszik jobb felül, és barna fatető sarka látszik bal felül.",
+    "Kis fehér pöttyök lebegnek a levegőben, és a fény hideg és halványkék."
+  ],
+  "Challenge_Overproduction": [
+    "Közeli kép durva, narancsosbarna talajról, ferdén felülről nézve.",
+    "A középtől balra valószínűleg magas barna daru áll lépcsőzetes, négyzet alakú talapzaton.",
+    "A karja felemelkedik, jobbra hajlik, és lefelé mutató, kampós karomban végződik.",
+    "Halvány, csíkos ösvény fut átlósan alatta.",
+    "Kerek barna csövekből álló halom fekszik az ösvényen jobbra, és törött kőtömbök kupaca van jobb alul.",
+    "Bal felül kerek, sötét lila jelvény van három rózsaszín dobókockával, egy nagy és két kicsi.",
+    "A fény meleg és barnás."
+  ],
+  "Challenge_ProgressBad": [
+    "Két sereg néz szembe egymással halvány kékeszöld, mohás talajon, ferdén felülről nézve.",
+    "Bal felül zöld sereg áll ferde sorokban, hátul magas, vékony alakokkal, elöl négylábú fenevadakkal.",
+    "Jobb alul homokbarna sereg áll kerek, görnyedő alakokból álló sűrű tömbben.",
+    "Az elején vékony, homokbarna katonák sorai futnak, hosszú, sötét fegyvereket tartva.",
+    "Halvány arcú törzsű fa áll fent, és zöld koronájú fák állnak alul.",
+    "A fény hűvös és kékeszöld."
+  ],
+  "Challenge_ProgressRevolt": [
+    "Két sereg néz szembe egymással narancssárga sivatagban, ferdén felülről nézve.",
+    "Balra sötétbarna épület áll csúcsos tetővel, krémszínű díszítéssel és sarokbástyákkal.",
+    "Mellette homokbarna sereg áll ferde sorokban, hosszú puskákkal fekvő katonákból, kerek, görnyedő alakokból és kis fekete alakokból.",
+    "Jobb alul fekete sereg áll hosszú, ferde sorokban.",
+    "Előtte nagy fekete gép áll két vastag lábon, a mellkasán kerek fehér lemezzel.",
+    "Kerek barna csövekből álló halom van jobb felül, és a fény meleg és párás."
+  ],
+  "Challenge_ProgressTotalWar": [
+    "Két sereg néz szembe egymással narancssárga sivatagban, ferdén felülről nézve.",
+    "Bal felül sötétbarna épület áll csúcsos tetővel, krémszínű díszítéssel és sarokbástyákkal.",
+    "Mellette homokbarna sereg áll ferde sorokban, hosszú puskákkal fekvő katonákból és kerek, görnyedő alakokból.",
+    "Jobbra lent sokkal nagyobb sereg fekszik hosszú, ferde sávokban, mindegyik sáv egyszínű.",
+    "Jobb felülről bal alulra a színük szürke, sötétvörös, barna, sárga, zöld, kékeszöld, kék, sötétkék, lila és magenta.",
+    "A fény meleg és párás."
+  ],
+  "Challenge_Replication": [
+    "Kis királyság halvány kékeszöld, mohás talajon, ferdén felülről nézve, vékony fehér vonalakkal jelölt, rombusz alakú mezők rácsán.",
+    "A középső mezőn sötétzöld lény áll élénkzöld, karélyos fejjel és sötét, kunkorodó gyökerekkel.",
+    "Körülötte négy mezőn élénkvörös csapatok vannak: bal felül hét kis, kerek lény, valószínűleg nyálkalény, jobb felül hat nagydarab alak, bal alul körülbelül tizenkét négylábú fenevad, jobb alul pedig hét vörös-fekete katona.",
+    "A külső mezőket zöld bokrokból álló, emelt ágyások borítják.",
+    "A fény hűvös és kékeszöld."
+  ],
+  "Challenge_Restructuring": [
+    "Kis királyság szürke talajból álló, emelt, négyzet alakú emelvényen, ferdén felülről nézve, mindez szürke, krémszínű és sötétbarna színekben.",
+    "Sötét téglafal ereszkedik le az emelvény két elülső szélén.",
+    "A rácson fent krémszínű kő kaputorony áll, továbbá négyzet alakú téglatorony, két kőtömb-halom és keresztbe rakott gerendákból álló keret.",
+    "Jobbra az egyik mezőn körülbelül harminc sötét katona áll, egy másikon pedig körülbelül tíz vékony alak.",
+    "Lila, csuklyás alakot vág le a bal szél.",
+    "Alul három szürke kártyából álló sor fut, mindegyik címe Earthworks, és mindegyiken szaggatott krémszínű repedés látszik egy sötét sziklán át."
+  ],
+  "Challenge_Ridge": [
+    "Királyság zöld réten, ferdén felülről nézve, ahol a rombusz alakú mezőkből álló rács nagy része mély, sötét, négyzet alakú gödrökbe süllyedt.",
+    "Négy mezőből álló egyetlen egyenes sáv marad talajszinten, a bal oldaltól jobb alul felé fut.",
+    "A bal szélső mezőn kis szürkéskék kővár áll világító kék ablakokkal és vékony rúddal a tetején.",
+    "Sötétzöld fenyők állnak sűrűn alul és fent, szürke kőfalakkal a felső sarkokban.",
+    "A fény hűvös és zöldes."
+  ],
+  "Challenge_Riots": [
+    "Kis királyság halvány, zúzmarás síkságon, ferdén felülről nézve, vékony sötét vonalakkal jelölt, rombusz alakú mezők rácsán.",
+    "Öt mezőn kis kék csapatok vannak.",
+    "Bal felül körülbelül harmincöt villás botos katona zsúfolódik, és jobb felül körülbelül tizennyolc további áll.",
+    "A középső mezőn körülbelül kilenc lovas áll, és mindegyik alsó mezőn körülbelül nyolc íjász.",
+    "Spirálokkal faragott sötét kőlapok fekszenek a rács körül.",
+    "Kis fehér pöttyök lebegnek a levegőben, és a fény hideg és halványkék."
+  ],
+  "Challenge_Rite": [
+    "Kilenc mezőből álló királyság halvány kőburkolaton, ferdén felülről nézve, sötét lila fűvel körülvéve.",
+    "Fent alacsony vörös torony áll, és középen sötét lila talapzat tart egy kék gömböt.",
+    "Bal felül sötét lila vár emelkedik hegyes tornyokkal, és jobb felül négy világító zöld lap fekszik.",
+    "Jobbra narancssárga erőd áll, bal alul pedig vékony oszlopokon álló kékeszöld épület.",
+    "Három mezőn kis sötét alakok vannak, mindenütt körülbelül tizenöttől negyvenig.",
+    "Kék kristályok állnak fent, és a fény hűvös és tompa."
+  ],
+  "Challenge_RootsAndVeins": [
+    "Két nagy sereg néz szembe egymással csupasz, vörösesbarna földön, ferdén felülről nézve.",
+    "Bal felül jóval több mint száz kis fekete, vörös szélű alak áll hosszú, ferde sorokban.",
+    "Jobb alul zöld sereg áll alacsony, göcsörtös zöld lényekből álló hosszú sorokban, a jobb alsó szélén magas, vékony, sötétzöld alakokkal.",
+    "Csavarodott, lombtalan fák állnak sötét törzzsel, amelyet élénkvörös csíkok tarkítanak, bal felül és alul közelében.",
+    "Sötétvörös foltok vannak a jobb felső és a bal alsó sarokban.",
+    "A fény meleg és vöröses."
+  ],
+  "Challenge_RoyalGuard": [
+    "Kis királyság zöld réten, ferdén felülről nézve, kilenc mezője rombusz alakban, vékony fehér vonalakkal kijelölve.",
+    "A felső sarokban sötétszürke vár áll fallal körülvett udvarral és négyzet alakú toronnyal, amelyen kis zászló leng.",
+    "Tőle balra lent négy szürke lap fekszik két rövid oszlop között.",
+    "A középső mezőn körülbelül harminc szürke, négyzet alakú pajzsos katona szoros tömbje áll.",
+    "A lapok alatt sötét üllő áll egy állványon, mindkét oldalán fehér fejű szerszám fekszik.",
+    "A többi mező üres.",
+    "Sötétzöld fenyők állnak körös-körül, és a fény hűvös és kékeszöld."
+  ],
+  "Challenge_RubbleKingdom": [
+    "Kilenc mezőből álló királyság zúzmarás síkságon, ferdén felülről nézve, a mezők rombusz alakban, vékony sötétzöld vonalakkal kijelölve.",
+    "Nyolc mező mindegyikén törött kő halma van, halványkék, sötétkék repedésekkel.",
+    "A középső mezőn hat kis kék lovas van lovon, hosszú lándzsákat tartva.",
+    "A mezők körül a talaj halvány szürkéskék.",
+    "Nagy, sötét szürkészöld sziklák, rájuk faragott kavargó mintákkal, fekszenek bal felül, jobb felül, balra és bal alul.",
+    "Kis halvány hópelyhek lebegnek a levegőben, és a fény hideg és halvány."
+  ],
+  "Challenge_RushHour": [
+    "Királyság halvány lila csempékből álló padlón, ferdén felülről nézve, kilenc mezőjét vékony sötétzöld vonalak jelölik.",
+    "A bal sarokban négyzet alakú, rózsaszín épület áll nyitott tetővel és kerek fehér fogaskerékkel minden elülső falán.",
+    "Alatta hordó alakú, sötétbarna gép áll kis fehér kerekeken.",
+    "Középen alacsony, sötét kékeszöld gép áll, a tetején üvegpanellel és az elején kis fehér koponyával.",
+    "Jobbra két mezőn lila csapatok vannak, körülbelül huszonöt zömök és harminc vékony alak.",
+    "A fény lágy és egyenletes, lila és halvány lila színekben."
+  ],
+  "Challenge_SalvationDay": [
+    "Négyzet alakú mezőkből álló széles rács zúzmarás síkságon, ferdén felülről nézve, ahol a mezők többsége mély, sötétbarna gödör.",
+    "A gödrök között körülbelül nyolc sík, halvány mezőből álló cikcakkos sáv fut bal felülről jobb alul felé.",
+    "A közepe táján körülbelül harminc kis kék alak áll felemelt karokkal.",
+    "Az alsó végén körülbelül nyolcvan kék alakból álló sűrű tömb tölt meg egy mezőt.",
+    "Sötét szürkészöld, kavargó mintákkal faragott sziklák fekszenek jobb felül és bal alul.",
+    "Fehér hópelyhek sodródnak mindenen, és a fény hideg és halvány."
+  ],
+  "Challenge_Sanctum": [
+    "Vörös épületekből álló kis csoport csupasz, vörösesbarna földön, ferdén felülről nézve, vékony fehér vonalakkal jelölt mezők rácsán.",
+    "Középen sötétvörös pagoda áll két sor tetővel, amelyek sarkai felkunkorodnak.",
+    "Négy szentély áll körülötte, minden oldalon egy.",
+    "Mindegyik négyzet alakú emelvény narancssárga tetővel, amelyen halvány csillag és gyűrű látszik, és mindegyik sarkán kis gyertya áll.",
+    "Kettő magas, sötétvörös talapzaton áll, kettő pedig alacsony és lapos.",
+    "Csavarodott, lombtalan fák állnak élénkvörös csíkokkal fent és alul, és a fény meleg és vöröses."
+  ],
+  "Challenge_ShoppingSpree": [
+    "Nagy játékkártya lóg két láncon, minden arany és sötétbarna árnyalatokban.",
+    "A kártya káró bubi, J betűvel és káró jellel a két sarkában.",
+    "Rajta hosszú, omló, csuklyás köpenyes alak áll, arca nagyrészt árnyékban.",
+    "A vállán hosszú, feltekert batyu fekszik, a jobb vége spirált mutat.",
+    "Halvány, göcsörtös, sötét kerek foltos zsákok halma ül a batyu tetején.",
+    "Kis palackok és zacskók lógnak zsinóron a jobb oldalán.",
+    "A mögötte lévő fal sötét aranyszínű és pettyes, és a fény tompa és meleg."
+  ],
+  "Challenge_Siege": [
+    "Közeli kép halvány szürke, poros talajról, közepén egyetlen rövid, kerek oszloppal.",
+    "Az oszlop sötétszürke, az oldalait kis halvány szilánkok és bevágások borítják.",
+    "A lapos teteje halvány szürke, két sötét vonal keresztezi X alakban.",
+    "Mezők vagy rácsvonalak nem látszanak.",
+    "A felső részen nagy, lekerekített sziklák halma fekszik, a tetejük lapos, sötétszürke és barna sávokkal.",
+    "A talajt halvány, sötétebb jelek csíkozzák.",
+    "A színek majdnem szürkére kifakultak, és a fény tompa és lapos."
+  ],
+  "Challenge_Slaughterhouse": [
+    "Királyság csupasz, vörösesbarna földön, ferdén felülről nézve, vékony fehér vonalakkal jelölt, széles mezőrácson.",
+    "Kis sötétvörös, többszintes tetejű pagoda áll egyedül középen, körülötte üres mezőkkel.",
+    "Tíz kerek vörös kád áll gyűrűben a rács szélén: kicsik fent és lent, közepesek köztük, és nagy, göcsörtösek az oldalakon, sárgán világító kerek nyílásokkal.",
+    "Koponyaarcú kis sötétvörös alak áll bal felül.",
+    "Csavarodott, lombtalan fák állnak vörös csíkokkal fent és alul, és a fény meleg és vöröses."
+  ],
+  "Challenge_SlimeRanch": [
+    "Közeli kép néhány nagy mezőről kékeszöld talajon, ferdén felülről nézve, vékony fehér vonalakkal jelölve.",
+    "A bal felső mezőn sötétzöld lény áll kerek, négykarélyos, élénkzölden világító fejjel, alatta vékony végtagok gubancával.",
+    "A középső mezőn hat kis, lekerekített rózsaszín lény ül, valószínűleg nyálkalények.",
+    "Három mezőt, jobb felül, bal alul és jobb alul, élénkzöld moha emelt halmai borítják.",
+    "Zöld levelek lógnak le a felső szél mentén.",
+    "A fény hűvös és lágy."
+  ],
+  "Challenge_SpellsRevolt": [
+    "Két sereg néz szembe egymással sötét lilás kék mezőn éjjel, ferdén felülről nézve.",
+    "Bal felül körülbelül száz kis kék katona áll hosszú, ferde sorokban.",
+    "Jobb alul szürke alakokból álló, még nagyobb sereg áll összezsúfolva sorokban.",
+    "Előtte nagy szürke alak dől előre hosszú, vékony lábakon, széles, hegyes kalapban, és világító fehér fényben végződő botot tart előre.",
+    "Halvány burkolat látszik a bal felső sarokban, és élénkkék kristályok állnak jobb felül és alul mentén.",
+    "A fény tompa és hűvös."
+  ],
+  "Challenge_SpellsTotalWar": [
+    "Két sereg néz szembe egymással sötét lilás kék mezőn éjjel, ferdén felülről nézve.",
+    "Bal felül körülbelül száz kis kék katona áll hosszú, ferde sorokban.",
+    "Velük szemben az alsó részen sokkal nagyobb, több száz alakból álló sereg áll, sorokba zsúfolva és színek szerint csoportosítva.",
+    "A jobb széltől bal alul felé a csoportok színe szürke, vörös és fekete, narancssárga, sárga, zöld, kék, sötét lila és magenta.",
+    "Halvány burkolat látszik a bal felső sarokban, és élénkkék kristályok állnak jobb felül és alul mentén.",
+    "A fény tompa és hűvös."
+  ],
+  "Challenge_Spired": [
+    "Kis királyság halvány kőburkolaton, ferdén felülről nézve, mezői rombusz alakban, vékony fehér vonalakkal kijelölve.",
+    "Középen sötét lila vár áll magas, vékony középső toronnyal, amelyet öt alacsonyabb, hegyes torony vesz körül.",
+    "Négy sötét lila talapzat áll körülötte, a rombusz mindegyik sarkán egy, mindegyik kerek, sötétkék gömböt tart.",
+    "A felső a legnagyobb, az alsó a legkisebb.",
+    "A többi mező üres.",
+    "Sötét kékeslila fű veszi körül a burkolatot, élénkkék kristályokkal a felső sarkokban.",
+    "A fény hűvös és tompa."
+  ],
+  "Challenge_StoneRevolt": [
+    "Két sereg néz szembe egymással halvány szürke, poros talajon, ferdén felülről nézve.",
+    "Bal felül sötétbarna sereg áll: hat hosszú sor alak, tüskés rudakkal összekötve, és mellettük sorokban körülbelül negyven alacsony alak.",
+    "Kerek kőoszlopok és két dobozszerű, sötét vörösesbarna torony áll köztük.",
+    "Jobb alul szürke sereg, jóval több mint száz alak, tömörül sorokban.",
+    "Előtte nagy lény görnyed, szürke kőtömbökből építve, nehéz öklökkel.",
+    "Sötét sziklák fekszenek fent, és a színek majdnem szürkére kifakultak."
+  ],
+  "Challenge_StoneTotalWar": [
+    "Két sereg néz szembe egymással halvány szürke, poros talajon, ferdén felülről nézve.",
+    "Bal felül sötétbarna sereg áll: hat hosszú sor alak, tüskés rudakkal összekötve, és mellettük sorokban körülbelül negyven alacsony alak.",
+    "Kerek kőoszlopok és két dobozszerű, sötét vörösesbarna torony áll köztük.",
+    "Velük szemben az alsó részen sokkal nagyobb, több száz alakból álló sereg áll, sorokba zsúfolva és színek szerint csoportosítva.",
+    "A jobb széltől bal alul felé a csoportok színe szürke, vörös és fekete, narancssárga, sárga, zöld, kék, sötét lila és magenta.",
+    "A fény lapos és szürke."
+  ],
+  "Challenge_Terraforming": [
+    "Sötét tengerészkék, halványan pettyes háttér, bal felül egyetlen kerek jelvénnyel.",
+    "A jelvény sötét kékeszöld, világosabb szegéllyel.",
+    "Rajta széles, halványkék sáv hajlik át ívben balról.",
+    "A jobb alsó részén kis, halványkék és sötét kékeszöld négyzetekből álló kockás folt van.",
+    "A jelvény jobb oldala alatt kis, fekete, lekerekített címke fehéren 99x feliratot mutat.",
+    "A tér többi része üres és sötét, a teteje közelében kicsit világosabb.",
+    "Mezők, épületek vagy csapatok nem látszanak."
+  ],
+  "Challenge_TheWall": [
+    "Királyság halvány szürke talajból álló, emelt, négyzet alakú emelvényen, ferdén felülről nézve, mezőit vékony zöld vonalak jelölik.",
+    "Magas, sötét vörösesbarna téglafalak ereszkednek le a széleiről.",
+    "Három mezőn sötétszürke kő erődök állnak, mindegyik négyzet alakú tömb boltíves ajtónyílással és mellette két kis kerek toronnyal.",
+    "Az egyik erőd fent áll, egy jobbra és egy bal alul.",
+    "A középtől balra kis halvány kő erőd áll alacsony, fogazott falakkal egy nyitott udvar körül.",
+    "Szürke talaj fekszik a falakon túl, és a színek szürkére és sötétvörösre kifakultak."
+  ],
+  "Challenge_TimeRevolt": [
+    "Két sereg néz szembe egymással halvány lila csempékből álló padlón, finom rácsban, ferdén felülről nézve.",
+    "Bal felül körülbelül száz lila csapat áll laza tömegben, magas, kalapos magenta alakok, vegyesen alacsony, kerek, sötét alakokkal.",
+    "Jobb alul szürke sereg áll hosszú, ferde sorokban.",
+    "Előtte nagy szürke robot áll hegyes kalapban, két kis szemmel, nehéz karokkal és kerek óralappal a mellkasán.",
+    "Nagy, világító, fehér szegélyű lila kockák állnak fent, a jobb szélen és bal alul.",
+    "A fény lágy és egyenletes."
+  ],
+  "Challenge_TimeTotalWar": [
+    "Két sereg néz szembe egymással halvány lila csempékből álló padlón, finom rácsban, ferdén felülről nézve.",
+    "Bal felül körülbelül száz lila csapat áll laza tömegben, magas, kalapos magenta alakok, vegyesen alacsony, kerek, sötét alakokkal.",
+    "Velük szemben az alsó részen sokkal nagyobb, több száz alakból álló sereg áll, sorokba zsúfolva és színek szerint csoportosítva.",
+    "A jobb széltől bal alul felé a csoportok színe szürke, vörös és fekete, narancssárga, sárga, zöld, kék, sötét lila és magenta.",
+    "Nagy, világító, fehér szegélyű lila kockák állnak fent és a jobb szélen."
+  ],
+  "Challenge_TimeTraveler": [
+    "Királyság halvány lila csempékből álló padlón, finom rácsban, ferdén felülről nézve, vékony fehér vonalakkal jelölt, széles mezőrácson.",
+    "Középen kis négyzet alakú lila épület áll, mindegyik elülső falán kerek óralappal.",
+    "Körülötte gyűrűben nyolc magas lila félhold áll, mindegyik alacsony, sötét talapzatból emelkedik, a két csúcsa felül van.",
+    "Köztük körülbelül tizenhat keskeny, sötét keret áll, némelyikben lila folyadékkal teli csövek vannak, és a padlón kis sötét nyilak mutatnak jobb felfelé.",
+    "A fény lágy és egyenletes."
+  ],
+  "Challenge_Tomeland": [
+    "Kis királyság halvány lila csempékből álló padlón, ferdén felülről nézve, kilenc mezője rombusz alakban, vékony fehér vonalakkal kijelölve.",
+    "A bal felső mezőn kis négyzet alakú lila épület áll, mindegyik elülső falán kerek óralappal.",
+    "A középső mezőn hat kis, zömök vörös lény van, a többi mező üres.",
+    "Alul kártyákból álló sor fut, a szélek levágják.",
+    "Két zöld kártyán Clone áll, fehér, csavarodott létrával, és Procreate, fehér fával.",
+    "Egy kék kártyán Swords áll, halványkék pengével, és egy negyedik kék kártyát levágnak."
+  ],
+  "Challenge_TotalDefense": [
+    "Királyság halvány rózsaszín, krémszínnel csíkozott nagy, rombusz alakú talajfolton, ferdén felülről nézve, poros narancssárga síkságon.",
+    "A mezőit vékony zöld és fehér vonalak jelölik, és a rács kifut a bal szélen.",
+    "Minden látható mezőn hat homokbarna katonából álló osztag áll két sorban, mindegyik sötétbarna pajzsot tart.",
+    "Hat osztag látszik teljesen, és két további levágva.",
+    "A középső osztag fölött fehér 10-es szám lebeg.",
+    "Néhány kis kavics pöttyözi a síkságot, és a fény meleg és fényes."
+  ],
+  "Challenge_TrebuchetValley": [
+    "Kis királyság halvány szürke, poros talajon, ferdén felülről nézve, kilenc mezője rombusz alakban, vékony zöld vonalakkal kijelölve.",
+    "Középen kis halvány kő erőd áll alacsony, fogazott falakkal egy nyitott udvar körül, és lépcsővel egy boltíves kapuhoz.",
+    "Négy fa katapult áll körülötte, a bal felső, jobb felső, bal alsó és jobb alsó mezőn.",
+    "Mindegyiknek hosszú, sötét gerendája van egy függőleges kereten, a bal végéről halvány súly lóg.",
+    "A többi mező üres, és a színek szürkére és sötétbarnára kifakultak."
+  ],
+  "Challenge_Unification": [
+    "Királyság zúzmarás síkságon, ferdén felülről nézve, kilenc mezőjét vékony sötétzöld vonalak jelölik, és mindegyik csapatokkal van tele.",
+    "Hét mező mindegyikén körülbelül harminc kis sötét, kék szélű alakból álló szoros tömb áll.",
+    "A jobb felső mezőn körülbelül nyolcvan élénkebb kék alakból álló sűrűbb tömeg áll.",
+    "A bal alsó mezőn körülbelül nyolc kék lovas van lovon, hosszú lándzsákat tartva.",
+    "Sötét szürkészöld, kavargó mintákkal faragott sziklák fekszenek a mezők körül.",
+    "Hópelyhek sodródnak a levegőben, és a fény hideg és halvány."
+  ],
+  "Challenge_Universe25": [
+    "Királyság poros narancssárga síkságon, ferdén felülről nézve, mezőit vékony fehér vonalak jelölik egy széles, halvány rózsaszín talajsáv fölött.",
+    "Négy mezőn mindenütt körülbelül tizenkét kis homokbarna, vékony farkú patkány van: egy fent, kettő jobbra és egy bal alul.",
+    "A köztük lévő mezők üresek.",
+    "Sötétbarna épület egy része látszik a bal szélen, levágva.",
+    "Barna zsákok és sziklák halma fekszik fent.",
+    "A fény meleg és fényes."
+  ],
+  "Gachaland": [
+    "Kis királyság halvány szürke, poros talajon, ferdén felülről nézve, kilenc mezője rombusz alakban, vékony zöld vonalakkal kijelölve.",
+    "Középen kis halvány kő erőd áll alacsony, fogazott falakkal egy nyitott udvar körül.",
+    "Négy élénk oszlop áll körülötte, minden oldalon egy.",
+    "Mindegyik rövid, lekerekített és élénksárga, tetején halványsárgával pettyezett zöld kupola.",
+    "A kupola alatt sötétkék és krémszínű sáv fut, mindkettő az elején hegyben lefelé hajlik.",
+    "A többi mező üres, és az oszlopok kiemelkednek a szürke talajból."
+  ]
+}

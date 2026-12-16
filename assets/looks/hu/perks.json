@@ -1,0 +1,572 @@
+{
+  "Admiral": [
+    "Széles, homokbarna kalap hosszú, lapos karimával és csúcsos kupolával.",
+    "Vékony, ívelt vonal húzódik a tetején.",
+    "Sötétbarna, nyolcszögű jelvényen van, rézszínű szegéllyel."
+  ],
+  "Aggressive": [
+    "Két halványkék fegyver, X alakban keresztezve.",
+    "A jobb felső sarok felé nyúlónak széles feje van.",
+    "Acélkék, nyolcszögű jelvényen fekszenek, halványkék szegéllyel."
+  ],
+  "Agile": [
+    "Két élénk magenta nyílhegy jobbra mutat, egymás mögött.",
+    "Három kicsi, üres négyzet van körülöttük.",
+    "A jelvény sötét lila, nyolcszögű, magenta szegéllyel."
+  ],
+  "Agricultural": [
+    "Ciánkék, egyenesen felfelé mutató nyíl, amely három sor lapos tömbből emelkedik ki, egy hosszú alapvonalon.",
+    "A jelvény nagyon sötét kékeszöld, nyolcszögű."
+  ],
+  "Ambitious": [
+    "Halvány szürkészöld, alul széles domb, a tetején egy kicsi, kiemelkedő tömbbel.",
+    "Kis pontozott rombuszok vannak körülötte.",
+    "A jelvény sötét szürkészöld, négy lekerekített karéjjal."
+  ],
+  "Arcane": [
+    "Élénkkék alak hosszú köntösben, kerek fejjel és szélesre tárt karokkal.",
+    "Vékony sugarak törnek ki a testéből minden irányba.",
+    "A jelvény sötét tengerészkék, nyolcszögű."
+  ],
+  "Armored": [
+    "Lekerekített rézszínű sisak, amelynek elején függőleges rudakból álló rács van.",
+    "Homokbarna fénysáv fut le a bal oldalán.",
+    "Sötétbarna, nyolcszögű jelvényen van, rézszínű szegéllyel."
+  ],
+  "Authoritarian": [
+    "Rózsaszín rombusz, kis pontok gyűrűjében, bal felül.",
+    "Lent és jobbra két vékony rózsaszín vonal keresztezi egymást derékszögben.",
+    "A jelvény sötét szilvaszínű, nyolcszögű."
+  ],
+  "Ballisteer": [
+    "Fakó szürke, függőleges oszlop lekerekített tetővel és kiszélesedő talppal.",
+    "Két lapos rúdon áll.",
+    "A jelvény szénszürke, nyolcszögű, a jele alig látszik."
+  ],
+  "Banisher": [
+    "Nagy rózsaszín X.",
+    "Kis rózsaszín rombuszok vannak szétszórva körülötte.",
+    "A jelvény sötét szilvaszínű, nyolcszögű."
+  ],
+  "Benevolent": [
+    "Két ciánkék madár néz egymással szembe, felemelt szárnyakkal, mindkettő egy rövid ágon áll.",
+    "Egy kis szív és egy lapos rúd van fölöttük.",
+    "A jelvény nagyon sötét kékeszöld, nyolcszögű."
+  ],
+  "Blighted": [
+    "Öt élénkvörös, üres négyzet, különböző méretűek, a bal felsőtől a jobb alsó sarokig szétszórva.",
+    "A jelvény sötét vörösesbarna, nyolcszögű."
+  ],
+  "Brewer": [
+    "Széles, fakó szürke fazék, a tetején átlósan fekvő hosszú lapáttal.",
+    "Két kis kereszt lebeg fölötte.",
+    "A jelvény szénszürke, nyolcszögű, a jele alig látszik."
+  ],
+  "Brutal": [
+    "Valószínűleg élénk magenta, ökölbe szorított kéz, begörbített ujjaival bal alul.",
+    "Két hegyes tüske emelkedik ki belőle, a bal felső és a jobb felső sarok felé.",
+    "A jelvény sötét lila, nyolcszögű, magenta szegéllyel."
+  ],
+  "Butcher": [
+    "Élénkvörös, szögletes rúna.",
+    "Három vízszintes vonal fut jobbra egy magas, függőleges vonásból, és a felső kettő a végén lehajlik.",
+    "A jelvény sötét vörösesbarna, nyolcszögű."
+  ],
+  "Castellan": [
+    "Halványkék vár, középen csúcsos toronnyal, két oldalán széles falakkal.",
+    "Az alján boltíves ajtónyílás van.",
+    "A jelvény sötét palaszürke, nyolcszögű."
+  ],
+  "Cold": [
+    "Halványkék, kavargó, megtört és szaggatott vonalak, amelyek átlósan keresztezik a lapot.",
+    "A jelvény acélkék, nyolcszögű, halványkék szegéllyel."
+  ],
+  "Cultist": [
+    "Élénkvörös rúna egymásra rakott szögletes vonásokból, felül egy kicsi, nyitott dobozzal, alul egy széles rúddal.",
+    "A jelvény sötét vörösesbarna, nyolcszögű."
+  ],
+  "Defensive": [
+    "Valószínűleg halványkék, kerek pajzs, a közepén sötét gyűrűvel.",
+    "Szaggatott tüskék állnak a felső szélén.",
+    "A jelvény acélkék, nyolcszögű, halványkék szegéllyel."
+  ],
+  "Destructive": [
+    "Valószínűleg élénk rózsaszín villám, szaggatott szélekkel, Z alakban cikcakkozva.",
+    "Két kicsi, üres négyzet van mellette.",
+    "A jelvény sötét lila, nyolcszögű, magenta szegéllyel."
+  ],
+  "Diabolical": [
+    "Élénkvörös, négyzet alakú gyűrű, a közepén egy kis négyzettel.",
+    "Két függőleges vonás emelkedik a tetejéről, az aljuknál összekötve.",
+    "A jelvény sötét vörösesbarna, nyolcszögű."
+  ],
+  "Draculian": [
+    "Élénkvörös rúna: felül nyitott doboz, benne cikcakk.",
+    "Három vonás emelkedik fölötte, és két rövid vonás lóg alatta.",
+    "A jelvény sötét vörösesbarna, nyolcszögű."
+  ],
+  "Ecofriendly": [
+    "Világoszöld spirál egy széles, ívelt ív fölött.",
+    "Rövid, függőleges zöld vonások sorai töltik ki alatta a helyet.",
+    "A jelvény olajzöld, nyolcszögű."
+  ],
+  "Eldritch": [
+    "Szabálytalan, élénkkék foltok, a bal felsőtől a jobb alsó sarokig szétszórva.",
+    "A szélük szaggatott.",
+    "A jelvény sötét tengerészkék, nyolcszögű."
+  ],
+  "Electric": [
+    "Szaggatott, elágazó, élénkkék sáv, amely fentről lefelé fut.",
+    "Kis szikrák szóródnak körülötte.",
+    "A jelvény sötét tengerészkék, nyolcszögű."
+  ],
+  "Elevated": [
+    "Halványkék alakzat, amely lapos, ívelt aljból két magas, begörbülő csúcsba emelkedik.",
+    "Rövid, lapos vonások állnak ki mindkét oldalán.",
+    "A jelvény sötét palaszürke, nyolcszögű."
+  ],
+  "Elven": [
+    "Világoszöld csúcsív két magas lábon.",
+    "Kis, leveles csomók vannak a felső sarkainál.",
+    "A jelvény olajzöld, nyolcszögű."
+  ],
+  "EmptyPerk": [
+    "Halvány kékesszürke kérdőjel.",
+    "Majdnem fekete, nyolcszögű jelvényen van, szürke szegéllyel."
+  ],
+  "Entrepreneur": [
+    "Halványkék, nyolcszögű érme vastag szegéllyel.",
+    "Átlós kereszt van az előlapján.",
+    "A jelvény sötét palaszürke, nyolcszögű."
+  ],
+  "Exiler": [
+    "Élénk rózsaszín négyzetek X alakban, a közepén egy kis üres gyűrűvel.",
+    "A jelvény sötét lila, nyolcszögű, magenta szegéllyel."
+  ],
+  "Expander": [
+    "Rózsaszín, lekerekített alakzat, a közepén sötét kulcslyukkal, egy nyolcszögű keretben.",
+    "Kis nyilak mutatnak balra és jobbra, és apró rombuszok veszik körül.",
+    "A jelvény sötét szilvaszínű, nyolcszögű."
+  ],
+  "Expansionism": [
+    "Halványkék zászló vékony rúdon, a zászló jobbra mutat.",
+    "A rúd egy rövid, lapos talpon áll.",
+    "A jelvény sötét palaszürke, nyolcszögű."
+  ],
+  "Explosive": [
+    "Élénkvörös, lekerekített edény, a közepén üres négyzettel, fölötte fedéllel.",
+    "Három kicsi, üres négyzet van ívben a teteje fölött.",
+    "A jelvény sötét vörösesbarna, nyolcszögű."
+  ],
+  "Farsighted": [
+    "Ciánkék, kampós alakzat balra, és jobbra egy ívelt, rövid vonalakkal keresztezett ív.",
+    "Mindkettő két lapos vonalon áll.",
+    "A jelvény nagyon sötét kékeszöld, nyolcszögű."
+  ],
+  "Fixer": [
+    "Narancssárga és sárga alakzat, ferde bordákból.",
+    "Felül két lekerekített csúcsra, alul két rövid lábra válik szét.",
+    "A jelvény sötét aranysárga, nyolcszögű."
+  ],
+  "Fortifier": [
+    "Halványkék várbástya csipkés tetővel.",
+    "Két kis sötét ablak van az előlapján, az alján pedig boltíves ajtónyílás.",
+    "A jelvény sötét palaszürke, nyolcszögű."
+  ],
+  "Gardener": [
+    "Sok kis világoszöld hajtás szóródik szét az egész lapon, az alja felé sűrűbben.",
+    "A jelvény olajzöld, nyolcszögű."
+  ],
+  "Goon": [
+    "Narancssárga és sárga, vigyorgó arc dühösen ferde szemöldökkel.",
+    "Széles, fogakkal teli száj húzódik az alsó felén.",
+    "A jelvény sötét aranysárga, nyolcszögű."
+  ],
+  "Healer": [
+    "Világoszöld fa négyzetes, lekerekített koronával.",
+    "Rövid törzse alul szétterülő gyökerekre válik.",
+    "A jelvény olajzöld, nyolcszögű."
+  ],
+  "Heir": [
+    "Narancssárga és sárga korona, a közepén magas csúccsal.",
+    "Alatta egy kis négyzet és egy szem alakú jel van.",
+    "A jelvény sötét aranysárga, nyolcszögű."
+  ],
+  "Holy": [
+    "Kis halványkék alak kerek fejjel és szétnyújtott karokkal.",
+    "A feje mögött rövid sugarakkal körülvett gyűrű emelkedik.",
+    "A jelvény sötét palaszürke, nyolcszögű."
+  ],
+  "Horologist": [
+    "Élénk rózsaszín pipa a közepén.",
+    "Kis rózsaszín jelek gyűrűt alkotnak körülötte.",
+    "A jelvény sötét lila, nyolcszögű, magenta szegéllyel."
+  ],
+  "Hunter": [
+    "Öt rövid, függőleges szürke rúd sora három hosszú, lapos vonal fölött.",
+    "A jelvény szénszürke, nyolcszögű, a jele alig látszik."
+  ],
+  "Hurler": [
+    "Három szürke, lekerekített kő, különböző méretűek.",
+    "Egy kicsi van felül, egy nagy ovális jobbra, és egy közepes bal alul.",
+    "A jelvény szénszürke, nyolcszögű."
+  ],
+  "Immigrant": [
+    "Halványkék balta, bal felül széles, ívelt fejjel.",
+    "A nyele jobb alulra fut le.",
+    "A jelvény acélkék, nyolcszögű, halványkék szegéllyel."
+  ],
+  "Impervious": [
+    "Három függőleges szürke lap, balra a legmagasabb, jobbra a legalacsonyabb.",
+    "Egy L alakú sarokban állnak.",
+    "A jelvény szénszürke, nyolcszögű."
+  ],
+  "Incendiary": [
+    "Szürke láng néhány hegyes csúccsal, amely lekerekített aljból emelkedik.",
+    "A jelvény szénszürke, nyolcszögű, a jele alig látszik."
+  ],
+  "Ingenious": [
+    "Négy halványkék, körvonalas lap, kétszer kettes rácsban.",
+    "A bal felső lapon pipa van, a jobb felsőnek levágott sarka van.",
+    "A jelvény sötét palaszürke, nyolcszögű."
+  ],
+  "Innovator": [
+    "Homokbarna és rézszínű villanykörte, belül sötét izzószállal.",
+    "Alatta rövid, bordázott talp van, az oldalait ívelt vonalak keretezik.",
+    "Sötétbarna, nyolcszögű jelvényen van, rézszínű szegéllyel."
+  ],
+  "Invoker": [
+    "Szaggatott, élénk magenta alakzat, tömbökre törve, alul szélesebb, mint felül.",
+    "A jelvény sötét lila, nyolcszögű, magenta szegéllyel."
+  ],
+  "Jurassic": [
+    "Szaggatott, halványkék alakzat megtört vízszintes sávokból, szélesebb, mint amilyen magas.",
+    "A jelvény acélkék, nyolcszögű, halványkék szegéllyel."
+  ],
+  "Khan": [
+    "Valószínűleg halványkék lófej, balra néz.",
+    "A füle felül felfelé mutat, a nyaka jobb alulra ível.",
+    "A jelvény acélkék, nyolcszögű, halványkék szegéllyel."
+  ],
+  "Leader": [
+    "Halványkék zászló, amely egy magas rúdról lóg.",
+    "Egy kisebb, lekerekített alakzat van a rúd jobb alsó oldalán.",
+    "A jelvény acélkék, nyolcszögű, halványkék szegéllyel."
+  ],
+  "Leftist": [
+    "Rózsaszín kúp, amely balról jobbra szélesedik, és egy magas, függőleges rúdnál ér véget.",
+    "Kis rózsaszín pontok veszik körül.",
+    "A jelvény sötét szilvaszínű, nyolcszögű."
+  ],
+  "Lucky": [
+    "Halványkék, körvonalas doboz, az elején kis retesszel.",
+    "Egy szélesebb tömb ül a tetején, és egy lefelé mutató háromszög van fölötte.",
+    "A jelvény sötét palaszürke, nyolcszögű."
+  ],
+  "Lunatic": [
+    "Rózsaszín rombusz körvonal, a közepén lekerekített alakzattal, amelyet sötét ív jelöl.",
+    "Apró rombuszok vannak a sarkai közelében.",
+    "A jelvény sötét szilvaszínű, nyolcszögű."
+  ],
+  "Mad": [
+    "Homokbarna és rézszínű lény, egyenesen ül egy lapos talapzaton, feje hátraszegve.",
+    "Rövid vonalak áradnak a fejéből jobbra.",
+    "Sötétbarna, nyolcszögű jelvényen van, rézszínű szegéllyel."
+  ],
+  "Manipulative": [
+    "Élénk magenta, boltíves alakzat, az alsó szélén hosszú cseppekkel.",
+    "Két sötét lyuk van a bal oldala közelében.",
+    "A jelvény sötét lila, nyolcszögű, magenta szegéllyel."
+  ],
+  "Martyr": [
+    "Élénkvörös, T alakú figura, fölötte négyzet alakú fejjel, alatta lapos talppal.",
+    "Kis piros pontok vannak a karjai mellett.",
+    "A jelvény sötét vörösesbarna, nyolcszögű."
+  ],
+  "Mauler": [
+    "Ciánkék rombusz vízszintes csíkokból, a közepén élénkzöld sávval.",
+    "A jelvény nagyon sötét kékeszöld, nyolcszögű."
+  ],
+  "Moderate": [
+    "Valószínűleg rózsaszín mérleg, megbillenve.",
+    "Az oszlopa egy alacsony dombon áll, a karja jobbra felfelé lejt.",
+    "Mindkét vége alatt lapos serpenyő lóg, a bal alacsonyabban.",
+    "A jelvény sötét szilvaszínű, nyolcszögű."
+  ],
+  "MultiplayerAuthoritarian": [
+    "Halvány szürkészöld rombusz bal felül.",
+    "Lent és jobbra két vonal keresztezi egymást derékszögben.",
+    "A jelvény sötét szürkészöld, négy lekerekített karéjjal."
+  ],
+  "MultiplayerExpander": [
+    "Halvány szürkészöld, lekerekített alakzat, a közepén sötét kulcslyukkal, egy nyolcszögű keretben.",
+    "A jelvény sötét szürkészöld, négy lekerekített karéjjal."
+  ],
+  "MultiplayerHardy": [
+    "Halvány szürkészöld doboz, a közepén sötét sávval, a tetején kiemelkedő tömbbel.",
+    "A jelvény sötét szürkészöld, négy lekerekített karéjjal."
+  ],
+  "MultiplayerLeftist": [
+    "Halvány szürkészöld kúp, amely balról jobbra szélesedik, és egy magas, függőleges rúdnál ér véget.",
+    "A jelvény sötét szürkészöld, négy lekerekített karéjjal."
+  ],
+  "MultiplayerModerate": [
+    "Valószínűleg halvány szürkészöld mérleg, megbillenve.",
+    "Az oszlopa egy alacsony dombon áll, a karja jobbra felfelé lejt.",
+    "Mindkét vége alatt egy serpenyő lóg.",
+    "A jelvény sötét szürkészöld, négy lekerekített karéjjal."
+  ],
+  "MultiplayerVerticalist": [
+    "Halvány szürkészöld rombusz, amelyet középen rés oszt ketté.",
+    "A felső fele felfelé, az alsó fele lefelé mutat.",
+    "A jelvény sötét szürkészöld, négy lekerekített karéjjal."
+  ],
+  "Mystic": [
+    "Élénkkék csákány, amely bal alulról jobb felülre ferdén áll.",
+    "Hullámos kacskaringók tekeredenek a feje körül.",
+    "A jelvény sötét tengerészkék, nyolcszögű."
+  ],
+  "Nationalist": [
+    "Rózsaszín téglalap, a közepén sötét rombusz körvonallal, benne egy fényes ponttal.",
+    "Kis rózsaszín keresztek veszik körül.",
+    "A jelvény sötét szilvaszínű, nyolcszögű."
+  ],
+  "Nurturer": [
+    "Halványkék, lekerekített alakzat, a közepén pontokból álló gyűrűvel.",
+    "Cseppek lógnak a bal alsó széléről.",
+    "A jelvény sötét palaszürke, nyolcszögű."
+  ],
+  "Oligarch": [
+    "Nagy narancssárga alak magasra emelt karokkal.",
+    "Hat kis pálcika-emberke áll alatta két sorban.",
+    "A jelvény sötét aranysárga, nyolcszögű."
+  ],
+  "Opportunist": [
+    "Homokbarna és rézszínű arc, hosszú, egyenes hajjal keretezve.",
+    "Sötét, összehúzott szeme és egyenes szája van.",
+    "Sötétbarna, nyolcszögű jelvényen van, rézszínű szegéllyel."
+  ],
+  "Pagan": [
+    "Élénkvörös, felemelt kéz négy széttárt ujjal.",
+    "Sötét rés keresztezi a tenyerét, és egy kis pont van tőle jobbra.",
+    "A jelvény sötét vörösesbarna, nyolcszögű."
+  ],
+  "Patron": [
+    "Két narancssárga kéz körülfog egy kerek érmét, amelyen S betű van.",
+    "A jelvény sötét aranysárga, nyolcszögű."
+  ],
+  "Peddler": [
+    "Kerek, narancssárga és sárga gömb, sötét jelekkel a felületén.",
+    "Rövid állványon áll, lapos talppal.",
+    "A jelvény sötét aranysárga, nyolcszögű."
+  ],
+  "Persistent": [
+    "Halványkék négyszögletes hurok, egyetlen vonallal rajzolva.",
+    "A jobb alsó sarkában jobbra mutató nyílhegyben végződik.",
+    "A jelvény sötét palaszürke, nyolcszögű."
+  ],
+  "Physicist": [
+    "Egy pár élénk magenta védőszemüveg két négyzet alakú lencsével.",
+    "Egy pánt ível át a tetején.",
+    "A jelvény sötét lila, nyolcszögű, magenta szegéllyel."
+  ],
+  "Planner": [
+    "Narancssárga, körvonalas érme, amelyen S betű van.",
+    "Két lapos ovális tetején nyugszik.",
+    "A jelvény sötét aranysárga, nyolcszögű."
+  ],
+  "Politician": [
+    "Kis halványkék alak kerek fejjel, egy szónoki emelvény mögött áll.",
+    "Az emelvény széles, lapos talapzaton áll.",
+    "A jelvény sötét palaszürke, nyolcszögű."
+  ],
+  "Pollinator": [
+    "Három kis világoszöld alak kerek fejjel és rövid lábbal.",
+    "A bal alsó a legnagyobb.",
+    "A jelvény olajzöld, nyolcszögű."
+  ],
+  "Prodigious": [
+    "Halványkék, sekély tál lapos talpon.",
+    "Vékony, függőleges vonalak emelkednek ki belőle.",
+    "A jelvény sötét palaszürke, nyolcszögű."
+  ],
+  "Progressive": [
+    "Három homokbarna és rézszínű háromszög egymás fölött, mind felfelé mutat.",
+    "Sötétbarna, nyolcszögű jelvényen vannak, rézszínű szegéllyel."
+  ],
+  "Protector": [
+    "Ciánkék pajzs, a felső szélén két csúccsal.",
+    "Csíkok futnak át az alsó részén.",
+    "A jelvény nagyon sötét kékeszöld, nyolcszögű."
+  ],
+  "Quick": [
+    "Két halványkék, lekerekített alakzat emelkedik ferdén jobbra felfelé.",
+    "Mindkettő mögött, balra rövid csíkok húzódnak.",
+    "A jelvény sötét palaszürke, nyolcszögű."
+  ],
+  "Ranger": [
+    "Kis homokbarna és rézszínű alak csúcsos csuklyában, terpeszben áll.",
+    "A karjait kinyújtva egy hosszú rudat tart a teste előtt.",
+    "Sötétbarna, nyolcszögű jelvényen van, rézszínű szegéllyel."
+  ],
+  "Rebellious": [
+    "Két halványkék, ívelt penge X alakban keresztezve, a nyelük alul van.",
+    "A jelvény acélkék, nyolcszögű, halványkék szegéllyel."
+  ],
+  "Recruiter": [
+    "Ciánkék, kampós alakzat és egy rövid penge V alakban találkozik.",
+    "Alattuk rudakból álló kis talp van.",
+    "A jelvény nagyon sötét kékeszöld, nyolcszögű."
+  ],
+  "Reptilian": [
+    "Halványkék fej balra néz, csúcsos tetővel és sötét szemfoltokkal.",
+    "Apró pöttyök futnak le a jobb oldalán.",
+    "A jelvény acélkék, nyolcszögű, halványkék szegéllyel."
+  ],
+  "Resilient": [
+    "Halványkék serleg csipkés peremmel.",
+    "Rövid száron és széles talpon áll.",
+    "A jelvény sötét palaszürke, nyolcszögű."
+  ],
+  "Ruthless": [
+    "Szaggatott, élénkkék szilánkok terülnek el fentről lefelé, sötét rések szakítják meg őket.",
+    "A jelvény sötét tengerészkék, nyolcszögű."
+  ],
+  "Scavenger": [
+    "Két halványkék téglatömb, a bal magasabb.",
+    "Egyenetlen, függőleges tüskék emelkednek a tetejükön.",
+    "A jelvény sötét palaszürke, nyolcszögű."
+  ],
+  "Scholar": [
+    "Élénkkék alakzat, felül széles és szaggatott, lent hosszú csúcsba keskenyedik.",
+    "A jelvény sötét tengerészkék, nyolcszögű."
+  ],
+  "Scientific": [
+    "Valószínűleg homokbarna és rézszínű egér jobbra néz, két lekerekített füllel.",
+    "A teste balra nyúlik el, és vékony farokban végződik.",
+    "Sötétbarna, nyolcszögű jelvényen van, rézszínű szegéllyel."
+  ],
+  "Scrollmaster": [
+    "Élénkkék, kigöngyölt tekercs, felkunkorodó szélekkel.",
+    "Sötét írásvonalak borítják az előlapját.",
+    "A jelvény sötét tengerészkék, nyolcszögű."
+  ],
+  "Seasoned": [
+    "Két rózsaszín háromszög egymás fölött, mindkettő felfelé mutat, és egy lapos rúdon nyugszik.",
+    "Kis rombuszok veszik körül őket.",
+    "A jelvény sötét szilvaszínű, nyolcszögű."
+  ],
+  "Seer": [
+    "Élénkkék folt, amely bal felülről jobb alulra ferdén áll.",
+    "Vékony csíkok húzódnak az alsó széléről.",
+    "A jelvény sötét tengerészkék, nyolcszögű."
+  ],
+  "Sentinel": [
+    "Ciánkék ovális, vékony vonalak gyűrűjében.",
+    "Egy jobbra mutató nyíl van benne.",
+    "A jelvény nagyon sötét kékeszöld, nyolcszögű."
+  ],
+  "Smuggler": [
+    "Narancssárga és sárga alak széles karimájú kalapban és hosszú kabátban.",
+    "Egy kis pajzs mögött áll, amelyen két T alakú jel van.",
+    "A jelvény sötét aranysárga, nyolcszögű."
+  ],
+  "Sorcerous": [
+    "Élénkkék, ívelt vonások gyűrűben kavarognak.",
+    "Egy tüskés alakzat van felül, középen.",
+    "A jelvény sötét tengerészkék, nyolcszögű."
+  ],
+  "Spreader": [
+    "Szabálytalan, világoszöld, függőleges csíkok és foltok.",
+    "Kis pontok sora fut az alján.",
+    "A jelvény olajzöld, nyolcszögű."
+  ],
+  "Stubborn": [
+    "Három ciánkék pont háromszög alakban balra.",
+    "Egy szögletes 3-as számjegy áll tőlük jobbra.",
+    "A jelvény nagyon sötét kékeszöld, nyolcszögű."
+  ],
+  "Sturdy": [
+    "Szürke téglafal eltolt sorokban.",
+    "A jelvény szénszürke, nyolcszögű, a jele alig látszik."
+  ],
+  "Summoner": [
+    "Élénkvörös, négyzet alakú keret, benne két kis üres négyzettel.",
+    "Cseppek futnak le az alsó széléről.",
+    "A jelvény sötét vörösesbarna, nyolcszögű."
+  ],
+  "Swift": [
+    "Halványkék, kerek alakzat középen, benne sötét kampóval.",
+    "Megtört, ívelt vonalak veszik körül.",
+    "A jelvény sötét palaszürke, nyolcszögű."
+  ],
+  "Tactician": [
+    "Szürke gyűrűk egy kis spirál körül a közepén.",
+    "A külső gyűrűk ívekre vannak törve.",
+    "A jelvény szénszürke, nyolcszögű, a jele alig látszik."
+  ],
+  "Tamer": [
+    "Világoszöld foltok terülnek szét egy kis gyűrű körül a közepén.",
+    "A szélük szaggatott.",
+    "A jelvény olajzöld, nyolcszögű."
+  ],
+  "Tenacious": [
+    "Világoszöld, szögletes alakzatok két sorban.",
+    "Egy kis pohár alakú jel van bal felül.",
+    "A jelvény olajzöld, nyolcszögű."
+  ],
+  "Thorough": [
+    "Valószínűleg halványkék kalapács, megdöntve.",
+    "A feje a tetején fut a bal felső saroktól jobbra, a nyele pedig bal alulra lejt.",
+    "A jelvény sötét palaszürke, nyolcszögű."
+  ],
+  "Toxic": [
+    "Világoszöld béka szemből nézve, kerek testét sötét foltok borítják.",
+    "Két nagy, gyűrű alakú szem dülled ki a feje tetején.",
+    "A jelvény olajzöld, nyolcszögű."
+  ],
+  "Trashy": [
+    "Göcsörtös, homokbarna és rézszínű halom néhány sötét folttal.",
+    "Apró pöttyök szóródnak körülötte.",
+    "Sötétbarna, nyolcszögű jelvényen van, rézszínű szegéllyel."
+  ],
+  "Tycoon": [
+    "Valószínűleg egy gazdag férfi arca: ferde sárga kalap széles karimán, alatta négyzet alakú monokli, és felkunkorodó narancssárga bajusz.",
+    "Vékony sétabot áll a jobb oldalán.",
+    "A jelvény sötét aranysárga, nyolcszögű."
+  ],
+  "Vain": [
+    "Halvány szürkészöld, ovális keret, benne arc sötét szemekkel és nyitott szájjal.",
+    "Kis pontozott rombuszok veszik körül.",
+    "A jelvény sötét szürkészöld, négy lekerekített karéjjal."
+  ],
+  "Valiant": [
+    "Valószínűleg ciánkék csizma, egyenesen áll, orra balra mutat.",
+    "Rövid, vízszintes vonalak húzódnak tőle jobbra és alatta.",
+    "A jelvény nagyon sötét kékeszöld, nyolcszögű."
+  ],
+  "Verticalist": [
+    "Rózsaszín rombusz, amelyet középen rés oszt ketté.",
+    "A felső fele felfelé, az alsó fele lefelé mutat, és kis pontok veszik körül.",
+    "A jelvény sötét szilvaszínű, nyolcszögű."
+  ],
+  "Vigilant": [
+    "Nagy, halvány szürkészöld, lekerekített pajzs, sötétebb pontokkal szegélyezve.",
+    "Kis pontozott rombuszok vannak körülötte.",
+    "A jelvény sötét szürkészöld, négy lekerekített karéjjal."
+  ],
+  "Warden": [
+    "Szürke torony csipkés tetővel, széles, lapos talapzaton áll.",
+    "A jelvény szénszürke, nyolcszögű, a jele alig látszik."
+  ],
+  "Wise": [
+    "Lekerekített, élénk magenta alakzat, íves tetővel.",
+    "Kis négyzet alakú lyukak vannak benne, kettő felül és kettő alul.",
+    "A jelvény sötét lila, nyolcszögű, magenta szegéllyel."
+  ],
+  "Wrathful": [
+    "Halványkék madár, mindkét szárnya magasra emelve.",
+    "Egy rövid, lapos talapzaton áll.",
+    "A jelvény sötét palaszürke, nyolcszögű."
+  ]
+}

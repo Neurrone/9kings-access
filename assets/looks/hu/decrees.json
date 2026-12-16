@@ -1,0 +1,629 @@
+{
+  "Abrakadabra": [
+    "Sötétlila kerek jelvény, közepén halványlila körvonalú jellel.",
+    "A jel lekerekített keret, a tetején kis hurokkal, mindkét oldalán rövid csúcsokkal és üres középpel."
+  ],
+  "Agronomy": [
+    "Nagyon sötét, kékeszöld kerek jelvény, közepén élénk türkiz csírával.",
+    "Két levél terül szét egy rövid szár tetejéről, amely két vízszintes vonal fölött áll."
+  ],
+  "ArcanePinnacle": [
+    "Sötétlila kerek jelvény, közepén halványlila, körvonalas négyágú csillaggal.",
+    "A bal felső szakasza világosabb liláva van kitöltve."
+  ],
+  "Archaeology": [
+    "Sötét palakék kerek jelvény, a közepén át széles, hegyes végű, halványkék körvonalú ovális fut.",
+    "Sötét formák vannak az ovális belsejében, fölötte pedig három kis négyágú szikra lebeg."
+  ],
+  "Armory": [
+    "Nagyon sötét, kékeszöld kerek jelvény, rajta balra néző türkiz lovagi sisak.",
+    "A sisaknak rácsos arcvédője és hátul kunkorodó tolldísze van, alatta két vízszintes vonal fut."
+  ],
+  "Athenaeum": [
+    "Sötétlila kerek jelvény világosabb lila körvonalú jellel.",
+    "Alul széles, ívelt sáv dől el, fölötte vékony, álló formák állnak."
+  ],
+  "Augur": [
+    "Sötét palakék kerek jelvény, rajta egyenesen felfelé mutató halványkék nyíl.",
+    "A nyíl szára alatt rövid, vízszintes vonal van."
+  ],
+  "BabyBoom": [
+    "Sötétzöld kerek jelvény, rajta két élénkzöld, álló forma egymás mellett.",
+    "Három kis hegyes forma van fölöttük, egy-egy mindkettő felett, egy pedig közöttük."
+  ],
+  "Bargain": [
+    "Sötét palakék kerek jelvény, közepén halványkék körvonalú téglalappal.",
+    "A felső felében cikkcakk forma van, az alsó felét két hosszú, vízszintes sáv tölti ki."
+  ],
+  "Barricade": [
+    "Sötétszürke kerek jelvény halványszürke jellel.",
+    "Öt rombusz alakú tömb áll két eltolt sorban a közepén át, három alul és kettő felül."
+  ],
+  "BigBang": [
+    "Sötétlila kerek jelvény élénk magenta peremmel, közepén magenta robbanással.",
+    "A közepén kis négyzet alakú gyűrű van, amelyből nyolc sugár terjed szét, mindegyik rövid, villás csúcsokban végződik."
+  ],
+  "BlackMarket": [
+    "Fekete jelvény rojtos, szakadozott szélekkel és egy álarcos arcnak látszó formával.",
+    "Fehér gyűrű rajzolja ki a fejet.",
+    "Sötét álarc takarja a felső felét két fehér szemrésszel, az alsó arc fehér és szürke."
+  ],
+  "Blight": [
+    "Sötétzöld kerek jelvény, rajta élénkzöld, lógó növény, valószínűleg elszáradt fa.",
+    "Rövid szárak emelkednek egy keresztrúdról a felső közepén, és sok vékony szál lóg le róla az alja felé."
+  ],
+  "Blitzhaste": [
+    "Sötét palakék kerek jelvény, rajta halványkék csizma, amelynek orra balra mutat.",
+    "Két kis négyzet alakú forma követi a sarkát jobb oldalon."
+  ],
+  "Bloodbath": [
+    "Sötétvörös kerek jelvény, a közepén át szabálytalan, vörös és rózsaszín folttal.",
+    "Apró, hegyes darabok állnak ki a szélei körül."
+  ],
+  "Bootcamp": [
+    "Sötét szilvaszínű kerek jelvény, rajta rózsaszín, behajlított karnak látszó forma.",
+    "A kidagadó izom tölti ki a bal oldalt, az ököl felül emelkedik, a kar alatt pedig rövid, rózsaszín vonal fut."
+  ],
+  "Bounty": [
+    "Sötét arany kerek jelvény, rajta halvány arany mérleg.",
+    "Két serpenyő lóg egy keresztrúd végeiről, amely széles talpú, álló oszlopon nyugszik."
+  ],
+  "Brickmaster": [
+    "Sötétszürke kerek jelvény, a közepén két halványszürke tégla áll egymás mellett.",
+    "Apró szürke pontok szóródnak a téglák körül."
+  ],
+  "BrokenEnrage": [
+    "Törött, sötétlila jelvény, csorba oldalakkal, élénk magenta felső peremmel és szaggatott alsó éllel.",
+    "Rózsaszín kard mutat jobb felfelé, a markolata és a rövid keresztvasa bal alul van."
+  ],
+  "BrokenFastforward": [
+    "Törött, sötétlila jelvény, csorba oldalakkal, élénk magenta felső peremmel és szaggatott alsó éllel.",
+    "Két rózsaszín csúcsos ív van egymás mellett a közepén, mindkettő jobbra mutat."
+  ],
+  "BrokenInterest": [
+    "Törött, sötétlila jelvény, csorba oldalakkal, élénk magenta felső peremmel és szaggatott alsó éllel.",
+    "Rózsaszín dollárjel van a közepén."
+  ],
+  "BrokenLoot": [
+    "Törött, sötétlila jelvény, csorba oldalakkal, élénk magenta felső peremmel és szaggatott alsó éllel.",
+    "Három rózsaszín darab van átlós csoportban a közepén át."
+  ],
+  "BrokenNullify": [
+    "Törött, sötétlila jelvény, csorba oldalakkal, élénk magenta felső peremmel és szaggatott alsó éllel.",
+    "Vékony, rózsaszín, ovális gyűrű van a közepén, rajta egyenes vonal vág át balról lent jobbra felfelé."
+  ],
+  "BrokenProvisions": [
+    "Törött, sötétlila jelvény, csorba oldalakkal, élénk magenta felső peremmel és szaggatott alsó éllel.",
+    "Széles, lapos, rózsaszín, kétrétegű forma van a közepén, fölötte néhány vékony vonal emelkedik."
+  ],
+  "BrokenPunctuality": [
+    "Törött, sötétlila jelvény, csorba oldalakkal, élénk magenta felső peremmel és szaggatott alsó éllel.",
+    "Vékony, rózsaszín gyűrű tölti ki a közepét, benne vastag pipajellel."
+  ],
+  "BrokenRecovery": [
+    "Törött, sötétlila jelvény, csorba oldalakkal, élénk magenta felső peremmel és szaggatott alsó éllel.",
+    "Vastag, rózsaszín pluszjel van a közepén, egy vékony, rózsaszín gyűrű belsejében."
+  ],
+  "BrokenRedo": [
+    "Törött, sötétlila jelvény, csorba oldalakkal, élénk magenta felső peremmel és szaggatott alsó éllel.",
+    "Vastag, rózsaszín, ívelt nyíl hurkol a közepe körül, a bal felső részén nyitott, a hegye jobbra van."
+  ],
+  "Bulldozers": [
+    "Sötétszürke kerek jelvény, rajta halványszürke forgószélnek látszó forma.",
+    "Egymásra rakott, vízszintes sávokból áll, felül széles, lefelé egy csúcsig keskenyedik."
+  ],
+  "Burglary": [
+    "Sötét arany kerek jelvény, vékony, halvány arany vonalakkal, amelyek álló, körvonalas formát alkotnak.",
+    "Rövid, vízszintes sáv szeli át az alsó közepét, és magas vonal fut le a jobb oldalán."
+  ],
+  "CatchUp": [
+    "Fekete jelvény rojtos, szakadozott szélekkel, rajta kiterjesztett szárnyú, fehér és szürke madárnak vagy denevérnek látszó forma.",
+    "A két széles szárny felfelé és kifelé nyúlik, köztük keskeny test mutat lefelé."
+  ],
+  "Catharsis": [
+    "Sötét palakék kerek jelvény, rajta felülről nézett, halványkék pókra vagy bogárra emlékeztető forma.",
+    "Kis, kerek fej ül egy szélesebb testen, és vékony, ívelt lábak hajlanak ki és le mindkét oldalon."
+  ],
+  "Conscription": [
+    "Sötét palakék kerek jelvény halványkék jellel.",
+    "Hosszú, vízszintes sáv szeli át a közepét.",
+    "Fölötte egy tömb ül, amelyből vékony rúd dől fel jobbra, alatta pedig lekerekített formák lógnak."
+  ],
+  "Covenant": [
+    "Sötétvörös kerek jelvény, vörös és rózsaszín, V alakú jellel.",
+    "Két széles szár nyúlik szét kifelé felül, az alakzat alul csúcsba keskenyedik."
+  ],
+  "Darkness": [
+    "Fekete jelvény rojtos, szakadozott szélekkel, a közepén ijedt, fehér arcnak látszó formával.",
+    "Két magas szem van egymás mellett felül, alattuk széles, tátott száj."
+  ],
+  "DeathPool": [
+    "Sötétvörös kerek jelvény, a közepén széles, vörös és rózsaszín ovális körvonallal.",
+    "Sok csepp lóg le az alsó széléről."
+  ],
+  "Debris": [
+    "Sötétlila kerek jelvény élénk magenta peremmel.",
+    "Öt, különböző méretű, élénk rózsaszín négyzet körvonal van csoportban a közepén, némelyikben ponttal vagy kitöltött középpel."
+  ],
+  "DemolitionCrew": [
+    "Sötét palakék kerek jelvény, rajta nagy, halványkék körvonalú kancsó alakú forma, felül széles peremmel.",
+    "Mellette jobbra egy kisebb, keskeny forma áll keresztezett mintával."
+  ],
+  "Development": [
+    "Nagyon sötét, kékeszöld kerek jelvény, rajta jobb felfelé mutató élénk türkiz nyíl.",
+    "Rövid türkiz vonalkák szóródnak körülötte."
+  ],
+  "Devolve": [
+    "Sötétlila kerek jelvény élénk magenta peremmel és élénk rózsaszín, lekerekített, álló formával.",
+    "A tetejébe kis kereszt van vágva, az alja közelében sötét jelek vannak, a jobb oldalán pedig vékony sáv áll."
+  ],
+  "Dismantling": [
+    "Közepes kék kerek jelvény halvány kék peremmel.",
+    "Halványkék töredékek szóródnak szét a közepén, az alja közelében kis, körvonalas téglalappal."
+  ],
+  "Distillery": [
+    "Sötétszürke kerek jelvény, a közepén durva, lekerekített, halványszürke formával.",
+    "Szögletes, halványszürke darabok vannak körülötte a sarkokban."
+  ],
+  "Diversification": [
+    "Sötét szilvaszínű kerek jelvény, rajta két egymást fedő, rózsaszín, négyzet alakú lap, a hátsó magasabb.",
+    "Rövid sávok futnak az alján, jobb felül és bal alul pedig kis rombusz alakú szikra van."
+  ],
+  "Dragonborn": [
+    "Közepes kék kerek jelvény halvány peremmel és halványkék, tüskés lénnyel, valószínűleg sárkánnyal.",
+    "Széles teste kitölti a közepét, a hátán apró tüskék sorakoznak, hegyes feje pedig jobbra van."
+  ],
+  "Dynamites": [
+    "Sötétszürke kerek jelvény, rajta halványszürke, szakaszokra osztott, dobozszerű forma.",
+    "Apró darabok állnak ki a felső széléből."
+  ],
+  "Embalming": [
+    "Sötétvörös kerek jelvény, vastag, vörös és rózsaszín, ívelt formával.",
+    "Jobb felülről dől le az alsó közép felé, a teteje közelében kerek lyukkal."
+  ],
+  "Empower": [
+    "Sötét palakék kerek jelvény, rajta egyenesen felfelé mutató halványkék kard.",
+    "A penge alja közelében rövid keresztvas van."
+  ],
+  "Engineering": [
+    "Sötétszürke kerek jelvény, rajta halványszürke darunak látszó forma.",
+    "Álló rácsos torony áll széles talpon, és a teteje közelében gerenda nyúlik ki jobbra."
+  ],
+  "Enrichment": [
+    "Sötétlila kerek jelvény, rajta világosabb lila, megdöntött téglalap.",
+    "Átlósan fut bal felülről jobb alulra, és két négyzet alakú szakaszra van osztva."
+  ],
+  "Exploration": [
+    "Sötét palakék kerek jelvény, rajta halványkék iránytű.",
+    "Rövid jelzések vannak a gyűrűjének tetején, alján és két oldalán, vékony, hegyes tű pedig bal alulról jobb felfelé szeli át."
+  ],
+  "Eyeglass": [
+    "Sötét palakék kerek jelvény, rajta nagy, halványkék gyűrű.",
+    "A gyűrűben szemnek látszó forma ül: hegyes hurok egy sötét pont körül."
+  ],
+  "Fireball": [
+    "Nagyon sötét, kékeszöld kerek jelvény, az alsó felében kerek türkiz formával.",
+    "Rövid türkiz vonalkák sorai halmozódnak a forma fölött."
+  ],
+  "Fireworks": [
+    "Sötétvörös kerek jelvény.",
+    "Vékony, rózsaszín és vörös vonalak keresztezik egymást több kis csillag alakban, szétszórva rajta."
+  ],
+  "Foreclosure": [
+    "Sötét arany kerek jelvény, rajta halvány arany forma, amely átlósan fut bal felülről jobb alulra.",
+    "Felül keskeny, alul szélesebb és göcsörtös."
+  ],
+  "Fracture": [
+    "Sötétlila kerek jelvény élénk magenta peremmel.",
+    "Élénk rózsaszín, rombusz alakú keret tölti ki a közepét, benne kisebb, világosabb rózsaszín rombusszal."
+  ],
+  "Freshmen": [
+    "Nagyon sötét, kékeszöld kerek jelvény, a közepén hat kis türkiz formával szétszórva.",
+    "Mindegyik széles, bevágott tető egy keskeny száron."
+  ],
+  "Frostbite": [
+    "Közepes kék kerek jelvény halvány peremmel.",
+    "Halványkék és fehér foltok szóródnak rajta, ferde csíkokban."
+  ],
+  "Futurism": [
+    "Sötétbarna kerek jelvény rozsdás narancssárga peremmel.",
+    "Barnássárga és narancssárga sáv dől a felső középtől jobb alulra, a bal oldalán két rövid, álló sávval."
+  ],
+  "Gambling": [
+    "Sötét szilvaszínű kerek jelvény, rajta három rózsaszín dobókocka.",
+    "Jobb alul nagy kocka van sötét pontokkal, fölötte balra pedig két kisebb, pontokkal."
+  ],
+  "Gigafunghi": [
+    "Sötétzöld kerek jelvény, rajta nagy, élénkzöld gombának látszó forma.",
+    "Széles, göcsörtös, sötét foltos kalapja felül ül, vastag szára pedig jobb alulra ível."
+  ],
+  "Gigasaur": [
+    "Közepes kék kerek jelvény halvány peremmel.",
+    "Nagy, halványkék és fehér forma tölti ki a nagy részét, sötétkék foltokkal megszakítva."
+  ],
+  "GoldenHour": [
+    "Sötét arany kerek jelvény.",
+    "Sok rövid, halvány arany, álló sáv és szikra szóródik szét rajta."
+  ],
+  "Grace": [
+    "Sötét palakék kerek jelvény.",
+    "Két halványkék, hullámos csík fut le a közepén, körülöttük kis pontok és foltok szóródnak."
+  ],
+  "Gunpowder": [
+    "Sötét palakék kerek jelvény, a közepén halványkék, kerek üveggel.",
+    "Széles fedélsáv fut át a tetején, fölötte kis pontok és apró V alak van."
+  ],
+  "Havoc": [
+    "Sötét szilvaszínű kerek jelvény, a közepén rojtos, rózsaszín folttal.",
+    "Szétszórt rózsaszín darabok veszik körül."
+  ],
+  "Heartvine": [
+    "Sötétzöld kerek jelvény.",
+    "Élénkzöld, egymást keresztező indák gubancának látszó forma tölti ki az arca nagy részét."
+  ],
+  "Homeschooling": [
+    "Sötétbarna kerek jelvény rozsdás narancssárga peremmel és barnássárga és narancssárga épületek csoportjával.",
+    "Sötét ablakok sorai borítják az elejüket.",
+    "A bal oldali épület teteje lekerekített, a legmagasabb pedig a jobb oldalon áll."
+  ],
+  "Horticulture": [
+    "Sötétzöld kerek jelvény, rajta élénkzöld virág körvonala.",
+    "Négy lekerekített szirom veszi körül a tömör közepét."
+  ],
+  "Imperialism": [
+    "Fekete jelvény rojtos, szakadozott szélekkel.",
+    "Fehér és szürke forma tölti ki a közepét, a tetején három csúccsal, lekerekített alsó résszel és sötét üreggel a belsejében."
+  ],
+  "Implication": [
+    "Sötétvörös kerek jelvény, rajta vörös és rózsaszín, háromágú villa.",
+    "Az ágak felfelé mutatnak, a két szélső kifelé ível, hosszú nyél fut lefelé."
+  ],
+  "Imports": [
+    "Sötét palakék kerek jelvény halványkék körvonallal, felül lekerekítve, alul hegyes.",
+    "Összehajtott lap fut át a felső részén."
+  ],
+  "Invisibility": [
+    "Sötét szilvaszínű kerek jelvény.",
+    "Kis rózsaszín pontok és négyzetek szóródnak a közepén, lazán kereszt alakban elrendezve."
+  ],
+  "IronFist": [
+    "Sötét palakék kerek jelvény, rajta halványkék körvonallal rajzolt, ökölbe szorított öklöt ábrázoló forma.",
+    "Göcsörtös ujjperecek futnak a tetején, vastag hüvelykujj pedig ferdén szeli át az elejét bal felülről jobb alulra."
+  ],
+  "Jumpstart": [
+    "Sötétbarna kerek jelvény rozsdás narancssárga peremmel.",
+    "Barnássárga és narancssárga, szaggatott formák csoportosulnak a közepén, fölöttük apró szikrák szóródnak."
+  ],
+  "Junkyard": [
+    "Sötétbarna kerek jelvény rézszínű peremmel.",
+    "A közepén négy szaggatott, narancssárga és halványsárga darab durva négyzetet alkot, sötét repedések választják szét őket."
+  ],
+  "Khanate": [
+    "Világos kékeszöld kerek jelvény halvány peremmel.",
+    "Három kis fehér lónak látszó forma áll háromszögben az arcán, mindegyik felemelt fejjel."
+  ],
+  "Kintsugi": [
+    "Sötétlila kerek jelvény élénk lila peremmel.",
+    "Lekerekített, élénk magenta rög ül a közepén, amelyet vékony, sötét repedés oszt ketté átlósan.",
+    "Rövid, pontozott magenta nyom fut balra felfelé."
+  ],
+  "Loan": [
+    "Sötét palaszürke kerek jelvény.",
+    "A közepén nagy, halványkék érme ül, a szélén belül vékony, sötét gyűrűvel.",
+    "Az arcán sötét dollárjel van."
+  ],
+  "Longtermism": [
+    "Sötét bordó kerek jelvény halvány rózsaszín peremmel.",
+    "A közepén rózsaszín naptár van: széles téglalap, a felső szélén kis fülekkel és a sötét felületén kis rózsaszín négyzetek soraival."
+  ],
+  "Loophole": [
+    "Sötétlila kerek jelvény élénk lila peremmel.",
+    "Élénk magenta masni tölti ki a közepét, két hurokkal, amelyek balra és jobbra terülnek szét egy kockás csomóból, alatta rövid farok lóg."
+  ],
+  "MagicBricks": [
+    "Sötét bordó kerek jelvény halvány rózsaszín peremmel.",
+    "Rózsaszín kockás tömb ül két lapos, rózsaszín sávon az alsó felében.",
+    "Négy vékony, hullámos, rózsaszín vonal emelkedik fölötte."
+  ],
+  "Mecenate": [
+    "Sötét arany kerek jelvény.",
+    "Lekerekített, rombusz alakú, halvány és mély arany darabok sorai durva háromszögben halmozódnak a közepén át."
+  ],
+  "Megaminion": [
+    "Sötétlila kerek jelvény élénk lila peremmel.",
+    "Nagy, göcsörtös, élénk magenta forma tölti ki a közepét.",
+    "Felül keskeny és lekerekített, alul két széles karéjba terül szét."
+  ],
+  "MenAtArms": [
+    "Sötét kékeszöld kerek jelvény.",
+    "Két ívelt, ciánkék és mentazöld forma keresztezi egymást a közepén.",
+    "Mindegyik alul kampóvá görbül, felül villás csúcsban végződik."
+  ],
+  "MinimumWage": [
+    "Sötét palaszürke kerek jelvény.",
+    "Halványkék, lapos sávokból álló két egyenetlen köteg áll egymás mellett a közepén, a bal oldali közepén halvány ciánkék csík fut le."
+  ],
+  "Monopoly": [
+    "Sötétszürke kerek jelvény.",
+    "Halványszürke, tömbös forma tölti ki a közepét, bal felül és jobb felül egy-egy kiemelkedő csúccsal.",
+    "Rövid, lapos talapzaton áll."
+  ],
+  "Multiculturalism": [
+    "Sötét bordó kerek jelvény halvány rózsaszín peremmel.",
+    "Négy rózsaszín nyíl mutat kifelé a négy sarok felé a közepén lévő kis rózsaszín négyzetből."
+  ],
+  "Nativism": [
+    "Sötét kékeszöld kerek jelvény.",
+    "Széles, ciánkék és mentazöld nyíl mutat egyenesen lefelé.",
+    "Tetején üres négyzet körvonal ül, a felső szélén két kis bevágással."
+  ],
+  "Necromancy": [
+    "Sötétvörös kerek jelvény.",
+    "Halványvörös kéz nyúlik ki szétnyitott ujjakkal egy széles, lejtős dombból, amely az alsó felét tölti ki."
+  ],
+  "Oddity": [
+    "Sötét bordó kerek jelvény halvány rózsaszín peremmel.",
+    "Rózsaszín fej tölti ki a közepét, a szemén két nagy, négyzet alakú védőszemüveggel.",
+    "Alattuk az arc bal alul álla felé keskenyedik."
+  ],
+  "Outsourcing": [
+    "Sötét palaszürke kerek jelvény.",
+    "Megdöntött, halványkék, téglalap alakú tömb fekszik bal felül.",
+    "Jobb alatta apró, halványkék négyzetek kockás csoportja ül."
+  ],
+  "Overgrowth": [
+    "Sötétzöld kerek jelvény élénkzöld peremmel.",
+    "Élénkzöld, kunkorodó szálak hurkolódnak egymás körül a közepén, laza spirálba tekeredve."
+  ],
+  "Payroll": [
+    "Sötét bordó kerek jelvény halvány rózsaszín peremmel.",
+    "Rövid, rózsaszín, vízszintes sávokból álló két egyenetlen köteg áll egymás mellett a közepén."
+  ],
+  "Perforation": [
+    "Sötétszürke kerek jelvény a peremén apró fehér csillanásokkal.",
+    "Halványszürke, hegyes kúp áll a közepén, a csúcsán vékony tüskével, az alján pedig néhány vékony, lapos vonallal."
+  ],
+  "Pillage": [
+    "Világos kékeszöld kerek jelvény halvány peremmel.",
+    "Fehér körvonalú hurkok gubanca tölti ki az arca felső felét.",
+    "Alattuk tömör, halványkék tömb fekszik."
+  ],
+  "Polemology": [
+    "Mély ibolyaszínű kerek jelvény.",
+    "Megdöntött, levendulaszínű, átlósan csíkos téglalap ül a közepén.",
+    "A tetejéből magas, vékony tüske emelkedik, a jobb oldalán pedig hegyes ék áll ki."
+  ],
+  "Populate": [
+    "Sötétzöld kerek jelvény élénkzöld peremmel.",
+    "Kis, élénkzöld, álló alakok sokasága tölti ki az arcát, a nagyobbak elöl, alul, a kisebbek mögöttük."
+  ],
+  "PowerGrid": [
+    "Sötétlila kerek jelvény élénk lila peremmel.",
+    "Élénk magenta, A alakú keret áll a közepén, a tetején kis gyűrűvel és két lábbal, amelyek az aljáig szétterülnek."
+  ],
+  "PrimeMeat": [
+    "Sötétvörös kerek jelvény.",
+    "Két lekerekített, halványvörös rög ül a közepén, az egyik bal felül, a másik jobb alul.",
+    "Apró pöttyök szóródnak fölöttük."
+  ],
+  "Proliferation": [
+    "Sötétbarna kerek jelvény rézszínű peremmel.",
+    "Halványsárga és narancssárga forma tölti ki a közepét, középen keskeny, felül és alul, az alapnál széles.",
+    "A jobb oldalán kis kampó áll ki."
+  ],
+  "Purification": [
+    "Mély ibolyaszínű kerek jelvény.",
+    "Szétszórt, levendulaszínű keresztek és rövid, elágazó vonalak terülnek szét az arcának közepén."
+  ],
+  "Rambo": [
+    "Sötétbarna kerek jelvény rézszínű peremmel.",
+    "Kis sárga és narancssárga alak áll a közepén, szétvetett lábakkal és szélesre tárt karokkal.",
+    "Lapos sáv fut át a négyzet alakú feje tetején."
+  ],
+  "Rapine": [
+    "Sötét palaszürke kerek jelvény.",
+    "Halványkék, ívelt penge hajlik le az arca jobb oldalán.",
+    "A bal oldalán néhány kis, halványkék gyűrű szóródik szét."
+  ],
+  "RareGoods": [
+    "Sötét bordó kerek jelvény halvány rózsaszín peremmel.",
+    "Rózsaszín, átlós sávok emelkednek jobb felfelé egy lapos, rózsaszín tömb fölött.",
+    "Kis, rózsaszín rombuszok pettyezik körülöttük."
+  ],
+  "Rebirth": [
+    "Sötét palaszürke kerek jelvény.",
+    "Halványkék madár tárja szét széles, pontozott szárnyait a közepén.",
+    "Egyenes, halványkék vonalak legyeznek lefelé a teste alatt."
+  ],
+  "Rebound": [
+    "Sötét bordó kerek jelvény halvány rózsaszín peremmel.",
+    "Rózsaszín sáv dől balra felfelé egy lapos, rózsaszín alapról.",
+    "Kockás, rózsaszín csoport ül jobb felül, körülötte kis rózsaszín négyzetek szóródnak."
+  ],
+  "Refraction": [
+    "Sötét bordó kerek jelvény halvány rózsaszín peremmel.",
+    "Vékony, rózsaszín vonalak ágaznak szét a bal alsó rész közelében lévő pontból.",
+    "Több sugárként terülnek jobb felfelé, az alapjukon széles, rózsaszín éllel."
+  ],
+  "Reinforce": [
+    "Kis, sötét, téglalap alakú jelenet, nem kerek jelvény.",
+    "Két barna oszlop áll az oldalain, a tetejükön narancssárga villákkal, köztük vékony rúd.",
+    "Halványzöld vonalak futnak a tetejüktől egy kis narancssárga alakhoz az alján."
+  ],
+  "Relics": [
+    "Sötét bordó kerek jelvény halvány rózsaszín peremmel.",
+    "Rózsaszín, fedeles láda ül a közepén, kis zárral.",
+    "Kis, rózsaszín rombuszok lebegnek fölötte, balra és alatta."
+  ],
+  "Repurpose": [
+    "Sötétbarna kerek jelvény rézszínű peremmel.",
+    "Narancssárga és halványsárga, ívelt darabok körözik a közepén lévő kockás, sárga rombuszt."
+  ],
+  "Resilience": [
+    "Sötét palaszürke kerek jelvény.",
+    "Halványkék kereszt tölti ki a közepét, a négy szára a végei felé szélesedik.",
+    "A közepe kis, sötét, kockás négyzet."
+  ],
+  "Revitalize": [
+    "Sötétzöld kerek jelvény élénkzöld peremmel.",
+    "Nagy, élénkzöld pluszjel ül a közepén.",
+    "Kisebb zöld pluszjelek szóródnak körülötte."
+  ],
+  "Ritual": [
+    "Fekete kerek jelvény, a szélébe rojtos bevágások vannak vágva.",
+    "Szaggatott, fehér és szürke szilánkok állnak laza oszlopokban az arcán át."
+  ],
+  "Sabotage": [
+    "Fekete kerek jelvény, a szélébe rojtos bevágások vannak vágva, és fehér és szürke kalapácsnak látszó formával.",
+    "Rövid feje bal felül fekszik át, hosszabb nyele pedig jobb alulra fut."
+  ],
+  "Salvage": [
+    "Sötét arany kerek jelvény.",
+    "Magas, halvány arany, íves keret áll középen, a közepén fut le egy rés.",
+    "Kis gyűrű és rövid sáv ül a bal oldalán, rövid, bevágott oszlop pedig a jobb oldalán."
+  ],
+  "Scimitar": [
+    "Sötét arany kerek jelvény.",
+    "Nagy, ívelt, halvány arany forma tölti ki a közepét.",
+    "Jobb felül széles, és bal alul csúcsba keskenyedik, a bal széle belsejében kis, kampós ívvel."
+  ],
+  "Sectarism": [
+    "Sötét bordó kerek jelvény halvány rózsaszín peremmel.",
+    "Rózsaszín, lekerekített forma ül a közepén: körvonalas kupola, a közepén széles sáv, alul tömör tál.",
+    "Kis, rózsaszín rombuszok veszik körül."
+  ],
+  "Servitude": [
+    "Sötét arany kerek jelvény.",
+    "Kis, halvány arany alak guggol a közepén, előrehajolva, egyik térdét felemelve.",
+    "Vékony, arany ív hajlik fölötte jobb felül."
+  ],
+  "Settlement": [
+    "Világos kékeszöld kerek jelvény halvány peremmel.",
+    "Két halványkék, tömbös forma ül az arcán, az egyik bal felül, a másik jobb alul.",
+    "Mindegyiknek hegyes sarkai állnak fel."
+  ],
+  "Shuffle": [
+    "Fekete kerek jelvény, a szélébe rojtos bevágások vannak vágva.",
+    "Vékony, fehér és szürke vonalak kunkorodnak és hurkolódnak egymás körül a közepén."
+  ],
+  "SmithTower": [
+    "Sötét kékeszöld kerek jelvény.",
+    "Magas, ciánkék tömb áll középen, keskeny rés osztja ketté, három egymásra rakott, ciánkék és mentazöld vonalon.",
+    "Kis, ciánkék pontok ülnek mindkét oldalán."
+  ],
+  "Smithy": [
+    "Világos kékeszöld kerek jelvény halvány peremmel.",
+    "Halványkék kalapács fekszik át a közepén, széles feje bal felül, a nyele pedig jobb alulra fut."
+  ],
+  "Speculation": [
+    "Sötét arany kerek jelvény.",
+    "Halvány arany vonal kúszik bal alulról egy jobb felső csúcsig.",
+    "Rövid, arany, vízszintes sávok sorai vannak alatta."
+  ],
+  "Spikes": [
+    "Sötét palaszürke kerek jelvény.",
+    "Vékony, halványkék, szaggatott vonalak magas, éles csúcsok sorát alkotják a közepén át.",
+    "Hosszabb csúcs lóg le a közepén."
+  ],
+  "Spiremania": [
+    "Mély ibolyaszínű kerek jelvény.",
+    "Három levendulaszínű gyűrű van egymásban a közepén, a legközepén kis, sötét ovális."
+  ],
+  "Splicing": [
+    "Sötétbarna kerek jelvény rézszínű peremmel.",
+    "Narancssárga és halványsárga fecskendő fekszik átlósan a közepén át, a tűje bal alulra mutat.",
+    "Vékony, kampós vonal kunkorodik a felső végéből."
+  ],
+  "Splurge": [
+    "Sötét bordó kerek jelvény halvány rózsaszín peremmel.",
+    "Három rózsaszín, négyzet alakú lap ül felül, mindegyiknek az egyik sarkában kis sötét jel van.",
+    "Alattuk három lapos, rózsaszín sáv fekszik."
+  ],
+  "Supplies": [
+    "Sötét palaszürke kerek jelvény.",
+    "Halványkék, lapos tetejű forma ül a közepén, a tetején kis négyzet alakú doboz körvonallal.",
+    "Nyitott keret lóg a bal oldalán, és lekerekített darab a jobb alsó részén."
+  ],
+  "Swiftfire": [
+    "Sötét palaszürke kerek jelvény.",
+    "Halványkék pajzs tölti ki a közepét, lapos tetővel és hegyes aljjal, halvány ciánkék szegéllyel."
+  ],
+  "Tempest": [
+    "Mély ibolyaszínű kerek jelvény.",
+    "Levendulaszínű villám cikcakkol le a közepén át, jobb felülről bal alulra."
+  ],
+  "Towerdome": [
+    "Sötétszürke kerek jelvény a peremén apró fehér csillanásokkal.",
+    "Két halványszürke tömb áll egymás mellett a közepén, a jobb oldali magasabb.",
+    "Mindkettőt apró, sötét, négyzet alakú lyukak borítják."
+  ],
+  "Transcendence": [
+    "Fekete kerek jelvény, a szélébe rojtos bevágások vannak vágva.",
+    "Törött, rojtos szélű, fehér és szürke gyűrű ül a közepén, sötét közép körül."
+  ],
+  "Transmutation": [
+    "Sötétvörös kerek jelvény.",
+    "Halványvörös körvonal emelkedik egy kerek alaptól a közepén magas, keskeny csúcsig.",
+    "Kis spirál kunkorodik a kerek alsó részének belsejében."
+  ],
+  "TravelBoots": [
+    "Világos kékeszöld kerek jelvény halvány peremmel.",
+    "Három halványkék, lekerekített rög ül az arcán, az egyik jobb felül, kettő egymás mellett alatta."
+  ],
+  "Twinshot": [
+    "Sötét kékeszöld kerek jelvény.",
+    "Két magas, ciánkék és mentazöld szár áll egymás mellett a közepén.",
+    "Mindegyiknek a teteje közelében kis bevágás van, az alján pedig kiszélesedő talp."
+  ],
+  "Ultragravity": [
+    "Sötétbarna kerek jelvény rézszínű peremmel.",
+    "Több egymásra rakott, narancssárga és halványsárga, ívelt csík szeli át a felső felét.",
+    "Mindegyik a közepén felfelé ível, az oldalain pedig lejt."
+  ],
+  "Upcycling": [
+    "Sötét palaszürke kerek jelvény.",
+    "Három magas, halványkék, hegyes végű kristály áll a közepén.",
+    "A középső alacsonyabban áll, mint a két mellette lévő."
+  ],
+  "Venom": [
+    "Sötét palaszürke kerek jelvény.",
+    "Halványkék, kerek testű lombik ül a közepén, rövid, keskeny nyakkal és dugóval a tetején.",
+    "Rövid, sötét, függőleges csíkok jelölik a testét."
+  ],
+  "WarHorns": [
+    "Sötét palaszürke kerek jelvény.",
+    "Halványkék, ívelt kürt tölti ki a közepét, széles, nyitott vége jobb felül van.",
+    "Bal alul keskeny csúcsig kunkorodik, a közepén kis gyűrűvel."
+  ],
+  "Weakspot": [
+    "Sötét palaszürke kerek jelvény.",
+    "Halvány ciánkék célkereszt ül a közepén: gyűrű, amelynek a széléből négy rövid jel áll ki, belül pedig vékony kereszt van."
+  ],
+  "Wilderness": [
+    "Sötétzöld kerek jelvény élénkzöld peremmel és vékony fenyőfáknak látszó formákkal.",
+    "Elágazó ágaik szétterülnek az arcán, és élénkebb, hegyes fa emelkedik az alsó közepén."
+  ],
+  "WishingWell": [
+    "Sötét bordó kerek jelvény halvány rózsaszín peremmel.",
+    "Széles, rózsaszín doboz, rajta át sötét réssel, ül egy lapos, rózsaszín sávon.",
+    "Három vékony, rózsaszín sugár terül szét felfelé a tetejéből."
+  ],
+  "Witchcraft": [
+    "Fekete kerek jelvény, a szélébe rojtos bevágások vannak vágva.",
+    "Fehér és szürke háromszög ül a közepén, a közepén sötét szemmel."
+  ],
+  "Witchdoctor": [
+    "Mély ibolyaszínű kerek jelvény.",
+    "Levendulaszínű alak áll a közepén, két végtagját felemelve, kettőt pedig szétterpesztve alul.",
+    "Kis, levendulaszínű keresztek ülnek mindkét oldalán."
+  ],
+  "Wormhole": [
+    "Sötétlila kerek jelvény élénk lila peremmel.",
+    "Élénk magenta spirál tekeredik befelé a közepén, a külső fordulatai lekerekített négyzet alakúak."
+  ],
+  "Yield": [
+    "Sötét bordó kerek jelvény halvány rózsaszín peremmel.",
+    "Vastag, rózsaszín nyíl mutat jobb felfelé.",
+    "A farka bal alul kis rózsaszín négyzetekre esik szét."
+  ]
+}

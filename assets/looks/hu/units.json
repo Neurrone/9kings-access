@@ -1,0 +1,789 @@
+{
+  "Archer 1": [
+    "Egy apró íjász a bal oldalon, jobbra néz, és egy kis íjat tart maga előtt.",
+    "A feje sima és közepes árnyalatú, arc nélkül, és egy szélesebb test van alatta.",
+    "A bal felső részen, a fej mellett egy kis dudor áll ki, valószínűleg a húzókar könyöke vagy egy tegez.",
+    "Két sötét láb áll halvány lábfejeken.",
+    "Az íj egy rövid ív, amely jobbra domborodik, a végei visszahajlanak az íjász felé.",
+    "Egy nyílvessző fekszik keresztben a közepén, jobbra céloz."
+  ],
+  "Archer 2": [
+    "Egy apró íjász a bal oldalon, jobbra néz, és egy íjat tart maga előtt.",
+    "Egy nagyon halvány csúcs van a feje tetején, valószínűleg egy sapka.",
+    "Egy sötét folt van az arc elején, és egy kis dudor áll ki a fej bal oldalán, valószínűleg a húzókar könyöke vagy egy tegez.",
+    "Alatta egy szélesebb test áll két sötét lábon, halvány lábfejekkel.",
+    "Az íj egy jobbra domborodó ív, a felső és az alsó vége világos.",
+    "Egy nyílvessző fekszik keresztben a közepén, jobbra céloz."
+  ],
+  "Archer 3": [
+    "Egy apró íjász a bal oldalon, jobbra néz, és egy magas íjat tart maga előtt.",
+    "Három nagyon halvány négyzet hegyes csúcsot alkot a feje fölött, valószínűleg egy csuklya vagy sapka.",
+    "Egy sötét folt van az arc elején, és egy kis dudor áll ki a fej bal oldalán.",
+    "Alatta egy szélesebb test áll két sötét lábon, halvány lábfejekkel.",
+    "Az íj magasabb az íjásznál, és jobbra domborodik.",
+    "Egy nyílvessző fekszik keresztben a közepén, nagyon halvány hegye az íjnál van."
+  ],
+  "Ballista 1": [
+    "Egy kis hadigép egy állványon, oldalról nézve, valószínűleg egy nagy, felszerelt számszeríj.",
+    "A fő része egy hosszú, halvány gerenda, amely a bal felső saroktól lejt lefelé a jobb szélig, az alja sötét.",
+    "Egy sötét sapka fedi a gerenda bal felső végét, alatta egy rövid halvány darab áll ki.",
+    "Egy vastag, sötét oszlop áll függőlegesen a jobb vég közelében.",
+    "A közepe alatt egy halvány láb vezet le egy sötét talphoz."
+  ],
+  "Ballista 2": [
+    "Egy kis hadigép egy állványon, oldalról nézve, valószínűleg egy nagy, felszerelt számszeríj.",
+    "A fő része egy hosszú, halvány gerenda, amely a bal felső saroktól lejt lefelé a jobb szélig, az alja sötét.",
+    "Egy sötét sapka fedi a bal felső végét, alatta egy rövid halvány darab áll ki.",
+    "Egy magas, sötét oszlop emelkedik a gép teljes magasságában a jobb végén.",
+    "A közepe alatt egy halvány láb vezet le egy nagyon sötét talphoz."
+  ],
+  "Ballista 3": [
+    "Egy nehéz hadigép egy állványon, oldalról nézve, valószínűleg egy nagy, felszerelt számszeríj.",
+    "A fő része egy hosszú, halvány gerenda, amely a bal felső saroktól lejt lefelé a jobb szélig.",
+    "Sötét szegélyek futnak a tetején és az alján, ettől vastag.",
+    "Egy rövid halvány darab áll ki a bal alsó részen.",
+    "Egy magas, sötét oszlop emelkedik a gép teljes magasságában a jobb végén.",
+    "A közepe alatt egy halvány láb vezet le egy hosszú, széles, nagyon sötét talphoz."
+  ],
+  "Boar Enemy 1": [
+    "Egy zömök vaddisznó közepes árnyalatban, négy rövid lábon, oldalról nézve, jobbra néz.",
+    "A háta lépcsőzetesen emelkedik az alacsony far felől a magas váll és fej felé.",
+    "A fején egy sötét szem van, alatta az ormány elején egy halvány agyar áll.",
+    "Egy rövid farok mered fel a farból a bal felső részen.",
+    "A hasa egy halvány sáv a test alsó szélén.",
+    "A négy láb felül halvány, a végén árnyékolt, szétterpesztve, lépés közben."
+  ],
+  "Boar Enemy 2": [
+    "Egy hosszú, alacsony vaddisznó közepes árnyalatban, négy rövid lábon, oldalról nézve, jobbra néz.",
+    "A háta lépcsőzetesen emelkedik a fartól a magas fejig, a tetején világosabb gerinc fut.",
+    "A fején egy sötét szem és egy halvány sáv van az arc elején.",
+    "Két rövid, halvány agyar áll ki az ormányból, az egyik magasan, a másik alacsonyan.",
+    "Egy vékony farok lendül fel a farból a bal felső részen.",
+    "A has halvány sáv, a lábak felül halványak, a végükön árnyékoltak, szétterpesztve, lépés közben."
+  ],
+  "Boar Enemy 3": [
+    "Egy hosszú, alacsony vaddisznó közepes árnyalatban, négy rövid lábon, oldalról nézve, jobbra néz.",
+    "Két halvány tüske áll a feje tetején, egy harmadik halvány tüske pedig a hátának közepe fölött emelkedik.",
+    "A háta lépcsőzetesen emelkedik a fartól a fejig.",
+    "A fején egy sötét szem és egy halvány sáv van az arc elején.",
+    "Két hosszú, halvány agyar mutat előre az ormányból, az egyik magasan, a másik alacsonyan.",
+    "Egy vékony farok lendül fel a farból, és a négy láb halvány, árnyékolt végekkel."
+  ],
+  "Bomber 1": [
+    "Egy keskeny, nagyon sötét alak áll egyenesen, karjait egyenesen oldalra nyújtva.",
+    "A feje hegyes csuklyában végződik, a csúcs alatt egy lépcsőfok van jobbra.",
+    "A teste magas, sötét oszlop.",
+    "A jobb kezéből egy halvány hurok emelkedik fel és jobbra, valószínűleg füst.",
+    "Két rövid, sötét láb áll halvány lábfejeken."
+  ],
+  "Bomber 2": [
+    "Egy keskeny, nagyon sötét alak áll egyenesen, karjait egyenesen oldalra nyújtva.",
+    "A feje hegyes csuklyában végződik, a csúcs alatt egy lépcsőfok van jobbra, és egy kis sötét négyzet lebeg a levegőben a jobb felső részén.",
+    "A teste magas, sötét oszlop.",
+    "Mindkét kezénél egy halvány, kampós hurok emelkedik fel és távolodik a testtől, valószínűleg füst.",
+    "Két rövid, sötét láb áll halvány lábfejeken."
+  ],
+  "Bomber 3": [
+    "Egy keskeny, nagyon sötét alak áll egyenesen, karjait egyenesen oldalra nyújtva.",
+    "A fején egy kis csúcs van, alatta széles, sötét vállak terülnek szét.",
+    "A teste magas, sötét oszlop.",
+    "Mindkét kezénél egy halvány, kampós hurok emelkedik fel és távolodik a testtől, valószínűleg füst.",
+    "Egy kis halvány négyzet lebeg a levegőben mindkét hurok fölött.",
+    "Két rövid, sötét láb áll halvány lábfejeken."
+  ],
+  "Defender 1": [
+    "Egy alacsony, széles lovag szemből nézve, mindkét oldalán egy magas, sötét pajzzsal.",
+    "A sisak sötét, benne az arc világos és közepes árnyalatú kockás mintájú, alatta sötét állvédő van.",
+    "Világos karok nyúlnak ki a vállaknál a pajzsok teteje fölött.",
+    "A teste világos, a mellkasa árnyékolt.",
+    "Alatta két rövid, sötét láb áll.",
+    "A bal oldali pajzs a testnek támaszkodik, a jobb oldali kissé külön áll."
+  ],
+  "Defender 2": [
+    "Egy alacsony, széles lovag szemből nézve, mindkét oldalán egy sötét pajzzsal.",
+    "A sisak oldalai sötétek, az arc világos és közepes árnyalatú kockás mintájú, az arc alatt sötét állvédő van.",
+    "Világos karok nyúlnak ki a vállaknál a pajzsok teteje fölött.",
+    "A teste világos, a mellkasa árnyékolt, a derekán nagyon sötét öv fut körbe.",
+    "Alatta két rövid, sötét láb áll.",
+    "A jobb oldali pajzs szélesebb a balnál."
+  ],
+  "Defender 3": [
+    "Egy alacsony, széles lovag szemből nézve, mindkét oldalán egy magas, nagyon sötét pajzzsal.",
+    "A sisak oldalai nagyon sötétek, az arc kockás mintájú, az arc alatt nagyon sötét állvédő van.",
+    "Világos karok nyúlnak ki a vállaknál a pajzsok teteje fölött.",
+    "A teste világos, a mellkasa árnyékolt.",
+    "Egy széles, nagyon sötét öv fut át a derekán, és a bal oldali pajzshoz csatlakozik.",
+    "Alatta két rövid, sötét láb áll, és mindkét pajzs leér a földig."
+  ],
+  "Demon 1": [
+    "Egy nagyon sötét démon szemből nézve, egyenesen áll, széles szárnyai mindkét oldalra kinyílnak.",
+    "Két egyenes, sötét szarv emelkedik a feje tetejéről, köztük egy világos sáv van.",
+    "A teste egy keskeny, sötét oszlop középen.",
+    "Mindkét szárny felül egy kiemelkedő csúcsba lép fel, a széle nagyon sötét, belül árnyékolt és világos mezők vannak.",
+    "Alatta két vékony, sötét láb áll, a bal láb mellett pár kis halvány folttal."
+  ],
+  "Dragon 1": [
+    "Egy repülő sárkány, a teste a bal felső saroktól a jobb alsó felé lejt.",
+    "Egy hosszú nyak vezet a jobb alsó részen lévő kis fejhez, amelynek sötét szeme van, mögötte egy vékony, világos tüske emelkedik.",
+    "Két nagy, közepes árnyalatú szárny terül szét, az egyik a jobb felső sarok felé emelkedik, a másik balra nyúlik ki.",
+    "Egy nagyon sötét kampó van a felső szárny elején.",
+    "Egy vékony láb lóg a test alatt.",
+    "A sötét farok a bal felső sarok felé húzódik, a tetején rövid tüskék sora fut."
+  ],
+  "Dwarf 1": [
+    "Egy alacsony, széles törpe szemből nézve, karjai oldalt kinyújtva állnak.",
+    "A sisak mindkét oldalán egy szarv hajlik fel, középen egy világos védő fut le két sötét szem között.",
+    "Egy rövid, közepes árnyalatú szakáll hegyben végződik a mellkasán.",
+    "A teste nagyon sötét, a vállain árnyékolt pántok futnak, rajtuk sötét vállvédők vannak.",
+    "Az árnyékolt karok világos kézben végződnek.",
+    "A jobb kezében egy nagyon sötét kalapács van, a nyele vízszintes, a feje függőlegesen áll.",
+    "Alatta két árnyékolt láb áll."
+  ],
+  "Dwarf 2": [
+    "Egy alacsony, széles törpe szemből nézve, karjai oldalt kinyújtva állnak.",
+    "A sisak mindkét oldalán egy szarv hajlik fel, középen egy világos védő fut le két sötét szem között.",
+    "Egy széles, közepes árnyalatú szakáll fedi a mellkasa nagy részét, és a dereka közelében hegyben végződik.",
+    "A teste nagyon sötét, árnyékolt pántokkal és nagy, sötét vállvédőkkel.",
+    "Az árnyékolt karok világos kézben végződnek.",
+    "A jobb kezében egy nagyon sötét kalapács van, a nyele vízszintes, a feje függőlegesen áll.",
+    "Alatta két árnyékolt láb áll."
+  ],
+  "Dwarf 3": [
+    "Egy alacsony, széles törpe szemből nézve, karjai oldalt kinyújtva állnak.",
+    "A sisak mindkét oldalán egy magas szarv emelkedik, a tetején világos taréj van.",
+    "Egy világos védő fut le középen két sötét szem között.",
+    "Egy nagy, közepes árnyalatú szakáll fedi az egész mellkasát, és leér a derekáig.",
+    "A teste nagyon sötét, árnyékolt pántokkal és nagy, sötét vállvédőkkel, amelyek végén kis, világosabb csúcsok vannak.",
+    "Az árnyékolt karok világos kézben végződnek, és a jobb kezében egy magas, nagyon sötét kalapács van.",
+    "Alatta két árnyékolt láb áll."
+  ],
+  "Elf 1": [
+    "Egy magas, vékony íjász közepes és világos árnyalatokban, egyenesen áll, jobb oldalán egy magas, sötét íjat tart.",
+    "A feje hosszú és keskeny, a tetején egyetlen csúcsban végződik, valószínűleg egy csuklya.",
+    "A teste bal oldalán egy rövid, sötét darab lóg, valószínűleg egy tegez.",
+    "Két vékony láb áll szétvetve a test alatt.",
+    "Egy nyílvessző fut a mellkastól az íjig.",
+    "Az íj az íjász teljes magasságát eléri, a sötét végei felül és alul visszahajlanak felé."
+  ],
+  "Elf 2": [
+    "Egy magas, vékony íjász közepes és világos árnyalatokban, egyenesen áll, jobb oldalán egy magas, sötét íjat tart.",
+    "A feje hosszú és keskeny, a tetején egyetlen csúcsban végződik, valószínűleg egy csuklya.",
+    "A vállak mindkét oldalra szétterülnek a fej alatt, és egy rövid, sötét darab lóg a test bal oldalán, valószínűleg egy tegez.",
+    "Két vékony láb áll szétvetve a test alatt.",
+    "Egy nyílvessző fut a mellkastól az íjig.",
+    "Az íj sötét, a világosabb végei az íjász felé hajlanak vissza."
+  ],
+  "Elf 3": [
+    "Egy magas, vékony íjász világos és sötét árnyalatokban, egyenesen áll, jobb oldalán egy magas, csíkos íjat tart.",
+    "A feje hosszú, keskeny és nagyon halvány, a tetején egyetlen csúcsban végződik, valószínűleg egy csuklya.",
+    "Egy sötét darab hajlik a test bal alsó része köré, valószínűleg egy tegez, és sötét vonalak keresztezik a mellkast.",
+    "Két sötét láb áll szétvetve a test alatt.",
+    "Egy nyílvessző fut a mellkastól az íjig.",
+    "Az íj teljes hosszában sötét és világosabb csíkok futnak, a világosabb végei az íjász felé hajlanak vissza."
+  ],
+  "Executioner 1": [
+    "Egy csuklyás alak szemből nézve, egy hosszú, nagyon sötét fegyvert tart vízszintesen a dereka előtt.",
+    "A csuklya magas és világos, az alsó részén egy nagyon halvány sáv van, ahol az arc látszik.",
+    "Alatta a mellkas sötét, a vállaktól világos karok nyúlnak szét.",
+    "A bal kar lelóg az oldalánál.",
+    "A fegyver egy hosszú, nehéz rúd, amely jobbra nyúlik ki, valószínűleg egy penge, a bal vége alatt egy rövid nyéllel.",
+    "Két sötét láb világos lábfejben végződik, a jobb rövidebb."
+  ],
+  "Executioner 2": [
+    "Egy csuklyás alak szemből nézve, egy hosszú, nagyon sötét fegyvert tart vízszintesen a dereka előtt.",
+    "A csuklya magas és világos, az alsó részén egy nagyon halvány sáv van, ahol az arc látszik.",
+    "Alatta a mellkas sötét, világos karokkal, mindkét végén sötét vállvédővel.",
+    "A bal kar sötét, lelóg az oldalánál.",
+    "A fegyver egy nagyon hosszú, nehéz rúd, amely messze jobbra nyúlik ki, valószínűleg egy penge, a bal vége alatt egy rövid nyéllel.",
+    "Két hosszú, sötét láb áll szétvetve alatta."
+  ],
+  "Executioner 3": [
+    "Egy csuklyás alak szemből nézve, egy hosszú, nagyon sötét fegyvert tart vízszintesen a mellkasa előtt.",
+    "A magas, világos csuklya alul kiszélesedik, rajta egy nagyon halvány sáv van, ahol az arc látszik.",
+    "Alatta a mellkas sötét, mindkét oldalán sötét vállvédők állnak ki.",
+    "A fegyver egy hosszú rúd, amely messze jobbra nyúlik ki, ahol a vége egyenesen felfelé fordul, valószínűleg egy fejsze feje.",
+    "A bal vége alatt egy rövid nyél lóg egy világos kéz mellett.",
+    "Két sötét láb áll szétvetve alatta, a bal hosszabb."
+  ],
+  "Frog 1": [
+    "Egy apró, alacsony béka szemből nézve, szélesebb, mint amilyen magas.",
+    "A teste egy széles, sötét négyzet középen.",
+    "Két kis halvány szem mered fel a test tetejéről, mindegyik egy-egy sarok közelében, köztük hézaggal.",
+    "Egy közepes árnyalatú láb fut le mindkét oldalon, a test közepénél kezdődik, és a test alá ér.",
+    "A test alatti hely a lábak között nyitott."
+  ],
+  "Garrison 1": [
+    "Egy kicsi, zömök alak szemből nézve, egy széles, boltozatos sisak alatt.",
+    "A világos sisak az alak felső felét fedi, és a pereménél a legszélesebb.",
+    "Két halvány négyzet van a peremen, köztük egy sötétebb négyzet, alattuk egy keskeny arc látszik.",
+    "Egy halvány szár keresztezi a testet átlósan, a mellkas bal alsó részétől a jobb váll fölé, ahol jobbra kiáll.",
+    "A test közepes árnyalatú, mindkét oldalán egy kis kéz van, alatta két halvány láb."
+  ],
+  "Ghost 1": [
+    "Egy kicsi, nagyon halvány szellem, magasabb, mint amilyen széles, lekerekített tetővel.",
+    "Két sötétebb, négyzet alakú szem van egymás mellett a feje teteje közelében.",
+    "Alattuk a test egyenesen lefelé fut, majd az alja felé kiszélesedik.",
+    "Az alsó széle cakkos, hézagok szabálytalan csíkokra szaggatják, amelyek lelógnak.",
+    "A test jobb oldala halványan árnyékolt.",
+    "Karok és lábak nem látszanak."
+  ],
+  "Gigafunghi 1": [
+    "Egy magas, sötét gombalény emeletekben, amelyek lefelé szélesednek.",
+    "A tetején egy hegyes kalap ül két nagy, világos folttal, a csúcsa a jobb felső részen spirálba kunkorodik.",
+    "A kalap széles pereme alatt egy kerekebb szint van, mindkét oldalán egy világos folttal.",
+    "A közepe egy magas, nagyon sötét nyílás körül elkeskenyedik, amelyet vékony, világos vonalak szegélyeznek.",
+    "Alatta a test széles talpba szélesedik, világos foltokkal.",
+    "Vékony, sötét gyökerek kunkorodnak spirálba az alján mindkét oldalon, és rövidek lógnak le."
+  ],
+  "Golem 1": [
+    "Egy széles, nehéz alak, majdnem négyzet alakú, szemből áll két rövid, sötét lábon.",
+    "A tetején egy kis négyzet alakú, közepes árnyalatú fej ül, a szemöldökénél egy sötét sáv fut, alatta két fényes szem van.",
+    "Széles, közepes árnyalatú vállak terülnek szét a fej két oldalán, mindegyik sötét sarokban végződik.",
+    "A mellkas és a has nagyon sötét.",
+    "Vastag, sötét karok lógnak le a test mellett, csípőmagasságban nagy, négyzet alakú, közepes árnyalatú ökölben végződnek."
+  ],
+  "Golem 2": [
+    "Egy széles, nehéz alak, szélesebb, mint amilyen magas, szemből áll két rövid, sötét lábon.",
+    "A tetején egy kis négyzet alakú, közepes árnyalatú fej ül, a szemöldökénél egy sötét sáv fut, alatta két fényes szem van.",
+    "Széles vállak terülnek szét a fej két oldalán, mindegyik végén egy fényes csúcs áll ki felfelé és kifelé.",
+    "A mellkas és a has nagyon sötét.",
+    "Vastag, sötét karok lógnak le a test mellett, csípőmagasságban nagy, négyzet alakú, közepes árnyalatú ökölben végződnek."
+  ],
+  "Golem 3": [
+    "Egy széles, nehéz, majdnem négyzet alakú alak, szemből áll két vékony, sötét lábon, amelyek messze vannak egymástól.",
+    "A tetején egy kis négyzet alakú, közepes árnyalatú fej ül, a szemöldökénél egy sötét sáv fut, alatta két fényes szem van.",
+    "Széles vállak terülnek szét a fej két oldalán, mindegyiknek a külső végét egy nagy, lépcsőzetes, fényes folt fedi.",
+    "A mellkas és a has nagyon sötét.",
+    "Vastag, sötét karok lógnak le nagy, négyzet alakú ökölig, mindegyiknek a külső oldalán egy fényes sáv fut."
+  ],
+  "Hound 1": [
+    "Egy kicsi, sötét kutya oldalról áll, jobbra néz, a feje magasan tartva.",
+    "Egyetlen hegyes fül áll fel a feje tetején, alatta egy nagyon sötét szem van.",
+    "Az orr jobbra mered ki, alatta egy világos folt van.",
+    "A test rövid és vízszintes, egy rövid farok mered fel hátul, a bal oldalon.",
+    "Három láb látszik, közepes árnyalatúak, sötét lábfejekkel: kettő a hátsó fél alatt, egy a mellkas alatt."
+  ],
+  "Hound 2": [
+    "Egy hosszú, alacsony, sötét kutya oldalról áll, jobbra néz.",
+    "Egy magas, hegyes fül áll fel a feje hátsó részén, előtte egy nagyon sötét szem van.",
+    "Egy világos csík fut átlósan lefelé a fej elején az orrig, és egy világos folt van a szem alatt.",
+    "A test hosszú és vízszintes, egy rövid farok mered fel hátul, a bal oldalon.",
+    "Négy vékony, közepes árnyalatú láb áll alatta, háromnak sötét a lábfeje."
+  ],
+  "Hound 3": [
+    "Egy hosszú, alacsony, sötét kutya oldalról áll, jobbra néz, a hátán a faroktól a nyakig közepes árnyalatú csík fut.",
+    "A feje többnyire világos, a közepén egy nagyon sötét szem van, mögötte egy sötét fül áll fel.",
+    "Egy közepes árnyalatú szegély fut le a fül hátsó oldalán a nyakra, mellette egy világos csíkkal.",
+    "Egy rövid, közepes árnyalatú farok mered fel hátul, a bal oldalon.",
+    "Négy vékony láb áll a test alatt, háromnak sötét a lábfeje."
+  ],
+  "Imp 1": [
+    "Egy kicsi, nagyon sötét, szarvas lény egyenesen áll, és egy magas, sötét rudat markol a jobb oldalán.",
+    "A négyzet alakú fej a bal felső részen van, a tetején egy rövid szarv emelkedik.",
+    "Egy sötét kar egyenesen átfut a fej alatt a rúd felé.",
+    "A rúd a tetejéig emelkedik, a felső vége közelében egy rövid kampó áll ki jobbra, valószínűleg egy vasvilla vagy egy lándzsa.",
+    "A kar alatt az alsó test világos, két rövid, sötét lábbal és egy széles, sötét lábfejjel az alján, a bal oldalon."
+  ],
+  "Imp 2": [
+    "Egy kicsi, nagyon sötét, szarvas lény egyenesen áll, és egy magas, sötét rudat markol a jobb oldalán.",
+    "A négyzet alakú fej bal oldalán egy magas, világos szarv van, a jobb felső részén pedig egy rövid, világos szarv.",
+    "Egy sötét kar egyenesen átfut a fej alatt a rúdhoz, amelynek a teteje közelében egy rövid kampó van, valószínűleg egy vasvilla vagy egy lándzsa.",
+    "A kar alatt az alsó test világos, két rövid, sötét lábbal és egy széles, sötét lábfejjel az alján, a bal oldalon."
+  ],
+  "Imp 3": [
+    "Egy kicsi, nagyon sötét, szarvas lény egyenesen áll, és egy magas, sötét rudat markol a jobb oldalán.",
+    "Három magas, világos csúcs emelkedik a tetején.",
+    "Az első kettő szarv, az egyik a négyzet alakú fej bal oldalán, a másik a jobb felső részén, a harmadik pedig a rúd tetején van.",
+    "Egy sötét kar egyenesen átfut a fej alatt a rúdhoz, amelynek a teteje közelében egy rövid kampó van, valószínűleg egy vasvilla vagy egy lándzsa.",
+    "A kar alatt az alsó test világos, egy széles, sötét lábfejjel az alján, a bal oldalon."
+  ],
+  "Lab Rat 1": [
+    "Egy kicsi, hosszú, alacsony, világos színű állat oldalról áll, jobbra néz.",
+    "A háta középen enyhe púppá emelkedik, és mindkét vége felé lejt.",
+    "A jobb végén a fejen egy nagyon sötét szem van, fölötte egy világos fül áll fel, az orrán pedig egy sötét hegy van.",
+    "Egy rövid, sötét farokvég áll ki a bal szélen.",
+    "Két rövid, sötét láb áll a test alatt, az egyik a közepe közelében, a másik elöl."
+  ],
+  "Leech 1": [
+    "Egy kövér, láb nélküli lény alacsony, lekerekített testtel és jobbra néző, kerek szájjal.",
+    "A test felül világos, alul közepes árnyalatú.",
+    "Egy nagyon sötét szegély ível végig a hátsó végén a bal oldalon, és egy sötét csík fut az alján.",
+    "A jobb végén a száj egy nagyon sötét kereszt alakú nyílás, mind a négy sarkában egy halvány foggal."
+  ],
+  "Leech 2": [
+    "Egy kövér, láb nélküli lény hosszú, alacsony, lekerekített testtel és jobbra néző, kerek szájjal.",
+    "A test felül világos, alul közepes árnyalatú.",
+    "Egy nagyon sötét szegély ível végig a hátsó végén a bal oldalon, és egy sötét csík fut az alján.",
+    "A jobb végén a száj egy nagyon sötét kereszt alakú nyílás, nyolc halvány fog gyűrűjében.",
+    "Egy fog van a kereszt mindegyik sarkában, és egy a karjainak mindegyik végén."
+  ],
+  "Leech 3": [
+    "Egy nagy, kövér, láb nélküli lény hosszú, alacsony, lekerekített testtel és széles, jobbra néző, kerek szájjal.",
+    "A test felül világos, alul közepes árnyalatú.",
+    "Egy nagyon sötét szegély ível végig a hátsó végén a bal oldalon, és egy sötét csík fut az alján.",
+    "A jobb végén a száj egy széles, nagyon sötét korong.",
+    "Halvány fogak gyűrűje szegi a peremét, és még négy van belül, egy négyzetben, a közepe körül."
+  ],
+  "MeatTroll 1": [
+    "Egy zömök lény nyers vörös húsból, szemből áll, nyak és tiszta arc nélkül.",
+    "A feje egy lekerekített kupola, amely egyenesen a széles, lejtő vállakba megy át.",
+    "Az eleje rózsaszínes vörös foltokkal és sötétvörös csíkokkal tarkított.",
+    "Egy vékony kar lóg le mindkét vállról, a testtől eltartva, sötétebb véggel.",
+    "A vállak alatt a test rövid, vastag törzsre keskenyedik két csökevényes lábon.",
+    "Egy világosabb vörös csík fut le mindkét láb külső oldalán."
+  ],
+  "Mercenary 1": [
+    "Egy kis katona szemből áll, bal oldalán egy négyzet alakú pajzzsal, jobb oldalán egy magas, nagyon sötét, függőleges rúddal, valószínűleg egy lándzsával.",
+    "A feje teteje sötét, az arca közepes árnyalatú, az álla nagyon sötét.",
+    "A mellkas világos, a bal vállon sötét vállvédővel.",
+    "A jobb kar kinyúlva markolja a lándzsát.",
+    "A pajzs közepes árnyalatú, sötét közepű, és a bal oldalon fedi az alsó testet.",
+    "Két sötét láb világos lábfejben végződik."
+  ],
+  "Mercenary 2": [
+    "Egy kis katona szemből áll, bal oldalán egy négyzet alakú pajzzsal, jobb oldalán egy magas, nagyon sötét rúddal, valószínűleg egy lándzsával.",
+    "A fej arca közepes árnyalatú, egy sötét sisak fedi a tetejét és a jobb oldalát, az álla nagyon sötét.",
+    "Egy nagy, sötét vállvédő fedi a bal vállat, és a mellkas világos.",
+    "A jobb kar markolja a lándzsát, amely a katona teljes magasságában emelkedik.",
+    "A pajzs közepe sötét, a bal alsó sarka világos, és fedi az alsó testet.",
+    "Két sötét láb sötét lábfejben végződik."
+  ],
+  "Mercenary 3": [
+    "Egy kis, széles katona szemből áll, bal oldalán egy négyzet alakú pajzzsal, jobb oldalán egy magas, nagyon sötét rúddal, valószínűleg egy lándzsával.",
+    "Egy nagyon sötét sisak fedi a fej tetejét és jobb oldalát, a bal oldalon egy kis, közepes árnyalatú arcot hagy szabadon.",
+    "Széles, sötét vállvédők terülnek szét balra, és a mellkas világos.",
+    "A jobb kar markolja a lándzsát, amely a katona teljes magasságában emelkedik.",
+    "A pajzs közepe sötét, körülötte világos foltok vannak.",
+    "Két sötét láb nagyon sötét lábfejben végződik."
+  ],
+  "Mob 1": [
+    "Egy kicsi, világos színű ember szemből áll, mindkét karját kinyújtva.",
+    "A feje tetejétől a mellkasig a bal fele közepes árnyalatú, a jobb fele világos.",
+    "A bal kezében egy rövid, sötét botot tart függőlegesen.",
+    "A jobb kezében egy magas, sötét szerszámot markol, amelynek feje egy közepes árnyalatú darab sötét véggel, a bal felső sarok felé dőlve.",
+    "Egy halvány öv keresztezi átlósan az alsó testet, alatta két láb áll szétvetve."
+  ],
+  "Mob 2": [
+    "Egy kicsi, világos színű ember szemből áll, mindkét karját kinyújtva.",
+    "Sötét haj vagy sötét sapka fedi a feje tetejét.",
+    "Alatta a mellkasig a bal fele közepes árnyalatú, a jobb fele világos.",
+    "A bal kezében egy rövid, sötét botot tart függőlegesen.",
+    "A jobb kezében egy magas, sötét vasvillát markol függőlegesen, a tetején két heggyel.",
+    "Egy halvány öv keresztezi átlósan az alsó testet, alatta két láb áll szétvetve."
+  ],
+  "Mob 3": [
+    "Egy kicsi, világos színű ember szemből áll, mindkét kezében egy magas szerszámot tart függőlegesen.",
+    "Sötét haj vagy sötét sapka fedi a feje tetejét, alatta a bal fele közepes árnyalatú, a jobb fele világos.",
+    "A bal keze egy sötét botot markol, amelynek tetején egy közepes árnyalatú darab és egy sötét hegy van a bal felső sarok felé dőlve, valószínűleg egy kapa vagy egy fejsze.",
+    "A jobb keze egy magas, sötét vasvillát markol két heggyel.",
+    "Egy halvány öv keresztezi átlósan az alsó testet, alatta két láb áll szétvetve."
+  ],
+  "Ogre 1": [
+    "Egy nagy, nehéz fenevad széles, nagyon sötét testtel és kis, közepes árnyalatú fejjel, szemből áll.",
+    "A fején két sötét szem van, köztük egy világos orr, alatta egy sötét száj, a tetején pedig egy sötét folt.",
+    "Egy kis hegyes fül áll ki mindkét oldalán.",
+    "A vállak sötétek és szélesek, a rövid, vastag karok egyenesen kinyúlnak mellmagasságban, felül nagyon sötétek, alul sötétek.",
+    "A test két vékony, sötét lábon áll a külső szélein."
+  ],
+  "Ogre 2": [
+    "Egy nagy, magas fenevad széles, nagyon sötét testtel és kis, közepes árnyalatú fejjel, szemből áll.",
+    "A fején két sötét szem van, köztük egy hosszú, világos orr, alatta egy sötét száj, a tetején pedig egy sötét folt.",
+    "Egy kis hegyes fül áll ki mindkét oldalán.",
+    "A vállak sötétek és szélesek, a vastag karok oldalra nyúlnak ki.",
+    "Mindegyik kar felül nagyon sötét, alul sötét, a végén egy közepes árnyalatú ököl lóg.",
+    "A test két vékony, sötét lábon áll a külső szélein."
+  ],
+  "Ogre 3": [
+    "Egy nagy, széles fenevad terjedelmes, nagyon sötét testtel és közepes árnyalatú fejjel, szemből áll.",
+    "A fején két sötét szem van, köztük egy széles, világos orr, alatta egy sötét száj és egy széles áll.",
+    "Egy kis hegyes fül áll ki mindkét oldalán.",
+    "A vállak sötétek és szélesek, mindegyik egy világosabb csúcsban végződik.",
+    "A vastag karok oldalra nyúlnak ki, felül nagyon sötétek, alul sötétek, mindegyik végén egy nagy, közepes árnyalatú ököllel.",
+    "A test két vékony, sötét lábon áll a külső szélein."
+  ],
+  "Orbiter 1": [
+    "Egy apró, egyenesen álló alak két felemelt kézzel, mindkét oldalán egy rövid rúd lebeg.",
+    "A feje egy kis világos négyzet, közepén sötét csíkkal.",
+    "A fej alatt mindkét oldalon egy nagyon sötét kéz mutat felfelé, köztük hézaggal.",
+    "A kezek alatti test nagyon sötét, mindkét oldalán világos véggel és világos alsó szegéllyel.",
+    "Két négyzet alakú, sötét láb áll szétvetve alatta, a testhez nem csatlakozva.",
+    "A két keskeny, sötét rúd az alsó test magasságában lebeg, anélkül hogy érintené."
+  ],
+  "Orbiter 2": [
+    "Egy apró, egyenesen álló alak két felemelt kézzel, mindkét oldalán egy sötét rúd lebeg.",
+    "A feje egy kis világos négyzet, közepén nagyon sötét csíkkal.",
+    "A fej alatt mindkét oldalon egy nagyon sötét kéz mutat felfelé, köztük hézaggal.",
+    "A kezek alatti test nagyon sötét, mindkét oldalán sötét véggel és sötét alsó szegéllyel.",
+    "Két négyzet alakú, sötét láb áll szétvetve alatta.",
+    "A bal rúd rövid, a jobb pedig a test tetejéig ér."
+  ],
+  "Orbiter 3": [
+    "Egy apró, egyenesen álló alak sötét árnyalatokban, két felemelt kézzel, mindkét oldalán egy rúd lebeg.",
+    "A feje egy nagyon sötét négyzet, a tetejének közepén egy kis, közepes árnyalatú bevágással.",
+    "A fej alatt mindkét oldalon egy nagyon sötét kéz mutat felfelé, köztük hézaggal.",
+    "A kezek alatti test nagyon sötét, sötét végekkel és sötét alsó szegéllyel.",
+    "Két négyzet alakú láb áll szétvetve alatta, felül sötétek, alul nagyon sötétek.",
+    "A bal rúd rövid, a magasabb jobb rúd teteje nagyon sötét."
+  ],
+  "Paladin 1": [
+    "Egy kis páncélos lovag jobbra néz egy magas pajzs mögött.",
+    "A feje sima és világos, arc nélkül.",
+    "Egy sötét vállvédő fedi a bal vállat, és hátrafelé lépcsőzik lefelé.",
+    "A teste világos, a bal szélén közepes árnyalatú szegéllyel.",
+    "A pajzs a jobb oldalt fedi, közepes árnyalatú peremmel és világos lappal, a bal felső részén egy lépcsőfokkal.",
+    "Egy hosszú, sötét kard, vízszintesen tartva, a bal széltől a pajzsig keresztezi az alsó testet.",
+    "Alatta egy kis láb áll és egy szélesebb."
+  ],
+  "Paladin 2": [
+    "Egy kis páncélos lovag jobbra néz egy magas pajzs mögött.",
+    "A fején sötét sisak van, az elülső alsó részén világos nyílással.",
+    "Egy sötét csík fut a sisaktól a bal oldalon a derékig.",
+    "A teste világos, a bal oldala közepes árnyalatú.",
+    "A pajzs a jobb oldalt fedi, közepes árnyalatú peremmel és világos lappal, a bal felső részén egy lépcsőfokkal.",
+    "Egy hosszú, sötét kard, vízszintesen tartva, keresztezi az alsó testet a pajzsig.",
+    "Alatta egy kis láb áll és egy szélesebb."
+  ],
+  "Paladin 3": [
+    "Egy kis páncélos lovag jobbra néz egy magas pajzs mögött.",
+    "A fején magas, sötét sisak van, az elején egy nagyon sötét, négyzet alakú résszel.",
+    "Egy sötét csík fut le a test bal oldalán.",
+    "A teste világos, a bal oldala közepes árnyalatú.",
+    "A pajzs a jobb oldalt fedi, közepes árnyalatú peremmel és világos lappal, a bal felső részén egy lépcsőfokkal.",
+    "Egy hosszú, sötét kard, vízszintesen tartva, keresztezi az alsó testet, és hátul túlnyúlik rajta.",
+    "Alatta egy kis láb áll és egy szélesebb."
+  ],
+  "Raptor 1": [
+    "Egy kis, két lábon járó hüllő jobbra fut, a teste a faroktól a fej felé emelkedik.",
+    "A fej, a jobb felső részen, hosszú és alacsony, az elejéhez közel egy sötét szemmel.",
+    "Egy sötét csík fut a nyak és a felső hát tetején.",
+    "A test közepes árnyalatú, a nyak alatt egy kis, világos kar nyúlik előre.",
+    "Egy hosszú farok keskenyedik balra lefelé, a végén halvány.",
+    "Két vékony, sötét láb áll ki alul, az egyik hátrahajlítva, a másik előrelépve."
+  ],
+  "Raptor 2": [
+    "Egy kis, két lábon járó hüllő jobbra fut, a teste a faroktól a fej felé emelkedik.",
+    "Két tömbből álló sötét taréj van a fején, amelynek az elejéhez közel egy sötét szeme van.",
+    "Egy széles, sötét csík fut a nyak és a hát tetején.",
+    "A közepes árnyalatú testen a nyak alatt egy kis, világos kar van, a mellkason pedig egy sötét folt.",
+    "Egy hosszú farok keskenyedik balra lefelé, a végén halvány.",
+    "Két hosszú, vékony, sötét láb nyúlik hátra és lép előre."
+  ],
+  "Raptor 3": [
+    "Egy kis, két lábon járó hüllő jobbra fut, a teste a faroktól a fej felé emelkedik.",
+    "Két tömbből álló sötét taréj van a fején.",
+    "Az orrnak sötét hegye és sötét szeme van, a sötét alsó állkapocsban pedig egy halvány tömb ül.",
+    "Sötét csíkok keresztezik átlósan a nyakat és a hátat.",
+    "Egy világos kar nyúlik előre a nyak alatt.",
+    "Egy hosszú farok keskenyedik balra lefelé, a végén halvány.",
+    "Két vastag láb, elöl világos, hátul sötét, nyúlik hátra és lép előre."
+  ],
+  "Replicator 1": [
+    "Egy kis, négyszögletes testű alak egyenesen áll, karjait oldalt kinyújtva.",
+    "A négyzet alakú feje kockás mintájú, világos sarkokkal, minden oldalának közepén egy sötét négyzettel és világos középpel.",
+    "A testen sötét és nagyon sötét függőleges csíkok vannak, a két külső csík lefelé folytatódik lábként.",
+    "Egy rövid, nagyon sötét kar áll ki balra.",
+    "Jobbra egy nagyon sötét kar nyúlik ki, a végén egy sötét kézzel.",
+    "A két sötét láb szétvetve áll."
+  ],
+  "Replicator 2": [
+    "Egy kis, négyszögletes testű alak egyenesen áll, karjait oldalt kinyújtva.",
+    "A négyzet alakú feje kockás mintájú, világos sarkokkal, minden oldalának közepén egy sötét négyzettel és világos középpel.",
+    "A széles testen sötét és nagyon sötét függőleges csíkok vannak, a két külső csík lefelé folytatódik lábként.",
+    "Egy nagyon sötét, két négyzet magas kar áll ki balra.",
+    "Jobbra egy rövid, sötét kar mutat kifelé, és ott, ahol a testhez csatlakozik, egy sötét kéz lóg le alatta."
+  ],
+  "Replicator 3": [
+    "Egy kis, négyszögletes testű alak egyenesen áll.",
+    "A négyzet alakú fején világos sarkok és világos közép van, amelyet egy sötét pluszjel keresztez.",
+    "A pluszjel karjai túlnyúlnak a fejen, egy négyzet felfelé és egy négyzet kifelé mindkét oldalon.",
+    "A széles, magas testen sötét és nagyon sötét függőleges csíkok vannak, a két külső csík lefelé folytatódik lábként.",
+    "Jobbra egy rövid, sötét kar mutat kifelé, és ott, ahol a testhez csatlakozik, egy sötét kéz lóg le alatta."
+  ],
+  "Scapegoat 1": [
+    "Egy kis, négylábú állat hosszú, alacsony testtel, jobbra sétál.",
+    "A fej egy rövid nyakon emelkedik a jobb végén, sötét szemmel és egy halvány folttal az arc alsó elején.",
+    "Egy lapos szarv fut egyenesen hátra a fej tetejéről.",
+    "A hát közepes árnyalatú, a has halvány.",
+    "A hátsó láb hátrafelé hajlik, a középső láb lenyúlik, mindkettőnek sötét a patája, a másik kettő sötét csonk."
+  ],
+  "Scapegoat 2": [
+    "Egy kis, négylábú állat hosszú, alacsony testtel, jobbra sétál.",
+    "A fej egy rövid nyakon emelkedik a jobb végén, sötét szemmel és egy halvány folttal az alsó elején.",
+    "Egy szarv fut hátra a fejtől, és egy kis, felfelé hajló heggyel végződik.",
+    "A hát alacsony púppá emelkedik, közepes árnyalatú, világosabb foltokkal, a has halvány.",
+    "A hátsó láb hátrafelé hajlik, a középső láb lenyúlik, mindkettőnek sötét a patája, a másik kettő sötét csonk."
+  ],
+  "Scapegoat 3": [
+    "Egy kis, négylábú állat hosszú, lapos testtel, jobbra sétál.",
+    "A jobb végén lévő fejen sötét szem van, alatta egy halvány folt.",
+    "Egy hosszú, világos szarv fut hátra a fejtől, és a végén felfelé fordul.",
+    "Egy kis halvány tömb áll az áll előtt és alatta.",
+    "A hát közepes árnyalatú, világosabb foltokkal, a has halvány.",
+    "A hátsó láb hátrafelé hajlik, a középső láb lenyúlik, mindkettőnek sötét a patája, a másik kettő sötét csonk."
+  ],
+  "Shaman 1": [
+    "Egy kis, köpenyes alak magas, hegyes csuklyában, az egyik karja jobbra felemelve.",
+    "A csuklya halvány, az elején egy keskeny, sötét nyílás fut le, alatta a mellkason egy közepes árnyalatú folt van.",
+    "A köpeny a jobb oldalon világos, a bal oldalon halvány, ahol lépcsőzetesen szélesedik egy széles szegélyig.",
+    "Egy sötét sáv keresztezi az alsó köpenyt.",
+    "Egy sötét kar nyúlik ki a jobb oldalról, és felfelé hajlik."
+  ],
+  "Shaman 2": [
+    "Egy kis, köpenyes alak magas, hegyes csuklyában, az egyik karja jobbra felemelve.",
+    "Két kis, sötét négyzet lebeg fölötte, a csuklya csúcsának mindkét oldalán egy.",
+    "A csuklya halvány, az elején egy keskeny, sötét nyílás fut le, alatta a mellkason egy közepes árnyalatú folt van.",
+    "A köpeny a jobb oldalon világos, a bal oldalon halvány, ahol lépcsőzetesen szélesedik egy hosszú szegélyig.",
+    "Egy sötét sáv keresztezi az alsó köpenyt.",
+    "Egy sötét kar nyúlik ki a jobb oldalról, és felfelé hajlik."
+  ],
+  "Shaman 3": [
+    "Egy kis, köpenyes alak magas, hegyes csuklyában, az egyik karja jobbra felemelve.",
+    "A csuklya csúcsának mindkét oldalán egy kis, L alakú sötét darab áll, a csúcsot nem érintve, a lába kifelé fordul.",
+    "A csuklya halvány, az elején egy keskeny, sötét nyílás fut le, alatta a mellkason egy közepes árnyalatú folt van.",
+    "A köpeny a jobb oldalon világos, a bal oldalon halvány, ahol lépcsőzetesen nyúlik ki egy hosszú szegélyig.",
+    "Egy sötét öv keresztezi az alsó köpenyt.",
+    "Egy sötét kar nyúlik ki a jobb oldalról, és felfelé hajlik."
+  ],
+  "Skeleton 1": [
+    "Valószínűleg egy apró csontváz, szemből áll, különálló világos és halvány csontokból épül fel, köztük hézagokkal.",
+    "A koponya felül egy széles, világos sáv, a közepe alatt egy halvány négyzettel, valószínűleg az állkapocs.",
+    "Alatta két világos négyzet áll egymás mellett vállként, a rés alatt egyetlen négyzettel a gerinc számára.",
+    "Egy széles, halvány sáv keresztezi a közepét, valószínűleg a csípő.",
+    "Alatta egy világos négyzet lóg középen, mindkét oldalán egy világos kézzel.",
+    "Két halvány láb áll szétvetve az alján."
+  ],
+  "Slime 1": [
+    "Egy alacsony, egyszerű nyálka lekerekített tetővel és lapos aljjal, szélesebb, mint amilyen magas.",
+    "Nincs arca és nincsenek végtagjai.",
+    "A teste egyetlen közepes árnyalatú, a széles közepétől a keskeny tetejéig lépcsőzetesen emelkedik.",
+    "Egy világos szegély fut le a jobb felső oldalán.",
+    "Az alsó sarkai levágottak, így az alja kicsit keskenyebb a közepénél."
+  ],
+  "SmallSlime 1": [
+    "Egy kicsi, egyszerű nyálka boltozatos tetővel és lapos aljjal, szélesebb, mint amilyen magas.",
+    "Nincs arca és nincsenek végtagjai.",
+    "A teste egyetlen közepes árnyalatú, lépcsőzetesen keskenyedik egy rövid, keskeny tetőig.",
+    "Egy világos szegély fut le a jobb felső oldalán.",
+    "Az alsó sarkai levágottak, így az alja kicsit keskenyebb a közepénél."
+  ],
+  "Soldier 1": [
+    "Egy apró katona egyenesen áll, mellette jobbra egy hosszú fegyver, valószínűleg egy lándzsa.",
+    "A feje sima és közepes árnyalatú, arc nélkül, egy szélesebb test tetején.",
+    "Két sötét láb áll halvány lábfejeken.",
+    "A lándzsa nem érinti a katonát.",
+    "Az alsó vége függőlegesen áll, majd jobbra felfelé lejt, a teteje a fej tetejével egy magasságban van."
+  ],
+  "Soldier 2": [
+    "Egy apró katona egyenesen áll és jobbra néz, mellette jobbra egy hosszú fegyver, valószínűleg egy lándzsa.",
+    "Egy halvány taréj fekszik a feje tetején, hátul.",
+    "A feje közepes árnyalatú, az alsó elején egy sötét folttal.",
+    "Egy világos csík keresztezi a felső testet, valószínűleg egy kar.",
+    "Két sötét láb áll halvány lábfejeken.",
+    "A lándzsa alsó vége függőlegesen áll, majd jobbra felfelé lejt, a teteje a fejjel egy magasságban van."
+  ],
+  "Soldier 3": [
+    "Egy apró katona egyenesen áll és jobbra néz, mellette jobbra egy hosszú fegyver, valószínűleg egy lándzsa.",
+    "Egy halvány tollforgó emelkedik a feje tetejéről, és cikcakkban fut hátra a bal felső sarok felé.",
+    "A feje közepes árnyalatú, az alsó elején egy sötét folttal.",
+    "Egy világos csík keresztezi a felső testet, valószínűleg egy kar.",
+    "Két sötét láb áll halvány lábfejeken.",
+    "A lándzsa alsó vége függőlegesen áll, majd jobbra felfelé lejt, a lejtő mentén egy halvány szegéllyel."
+  ],
+  "Thief 1": [
+    "Egy kis, guggoló alak szétvetett lábakkal, mindkét kezében egy-egy halvány tárggyal, amely tőrnek látszik.",
+    "A feje sima és világos, a jobb felső részen, arc nélkül.",
+    "Egy sötét test görnyed a feje mögött és alatta.",
+    "A bal kar balra nyúlik ki, és a tőre egyenesen felfelé mutat, közvetlenül a kéz fölött és mögött.",
+    "A jobb kar vízszintesen kinyúlik, és a tőre egyenesen lefelé lóg a kézből.",
+    "Két vékony láb áll szétvetve alatta, halvány lábfejekkel."
+  ],
+  "Thief 2": [
+    "Egy kis, guggoló alak szétvetett lábakkal, mindkét kezében egy-egy halvány tárggyal, amely tőrnek látszik.",
+    "A fej a jobb felső részen van, tetején világos, egy sötét álarc fedi az alsó elejét.",
+    "Egy sötét test görnyed a feje mögött és alatta.",
+    "A bal kar balra nyúlik ki, és a tőre egyenesen felfelé mutat, közvetlenül a kéz fölött és mögött.",
+    "A jobb kar vízszintesen kinyúlik, és a tőre egyenesen lefelé lóg a kézből.",
+    "Két vékony, sötét láb áll szétvetve alatta, halvány lábfejekkel."
+  ],
+  "Thief 3": [
+    "Egy kis alak magasan áll szétvetett lábakkal, mindkét kezében egy-egy halvány tárggyal, amely tőrnek látszik.",
+    "A fején sötét sapka van, alatta világos arc, az arc alsó részén pedig egy sötét álarc.",
+    "Egy halvány pánt fut átlósan a sötét mellkason.",
+    "A bal kar kinyúlik, és a tőre egyenesen felfelé mutat, közvetlenül a kéz fölött és mögött.",
+    "A jobb kar vízszintesen kinyúlik, és a tőre egyenesen lefelé lóg a kézből.",
+    "Két hosszú, sötét láb áll szétvetve alatta."
+  ],
+  "Trapper 1": [
+    "Egy kis, álló alak szemből nézve, kezeit alacsonyan kinyújtva, lábait szélesen szétvetve.",
+    "Egy sötét, hegyes kalap van a fején, a csúcsa balra emelkedik.",
+    "A kalap alatt világos arc van, a jobb fele kicsit árnyékoltabb.",
+    "Egy széles, sötét sáv fut át a vállakon.",
+    "Alatta a világos testnek mindkét oldalán egy világos keze van, köztük hézaggal.",
+    "Két közepes árnyalatú láb áll szétvetve, és leér az aljáig."
+  ],
+  "Trapper 2": [
+    "Egy kis, álló alak szemből nézve, kezeit alacsonyan kinyújtva, lábait szélesen szétvetve.",
+    "Egy sötét, hegyes kalap van a fején, a csúcsa balra emelkedik.",
+    "A kalap lelóg az arc bal felére, és csak a közepes árnyalatú jobb fele látszik.",
+    "Egy széles, sötét sáv fut át a vállakon.",
+    "Alatta a világos testnek mindkét oldalán egy sötét keze van, köztük hézaggal.",
+    "Két közepes árnyalatú láb sötét csizmában végződik."
+  ],
+  "Trapper 3": [
+    "Egy kis, álló alak mély, sötét árnyalatokban, szemből nézve, kezeit alacsonyan kinyújtva, lábait szélesen szétvetve.",
+    "Egy nagyon sötét, hegyes kalap van a fején, a csúcsa balra emelkedik.",
+    "A kalap alatt az arc bal fele sötét, a jobb fele közepes árnyalatú.",
+    "Egy széles, nagyon sötét sáv fut át a vállakon.",
+    "Alatta a sötét testnek mindkét oldalán egy sötét keze van, köztük hézaggal.",
+    "Két közepes árnyalatú láb sötét csizmában végződik."
+  ],
+  "Walls 1": [
+    "Egy álló, nagyon sötét bordó tárgy, tojás alakú, hegyes tetővel.",
+    "A teteje közelében egy lekerekített, meleg szürke folt van sötétebb szürke szegélyekkel.",
+    "A folt aljától egy vékony, sötétszürke csík fut le majdnem az alsó szélig.",
+    "A csík bal oldalán egy szélesebb, sötétszürke folt terül el, a bal oldala mentén két kis, világosabb szürke folttal.",
+    "A tárgy jobb fele egyszerű sötét bordó."
+  ],
+  "Walls 2": [
+    "Egy álló, nagyon sötét bordó tárgy, magas, egyenes oldalakkal, lekerekített tetővel és aljjal.",
+    "A teteje közelében egy meleg szürke kereszt van, a karjai sötétebb szürkével szegélyezve.",
+    "A bal felén három sötétszürke lépcsőfokból álló oszlop fut le, egymás alatt.",
+    "Mindegyik lépcsőfok a bal felső részétől a jobb alsó része felé lejt.",
+    "A tárgy jobb fele egyszerű sötét bordó."
+  ],
+  "Walls 3": [
+    "Egy álló, nagyon sötét bordó tárgy, magas és keskeny, egyenes oldalakkal, lekerekített tetővel és aljjal.",
+    "A tetején egy széles, meleg szürke folt van, sötétszürke felső sarkokkal és halvány rózsaszínes szürke alsó sarkokkal.",
+    "Két halvány rózsaszínes szürke négyzet lóg az alsó széléről.",
+    "A bal felén három eltolt négyzetpárból álló oszlop fut le, mindegyik párban egy halvány rózsaszínes szürke és egy sötétszürke négyzet, jobbra lefelé lépcsőzve.",
+    "A tárgy jobb fele egyszerű sötét bordó."
+  ],
+  "Warlock 1": [
+    "Egy kis, álló alak szemből nézve, jobb oldalán egy magas, közepes árnyalatú botot tart.",
+    "Egy kis, közepes árnyalatú sapka van a fején, alatta sötét sáv.",
+    "Az arc bal oldalán sötét folt van, az álla sötét.",
+    "A közepes árnyalatú test egyik karja lenyúlik a bal oldalon.",
+    "A másik egyenesen kinyúlik a bothoz, amely a fej magasságától majdnem a földig ér.",
+    "Sötét lábak nyílnak szét egy világos szegélyen belül, amely az alján kiszélesedik."
+  ],
+  "Warlock 2": [
+    "Egy kis, álló alak szemből nézve, jobb oldalán egy magas, közepes árnyalatú botot tart.",
+    "A kalap teteje széles és lapos, egy keskenyebb kupola fölött.",
+    "Alatta az arc sötét.",
+    "A közepes árnyalatú test egyik karja lenyúlik a bal oldalon, és a kezénél egy kis, fényes négyzet világít.",
+    "A másik egyenesen kinyúlik a bothoz, amelynek hegye fényes, és majdnem a földig ér.",
+    "Sötét lábak nyílnak szét egy világos szegélyen belül, amely az alján kiszélesedik."
+  ],
+  "Warlock 3": [
+    "Egy kis, álló alak szemből nézve, jobb oldalán egy magas botot tart.",
+    "Egy fényes, halvány ív hajlik a közepes árnyalatú fej fölé, két oldala mellette ereszkedik le.",
+    "Az arc és az alatta lévő áll sötét.",
+    "A test egyik karja lenyúlik a bal oldalon, és egy kis, fényes szikrát tart, három halvány négyzetet cikcakkban.",
+    "A másik egyenesen kinyúlik a bothoz, amely a felső végén fényes, alul közepes árnyalatú.",
+    "Sötét lábak nyílnak szét egy világos szegélyen belül az alján."
+  ],
+  "Warlord 1": [
+    "Egy lovas egy vágtató, négylábú állaton, jobbra néz.",
+    "A lovas, hátul, lapos, nagyon sötét sapkát visel közepes árnyalatú fején.",
+    "Egy kar emelkedik a bal felső sarok felé, és egy sötét láb lóg le.",
+    "Az állat közepes árnyalatú teste hosszú és vízszintes.",
+    "A feje a jobb felső részen emelkedik, elöl és hátul sötét szegéllyel, a tetején egy világos füllel.",
+    "Egy halvány farok hajlik a bal alsó sarok felé.",
+    "Négy sötét láb terpeszkedik alatta."
+  ],
+  "Warlord 2": [
+    "Egy lovas egy vágtató, négylábú állaton, jobbra néz.",
+    "A lovas, hátul, nagyon sötét, hegyes sapkát visel közepes árnyalatú fején.",
+    "Egy nagyon sötét csík fut az arctól le a mellkason át.",
+    "Egy kar emelkedik a bal felső sarok felé, és egy sötét láb lóg le.",
+    "Az állat teste hosszú és vízszintes.",
+    "A feje a jobb felső részen sötét, világos füllel és közepes árnyalatú orral.",
+    "Egy halvány farok hajlik a bal alsó sarok felé.",
+    "Négy sötét láb terpeszkedik alatta."
+  ],
+  "Warlord 3": [
+    "Egy lovas egy vágtató, négylábú állaton, jobbra néz.",
+    "A lovas, hátul, nagyon sötét, hegyes sapkát visel, amely a fej bal oldalát takarja, és világos arcot hagy szabadon.",
+    "Egy nagyon sötét kar nyúlik a bal felső sarok felé, és egy sötét láb lóg le.",
+    "Az állat teste hosszú és vízszintes.",
+    "A feje a jobb felső részen sötét, világos füllel és közepes árnyalatú orral.",
+    "Egy halvány farok hajlik a bal alsó sarok felé.",
+    "Négy sötét láb terpeszkedik alatta."
+  ],
+  "Warlord 4": [
+    "Egy lovas egy vágtató, négylábú állaton, jobbra néz.",
+    "A lovas, hátul, nagyon sötét, rövid taréjú sisakot visel, amelynek oldalai egy kis, világos arcot fognak közre.",
+    "Egy nagyon sötét kar behajlik, alkarja egyenesen felfelé áll, és egy sötét láb lóg le.",
+    "Az állat teste hosszú és vízszintes.",
+    "A feje a jobb felső részen sötét, a tetején és az elején világos szegéllyel.",
+    "Egy halvány farok hajlik a bal alsó sarok felé.",
+    "Négy sötét láb terpeszkedik alatta."
+  ],
+  "Warper 1": [
+    "Egy vékony, álló alak szemből nézve, sötét kalappal, széles, sötét vállakkal és hosszú testtel.",
+    "A kalapnak rövid, négyzet alakú kupolája és széles karimája van.",
+    "Alatta világos arc van, az állán sötét sáv fut át.",
+    "Széles, sötét vállak terülnek szét a közepes árnyalatú mellkas két oldalán.",
+    "Egy rövid, sötét kar lóg le mindkét váll alatt, és egy kis, sötét kéz áll még kijjebb mindkét szélen.",
+    "Egy egyszerű, közepes árnyalatú oszlop fut a mellkastól az aljáig, külön lábak nélkül."
+  ],
+  "Warper 2": [
+    "Egy vékony, álló alak szemből nézve, magas, sötét kalappal, széles, sötét vállakkal és hosszú testtel.",
+    "A kalapnak magas, négyzet alakú kupolája és széles karimája van.",
+    "Alatta világos arc van, az állán sötét sáv fut át.",
+    "Széles, sötét vállak terülnek szét a közepes árnyalatú mellkas két oldalán.",
+    "Egy rövid, sötét kar lóg le mindkét váll alatt, és egy hosszú, sötét kéz lóg még kijjebb mindkét szélen.",
+    "Egy egyszerű, közepes árnyalatú oszlop fut a mellkastól az aljáig, külön lábak nélkül."
+  ],
+  "Warper 3": [
+    "Egy vékony, álló alak szemből nézve, nagyon magas, sötét kalappal, széles, sötét vállakkal és hosszú testtel.",
+    "A kalapnak nagyon magas, négyzet alakú kupolája és széles karimája van.",
+    "Alatta világos arc van, az állán sötét sáv fut át.",
+    "A vállak egy kis, közepes árnyalatú mellkas körül terülnek szét, és egy sötét sáv keresztezi a derekát.",
+    "Egy rövid, sötét kar lóg le mindkét váll alatt, és egy hosszú, sötét kéz lóg még kijjebb mindkét szélen.",
+    "Egy egyszerű, közepes árnyalatú oszlop fut a derékától az aljáig."
+  ],
+  "WarperMinnion 1": [
+    "Egy alacsony, széles, sötét lény szemből nézve, vékony karokkal és két rövid lábbal.",
+    "A teste mindkét oldalon lépcsőzetesen emelkedik egy lapos tetőig.",
+    "A test közepén egy kis négyzet van, világos és közepes árnyalatú kockás mintával.",
+    "Vékony karok hajlanak lefelé a test oldalaitól egy kis, sötét kézig mindkét szélső oldalon.",
+    "Egy sötét csík fut a kockás négyzet alatt, és két rövid, sötét láb áll szétvetve alatta."
+  ],
+  "WarperMinnion 2": [
+    "Egy kis, sötét lény magas, négyzet alakú testtel és rövid lábakkal, szemből nézve.",
+    "Egy keskeny, sötét csík fut át a test tetején.",
+    "A test eleje egy nagy, egyszerű, világos négyzet, sötét oldalakkal.",
+    "Egy nagyon sötét kar áll ki a test mindkét oldalán az alja közelében, alatta és mögötte egy kis, sötét kéz van.",
+    "Egy sötét csík fut a világos négyzet alatt, és két sötét láb áll szétvetve alatta."
+  ],
+  "WarperMinnion 3": [
+    "Egy alacsony, széles lény szemből nézve, karokkal és két rövid lábbal.",
+    "A sötét teste mindkét oldalon lépcsőzetesen emelkedik egy keskeny, lapos tetőig.",
+    "A test közepe világos, amelyet egy nagyon sötét, megtört vonal keresztez, amely a tetejétől fut le, majd jobbra fordul.",
+    "Sötét karok lejtenek lefelé mindkét oldalon egy kis, sötét kézig mindkét szélső oldalon.",
+    "A test alatt két rövid, sötét láb áll szétvetve."
+  ],
+  "Wizard 1": [
+    "Egy kis, köpenyes alak egy nagy, görbe kalap alatt, jobb oldalán egy rövid bottal.",
+    "A közepes árnyalatú kalap meghajlik, a csúcsa a bal felső sarok felé mutat, és a jobb oldalán egy második rövid csúcs áll.",
+    "A karimája balra nyúlik ki.",
+    "A karima alatt sötét arc van, alatta közepes árnyalatú szakáll.",
+    "A sötét köpenynek mindkét oldalán sötét karok lógnak, a halvány szegélyét sötét redők törik meg.",
+    "A jobb kéz fölött egy rövid rúd emelkedik fényes heggyel."
+  ],
+  "Wizard 2": [
+    "Egy kis, köpenyes alak egy nagy, görbe kalap alatt, jobb oldalán egy hosszú bottal.",
+    "A közepes árnyalatú kalap meghajlik, a csúcsa a bal felső sarok felé mutat, és a jobb oldalán egy második rövid csúcs áll.",
+    "A karima alatt széles, sötét arc van, alatta közepes árnyalatú szakáll.",
+    "A sötét köpeny vállai világosabbak, mindkét oldalán sötét karok lógnak, a halvány szegélyét sötét redők törik meg.",
+    "A jobb kéz mellett egy hosszú, fényes hegyű bot áll, amely a földig ér."
+  ],
+  "Wizard 3": [
+    "Egy kis, köpenyes alak egy magas, görbe kalap alatt, jobb oldalán egy hosszú bottal.",
+    "A közepes árnyalatú kalap lépcsőzetesen meghajlik, a csúcsa eléri a bal felső sarkot, és a jobb oldalán egy második csúcs áll.",
+    "A karima alatt széles, sötét arc van, alatta közepes árnyalatú szakáll.",
+    "A sötét köpeny vállai halványak, mindkét oldalán sötét karok vannak, a halvány szegélyét sötét redők törik meg.",
+    "A jobb kéz mellett egy hosszú bot áll, a tetején egy halvány, négyágú csillaggal, fényes közepével."
+  ]
+}

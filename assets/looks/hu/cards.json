@@ -1,0 +1,1070 @@
+{
+ "Accumulator": [
+  "Egy sötétkék doboz zöld tetővel, halvány sárgászöld villámokkal körbefonva, sötétvörös háttér előtt.",
+  "A doboz egy sarkáról nézett, megdöntött kocka, jobb oldala narancssárgán megvilágítva.",
+  "A felső lapja zöld, sötétebb zöld vonalakkal keresztezve.",
+  "Halvány sárgászöld villámok, zöld és sötétkék szegéllyel, futnak át a doboz elején, és ágaznak szét belőle.",
+  "Vékony, elágazó villámok nyúlnak ki balra fel, jobbra fel, jobbra és balra le.",
+  "Az alján sötétkék és zöld széles sáv fut, jobbra emelkedve."
+ ],
+ "Adrenaline": [
+  "Egy sötét lila fej és váll elölről nézve, rózsaszín lángok előtt.",
+  "A haj tüskékben áll fel a fej tetején.",
+  "Két keskeny, halvány szem ül a sötét arcban, mindegyik alatt egy rövid lila jellel, lejjebb pedig egy kis lila szájjal.",
+  "Élénk magenta foltok borítják a vállakat.",
+  "Fehér fény veszi körül a fejet, a jelenet két oldalán pedig rózsaszín és lila lángok csapnak fel."
+ ],
+ "Amplifier": [
+  "Egy kerek magenta tányér egy sötét oszlopon, jobbra fel döntve.",
+  "Az oszlop a legalján futó sötét lila talajsávból emelkedik.",
+  "A tányér közepén egy kis halvány csúcs van, jobb felső részén pedig fehér csillogás fut át.",
+  "Széles fehér gyűrűk terülnek szét körülötte ívekben, egyik a másikban, rózsaszín háttéren."
+ ],
+ "Archer": [
+  "Egy kis alak sötétzöld ruhában egy hatalmas, íves zöld íjat feszít, felhős ég alatt.",
+  "Az alak balra áll, hegyes zöld csuklyával és sötét arccal.",
+  "Egy fehér nyílvessző fut a válláról jobbra lefelé az íj közepéig.",
+  "Az íj jobbra áll, felső vége kampóba kunkorodik, mellette fehér villanással.",
+  "Szürke felhők borítják a halványkék eget, az alját fű tölti ki."
+ ],
+ "Balance": [
+  "Egy arany mérleg sötétvörös háttéren.",
+  "Egy vastag arany oszlop emelkedik egy lépcsős alapból az alsó közép részen.",
+  "A tetején hosszú keresztrúd nyugszik fehér fényfoltokkal, a végei felfelé ívelnek.",
+  "Mindkét végéről arany rudakból álló háromszög lóg le egy széles, sekély arany serpenyőhöz, az egyik balra, a másik jobbra.",
+  "Sötétkék csíkok futnak fel mögötte mindkét oldalon, a bal és jobb felső szélén zölddel."
+ ],
+ "Ballista": [
+  "Egy nagy krémszínű nyílvessző-hegy szürke szárnyakkal, balra lefelé repül sötét, barnásfekete háttér előtt.",
+  "A hegyes vég balra lent van, balra lefelé irányítva, szürke szárnyak szélesednek hátrafelé belőle.",
+  "Szürke szára a hegyétől ferdén fut jobbra fel.",
+  "A szár fölött egy vékony krémszínű vonal, valószínűleg kötél, a felső középről kunkorodik le, és hosszú ívben jobbra söpör, átkelve a száron.",
+  "Sötétszürke, íves csíkok futnak a bal szélén és az alján."
+ ],
+ "Bastion": [
+  "Egy magas rózsaszín és lila épület eleje, szemből nézve, halvány és rózsaszín sugarak előtt.",
+  "A tetején egy lapos sáv fut három halvány rózsaszín lappal.",
+  "Alatta egy fehér óralap van két lila mutatóval, két kisebb fehér fogaskerék alakzat között.",
+  "Egy magas, sötét, íves ajtónyílás tölti ki az alsó közepet, mindkét oldalán egy karcsú, halvány oszloppal.",
+  "Mindkét oldalon egy keskenyebb, sötét, íves ablak áll.",
+  "Sötét lila talaj húzódik az alján."
+ ],
+ "Beacon": [
+  "Egy magas, sötét torony áll tűzzel teli ég előtt.",
+  "A teteje két keskeny csúcsra válik, köztük hézaggal, és élénk sárga fény ragyog le a hézagon át.",
+  "Kis narancssárga ablakrések futnak le a közepén.",
+  "A torony lefelé szélesedik, és egy sötét dombon áll.",
+  "Mögötte narancssárga és sárga felhők töltik ki az eget, középen széles sávban fehérré és élénk sárgává válva.",
+  "A felső sarkok sötétbarnák."
+ ],
+ "Blacksmith": [
+  "Egy sötét üllő, mellette egy kalapáccsal, sötét kékeszöld háttéren.",
+  "Az üllő jobbra áll, lapos tetejű, felső szélén fehér csillogással, balra hegyes szarvval, alul nehéz talppal.",
+  "A kalapács balra fekszik.",
+  "Feje sötét, négyzet alakú tömb, szürke körvonallal, tetején fehér csillogással.",
+  "A nyele, két vékony, párhuzamos rúd, a fejétől jobbra lefelé fut, az üllő szarva alatt.",
+  "Halvány kékesszürke sugarak mutatnak be a sarkokból és a felső közepéről."
+ ],
+ "Boar": [
+  "Egy zöld vaddisznó rohan jobbra fel, sötét háttér előtt.",
+  "A teste a hátán élénkzöld, lent sötétebb, olajzöld foltokkal és a hátának tetején fehér csillogással.",
+  "A feje jobbra fent van, kis sötét szemmel és egy fehér agyarral, amely a száj mellett kunkorodik felfelé.",
+  "Legelöl lapos, halvány barnássárga orr van sötét orrlyukkal.",
+  "Az elülső lábai lefelé nyúlnak alatta.",
+  "Sötétzöld csíkok keresztezik a hátteret ferdén, egy hosszú zöld vonal pedig az aljától jobbra emelkedik."
+ ],
+ "Bomber": [
+  "Egy fekete, szarvas lény guggol sötét talajon vörös háttér előtt, mindkét kezében egy-egy bombával.",
+  "Két magas, hegyes füle és két kis narancssárga szeme van, fekete teste belül sötétvörösre árnyékolt.",
+  "Bal karja balra fent emelkedik, egy kerek fekete golyót tart, amelynek tetejéből narancssárga, halvány sárga és lila szikrák pattannak ki, valószínűleg egy második bomba.",
+  "Jobbra a másik keze egy kerek fekete bombát tart, amelyet narancssárga gyűrű övez.",
+  "Narancssárga, halvány sárga és lila szikrák pattannak ki a tetején lévő rövid kanócból.",
+  "Lábai balra lent hajlanak meg alatta.",
+  "A vörös háttér foltos, a sarkok felé sötétebb."
+ ],
+ "BonePile": [
+  "Egy alacsony sötétvörös csonthalom egyszínű fekete háttéren.",
+  "A halom a jelenet alsó felét tölti ki.",
+  "Hosszú, vékony, bütykös végű csontok állnak függőlegesen, vagy fekszenek ferdén egymáson keresztbe.",
+  "Néhány kerek gyűrű fekszik közöttük, a legnagyobb balra lent és középen.",
+  "A csontok sötétvörösek, sötétebb árnyékolással.",
+  "Élénk narancssárga fények jelölik néhány csont szélét, leginkább középen és jobbra lent.",
+  "A felső fele üres fekete."
+ ],
+ "Camp": [
+  "Egy halványkék sátor éjszaka, sötét tengerészkék háttéren.",
+  "Magas, hegyes teteje van, alsó szélén fogazott szegéllyel.",
+  "A szegély alatt egy sötét, keskeny ajtónyílás nyílik két halvány, lejtős fal között.",
+  "A jobb oldala árnyékban van, rajta egy fehér rúd fut le.",
+  "Vékony kötelek nyúlnak ki a sátorból balra és jobbra.",
+  "Kis kék felhők lebegnek a felső sarkokban, kék fűcsomók nőnek az alja körül."
+ ],
+ "Carnage": [
+  "Egy görnyedt, izmos narancssárga fenevad mellkastól felfelé, narancssárga és sötétvörös örvények előtt, valószínűleg lángok.",
+  "Nagy, kopasz fejét fekete szegély övezi, az arc közepén súlyos fekete szemöldökkel.",
+  "A szemöldök alatt két kis szem van, a bal narancssárga, a jobb lila, halvány folttal.",
+  "A szemek alatt széles száj van sötétvörös és fekete színben, benne valószínűleg kivicsorított fogak látszanak.",
+  "Vastag vállak és karok töltik ki a jelenet alját.",
+  "A feje és teste jobb oldala fekete árnyékban van.",
+  "Halvány sárga pöttyök tarkítják a körülötte lévő örvényeket."
+ ],
+ "Castle": [
+  "Egy sötétszürke kővár zöld füvön, szürke, felhős ég alatt.",
+  "Egy középső torony emelkedik fent, hegyes tetővel és egy rúddal, amelyen kis piros zászló leng.",
+  "Két kisebb, hegyes sapkás torony áll balra és jobbra.",
+  "Köztük egy széles, lekerekített falon keskeny, kékkel megvilágított ablakok vannak.",
+  "Alul középen egy íves kapu van halvány szürke ajtóval.",
+  "Halványkék ég látszik alul mindkét oldalon."
+ ],
+ "Cauldron": [
+  "Egy nagy, kerek fekete üst elölről nézve, sötétszürke háttéren.",
+  "Két kis fül áll ki az oldalából, közvetlenül a pereme alatt.",
+  "A szürke perem belsejében élénk rózsaszín folyadék tava van, halvány sárga buborékokkal pettyezve.",
+  "A tó közepéből halvány sárga fröccsenés emelkedik, fölötte egy kis halvány cseppel.",
+  "Az üst vastag sötét körvonalú, bal oldalán tompa fényfolttal.",
+  "Különböző méretű, sötétebb szürke körök borítják a hátteret, az egyik jobbra fent gyűrű."
+ ],
+ "Cemetery": [
+  "Csupasz fekete ágak és fekete talaj sötétvörös ég alatt, a földből két dolog emelkedik ki.",
+  "Az ágak a bal szélről nőnek, és jobbra terülnek el a felső fél fölött.",
+  "A középtől jobbra két kis fekete denevér repül az égen.",
+  "Balra lent egy kis fekete kéz, élénkvörös szegéllyel, emelkedik ki a földből, ujjai felfelé mutatnak.",
+  "Jobbra lent valami nagyobb áll, narancssárga és halvány sárga körvonallal, két lekerekített teteje egymás mellett van, valószínűleg egy pár sírkő.",
+  "Fekete talaj fut az alján."
+ ],
+ "ChaosClone": [
+  "Egy álló kettős spirál palakék háttér közepén: két fekete szál csavarodik egymás körül.",
+  "A szálakon szürkéskék fények vannak, és a tetején, a közepén és az alján keresztezik egymást.",
+  "Rövid, halvány fokok kötik össze őket a keresztezések között.",
+  "Egy barnásvörös csík fut az egyik szál mentén, a felső felében jobbra, az alsó felében balra.",
+  "Balra és jobbra kisebb, halvány szürkéskék kettős spirálok oszlopai töltik ki a hátteret, a szélek levágják őket."
+ ],
+ "ChaosEarthworks": [
+  "Törött, szögletes sötét palakék táblák, széles, halvány szürkéskék repedésekkel szétválasztva.",
+  "A táblák a bal felső részt, a tetejét, a jobb oldalt és az alját töltik ki.",
+  "A repedések a felső középtől balra lefelé futnak, és átkelnek a közepén.",
+  "Barnásvörös vonalak szegélyezik a táblákat a repedések mentén.",
+  "Fekete lyukak nyílnak a repedésekben balra, középen és jobbra fent.",
+  "A legsötétebb táblák a bal felső és a jobb alsó sarokban vannak."
+ ],
+ "ChaosMigration": [
+  "Hegyes fülű fekete alakok tömege, palakék és halvány szürkéskék talajon állva.",
+  "A körvonalukat barnásvörös szegély övezi.",
+  "A legnagyobb középen áll, széles testtel és fejjel.",
+  "Kisebb, soványabb alakok állnak mögötte balra és jobbra.",
+  "Egy nagy sötét alak tölti ki a jobb alsó sarkot.",
+  "A felső középen egy fekete denevérnek tűnő alak tárja szét mindkét szárnyát.",
+  "Vékony fekete rudak futnak ferdén a felső sarkokon és a bal alsó részen."
+ ],
+ "ChaosMortgage": [
+  "Valószínűleg egy sötét kőépület, tört és beomló, egy fekete háttér közepén.",
+  "A teteje lapos szürke tető, alatta rövid, halvány csúcsok sora lóg.",
+  "Az eleje sötét és halvány szürke táblákra repedezett, alul szélesebb.",
+  "Egy barnásvörös csík keresztezi balról fent jobbra lefelé.",
+  "Barnásvörös törmelék terül szét alatta mindkét oldalon.",
+  "Mögötte két széles, sötét gerenda keresztezi egymást X alakban sarokból sarokba, a végükön barnásvörös csíkozással."
+ ],
+ "ChaosOblation": [
+  "Egy fehér mágikus kör benne sokágú csillaggal, fekete háttéren, és egy szaggatott fehér villám emelkedik ki belőle.",
+  "A kör fehér vonalakkal van rajzolva.",
+  "Egyenes fehér vonalak keresztezik egymást benne, így alkotják a csillagot, a közepe körül kisebb, íves vonalakkal.",
+  "Palakék foltok töltik ki a vonalak közötti tereket.",
+  "A kör felső részéből a szaggatott fehér villám, halvány kékesszürke szegéllyel, a felső szélig emelkedik.",
+  "Barnásvörös foltok vannak a kör külső oldalán, balra fent, jobbra fent, balra, balra lent és jobbra lent.",
+  "Kis barnásvörös keresztek szóródnak közöttük."
+ ],
+ "ChaosOffering": [
+  "Egy sötét, koponyaszerű arc szürkéskék kődarabok robbanásának közepén, fekete háttéren.",
+  "Az arcnak két kis halvány szeme és vigyorgó, halvány fogsora van.",
+  "A kődarabok minden irányba szétrepülnek belőle.",
+  "Íves, barnásvörös kacsok kunkorodnak a darabok körül örvényben.",
+  "Kis barnásvörös darabok repülnek szét a körülöttük lévő feketében.",
+  "Vékony sötét vonalak mutatnak befelé a közép felé mind a négy sarokból, mentükön barnásvörös csíkokkal."
+ ],
+ "ChaosOverhaul": [
+  "Három sötét, csuklyás lény zsúfolódik össze a feketén, barnásvörös körvonallal.",
+  "A bal oldalinak halvány arca, ferde, dühös szeme és hosszú, vékony fogainak sora van.",
+  "A felső középen egy nagyobb sötét fej emelkedik, tetején barnásvörös tüskékkel és két nagy, halvány, kerek folttal.",
+  "A jobb oldali kisebb, kerek sötét szemekkel és fogsorral.",
+  "Vékony, halvány vonalak sorai, valószínűleg bordák, keresztezik sötét testüket.",
+  "Kis sötét négyzetek lebegnek körülöttük."
+ ],
+ "ChaosOverinvest": [
+  "Egy nagy sötét lény elölről nézve, feketében, palaszürkében és sötétbarnában, két hosszú karja lefelé nyúlik karmos kezekhez az alsó sarkokban.",
+  "A feje a felső középet tölti ki, két élénk fehér, ferde szemmel.",
+  "A kezei között, az alsó középen, egy fehér négyágú csillag ül egy kis sötét gyűrűben.",
+  "A csillag két oldalán egy-egy kis sötétbarna fej van két hegyes füllel.",
+  "Halvány szürkéskék látszik a felső sarkokban."
+ ],
+ "ChaosProcreate": [
+  "Valószínűleg egy faragott kőláda áll függőlegesen, a tetejéből halvány ágak nőnek ki, fekete háttéren.",
+  "Vékony, sötét tengerészkék vonalak legyeznek szét mögötte.",
+  "A láda halvány szürkéskék, sötét, kunkorodó faragványokkal borított, elején középen egy kis barna rombusszal.",
+  "Sötétbarna szegély fut le mindkét oldalán.",
+  "A teteje közepéből egy halvány törzs emelkedik, és ágakra oszlik, amelyek felfelé és kifelé terjednek, barna szegéllyel."
+ ],
+ "ChaosRegression": [
+  "Egy nagy, kerek óralap sötétbarna és palaszürke színben, a jelenet nagy részét kitölti fekete háttéren.",
+  "Fehér jelek állnak a pereme mentén az órák helyén.",
+  "Két fehér mutató találkozik a közepén, a hosszú balra fel, a rövid jobbra fel mutat.",
+  "Sötét rudak keresztezik az órát mögötte, végeik a négy sarokban látszanak."
+ ],
+ "ChaosRewind": [
+  "Egy halvány szürke alak fekete háttéren, mindkét kezét a fejéhez emeli, ujjai szétnyílva az arca felső része fölött.",
+  "A karjai alulról emelkednek a fej két oldala mentén.",
+  "Az ujjai alatt az arca sötét, kockás mintájú.",
+  "Kártyák lebegnek körülötte: halvány kártyák, rajtuk sötét arcok nyomtatva, jobbra fent és balra lent, valamint sima sötétszürke kártyák balra és jobbra."
+ ],
+ "ChaosSacrifice": [
+  "Valószínűleg egy nagy fekete kard áll hegyével lefelé egy sziklás csúcsba szúrva, balra lent egy koponyával.",
+  "A kard sötétbarna körvonalú, a teteje közelében rövid, egyenes keresztvassal és fölötte egy kis gombbal.",
+  "A pengéje egyenesen lefut a csúcsba, amely barna, sötét vonalakkal repedezett kő.",
+  "Mögötte halvány szürkéskék fény ragyog sötét felhőcsíkok között jobbra fent.",
+  "Balra lent a nagy szürke koponya fekszik félig árnyékban, sötét szemüregekkel és fogsorral."
+ ],
+ "ChaosShields": [
+  "Egy nagy, repedezett pajzs, halvány szürkéskék, balra dőlve, fekete háttéren.",
+  "Az előlapja felül világosabb, lefelé sötétebb.",
+  "Egy fekete repedés fut át rajta átlósan balról fent jobbra lefelé.",
+  "Sötétbarna szilánkok és vékony barna repedések szegélyezik a szélét.",
+  "Egy kisebb sötétszürke darab, valószínűleg a pajzs letört alsó csúcsa, lóg alatta.",
+  "Mögötte két sötét rúd keresztezi egymást, végeik a négy sarokban látszanak.",
+  "Egy kis kerek barna folt van jobbra fent."
+ ],
+ "ChaosSwords": [
+  "Valószínűleg egy széles, halvány szürkéskék, széteső kardpenge fut átlósan balról lent jobbra fent, fekete háttéren.",
+  "Egy sötét repedés fut át a pengén az alsó vége közelében.",
+  "Szaggatott, sötétbarna szilánkok állnak ki a közepe és alsó vége körül.",
+  "Sötét csíkok húzódnak el a felső végétől.",
+  "Mögötte két sötét rúd keresztezi egymást, végeik a négy sarokban látszanak."
+ ],
+ "ChaosWildcard": [
+  "Valószínűleg egy összegöngyölödött szürkéskék lény, sötétbarna körvonallal, kitölti a fekete háttér közepét.",
+  "Egy halvány szem ül közvetlenül a közepétől jobbra.",
+  "Balra fent egy kis lekerekített gömb emelkedik a hátából egy vékony száron.",
+  "A teste balra lent kampós végbe kunkorodik.",
+  "Kis kunkorodó szürke jelek lebegnek a teteje fölött.",
+  "Mögötte két sötét rúd keresztezi egymást, végeik a négy sarokban látszanak."
+ ],
+ "Citadel": [
+  "Egy sötét lila vár éjszaka, halvány levendulaszínű felhőn állva.",
+  "Középen egy lekerekített tetejű torony emelkedik, mindkét oldalán egy-egy kerek kupolával.",
+  "Az elülső oldalon át keskeny ablakok világoskéken ragyognak.",
+  "Az alsó középen egy ajtónyílást élénk kék és halvány alakzatok jelölnek.",
+  "Élénk kék lángok csapnak fel a bal és jobb szélén.",
+  "A torony fölött két íves kék vonás lóg a sötét tengerészkék égen, kis fehér csillagok között."
+ ],
+ "Clone": [
+  "Egy álló kettős spirál zöld háttér közepén: két szál, az egyik fehér, a másik sötétzöld, csavarodik egymás körül.",
+  "A szálak között rövid, sötétzöld szegélyű fehér rudak futnak át egyik oldalról a másikra.",
+  "Balra és jobbra nagyobb fehér spirálalakzatok töltik ki a hátteret, a szélek levágják őket."
+ ],
+ "Codex": [
+  "Egy nyitott könyv elölről nézve, fentről halvány fénysugár világítja meg, íves csíkok között sötétvörös háttéren.",
+  "A fénysugár halvány sárgászöld, és a felső széltől fut le a könyvig.",
+  "A nyitott lapok halvány sárgászöldek, közepükön vékony vonallal, mindkét lapon pedig rövid arany vonalak soraival.",
+  "A lapok alatt a zöld borító V alakot formál, lefelé mutatva az alsó sötétvörös részbe.",
+  "Széles arany, zöld, kék és sötétvörös csíkok ívelnek le mindkét oldalon, a bal oldal a jobb tükörképe."
+ ],
+ "Codex_Broken": [
+  "Egy nyitott könyv elölről nézve, fentről halvány fénysugár világítja meg, és repedés hasítja ketté, íves csíkok között sötétvörös háttéren.",
+  "A fénysugár halvány sárgászöld, és a felső széltől fut le a könyvig.",
+  "Egy széles, sötétvörös, arany szegélyű cikcakkos repedés hasítja ketté a fénysugarat és a könyvet fentről lefelé.",
+  "A nyitott lapok halvány sárgászöldek, zöld foltokkal és sötétvörös jelekkel pettyezve.",
+  "A könyv alatt egy sötétvörös terület tölti ki az alsó közepet.",
+  "Széles zöld, kék és sötétvörös csíkok ívelnek le mindkét oldalon, a bal oldal a jobb tükörképe."
+ ],
+ "Combustion": [
+  "Egy halvány levendulaszínű alak áll terpeszben két magas, halvány láng között, sötét tengerészkék háttéren.",
+  "Kis kerek feje és széles válla van, mellkasán élénk kék vonalak futnak át.",
+  "Élénk kék csíkok futnak fel a válláról a felső szélig.",
+  "Mindkét oldalon egy halvány levendulaszínű láng, fehér belső széllel, ível fel az aljától egy csúcsig a teteje közelében.",
+  "Sötét lila, kockás kő szegélyezi az oldalsó széleket."
+ ],
+ "Concabulator": [
+  "Egy magas narancssárga kapszula lekerekített tetővel, függőlegesen áll egy sötét talapzaton egy sötétbarna szobában.",
+  "A teteje halvány barackszínű, a csúcsán és mindkét oldalán mentazöld fények világítanak.",
+  "Az eleje sötét lap, közepén fekete sáv keresztezi, rajta narancssárga rombusszal.",
+  "Kis narancssárga gombok állnak ki a talapzatból mindkét oldalon.",
+  "Magas sötétbarna oszlopok állnak mögötte."
+ ],
+ "Concabulator_Broken": [
+  "Egy magas narancssárga kapszula letört tetővel, függőlegesen áll egy sötét talapzaton egy sötétbarna szobában.",
+  "A felső széle szaggatott, balra egy hegyes darab mered fel.",
+  "Fekete repedések futnak át a sötét elülső lapján.",
+  "Mentazöld fények világítanak mindkét oldalán.",
+  "Kis narancssárga gombok állnak ki a talapzatból mindkét oldalon.",
+  "Magas sötétbarna oszlopok állnak mögötte."
+ ],
+ "Converter": [
+  "Egy kis fényrobbanás hosszú mentazöld sugarakkal, és valószínűleg két narancssárga szem, sötétbarna háttéren.",
+  "A fényrobbanás egy halvány barackszínű folt a középtől balra.",
+  "Mentazöld sugarai belőle a bal szélig, balra lefelé és az aljáig futnak.",
+  "A szemek jobbra vannak, az egyik a felső közép közelében, a másik jobbra lent.",
+  "Mindegyik kerek narancssárga gyűrű sötét középpel és kis halvány csillanással, jobbra pedig íves narancssárga szemhéj terül el.",
+  "Vékony sötét vonalak keresztezik a barna hátteret."
+ ],
+ "Defender": [
+  "Egy csavarodó sötétbarna ág fut átlósan balra lentről a felső közép felé, sötét háttéren.",
+  "Kisebb ágak válnak le róla mindkét oldalon, rövid narancssárga, V alakú tövisekkel pettyezve.",
+  "A felső végén egy kerek gömb ül, barackszínű és narancssárga, mentazöld közepű.",
+  "Egy íves barackszínű kampó látszik balra fent.",
+  "Egy sötét, kockás folt tölti ki a jobb felső sarkot."
+ ],
+ "Demon's Altar": [
+  "Egy piros lépcső vezet fel narancssárga lángok kitörésére, a lángokban egy kis fekete alakkal, fekete háttéren.",
+  "A lángok a tetején szélesen terülnek szét mindkét oldalra.",
+  "A közepükön áll a keskeny fekete alak, vörös szegéllyel, a fején két csúccsal, valószínűleg szarvakkal.",
+  "Alatta a lépcső fut le középen, sötétvörös fokok két élénkvörös oldalfal között.",
+  "Sötétvörös, lépcsőzetes falak állnak ki balra és jobbra a lépcső tetejétől lefelé."
+ ],
+ "Diffract": [
+  "Egy ragyogó robbanás sötétvörös háttér közepén, halvány sárga, arany, zöld és kék gyűrűkben a középtől kifelé.",
+  "Egy ugyanilyen színekben csíkozott hosszú sugár fut belőle a jobb széléig, egy vékonyabb pedig balra.",
+  "Kék gyűrűvel szegélyezett kis zöld foltok lebegnek a robbanás körül.",
+  "Vékony kék vonalak és kötőjelek ívelnek a szélek és a sarkok mentén."
+ ],
+ "Dispenser": [
+  "Egy három csövű ágyú közelről, élénk sárga és narancssárga háttéren.",
+  "A csövek balra mutatnak, háromszögben összekötve, egy fent és kettő lent.",
+  "Mindegyik sötét, ovális nyílásban végződik, a tetejükön élénk sárga fények futnak.",
+  "Mögöttük a csövek egy kerek, sötétbarna testhez csatlakoznak.",
+  "A jobb oldalán egy nagy, álló ovális áll élénk sárga szegéllyel, valószínűleg kerék.",
+  "Az ágyú alsó része sötétbarna, és kitölti a jelenet alját."
+ ],
+ "Doomstower": [
+  "Valószínűleg egy magas, hegyes torony elölről nézve, kékben, zöldben és aranyban sötétvörös háttéren, a bal oldala a jobb tükörképe.",
+  "A közepe egy hegyes ív sötét nyílással, arany és halvány sárga csíkokkal.",
+  "Alul lépcsőzetes talppá szélesedik, amelyet arany és zöld rudak keresztezik.",
+  "Kis zöld tüskék állnak ki a lejtős oldalán.",
+  "Az ív fölött egy keresztrúd mindkét oldalon arany és zöld, felfelé kunkorodó kampóban végződik, a felső közepén pedig két kisebb kampó kunkorodik fel.",
+  "Kék foltok töltik ki a felső sarkokat."
+ ],
+ "Dragon's Den": [
+  "Egy fehér sárkány repül sötétkék hegycsúcsok fölött, halvány szürkéskék ég alatt.",
+  "A teste a jelenet közepén keresztezi, feje jobbra van, jobbra néz.",
+  "Egy hosszú fehér szárny nyúlik a hátától balra fel a tetejéig.",
+  "A háta fölött egy sötét tengerészkék, hegyes szárny emelkedik, valószínűleg a távoli szárnya árnyékban.",
+  "Hosszú farka balra lefelé kunkorodik.",
+  "Kék kötőjelek futnak ferdén az égen jobbra fent.",
+  "Lent kék és sötét tengerészkék hegyoldalak töltik ki az alját."
+ ],
+ "Dwarf": [
+  "Egy törpe kerek sisakban, valószínűleg csákányt lendít jobbra lefelé, sötétvörös háttéren.",
+  "A sisak arany és zöld mintás, alatta az arcon halvány foltokkal.",
+  "Az arc alatti széles arany foltok valószínűleg szakáll.",
+  "Egy zöld és arany kar nyúlik ki balra fel.",
+  "Jobbra lent a csákány halvány, íves pengéje mutat jobbra fel.",
+  "Arany és zöld kitörések töltik ki az alját a penge körül, valószínűleg szikrák vagy repülő föld.",
+  "Kockás kék foltok borítják a bal oldalt, a jobb szélét pedig kék tölti ki."
+ ],
+ "Earthworks": [
+  "Szürke, sziklás talaj, élénk krémfehér repedésekkel szétválasztva.",
+  "A legszélesebb repedés egy ék alakú a középtől kissé balra.",
+  "Belőle egy cikcakkos repedés fut balra fel, egy egyenes ferdén jobbra fel, egy vékony jobbra a széléig, egy másik pedig balra le.",
+  "Fekete hézagok nyílnak a repedések mellett balra lent és jobbra fent.",
+  "A szikla világos és sötét szürke táblákból áll."
+ ],
+ "Echoform": [
+  "Egy kék, szarvas arc szemből nézve, sötétvörös háttér előtt.",
+  "Vékony, halvány sárga szarvak emelkednek egy halvány sárga és zöld kupola két oldalán a tetején.",
+  "Nagy szemei halvány sárgák, alsó szélük narancssárga.",
+  "Alattuk tátva áll a száj, zölddel szegélyezett kerek sötét lyuk, mindkét oldalán egy halvány sárga agyarral.",
+  "Tüskés kék és zöld csíkok legyeznek szét mindkét oldalra."
+ ],
+ "Elf": [
+  "Egy sötét, csuklyás alak áll középen fehér háttér előtt, egyik karját jobbra fel emelve.",
+  "Magas, hegyes csuklyája a bal oldalán élénkzölden megvilágított.",
+  "A felemelt kéz egy rövid, zölddel szegélyezett sötét tárgyat tart.",
+  "Zöld csíkok húzódnak jobbra az alsó testétől.",
+  "Sötét, zölddel szegélyezett leveles alakzatok lógnak a felső sarkokból, sötét és zöld kötőjelek sorai pedig ferdén futnak le mindkét oldalszélen."
+ ],
+ "Executioner": [
+  "Egy sötét, csuklyás alak előredől, és egy hosszú, halvány barnássárga rudat döf jobbra.",
+  "A magas, hegyes csuklyát halvány barackszínű körvonal övezi.",
+  "Benne egy sötét arc szürke gyűrűt és halvány barackszínű állat mutat.",
+  "Egy íves szürke hurok lóg ki a teste bal oldalán.",
+  "A rúd túlsó végén egy nagy, szaggatott szélű mentazöld robbanás tölti ki a jobb szélet.",
+  "A háttér sötétbarna."
+ ],
+ "Extraction": [
+  "Kunkorodó indák, valószínűleg csápok, lógnak le mindkét oldalon egy izzó arany halom fölött, sötétvörös háttéren.",
+  "A bal oldal a jobb tükörképe.",
+  "Az indák kékek, zöldek és halvány sárgák, hurkokban csavarodnak le mindkét oldalon, köztük arany foltokkal.",
+  "A felső középen két csiga hajlik egymás felé, és köztük egy keskeny kék és zöld szár fut le középen.",
+  "Az alsó középen emelkedik a széles arany és halvány sárga halom, zöld és kék gyűrűvel övezve."
+ ],
+ "Farm": [
+  "Egy sötétzöld szélmalom füves dombon, szürkéskék ég alatt.",
+  "Balra áll, négy széles lapáttal X alakban egy keskeny tornyon.",
+  "A domb jobbra szürkéskék talajra lejt.",
+  "Távol jobbra két kisebb, halványzöld szélmalom áll halvány ködben.",
+  "Két kis sötétkék madár repül a középtől jobbra, vékony szürke csíkok pedig ferdén emelkednek az égen."
+ ],
+ "Flametower": [
+  "Egy hosszú szürke cső fekszik egy sötét jelenet közepén szürke és krémszínű árnyalatokban, krémfehér lángok törnek elő nyitott bal végéből.",
+  "A csövet sávok gyűrűzik, és a jobb végén sötét csúcsba keskenyedik.",
+  "A lángok hosszú, hegyes nyelvekben terülnek szét balra.",
+  "Mögötte egy magas szürke rúd emelkedik a felső széléig, rajta jobbra csíkos sötétszürke zászló lóg.",
+  "Egy sötétszürke fal tölti ki a jobb alsó részt."
+ ],
+ "Forest": [
+  "Sötét rés vastag zöld levelek között.",
+  "Élénkzöld levélcsomók töltik ki a négy sarkot.",
+  "Sötétebb, olajzöld levelek vannak közöttük, egy nagy fekete-zöld tér körül a közepén.",
+  "Ez a tér az alja közelében a legszélesebb, és a felső szél felé keskenyedik."
+ ],
+ "Freeze": [
+  "Valószínűleg egy nagy kék hold, amely a jelenet nagy részét kitölti sötét tengerészkék háttér előtt.",
+  "Egy széles, halvány fehér félhold ível át rajta a felső középtől, a jobb oldal körül, balra lefelé, vékony sötét tengerészkék vonalakkal szegélyezve.",
+  "Kis halvány gyűrűk, valószínűleg kráterek, pettyezik a félholdat.",
+  "A tőle balra lévő kéken egy sötét gyűrű ül, mellette fehér szikrával.",
+  "Kerek fehér golyók ülnek balra fent, jobbra és, a legnagyobb, jobbra lent."
+ ],
+ "Gacha": [
+  "Egy kincsesláda arccal, ferdén nézve, sötétvörös háttéren.",
+  "Arany fedele felül nyitva dől, alsó szélén zöld szegéllyel.",
+  "A nyílásban két kerek kék szem van zöld és arany középpel, a bal mellett kis fehér csillanással.",
+  "A szemek alatt arany kötőjelek hosszú, íves sora fut végig az elején, valószínűleg fogak egy széles vigyorban.",
+  "A láda alsó része kék, zöld és arany csíkos.",
+  "Arany, zöld, kék és fehér hosszú csíkok futnak le a bal és jobb szélén."
+ ],
+ "Gacha_Broken": [
+  "Egy kincsesláda arccal, ferdén nézve, szemén fehér repedésekkel, sötétvörös háttéren.",
+  "Kék fedele felül nyitva dől, alsó szélén zöld szegéllyel.",
+  "A nyílásban két kék szem van.",
+  "Egy fehér vágás keresztezi a bal szem tetejét, egy szaggatott fehér repedés pedig a jobb szemet.",
+  "A szemek alatt zöld és kék kötőjelek hosszú, íves sora fut végig az elején, valószínűleg fogak egy széles vigyorban.",
+  "A láda alsó része kék.",
+  "Kék és zöld hosszú csíkok futnak le a bal és jobb szélén."
+ ],
+ "Gigantify": [
+  "Egy széles, izmos sötétvörös alak szemben áll halvány sárgászöld háttér előtt.",
+  "Kis feje a felső középen ül.",
+  "Alatta széles vállak és egy mellkas, halvány és arany foltokkal, nagy izmokat mutat.",
+  "Mindkét karja szélesen kitárul oldalra, zöld és arany foltokkal.",
+  "Nagy, arany szegélyű zöld alakzatok terülnek szét az alsó test mindkét oldalán.",
+  "Vékony arany vonalak futnak felé a felső sarkokból."
+ ],
+ "Golem": [
+  "Egy hatalmas lény durva kék, zöld és arany tömbökből, görnyedten sötétvörös háttér előtt.",
+  "A feje balra fent van, két kis fehér, kereszt alakú szemmel.",
+  "A fejétől jobbra a háta púpban emelkedik, tetején nagy arany folttal.",
+  "Két vastag arany és zöld kar lóg le középen, egy másik pedig a jobb oldalán nyúlik le.",
+  "Kék és zöld tömbök töltik ki az alját."
+ ],
+ "Great Hall": [
+  "Egy üres trón sugarak kitörésének közepén, sötétvörös háttéren.",
+  "Magas háttámlája sötétvörös, kék szegéllyel.",
+  "Az ülés elülső széle arany, mindkét oldalán arany oszlopok állnak, és egy zöld lépcsőn nyugszik.",
+  "A trón teteje mögött halvány sárgászöld fény emelkedik, felső szélén arany csúcsokkal.",
+  "Halvány sárga, zöld és arany sugarak legyeznek a felső sarkok felé, lejjebb kék sugarakkal."
+ ],
+ "Haste": [
+  "Hosszú csíkok arany háttéren.",
+  "Egy széles sötétvörös csík fut balról fentről az alsó középig, majd jobbra fordul az alja mentén.",
+  "A szélét zöld és halvány sárga szegélyezi.",
+  "A jobb oldalán egy nagy zöld folt, halvány sárga csíkokkal, tölti ki a jobb középső részt.",
+  "Lapos kék csíkok futnak át jobbra fent, egy vékony kék vonal pedig ferdén lefut balra lent."
+ ],
+ "Hound": [
+  "Egy bozontos kutya áll zöld füvön, feje egy nagy arany hold felé emelve, sötétvörös háttéren.",
+  "A hold a bal felső sarkot tölti ki, arany, halvány sárga közepű.",
+  "A kutya feje fent van, balra, a hold felé néz.",
+  "A szőre kék és zöld, a hátán tüskés, arany csíkok futnak le a mellkasán és az elülső lábain.",
+  "A teste és kék szőre jobbra terül el lefelé.",
+  "Lábai az alján futó zöld füvön állnak, alatta kékkel."
+ ],
+ "Hourglass": [
+  "Egy nagy homokóra egy sötét lila kőtorony tetején, lila és rózsaszín ég alatt.",
+  "A homokóra a felső középen áll, sötét lila kerettel és halvány rózsaszín üveggel, amely középen elkeskenyedik.",
+  "Alatta a torony lefelé szélesedik, kövei világosabb lilával árnyékoltak.",
+  "Az alján egy széles, íves ajtónyílás halvány rózsaszínben és fehéren ragyog.",
+  "Mögötte lila és rózsaszín felhőcsíkok futnak ferdén jobbra fel, a jobb szélén halvány rózsaszínné és fehérré válva."
+ ],
+ "Imp": [
+  "Egy piros, szarvas lény feje közelről, mögötte egy fekete vasvilla emelkedik jobbra fel.",
+  "Két nagy narancssárga szarv ível fel a feje tetejéről, az egyik balra fel, a másik a felső szélig ér.",
+  "Két kis, négyzet alakú szeme van fekete gyűrűvel és széles fekete szája.",
+  "Egy narancssárga csík fut le a szájából.",
+  "Alatta a teste fekete és sötétvörös.",
+  "Fekete spirálok kunkorodnak az alsó szél mentén."
+ ],
+ "Lab Rat": [
+  "Egy kis barna lény izzó mentazöld szemekkel, egy sötét jelenet közepén.",
+  "A feje foltos barna és narancssárga, mindkét oldalán egy-egy kunkorodó narancssárga alakzattal.",
+  "Egy vékony narancssárga ív lóg a teste alatt.",
+  "Barna, csillag alakú foltok veszik körül, némelyik mentazöld pöttyökkel.",
+  "Durva barna talaj emelkedik balra és jobbra lent, mindkét oldalon egy-egy narancssárga kupolával."
+ ],
+ "Leech": [
+  "Egy nagy sötétvörös féreg, kerek szája a felső középről kifelé néz, teste jobbra lefelé ível el.",
+  "A száj egy széles sötét gyűrű, kék, halvány sárga és arany kis fogakkal szegélyezve.",
+  "Vastag testén az oldala mentén kék foltok vannak.",
+  "Alatta sötétvörös és zöld talaj fut át az alján egyenetlen csíkokban.",
+  "A fenti háttér zöld, balra és jobbra vékony, lapos arany csíkokkal."
+ ],
+ "Library": [
+  "Egy magas könyvespolc alulról nézve, az oldalai a teteje felé dőlnek, sötét tengerészkék háttéren.",
+  "Két oldalsó oszlopa halvány ibolyaszínű, élénk fehér szegéllyel, az alsó sarkokból emelkednek a felső közép felé.",
+  "Köztük három sor lila könyv áll függőlegesen vagy dől ferdén.",
+  "Az alsó két sor íves lila polcokon nyugszik, mindegyik közepén élénk fehér folttal.",
+  "A legfelső könyvsor sötét lila."
+ ],
+ "Mangler": [
+  "Piros és fekete ívek örvénye.",
+  "Vastag fekete és piros sávok ívelnek körbe a jeleneten gyűrűkben.",
+  "Balra lent egy kerek narancssárga és halvány sárga gyűrű ül, ibolyaszínű pontokkal pettyezve.",
+  "Jobbra, egy fekete foltban, egy vékony ibolyaszínű és piros ívelt jel néz balra.",
+  "Rövid narancssárga és halvány sárga csíkok keresztezik a közepét.",
+  "Vékony halvány sárga és narancssárga vonalak ibolyaszínű pontokkal futnak a felső szél mentén."
+ ],
+ "Mantra": [
+  "Egy törökülésben ülő alak kék és zöld sugarak kitörésének közepén, sötétvörös háttéren.",
+  "A feje egy kerek, halvány sárga korong arany gyűrűvel, fölötte egy kisebb arany gyűrűvel.",
+  "A testét halvány sárga és arany körvonal övezi, karjai a térdén nyugvó kezekig futnak le.",
+  "A keresztbe tett lábai aranyak és zöldek.",
+  "Alatta egy alacsony kék emelvény fekszik."
+ ],
+ "MeatTroll": [
+  "Egy kis, zömök lény göcsörtös piros tömbökből, egyedül áll, mögötte semmi.",
+  "Lekerekített feje és teste egy tömböt alkot, sötétvörös és rózsaszínes piros foltokkal.",
+  "Nincs arca.",
+  "Két rövid karja lóg le az oldalán.",
+  "Két rövid, vastag láb tartja, köztük hézaggal."
+ ],
+ "Mercenary": [
+  "Egy terjedelmes harcos nehéz páncélban, hátulról és oldalról nézve, egészen sötétbarna, narancssárga és élénk sárga színben.",
+  "A feje vagy sisakja teteje tüskékkel szegélyezett, a bal felső vállán pedig egy nagy kerek védő ül.",
+  "A karja jobbra nyúlik ki, ahol élénk sárga és narancssárga széles kitörés lő át a kártya széléig.",
+  "Sötét csíkok futnak ferdén a háttéren mögötte, jobbról fentről."
+ ],
+ "Midas Touch": [
+  "Valószínűleg egy nagy arany kéz oldalról nézve, jobbra nyúl, sötét bordó háttéren.",
+  "A kéz narancssárga, élénk sárga és fehér körvonallal, csuklója a bal szélén kampóban kunkorodik.",
+  "A mutatóujja felfelé és jobbra fut, és fehér ujjheggyel végződik a jobb felső sarok közelében.",
+  "Az alsó éle az alja mentén íveli át egy második fehér hegyig, közvetlenül a középtől jobbra, valószínűleg a hüvelykujjhoz.",
+  "A kéztől jobbra két további ujj csak vékony, kunkorodó sárga és narancssárga körvonalként van megrajzolva.",
+  "Narancssárga és arany hosszú csíkok húzódnak vissza balra a teteje és az alja mentén."
+ ],
+ "Migration": [
+  "Sötét tengerészkék alakok, csak tömör foltokként látszanak, halványkék tájon sétálnak.",
+  "A legnagyobb középen áll, kerek fejű és súlyos.",
+  "Egy másik balra sétál, két kicsi, vékony pedig hátrébb áll.",
+  "Jobbra fent egy alak mindkét karját szélesen kitárja.",
+  "Egy hosszú köpenyes magas alakot levág a jobb alsó sarok.",
+  "Kis kockás foltok jelölik a talajt, amely halvány és sötétebb kék, halványkék ég alatt."
+ ],
+ "Mob": [
+  "Alakok tömege éjszaka, sötét tengerészkék és kék árnyalatokban.",
+  "Középen egy csuklyás alak áll halványkék arccal, két sötét szemmel és görnyedt, halványkék köpennyel.",
+  "Fölötte balra fent egy fehér láng ég egy magasra emelt rúdon.",
+  "Balra egy kék, széles karimájú kalapos alak áll egy vasvilla alatt.",
+  "Jobbra egy halványabb, széles karimájú kalapos alak áll egy másik vasvilla alatt."
+ ],
+ "Mortgage": [
+  "Egy hosszú arany tekercs fekszik kigöngyölve, ferdén nézve, úgy hogy a felső, távoli vége felé elkeskenyedik.",
+  "A tekercs élénk arany, fehér körvonallal, alsó, közeli széle hullámos.",
+  "A közepén három sor fehér írás fut át, mindegyik egy egyenes vonás, alatta rövid vonásokkal.",
+  "Egy kerek piros viaszpecsét ül a jobb alsó sarok közelében.",
+  "Fent a tekercs távoli vége lapos narancssárga hengerbe van feltekerve, egy sötétbarna rés fölött.",
+  "Mögötte narancssárga csíkok legyeznek szét mindkét oldalon sötét bordó háttér előtt."
+ ],
+ "Mothership": [
+  "Egy sötét, sokkarú alak emelkedik egy széles medencéből, magas narancssárga oszlopok között.",
+  "Kis fején egy mentazöld folt és két rövid, elágazó szarv van a tetején.",
+  "Négy vékony kar emelkedik a testéből, kettő mindkét oldalon, felfelé halvány barnássárga csúcsokig ívelve.",
+  "A medence sötétbarna, széles, lapos pereme mindkét végén kiáll, sötét cseppek lógnak alatta.",
+  "Kis sötét négyzetek sora fut az alján."
+ ],
+ "Offering": [
+  "Valószínűleg egy nagy ibolyaszínű virág vagy ibolyaszínű kristályok halma, felülről nézve, sötét tengerészkék háttér közepén.",
+  "Kerek és göcsörtös, sok szögletes darabból épül, világos és közepes ibolyaszínben, köztük élénk kék darabokkal.",
+  "A közepén egy fehér félhold ível, jobbra fel nyitva.",
+  "Vékony, ívelt sötét lila és élénk kék vonalak nyúlnak ki belőle a négy sarok felé, valamint balra és jobbra."
+ ],
+ "Ogre": [
+  "Egy hatalmas, görnyedt zöld óriás derékig látszik, mögötte sötétvörös köpeny terül szét.",
+  "Kis feje a felső középen ül, halvány sárgászöld, sötétkék árnyékokkal, jobb oldalán hegyes fül áll ki.",
+  "Alatta nagy, lekerekített vállak, széles mellkas és kerek has dudorodik, mind felül halványan megvilágítva.",
+  "A bal oldali keze valószínűleg egy vastag bunkót markol, széles végét a bal szélig felemelve.",
+  "A másik karja a jobb oldala mentén lóg le egy kerek ökölig.",
+  "A köpeny mindkét oldalra szétterül mögötte, fent sötétkék ég alatt."
+ ],
+ "Orbiter": [
+  "Egy zsebóra középen, fölötte egy széles halvány rózsaszín és fehér sáv ível alatta.",
+  "Az órán gomb van a tetején, sötét számlapja fehér mutatókkal.",
+  "A sáv széles U alakot formál, balra és jobbra emelkedve.",
+  "Lila tömbök töltik ki az alsó sarkokat.",
+  "Halvány lila óralapok lebegnek a sötét lila háttérben, a legnagyobb jobbra fent."
+ ],
+ "Orchard": [
+  "Egy csupasz, sötét fa vastag törzzsel egy olajzöld mező közepén áll.",
+  "Ágai felfelé és kifelé terjednek mindkét oldalra.",
+  "Két íves fehér és zöld csík fut le körülötte.",
+  "Az egyik balról ível le a törzs tövéig.",
+  "A másik a tövétől emelkedik egy fehér, félhold alakú hegyig jobbra.",
+  "Sötét talaj fut az alján, az ég világoszöld, vékony olajzöld sávokkal."
+ ],
+ "Osmosis": [
+  "Két atomjel, amelyeket egy egyenes rúd köt össze, sötétvörös és kék háttéren.",
+  "Mindegyik atom a közepén egy kis narancssárga pont, amelyet három keresztező ovális gyűrű övez arany, fehér és zöld színben.",
+  "Az egyik atom jobbra fent van, a másik balra lent.",
+  "Egy arany és fehér rúd fut átlósan közöttük egy széles sötétkék területen át.",
+  "Halványabb, vékony zöld vonalakkal rajzolt atomok töltik ki a bal felső és jobb alsó sarkot."
+ ],
+ "OverInvest": [
+  "Egy hatalmas arany alak elölről nézve, a jelenetet oldaltól oldalig kitölti.",
+  "Kis feje a felső középen ül.",
+  "Alatta széles vállak és nehéz mellkas két izzó fehér folttal.",
+  "Karjai mindkét oldalon lelógnak, és karmos kézben végződnek az alsó sarkokban.",
+  "A mellkas alatt egy fehér, csillag alakú kitörés vékony arany vonalakat küld le az aljáig.",
+  "Sötét bordó tölti ki a test és a karok közötti teret."
+ ],
+ "Overhaul": [
+  "Két sötét, görnyedt lény, valószínűleg kőből, egymás mellett áll sötétbarna háttéren.",
+  "Mindkettőnek két kis izzó mentazöld szeme van.",
+  "A bal oldalinak feje a felső középen halvány barnássárga és narancssárga kerek sziklák nagy halma, szemei közvetlenül a bal vége alatt vannak.",
+  "A jobb oldali szürkésbarna, szemei egymás mellett vannak egy lekerekített teteje alatt.",
+  "Köztük egy hegyes narancssárga szikla emelkedik az aljáról, közvetlenül a középtől balra.",
+  "Kisebb kerek sziklák fekszenek körülöttük, kis sötétbarna négyzetek pedig lebegnek a levegőben fölöttük."
+ ],
+ "Pagoda": [
+  "Egy fekete torony egy nagy, narancssárga vonalakkal rajzolt csillag belsejében áll, piros háttéren.",
+  "A csillagnak öt csúcsa van, és egy körben ül, mindkettő narancssárgával és halvány sárgával kihúzva, a vonalak mentén kis ibolyaszínű pontokkal.",
+  "A torony magas és vékony, egymásra rakott szintekből épül, középen és alul szélesebb, tetején vékony toronysisakkal.",
+  "Széles fekete, lépcsős talapzaton áll.",
+  "Sötétebb piros foltok töltik ki a sarkokat."
+ ],
+ "Palace": [
+  "Egy arany épület izzó, íves ajtónyílással, sötét bordó háttéren.",
+  "Az ív élénk sárga, sötét nyílással.",
+  "Fölötte két arany vonal fut ferdén egy csúcsig, amelynek tetején kis arany zászló van.",
+  "Mindkét oldalon egy alacsonyabb narancssárga szárny áll, arany tetőszéle a külső végén csúcsba ível.",
+  "Rétegzett barna talaj tölti ki az alját, és az ajtónyílástól egy ösvény vezet lefelé."
+ ],
+ "Paladin": [
+  "Egy fekete páncélos lovag áll egy magas, zölddel szegélyezett pajzs mellett.",
+  "A sisakja lapos tetejű, a sisakrostélyon kékeszöld jelekkel.",
+  "Egy nagy, lekerekített vállvédő fedi a vállát, kékeszöld pöttyökkel.",
+  "A pajzs jobbra áll, és a tetejétől az aljáig ér.",
+  "Az előlapja szürke, egy zöld vonal osztja, amely Y alakban elágazik.",
+  "Mögöttük az ég halvány kékesszürke, balra lent sötétszürke sziklák emelkednek."
+ ],
+ "Patronage": [
+  "Egy szentély sötétvörös, kék, zöld és arany színben, mindkét oldalán azonos.",
+  "Két magas oszlop áll balra és jobbra, zöld, kék körvonallal és arany csíkokkal.",
+  "Mindegyik tetején egy íves arany alakzat emelkedik jobbra fel.",
+  "A közepén egy kis kék ajtónyílás van.",
+  "Benne egy kék, lekerekített halom arany alakzatot tart, amely jobbra lefelé dől.",
+  "Az ajtónyílás fölött két kék ív vékony kék vonalakat tart lógva."
+ ],
+ "PiercingDemon": [
+  "Valószínűleg egy sötét, izmos démon közelről, elölről nézve, fekete testét fehér és halvány szürkéskék fény világítja meg.",
+  "A feje a felső középen élénk fehéren ragyog.",
+  "A bal vállán halvány szürkéskék, alul fehér szegéllyel, a jobb válla pedig egy kerek fehér fényfolt.",
+  "A teste közepén fehér és szürkéskék ovális foltok mutatják a mellkas és a has izmait, köztük mély fekete vonalakkal.",
+  "Sötétbarna, átlós fekete csíkokkal tölti ki a bal és jobb szélét."
+ ],
+ "Portal": [
+  "Egy nagy, kerek kapu vastag sötét lila gyűrűvel, egy sötét talapzaton áll.",
+  "A gyűrű belsejében halvány rózsaszín és fehér körök zárulnak a közép felé.",
+  "Rövid magenta kötőjelek jelölik mindegyik kört, a legközepén pedig egy kis magenta pont ül.",
+  "A talapzat egy széles sötét tömb az alján.",
+  "Mögötte a háttér rózsaszín és lila, balra és jobbra vékony vízszintes csíkokkal."
+ ],
+ "Precision": [
+  "Egy kék bőrű arc közelről, kerek védőszemüvegben, sötétvörös háttéren.",
+  "Bozontos zöld haj arany csíkokkal fedi a feje tetejét, és balra lelóg.",
+  "A szemüveg az arc közepén ül, a két fele ott van összekötve, ahol találkoznak.",
+  "A bal lencse sötétvörös, közepén kis arany kereszttel, arany és halvány sárga gyűrűvel övezve.",
+  "A jobb lencse nagyobb, arannyal és zölddel kitöltött.",
+  "A szemüveg alatt egy kis sötétvörös száj ül az alja közelében, a középtől balra.",
+  "Halvány sárga, arany és zöld átlós csíkok töltik ki a jobb sarkokat."
+ ],
+ "Procreate": [
+  "Egy fa fehér törzzsel és zöld levelekkel, fehér gyökerei négyzetes mintában terülnek szét alatta.",
+  "Zöld levelek borítják a tetejét, a bal oldalon külön csomóval.",
+  "A fehér törzs középen emelkedik fel, és a teteje közelében ágakra oszlik.",
+  "Lejjebb vízszintes fehér rúddá szélesedik.",
+  "A rúd alatt a gyökerek fehér vonalakban futnak le, amelyek derékszögben fordulnak négyzetes hurkokba, balra és jobbra azonosan, köztük zölddel.",
+  "A háttér sötét tengerészkék, az oldalakon sötétzöld csíkokkal."
+ ],
+ "Quarry": [
+  "Egy széles, rombusz alakú gödör sötétszürke talajban, ferdén felülről nézve.",
+  "Szürke vonalak övezik, az alsó csúcsán halvány krémszínűvé válva.",
+  "Belül rövid sötét kötőjelek sorai futnak átlósan lépcsőzetesen.",
+  "Jobbra fent egy szürke ék, halvány krémszínű éllel, áll egy vékony oszlopon.",
+  "Balra egy szürke, T alakú oszlop áll, keresztrúdja felül halvány krémszínűre megvilágítva.",
+  "Sötétbarna veszi körül a gödröt."
+ ],
+ "Randomfy": [
+  "Egy nagy zöld kérdőjel egy kerek fehér korongon, sötétvörös háttéren.",
+  "A korongot arany gyűrű övezi, körös-körül rövid arany tüskék állnak ki belőle.",
+  "A kérdőjel kampója átível a korongon, pontja pedig egy kis kék négyzet az alja közelében.",
+  "Hosszú, kunkorodó kék és zöld vonalak nyúlnak ki a korongból minden irányba.",
+  "Kettő arany kunkorban végződik, az egyik jobbra fent, a másik balra lent.",
+  "Kisebb kék kunkorok, némelyik kérdőjel alakú, lebegnek a közöttük lévő terekben."
+ ],
+ "Raptor": [
+  "Egy raptor feje és nyaka sötét tengerészkék és kék színben, jobbra néz.",
+  "Hosszú orra jobbra mutat, állkapcsa kissé nyitott, fehér fogai látszanak.",
+  "Egy nagy szem ül a feje közepén, fehér gyűrűvel.",
+  "Halványkék és fehér tollak áramlanak hátra a feje tetejéről balra fel.",
+  "Vastag nyaka balra lefelé fut.",
+  "A háttér halványkék, kis halvány körökkel."
+ ],
+ "Razing": [
+  "Egy vár sötétvörös és tengerészkék színben arany ég alatt, tele halvány füsttel.",
+  "Egy magas torony emelkedik a középtől balra, elején sötét ablakokkal.",
+  "Tőle jobbra áll a főcsarnok, ablaksorokkal, jobbra pedig egy alacsonyabb épület áll.",
+  "Zöld foltok fedik néhány tetőt.",
+  "A vár mögött nagy, halvány sárgászöld felhők emelkednek, íves fehér csíkokkal keresztezve.",
+  "Arany talaj fut az alján."
+ ],
+ "Reactor": [
+  "Egy élénk fehér fénygömb egy kerek kék keretben, sötétvörös háttéren.",
+  "A gömb középen ül, narancssárga körvonallal.",
+  "Zöld és narancssárga körökből álló, megdöntött gyűrű övezi.",
+  "A kék keret egy nagy gyűrű, amelyen egyenes kék rúd fut át középen, íves kék vonalak pedig a zöld gyűrű körül ívelnek.",
+  "Szaggatott, narancssárga szegélyű fehér villámok futnak le a bal és jobb oldalon, valamint a felső és alsó részen át.",
+  "A négy sarok kék, íves narancssárga és fehér vonalakkal keresztezve."
+ ],
+ "Recycler": [
+  "Valószínűleg egy gép lóg sötétbarna falak között, barna, narancssárga és mentazöld színben, szinte fekete háttéren.",
+  "A középső része magas, keskeny és narancssárga, lefelé mutat, alsó csúcsán egy kis mentazöld kereszt izzik.",
+  "Mindkét oldalán egy vékony narancssárga kar ível kifelé és lefelé, mentazöld fényben végződve.",
+  "A közép alatt két kis narancssárga kampó ül egymás mellett.",
+  "Az alsó szél mentén egy alacsony narancssárga és mentazöld darabokból álló halom fekszik.",
+  "Barna csíkok futnak le a falakon mindkét oldalon."
+ ],
+ "Reflector": [
+  "Egy nagy, kerek bolygó sötétvörös ég közepén.",
+  "Átlós sávokban csíkozott: halvány sárga balra fent, majd narancssárga, majd zöld, majd kék jobbra lent.",
+  "Egy vékony halvány sárga gyűrű áll ki a bal oldalából és a jobb felső részéből.",
+  "Rongyos kék köd veszi körül.",
+  "Narancssárga és zöld gyűrűk és félholdak ülnek mind a négy sarokban, kis kék, kereszt alakú csillagok pettyezik az eget."
+ ],
+ "Regression": [
+  "Egy nagy, kerek óralap sötét lilában, lágy, elmosódott szélekkel.",
+  "Halvány rózsaszín jelek állnak az órák helyén a pereme körül, a tetején és az alján kettős jellel.",
+  "Két fehér mutató emelkedik a közepéből.",
+  "A hosszabb balra fel mutat és nyílheggyel végződik, a rövidebb jobbra fel mutat.",
+  "Élénkebb lila gyűrűk veszik körül az óralapot, a sarkok sötétek."
+ ],
+ "Reinforce": [
+  "Egy sötét szoba, amelyet három mentazöld fény világít meg.",
+  "Két barna oszlop áll balra és jobbra, mindegyik tetején narancssárga díszítéssel és mentazöld fénnyel.",
+  "Mindegyik fényből pontozott vonal fut ferdén lefelé a közép felé.",
+  "Középen egy vékony mentazöld vonal lóg egy harmadik fényből.",
+  "Az alsó végén egy kis, halvány barnássárga alak áll, karjai V alakban felemelve.",
+  "Durva barna talaj fut az alján."
+ ],
+ "Replicator": [
+  "Egy vigyorgó alak széles karimájú kék kalapban, sötétvörös háttéren, lebegő óralapokkal.",
+  "A kalap kerek kék tetejű, zöld karimájú, bal oldalán narancssárga véggel.",
+  "A karima alatt két halvány sárga szem ragyog egy széles, halvány sárga vigyor fölött.",
+  "Egy kék és zöld kar nyúlik ki a bal szélig.",
+  "Egy halvány sárga golyó ül az alsó középen, a teste előtt, egy nagy narancssárga négyzet pedig jobbra lent.",
+  "Kerek kék és zöld, mutatós óralapok lebegnek körülötte, kis kék spirálokkal együtt."
+ ],
+ "Rewind": [
+  "Valószínűleg egy nyitott fehér kéz nyúl fel jobbra fel, sötét lila háttéren.",
+  "A tenyér előre néz, közepén rózsaszín és lila fény fut le.",
+  "Az ujjak fent és jobbra szétnyílnak, lila ráncokkal, a hüvelykujj pedig balra áll ki.",
+  "Kis rózsaszín négyzetek lebegnek körülötte balra, jobbra és jobbra lent.",
+  "Lilával jelölt fehér kártyák ülnek a bal felső, jobb felső és bal alsó sarokban.",
+  "Az egész jelenet lágy és kissé elmosódott."
+ ],
+ "Sacrifice": [
+  "Egy fekete alak narancssárga körvonallal piros háttér előtt.",
+  "Jobbra áll kis kerek fejjel, mögötte élénkpiros fény ragyog, és mindkét karja oldalra kinyújtva.",
+  "Hosszú fekete köntös omlik le és balra, narancssárga és halvány sárga szegéllyel, a szélén kis ibolyaszínű pontokkal.",
+  "Egy hosszú átlós fekete vonal, halvány sárga és ibolyaszínű pontokkal, fut a bal felső részen.",
+  "Sötét talaj tölti ki az alját."
+ ],
+ "Scapegoat": [
+  "Egy kecske feje szemből, lefelé döntve, halvány sárgászöld háttéren.",
+  "Két magas, bordázott, zöld és narancssárga szarv emelkedik a fejéről a felső szélig.",
+  "Az arca narancssárga, zöld árnyékolással, és középen keskeny pofába fut le.",
+  "Egy halvány szem látszik az arc jobb oldalán.",
+  "Sötétvörös szőrszálak, valószínűleg szakáll, lógnak az állától az alsó középen.",
+  "Jobbra lent, a feje mögött, egy nagy sötétvörös alakzat terül el, benne egy nagy kék ovális.",
+  "Narancssárga csíkok legyeznek szét a háttéren mindkét oldalon."
+ ],
+ "Scout Tower": [
+  "Egy sötét torony balra dől, felhős, szürkéskék ég alatt.",
+  "Teteje ferde és kék-szürke csíkos, két sötét tüske mered ki a felső sarkaiból.",
+  "A tető alatt sötét vázát halvány, átlós merevítők keresztezik.",
+  "Zöld lejtő tölti ki a bal alsó részt.",
+  "Jobbra lent egy hosszú sötét gerenda, halványkék éllel, fut le a sarokig."
+ ],
+ "Shaman": [
+  "Egy lila csuklyás alak egy nagy izzó gömböt tart, sötét tengerészkék talajon.",
+  "Két kis fehér szem ragyog a csuklya alatt, fölötte egymásra rakott lila rudakból álló magas fejdísz emelkedik.",
+  "Elöl, jobbra, egy nagy fehér és halvány lila gömb izzik, élénk kék ívekkel a szélein.",
+  "Balra fent egy bot emelkedik, hegyén fehér, íves alakzattal.",
+  "A köntös tölti ki a jelenet alját."
+ ],
+ "Shields": [
+  "Egy nagy, lekerekített pajzs halványkékben, balra dőlve, sötét tengerészkék talajon.",
+  "Egy élénk fehér folt ragyog a bal felső részén, jobb alsó része mélyebb kék.",
+  "Sötét perem veszi körül, vékony világoskék szélekkel.",
+  "Hosszú világoskék csíkok futnak le a bal alsó oldaláról.",
+  "Halvány sötét gyűrűk köröznek körülötte a háttérben, kis kerek világoskék foltok ülnek jobbra fent és balra lent."
+ ],
+ "Shrine": [
+  "Egy sötétvörös kőszentély egy dombon, narancssárga, zöld és halvány sárga hullámos sávok előtt.",
+  "A tetején egy fehér gyűrű ül narancssárga középpel, kék keretben.",
+  "Alatta egy kis narancssárga ablak és egy nagyobb, halvány nyílás van zölddel szegélyezve.",
+  "A szélesebb talpának elején két kék keret van.",
+  "A szentély egy sötétvörös halmon áll, mindkét oldalán kék sáv fut a talaj mentén."
+ ],
+ "Singularity": [
+  "Egy kis sötétvörös golyó a felső középen, alatta fénycsíkok törnek ki.",
+  "Fölötte széles narancssárga sugarak legyeznek szét balra és jobbra egy sötétvörös égen át.",
+  "A golyó alatt széles sötétvörös legyező terül szét lefelé, alsó széle zölddel szegélyezett.",
+  "Lent, kék talaj előtt, vékony halvány sárga csíkok lőnek lefelé és kifelé minden irányba.",
+  "A legfényesebb, krémfehér, egyenesen lefut a golyótól a jelenet aljáig."
+ ],
+ "Skeleton": [
+  "Egy csontváz koponyájának magas közeli nézete narancssárgában, sötétvörösben és feketében.",
+  "Lekerekített teteje a felső felet tölti ki, bal felső szélén halvány sárga fénnyel.",
+  "A közepén két fekete szemüreg ül.",
+  "A bal üregben egy kis narancssárga fény van, a jobban ibolyaszínű és halvány barnássárga fény.",
+  "Alattuk egy kis fekete orrlyuk és egy állkapocs van, a fogak között fekete vonalakkal.",
+  "A koponya jobb oldala mély fekete árnyékban van.",
+  "Az állkapocs alatt narancssárga és sötétvörös íves csíkok futnak át az alján, valószínűleg bordák."
+ ],
+ "Slime": [
+  "Arcos, kerek nyálkák zsúfolódnak össze sötétvörös háttéren, amelyet kerek kék foltok pettyeznek.",
+  "Két zöld nyálka ül egymás mellett a teteje közelében, mindegyik ferde, dühös szemekkel és kis kék szájjal.",
+  "Köztük és mögöttük egy sötétkék nyálka két sötét szemüreget mutat.",
+  "Elöl, az alsó középen, egy nagyobb nyálka ül halvány sárga, narancssárga és zöld színben.",
+  "Két kerek szeme van kék gyűrűvel és kis kék szája.",
+  "Mindegyik nyálka lekerekített kupola, szélein halvány fényfoltokkal."
+ ],
+ "Smite": [
+  "Egy szaggatott kék és zöld energiavillám csap le jobbra fentről egy élénk kitörésbe balra lent, sötétvörös háttéren.",
+  "A kitörés halvány sárga és csillag alakú, narancssárga és zöld szegéllyel.",
+  "A villám szélesedik, ahogy a jobb felső sarok felé emelkedik.",
+  "Vékony kék vonalak ágaznak le a villámról és a kitörésről minden oldalon.",
+  "Széles kék átlós csíkok keresztezik a bal felső és jobb alsó sarkot."
+ ],
+ "Soldier": [
+  "Egy sötét páncélos harcos ugrik balra egy felhős, szürkéskék égen át.",
+  "Egy piros sál húzódik hátra jobbra a sisakról.",
+  "Egy halvány csillanás jelöli a sisakrostélyt.",
+  "A bal oldali kar kinyúlik, hosszú fekete kardot tartva, hegyén kis fehér szikrával.",
+  "Az egyik láb lefelé hajlik a test alatt.",
+  "Kavargó szürke és halványkék felhők töltik ki a hátteret, jobbra lent zöld lejtő emelkedik."
+ ],
+ "SpareChange": [
+  "Narancssárga kincsesládák halmaza fekszik különböző szögekben sötétbarna talajon.",
+  "A legtisztább a felső középen ül, előre nézve, elején kerek arany zárral.",
+  "Egy másik, megdőlve, jobbra lent fekszik ugyanilyen zárral.",
+  "Egy megdőlt láda balra lent fekszik, jobbra pedig egy kisebb narancssárga, lekerekített alakzat ül arany szélekkel.",
+  "Halvány sötétbarna ládák töltik ki a köztes tereket."
+ ],
+ "Spire": [
+  "Egy magas kőtorony alulról nézve, jobbra fel emelkedik, sötét lila háttéren.",
+  "A torony halvány lila, oldalain sötétebb kövekkel, és emelkedve keskenyedik.",
+  "A tetején éles csúcsokból álló korona ül, fehér és élénk kék szegéllyel, közepén kis fehér fénnyel.",
+  "Két vékony fehér és kék íves vonal ível a teteje körül, az egyik balra fent, a másik jobbra.",
+  "Sötét lila felhők kavarognak a bal oldalon át, és töltik ki a jobb alsó részt."
+ ],
+ "Spore": [
+  "Izzó zöld gombák sötét talajon éjszaka.",
+  "Két nagy gombakalap ül alacsonyan elöl, az egyik balra lent, egy nagyobb jobbra, mindegyik élénkzöld, tetején olajzöld folttal.",
+  "Köztük egy kis kerek zöld gomba ül.",
+  "Mögöttük sötétebb gombák emelkednek vékony, ívelt száron a sötétbe, a legmagasabb jobbra fent.",
+  "Fehér közepű zöld szikrák lebegnek a sötét levegőben, és pettyezik a kalapokat."
+ ],
+ "Static": [
+  "Három halvány levendulaszínű alak ragyog sötét tengerészkék éjszaka előtt, szaggatott villámvonal köti össze őket.",
+  "A legnagyobb a bal alsó sarkot tölti ki, kerek feje és válla fent, az egyik karja a közép felé nyúlik.",
+  "Jobbra egy második alak áll kerek fejjel és az egyik karját behajlítva.",
+  "A villám cikcakkban átível a középen a bal oldali alak kezétől a jobb oldali alakig.",
+  "Alatta egy kis alak lóg, karjait és lábait széttárva.",
+  "Lila talaj lejt fel jobbra lent, lila felhők keresztezik a tetejét."
+ ],
+ "Steel Coat": [
+  "Egy kocka hatoldalú körvonala halványkékben és fehérben, sötét tengerészkék talajon.",
+  "Belül három vonal találkozik a közepén, balra fent, jobbra fent és az alsó sarok felé futva.",
+  "Kis zöld jelek ülnek több sarkon.",
+  "Kis kék, négyágú csillogások ragyognak benne és körülötte.",
+  "Vékony halvány vonalak futnak ki a sarkaiból a szélek felé.",
+  "Lekerekített sötét foltok töltik ki a hátteret."
+ ],
+ "Stronghold": [
+  "Egy szürke kővár elölről nézve, magas falak között.",
+  "A felső középen egy kis négyzet alakú torony áll fogazott tetővel.",
+  "Két széles szürke fal, fogazott, halvány krémszínű szélekkel, ível belőle fel a felső sarkokig.",
+  "Lent egy hosszú, fogazott halvány fal ível át a teljes szélességen.",
+  "Alatta a vár elülső részén három sötét, íves ablak van, és egy sötét, íves ajtónyílás az alsó közepén.",
+  "Sötétebb kőtornyok állnak mindkét oldalon."
+ ],
+ "Surge": [
+  "Valószínűleg egy nagy kék kalapács halvány sárgászöld körvonallal, arany és zöld sugarak kitörésének közepén.",
+  "A feje a közép fölül fut lefelé balra le.",
+  "A fej felső vége négyzet alakú tömb, az alsó vége szélesen kiszélesedik, lapos felületén sötétvörös kockákkal.",
+  "A hosszú nyél a közepétől a jobb szélig fut le.",
+  "Széles arany sugarak terülnek szét mögüle minden él felé, köztük zöld sugarakkal.",
+  "Sötétvörös tölti ki a sarkokat."
+ ],
+ "Swords": [
+  "Valószínűleg egy kard széles pengéje közelről, balra lentről jobbra fel dől.",
+  "Az alsó vége élénk fehér, a keskenyebb felső vége felé halványkékké válik.",
+  "A felső éle sötétebb kék csík.",
+  "Kis kék cseppek szóródnak körülötte, többségük balra.",
+  "A háttér sötét tengerészkék, az egész jelenetet halvány, sötétebb gyűrű övezi."
+ ],
+ "TempNull": [
+  "Valószínűleg egy fehér és rózsaszín kéz esik szét rongyos darabokra, sötét lila háttéren.",
+  "Az alsó középről a felső szélig emelkedik, fehér rózsaszín szélekkel, alsó közepén ibolyaszínű csíkok futnak át rajta.",
+  "Szakadt fehér és rózsaszín darabok lebegnek le róla balra, kis rózsaszín háromszögek ülnek körülötte.",
+  "Egy tömör lila négyzet tölti ki a jobb felső sarkot.",
+  "Mindkét alsó sarokban kis fehér, rózsaszín és lila csempék kockás mintát alkotnak."
+ ],
+ "Temple": [
+  "Egy magas, lépcsős templom sötétkék kőből.",
+  "Oldalai a teteje felé befelé lejtenek, és zöld borítja őket.",
+  "A tetején széles kék tető ül felfelé kunkorodó hegyekkel, egy kis sárga négyzetekkel szegélyezett sötétvörös nyílás fölött.",
+  "Félúton lefelé egy halvány párkány keresztezi az elejét egy nagy sötétvörös ajtónyílás fölött.",
+  "Széles kék talp tölti ki az alját, sötétvörös törmelékkel az alsó sarkokban.",
+  "Mögötte halvány dombok emelkednek narancssárga ég alatt."
+ ],
+ "Thief": [
+  "Egy csuklyás alak barna és narancssárga színben, derékig látszik.",
+  "Sárga fény esik a csuklya tetejére.",
+  "Az arc árnyékban van, egy kis sárga szemmel és megvilágított orral.",
+  "A bal oldali kar felemelve egy vékony, íves pengét tart, amely a bal szél mentén felfelé mutat.",
+  "A másik kar jobbra lóg le, a derekát csatos öv keresztezi.",
+  "A háttér aranyos narancssárga, élénk sárga függőleges csíkokkal."
+ ],
+ "Trapper": [
+  "Egy nagy sötét arc tölti ki a jelenetet, feketésbarna és szürke színben.",
+  "Két kerek szem ül a felső sarkok közelében, halvány szürke, sötét közepű, krémszínű fényfoltokkal.",
+  "Köztük egy ferde, hegyes, krémszínű és szürke csíkos alakzat áll ki.",
+  "Alatta egy íves vonal kerek szájat formál, bal oldalán egy szürke ovális van benne.",
+  "Egy széles halvány szürke sáv fut az alsó szél mentén."
+ ],
+ "Trash": [
+  "Egy göcsörtös, sötét kékeszöld törmelékhalom a közepén, halványzöld kitörés előtt.",
+  "A halom sok apró darabra tört, szélein fehér és halvány levendulaszínű fénnyel.",
+  "Fekete foltok árnyékolják a tetejét és az alját.",
+  "Egy halvány szürke gyűrű ül a bal oldalán.",
+  "A halom mögött a halványzöld kitörés tüskés csúcsokban terül szét minden szél felé.",
+  "A körülötte lévő háttér sötét kékeszöld."
+ ],
+ "Trashmaker": [
+  "Két nagy zöld fogaskerék, amelyek fogai összekapcsolódnak, sötétvörös és kék háttér előtt.",
+  "Az egyik kerék a bal oldalt tölti ki, a másik a jobb felső részt.",
+  "Mindkettő közepén nagy, kerek, sötétvörös lyuk van, kék gyűrűvel körülvéve, a perem körül pedig szögletes fogak sorakoznak.",
+  "A kerekeken a lyukak mellett narancssárga csavarok ülnek, mindegyik egy kis kék négyzetet tart.",
+  "Két vékony, íves fehér vonal fut le középen, a kerekek szélei mentén.",
+  "A kerekek közötti kanyargó résen át sötétvörös és kék látszik."
+ ],
+ "Treant": [
+  "Nagy, sötét lény elölnézetből, fekete és mélyzöld színekben.",
+  "Két kis fehér szem világít a felső közép közelében.",
+  "Fölöttük vékony, villás ágak nőnek a feje tetejéből.",
+  "A szemek alatt világoszöld jelek rajzolják ki a száját.",
+  "Lejjebb, a teste közepén világoszöld, fénylő folt van, körülötte vékony zöld vonalak ívelnek.",
+  "Széles, sötét formák nyúlnak ki mindkét oldalra, a bal és a jobb szélen élénkzöld szegéllyel."
+ ],
+ "Trebuchet": [
+  "Sötétszürke fakeret közelről, sötétbarna háttér előtt.",
+  "Egy gerenda húzódik át a tetején, a felső széle krémfehéren világít.",
+  "Egy hosszú szürke rúd fut a közepétől le a jobb alsó sarokig.",
+  "A felső vége mellett egy lekerekített szürke forma lóg, krémszínű körvonallal, fent széles, lent keskeny.",
+  "A bal oldalon vékony szürke vonal fut le, az alsó sarkokat pedig sötétszürke tömbök töltik ki."
+ ],
+ "Unify": [
+  "Magas, keskeny kék torony széles, lépcsőzetes talapzaton, mindkét oldalon ugyanúgy.",
+  "A torony narancssárga szegélyű kék oszlopokból áll, közepén sötétvörös és zöld mag emelkedik vékony csúcsig.",
+  "A talapzat kék és zöld rétegekben lépcsőzik lefelé, narancssárga szegéllyel.",
+  "Alul mindkét oldalon egy nagy, csuklyás alak áll, ami sötétvörös köpenyt visel, a csuklyája tetején kékkel.",
+  "Mögöttük narancssárga sugarak legyeznek szét a halvány sárgászöld égen."
+ ],
+ "Vampirism": [
+  "Kör, benne ötágú csillag, narancssárga és sötétvörös vonalakkal rajzolva, fekete háttéren.",
+  "Narancssárga gyűrű veszi körül a jelenet nagy részét.",
+  "Benne narancssárga vonalak adják a csillagot.",
+  "A vonalak közötti helyeket apró, sötétvörös jelek töltik ki.",
+  "Egy hullámos, halvány narancssárga vonal fut le a felső szélről a kör közepéig.",
+  "Sötétvörös foltok terülnek szét a gyűrűn kívül, a felső sarkoknál és az alsó oldalaknál."
+ ],
+ "Vault": [
+  "Arany épület csúcsos tetővel, narancssárga és sötétbarna színekben.",
+  "A csúcs alatt magas oszlopok állnak a középső ajtó két oldalán.",
+  "Az ajtóban élénksárga dollárjel világít.",
+  "Alacsonyabb, lapos tetejű szárnyak nyúlnak ki balra és jobbra.",
+  "Élénksárga fényekből álló sor fut az alapzat mentén, az ajtótól pedig lépcső vezet le a narancssárga talajra.",
+  "Mögötte sötét sugarak szóródnak szét barna háttéren."
+ ],
+ "Venom": [
+  "Kerek, sötét palaszürke korong, közepén halványkék üveggel.",
+  "Az üvegnek keskeny nyaka van felül és széles, lekerekített alja.",
+  "Az alsó részén apró sötét pontok vannak, mellettük három rövid, sötét sáv egymás mellett.",
+  "A korong pereme jobb felül és bal alul világosabb szürke.",
+  "Az alsó széle mentén fekete árnyék fut."
+ ],
+ "WallMaker": [
+  "Közeli nézet egy kőfal sarkáról, sötét, felhős ég alatt.",
+  "Egy torony magas éle emelkedik alulról középen, a jobb oldalán élénk krémszínű, tetején két kis bevágással.",
+  "Tőle balra szürke téglákból álló, alacsonyabb fal fut a bal szélig, halványszürke tetővel.",
+  "Sötétszürke felhők töltik ki a tetejét és a jobb oldalt, bal felül pedig sötétbarna ég látszik."
+ ],
+ "Warehouse": [
+  "Magas, csúcsos tetejű épületváz, sötétvörös gerendák rácsából, kék ég előtt.",
+  "Halvány sárgászöld vonalak rajzolják ki a tető bal oldali lejtőjét, mindkét külső oldalt és egy oszlopot a közepe közelében.",
+  "Zöld és narancssárga foltok töltik ki a rések egy részét, főleg a felső közepén.",
+  "Alul sötétvörös talaj van, rajta vékony kék vonalakkal és ívekkel."
+ ],
+ "Warlock": [
+  "Sötét lila csuklyás alak mellkasig látszik, sötét tengerészkék háttér előtt, egy fénylő gyűrű felé nyúlva.",
+  "Az arca árnyékban van a csuklya alatt, két ferde, kék és fehér szem világít ki belőle.",
+  "Bal felül, a feje mögött élénkkék holdsarló ível, külső széle fehéren világít, valószínűleg a hold.",
+  "Jobb felül a felemelt keze egy kék és fehér gyűrű felé nyúlik, amelynek a közepén egy pont van.",
+  "Egy élénkkék csík fut fel a köpenye elején az alsó középtől jobbra."
+ ],
+ "Warlord": [
+  "Sötét páncélos íjászok sora oldalnézetből, íjukat jobbra húzzák, halványkék ég előtt.",
+  "Egy élénkfehér villám fut le a felső középről, át rajtuk.",
+  "A bal szélen álló íjász előre dől, a mellette állók kicsit magasabban állnak.",
+  "Egy hosszú, vékony, sötét íj ível a jobb felső saroktól le a jobb oldalon, vékony halvány vonalak mutatják a húrokat és a nyilakat.",
+  "Alul további sötét páncélos alakok zsúfolódnak.",
+  "Sötétebb kék sávok húzódnak át az ég tetején."
+ ],
+ "Warper": [
+  "Öt magas cilinderes alak sora, egymás mellett állnak, lila és fekete színekben, sötét lila háttéren.",
+  "A középső élénk rózsaszín és lila, kerek vállvédőkkel és egy fehér folttal a mellkasán.",
+  "A másik négy sötétszürke, két-két alak áll mindkét oldalon.",
+  "Mindegyiken magas, sötét cilinder van, az egyik oldalán vékony lila csíkkal.",
+  "Mindegyik kalapkarima alatt egy kis fehér vonás jelzi a szemeket, fölötte széles, fehér vigyor.",
+  "Hosszú testük az alsó szélig ér."
+ ],
+ "Wildcard": [
+  "Kerek, szürkéskék lény sötét palaszürke háttéren.",
+  "Nagy, halványkék folt takarja az elejét, amelyet egy széles, sötét, ívelt száj szel át.",
+  "A jobb felső része közelében egy zöld szélű szem van.",
+  "Két vékony szár nő ki a tetejéből, mindkettő végén halvány, kerek gomb.",
+  "A bal oldalán felkunkorodó farok lóg, az elülső részének szélén apró zöld pontok sorakoznak.",
+  "Mind a négy sarkot halvány díszek töltik ki."
+ ],
+ "Wizard": [
+  "Lila alak széles kalap alatt, bal oldalt élénk, ívelt csíkokkal.",
+  "Fehér és kék csíkok legyeznek szét a bal közép egy pontjából.",
+  "Jobbra egy vékony, levendulaszínű alak áll.",
+  "Széles, sötétlila kalapján élénkkék szalag van, a karima alatt pedig egy kis fehér, négyágú csillag világít.",
+  "Sötétlila köpeny terül szét jobbra, az alsó szélen levendulaszínű foltok vannak."
+ ],
+ "XRay": [
+  "Nagy arany X sötétvörös háttéren.",
+  "Az X mindkét szárának közepén zöld sáv fut, a széleit krémfehér vonalak szegik.",
+  "Szaggatott, krémfehér csíkok vannak a sarkokban, valamint a felső és az alsó közép.",
+  "Sötétkék, szaggatott formák vannak a bal és a jobb szélen, a bal oldalinak a belsejében zöld folt van.",
+  "Kisebb sötétkék jelek vannak a teteje és az alja közelében."
+ ]
+}

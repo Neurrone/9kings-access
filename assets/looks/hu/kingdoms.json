@@ -1,0 +1,100 @@
+{
+  "Map_KingOfNothing": [
+    "Széles zöld rét felülnézetből, fenyőfák gyűrűjével körülvéve.",
+    "A fű lágy zöld, halvány, sötétebb foltokkal, a közepe nyílt terület.",
+    "A felső szélén szürke kövekből álló vastag fal húzódik.",
+    "A bal széltől emelkedik a tetejéig, jobb felül csúcsban lejjebb ereszkedik, majd a jobb szélig ismét felmegy.",
+    "Sötétzöld fenyők állnak sűrűn a bal oldalon és az alsó szélen.",
+    "További fenyők állnak laza csoportban jobbra és a fal lábánál, a fák között néhány alacsony, kerek bokorral.",
+    "Bal alul kék tó fekszik vörösesbarna parttal, a bal szélen pedig egy szürke szikla áll.",
+    "A fény lágy és zöldes, a levegőben apró sárga pöttyök lebegnek."
+  ],
+  "Map_KingOfSpells": [
+    "Sötét lilás kék terep éjszaka, közepén széles, halvány burkolattal.",
+    "A burkolat orgonaszürke kő, a szélein repedezett és letört, a lapok között apró fűcsomókkal.",
+    "Körülötte a talajt sötét, kékeslila fű borítja.",
+    "Magas, élénkkék kristályok csoportjai állnak a terep szélei körül: több a bal oldalon, egy sor felül, három nagy jobbra és néhány alul.",
+    "Apró, gyűrűs növények nőnek a fűben, többségük kékeszöld, néhány sötétvörös.",
+    "A bal felső és a jobb felső sarokban vékony kék repedésekkel átszelt sötét kőfalak futnak a szélek mentén, mögöttük lapos, szürkésbarna talaj van.",
+    "A fény tompa és hűvös, mélykék és lila árnyalatokban."
+  ],
+  "Map_KingOfGreed": [
+    "Széles, nyílt aranysárga homokterület, hullámos narancssárga vonalak soraival.",
+    "Két hosszú, alacsony, barnássárga kőfal fut a bal felső és a jobb felső szél mentén.",
+    "Mindegyiken ívelt nyílások sora van, tetején lapos járda olajzöld szegéllyel.",
+    "Egy harmadik fal sarka nyúlik be a bal szélről, lejjebb.",
+    "Néhány barna szikla fekszik félig a homokba süllyedve.",
+    "A bal oldalon egy nagy, testes, homokszínű alak mellkasig a homokba süllyedt, kerek arccal, és mindkét oldalán egy-egy nyitott kéz emelkedik ki a homokból.",
+    "Az alsó szél közelében egyetlen kéz nyúlik fel a homokból, jobb alul pedig egy második, félig eltemetett alak fekszik oldalt dőlve.",
+    "A fény meleg és aranyszínű, középen a legfényesebb."
+  ],
+  "Map_KingOfBlood": [
+    "Kopár, vörösesbarna földű síkság, közepén törött kőlapok nagy foltjával.",
+    "A lapok sötét vörösesbarnák, a szélükön repedezettek és egyenetlenek, közöttük apró, száraz, narancssárga fűcsomók nőnek.",
+    "A bal alsó részén néhány repedés narancsvörösen izzik.",
+    "Körülötte kicsavarodott, lombtalan fák állnak sötét törzzsel, amelyen élénkpiros csíkok futnak.",
+    "Négy van a bal oldalon, egy sor felül, kettő jobb felül és egy csoport alul.",
+    "Narancssárga pettyes, sötétvörös foltok vannak a talajon felül és a jobb szélen, a bal oldalon pedig egy kis kerek gödör.",
+    "A bal felső és a jobb felső sarokban sötétvörös kőfalak futnak, a kövek között apró koponyákkal.",
+    "A fény tompa és vörös, a hely száraz és halott."
+  ],
+  "Map_KingOfNature": [
+    "Ködös tisztás egy ősi erdőben, közepén halvány kékeszöld moha széles területével.",
+    "A tisztás szélein sötétebb zöld fű nő.",
+    "Nagy fák állnak körülötte, vastag, kékesszürke, sávokkal körülvett törzsekkel, a gyökerek pedig szétterülnek a talajon.",
+    "Sok törzs kérgébe halvány, kerek arcok vannak beágyazva, sötét szemekkel.",
+    "Minden fának lapos, szétterülő koronája van, élénkzöld levelekből.",
+    "A fák a tetején és a bal oldalon zsúfolódnak, egy magas, vékony fa pedig kissé előrébb áll náluk.",
+    "Még néhány áll jobb felül, és egy sor fut alul.",
+    "A fény tompa és kékeszöld, a hely csendes."
+  ],
+  "Map_KingOfNomads": [
+    "Széles, halvány, zúzmarás talajú síkság, nagy, sötét sziklákkal teleszórva.",
+    "A talaj halvány szürkéskék, gyenge hófúvásokkal és csíkokkal.",
+    "A sziklák sötét szürkészöldek, örvénylő minták vannak belevésve, tetejükön vékony dér.",
+    "Nagyok állnak bal felül, felül, jobb felül és a jobb szélen.",
+    "Kisebb, lekerekített sziklák vannak a középtől balra, bal alul és az alsó szél mentén, az alsó középen pedig egy nagy, lapos.",
+    "Egy vékony, hegyes szikla áll a középtől jobbra, a teteje felé.",
+    "A bal szélen sötét kékeszöld víz nyúlik be két helyen, a partja mentén halvány sávokkal.",
+    "A fény hideg és halvány, középen a legfényesebb, és apró, fényes pöttyök lebegnek a levegőben."
+  ],
+  "Map_KingOfStone": [
+    "Széles, halványszürke, poros talajú síkság, a közepe nyílt.",
+    "Sötétszürke, lekerekített, tetején lapos sziklák hevernek szétszórva rajta, többségük a szélek felé.",
+    "Száraz, szúrós, szürkésbarna fű foltjai vannak itt-ott, némelyik egy szikla körül.",
+    "A teteje közelében, kissé a középtől jobbra egy alacsony, kerek, sötét kőkupola áll lépcsőzetes gyűrűkkel.",
+    "A jobb szélen három kerek, lapos tetejű kő áll egy csoportban összeforrva.",
+    "A síkságon túl, a bal felső és a jobb felső sarokban, valamint bal alul nagy, sötét, lekerekített sziklák halmai vannak, elmosódottan és homályosan.",
+    "A fény tompa és szürke, a hely kopár és csendes."
+  ],
+  "Map_KingOfProgress": [
+    "Poros narancssárga síkság, közepén halvány rózsaszín talaj nagy, rombusz alakú foltjával.",
+    "A folt vékony rózsaszín és krémszínű vonalakkal csíkozott.",
+    "Körülötte apró barna kövek és halvány kavicsok hevernek.",
+    "Barna zsákok és ládák halmai állnak mindkét felső sarokban, bal alul és az alsó szél mentén.",
+    "Nagy, barna fémanyáknak látszó tárgyak kupacai vannak bal felül és jobbra.",
+    "Jobb felül egy kerek sziklakupacnak látszó halom van: egy nagy, halványszürke követ kisebb, narancsbarna kövek vesznek körül.",
+    "Karmos, hajlott gépkarok nyúlnak be bal felül, a halom mellett és a bal szélen.",
+    "Bal alul egy teljes, sötét kotrógép áll csíkos emelvényen.",
+    "A fény meleg és párás narancssárga."
+  ],
+  "Map_KingOfTime": [
+    "Halvány lila csempékből álló, finom rácsú, megemelt padló, a közepe nyílt.",
+    "A közelebbi széle bal alul húzódik, ahol sötét rácsos négyzetekből álló fal zuhan le a feketeségbe.",
+    "A távolabbi széle jobb felül fut, mögötte sötétlila ég van halvány felhőkkel.",
+    "Nagy lila tömbök állnak körben a nyílt közép körül, mindegyik fehér körvonallal, apró szikrákkal pettyezve.",
+    "Több áll felül, egy jobbra, néhány balra és kettő a közelebbi szél mellett.",
+    "A bal szélen és az elülső szél mentén magas, keskeny, sötétlila, hegyes tetejű szekrények dőlnek ferdén.",
+    "Mindegyik elején világító fehér lap van, körülötte rózsaszín fénnyel.",
+    "A fény tompa és lila, középen a legfényesebb."
+  ],
+  "Map_MultiplayerEnd": [
+    "Sima, halványszürke kőből álló lapos padló, fekete mélység fölé emelve.",
+    "A bal felső szél mentén egy hosszú lépcsőfok emelkedik magasabb szintre, az oldala szürke téglákkal borított.",
+    "A jobb felső szél mentén alacsony, megemelt perem fut a távolabbi él teljes hosszában, mögötte feketeség.",
+    "A közelebbi él bal alul húzódik, ahol a padló sötét sávval ér véget a fekete fölött.",
+    "A szélek közelében vékony, négyzet alakú lapok emelkednek ki a padlóból, némelyiken apró repedésekkel, és négyzet alakú gödrök süllyednek bele, gyakran egymás mellett.",
+    "A nyílt közép csupasz és sima.",
+    "A fény halvány és hideg, a közepén a legfényesebb, a szélek felé sötétszürkére halványul."
+  ]
+}

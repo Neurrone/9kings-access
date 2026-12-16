@@ -1,0 +1,375 @@
+{
+ "Blood backdrop": [
+  "Kopár vörös síkság vörös ég alatt.",
+  "Kicsavarodott, lombtalan fekete fák állnak szétszórva a barnásvörös talajon, sötétvörös csíkokkal, a legnagyobbak elöl, balra és jobbra.",
+  "Mögöttük sötét, bozótos bokrok alacsony sávja húzódik a jelenet teljes szélességében.",
+  "Fent az eget hullámos felhősávok rétegezik, a láthatár közelében élénkpiros és narancssárga, följebb sötétebb vörös.",
+  "A tetején sötét barnásvörösre vált, a felső szélén kis sötétvörös felhőkkel.",
+  "A fény forró és vörös, a hely száraz és élettelen."
+ ],
+ "Blood card": [
+  "Piros játékkártya, bal felső és jobb alsó sarkában fekete K betűvel és fekete káróval.",
+  "Középen vékony, vörös király áll előrehajolva, balra fordulva.",
+  "Az arca keskeny és csontos, kerek, fekete szemgödrökkel, mindegyikben egy kis narancssárga ponttal.",
+  "A fején tüskés, fekete korona ül, amelyből hosszú, vörös és narancssárga haj úszik hátra, jobbra.",
+  "Vékony karjait bordázat övezi, a lábai feketék.",
+  "Mindkét kezével egy hosszú rudat markol, amely átlósan fut a bal felső saroktól a kártya aljáig.",
+  "Az alsó végén nagy, fehér körvonalú, sarló alakú penge van, egyik csúcsa balra felkunkorodik.",
+  "A háttér vörös, sötétebb vörös foltokkal."
+ ],
+ "Blood face": [
+  "Kerek arckép vörös és fekete színekben, közelről egy koponyaarcú királyról.",
+  "Tüskés, fekete korona húzódik át a kör tetején, balra billenve.",
+  "Alatta az arc sötétvörös, vastag fekete körvonallal.",
+  "Két kerek, fekete szemgödör mindegyikében egy kis narancssárga pont van, az arc bal oldalán pedig élénk narancssárga folt ül.",
+  "A jobb szélen narancssárga hajszálak látszanak.",
+  "A háttér élénkvörös."
+ ],
+ "Blood rebellion": [
+  "Sérült, sötétvörös játékkártya, a felső szélébe és mindkét oldalába kerek bevágások vannak vágva, a jobb alsó része közelében pedig kerek lyuk van.",
+  "A bal felső sarka sötéten be van mázolva, a K betű és a káró majdnem eltűnt.",
+  "A jobb alsó sarokban fekete K betű és káró maradt.",
+  "Középen vékony, vörös király áll előrehajolva, balra fordulva.",
+  "Fekete, függőleges karcolások futnak le a tüskés, fekete koronáján és az arcán, nagyrészt eltakarva azt.",
+  "Hosszú, vörös és narancssárga haj úszik hátra, jobbra.",
+  "Mindkét kezével egy hosszú rudat markol, amely átlósan fut le a kártya aljáig.",
+  "Az alsó végén nagy, halványszürke körvonalú, sarló alakú penge van.",
+  "Sötét foltok szennyezik a szegélyt és a sarkokat."
+ ],
+ "Greed backdrop": [
+  "Hullámzó, élénksárga és barna talaj széles területe borostyánszínű ég alatt.",
+  "A láthatár mentén narancssárga kőoszlopok hosszú sora áll lapos tetők alatt, négy szakaszban, köztük hézagokkal.",
+  "Élénksárga fény emelkedik a láthatár közepéről, fölötte halvány sugarak legyeznek szét.",
+  "Vastag, borostyánszínű felhők töltik ki az ég felső sarkait.",
+  "Közelebb barna dűnék feküsznek sima, élénksárga hullámok mögött.",
+  "Arany kincsesládák ülnek félig a sárgába süllyedve, kettő balra és egy jobbra.",
+  "Két nyitott kéz nyúlik ki belőle felfelé, az egyik balra, a másik a középtől kissé jobbra.",
+  "Jobb alul egy testes, vigyorgó férfi magas, hegyes koronában mellkasig a sárgába süllyedt.",
+  "A fény meleg és aranyszínű."
+ ],
+ "Greed card": [
+  "Aranyos narancssárga játékkártya, bal felső és jobb alsó sarkában sötétbarna K betűvel és káróval.",
+  "Középen nagy, testes király ül, széles, kerek arccal, vigyorogva.",
+  "A fején magas, hegyes korona van, elöl kerek jelvénnyel.",
+  "Sötét kendő fogja át a nyakát és a vállát, mellkasán élénk arany nyaklánc lóg.",
+  "Alatta a teste széles, lekerekített köntös.",
+  "Az oldalánál, a kártya jobb oldalán egy fehér körvonalú arany kincsesládát tart, amelynek az elején kis zár van.",
+  "Sötét kincsesládák halmán ül, amely kitölti a kártya alját.",
+  "Halvány narancssárga gyűrűk pettyezik a hátteret."
+ ],
+ "Greed face": [
+  "Kerek arckép narancssárga és sötétbarna színekben, közelről egy testes király arcáról.",
+  "Szélesen vigyorog, teltek az arcai, az orra széles.",
+  "A szemöldöke fölött egy korona alsó része ül, a tetején középen gyűrű alakú jelvénnyel.",
+  "Sötét ráncok keretezik az arcát mindkét oldalon, az álla alatt pedig sötét kendő takarja a nyakát.",
+  "Balra sima narancssárga háttér látszik."
+ ],
+ "Greed rebellion": [
+  "Sérült, aranyos narancssárga játékkártya, a felső szélébe és mindkét oldalába szaggatott bevágások vannak szakítva.",
+  "Sötétvörös foltok terjednek a szegély körül és kúsznak fel a jobb alsó sarokban.",
+  "A bal felső K betű és káró eltűnt, a jobb alsó sarokban sötétbarna K betű és káró maradt.",
+  "Középen nagy, testes király ül magas, hegyes koronában, elöl kerek jelvénnyel.",
+  "Sötét, függőleges vonalak futnak le az arcán, eltakarva azt, majd tovább a köntösén.",
+  "Sötét kendő fogja át a vállát, és arany nyaklánc keresztezi a mellkasát.",
+  "Az oldalánál halványszürke körvonalú arany kincsesládát tart, alatta sötétvörös csorog le.",
+  "Sötét kincsesládák halmán ül.",
+  "A színek tompák és kifakultak."
+ ],
+ "Joker backdrop": [
+  "Ködös, szürke romos pusztaság halványszürke ég alatt.",
+  "Messze törött tornyok és kőívek állnak a párában, a láthatár közepén alacsonyan fényes fény ragyog.",
+  "Játékkártyák lebegnek a levegőben: egy nagy, ferde kártya K betűvel balra, egy álló kártya jobbra, és kisebbek szétszórva az égen.",
+  "Elöl törmelék és kockás padlólapok halma fekszik.",
+  "A bal oldalán egy alacsony kőoszlop emelkedik egy vigyorgó arcú golyó mögött.",
+  "Középen egy ferde, sötét keret és egy nagy óralap fekszik.",
+  "A jobb oldalán egy második vigyorgó golyó van, egy újabb alacsony oszlop, és egy kőtömbön egy korona nyugszik, golyóban végződő csúcsokkal.",
+  "Jobb alul hosszú rúd fekszik, a sarokban egy fogaskerék mellett."
+ ],
+ "Joker card": [
+  "Halványszürke játékkártya, a bal és a jobb szélén lefelé futó szürke JOKER felirattal.",
+  "Nincs rajta K betű vagy színjel.",
+  "Középen egy udvari bolond ül, mindkét karját szélesen felemelve.",
+  "A kalapjának mindkét oldalán kunkorodó csúcsok vannak, mindegyik egy kis golyóban végződik.",
+  "Az arca halvány, széles, hullámos szájjal, a nyakát nagy fodros gallér fogja körül.",
+  "Fölötte kilenc kis, négyzet alakú, halványkék kártya lebeg ívben, mindegyik közepén egy ponttal.",
+  "A dereka alatt sötét tárgyhalom fekszik: egy nagy kerek korong, egy lapos doboz, bal alul egy óralap, jobbra egy koponya és egy kis holdsarló.",
+  "Sötét, íves vonalak kerítik a halmot."
+ ],
+ "Joker face": [
+  "Kerek arckép halványszürke, világoskék és sötét tengerészkék színekben, közelről egy udvari bolondról.",
+  "A kalapjának balra és jobbra lelógó, kunkorodó csúcsai vannak, mindegyik egy kis golyóban végződik, a jobb oldal sötét árnyékban van.",
+  "Az arca halvány, széles, hullámos szájjal, világoskék színben.",
+  "Alatta vastag, fodros, halvány és szürke redőkből álló gallér tölti ki a kör alját."
+ ],
+ "Joker rebellion": [
+  "Sérült, megsötétedett szürke játékkártya, a bal felső sarkába, a felső szélébe és a jobb oldalába kerek bevágások vannak vágva.",
+  "A bal és a jobb szélén lefelé futó JOKER felirat kifakult és részben eltűnt.",
+  "Középen egy udvari bolond ül, mindkét karját szélesen felemelve.",
+  "A kalapján kunkorodó, golyóban végződő csúcsok vannak, az arca halvány, és nagy fodros gallér van rajta.",
+  "Fölötte kilenc kis, négyzet alakú, kékesszürke kártya lebeg ívben, mindegyik közepén egy ponttal.",
+  "Magas, sima szürke, hegyes tetejű terület takarja az alsó kártya közepét, eltakarva az udvari bolond alatti sötét tárgyhalom nagy részét.",
+  "A jobb oldalán egy koponya látszik, a bal oldalán pedig egy lapos doboz egy része.",
+  "Sötét foltok homályosítják a szegélyt."
+ ],
+ "Nature backdrop": [
+  "Sötét erdő éjszaka, egy füves tisztás széléről nézve.",
+  "Hat kerek, lombos fa sora áll a közepén át, zölden megvilágítva, mély árnyék előtt.",
+  "Mögöttük és közöttük vékony, fekete törzsek tűnnek el a sötétségben egy fekete-zöld lombkorona alatt.",
+  "Apró, fehér szempárok világítanak a sötétben a törzsek között.",
+  "Négy fa tövében kis zöld alakok állnak a törzseknek támaszkodva, mindegyiknek kerek, világító feje és vékony ágszerű karja van.",
+  "Elöl moha és fű tisztása terül el az aljáig, zöld és olajzöld foltokban, halvány kékeszöld bokrokkal pettyezve.",
+  "A jelenet tompa és csendes."
+ ],
+ "Nature card": [
+  "Zöld játékkártya, bal felső és jobb alsó sarkában fekete K betűvel és káróval.",
+  "Középen sötétzöld fából készült király ül törökülésben csavarodó gyökerek halmán.",
+  "A feje egy fatörzs, arccal: tágra nyílt, bámuló szemek világoszöld közepekkel, lapos orr és tátott száj.",
+  "Vékony ágak állnak ki a feje tetejéből, vastag ágak pedig mögüle terülnek szét mindkét oldalra, lombkoronát alkotva a kártya tetején.",
+  "A teste bordázattal övezett törzs.",
+  "A karjai oldalt nyúlnak ki, és ívelt karmokban végződnek.",
+  "Két fehér, kunkorodó füstcsík emelkedik a keresztbe tett gyökerek két oldalán.",
+  "A háttér zöld, olajzöld foltokkal."
+ ],
+ "Nature face": [
+  "Kerek arckép zöld és fekete színekben, közelről egy fából készült arcról.",
+  "Két tágra nyílt, élénkzöld közepű szem mered egyenesen előre egy nehéz, bordázott szemöldök alatt.",
+  "Az orra széles és lapos, alatta a száj tátog, tágan és sötéten.",
+  "Mély, fekete barázdák szelik át az arcát és futnak körülötte, a tetejét és az oldalait pedig sötétzöld ágak töltik ki."
+ ],
+ "Nature rebellion": [
+  "Sérült, zöld játékkártya, a felső szélébe és mindkét oldalába apró bevágások vannak szakítva.",
+  "Sötét vörösesbarna foltok borítják a szegélyt és terjednek fel a jobb alsó sarokból.",
+  "A bal felső K betű és káró eltűnt, a jobb alsó sarokban fekete K betű és káró maradt.",
+  "Középen sötétzöld fából készült király ül törökülésben csavarodó gyökereken.",
+  "Vastag ágak terülnek szét a feje mögül mindkét oldalra, a tetején át.",
+  "Fekete, függőleges csíkok futnak le az arcán, nagyrészt eltakarva azt, a feje bal oldalát pedig vörösesbarna maszat szennyezi.",
+  "A teste bordázott törzs, a karjai oldalt nyúlnak ki, és ívelt karmokban végződnek.",
+  "Két halványszürke, kunkorodó füstcsík emelkedik a gyökerei két oldalán."
+ ],
+ "Nomads backdrop": [
+  "Tábor egy halvány, nyílt tisztáson éjszaka.",
+  "Három csíkos sátor áll rajta, egy balra és kettő jobbra, a távolabbi kisebb.",
+  "Minden sátoron sötét és halvány függőleges csíkok vannak, csúcsos teteje, a csúcsán rúddal, a teteje alatt pedig fehér, hullámos szegély.",
+  "A sátrak közelében kardok állnak a földbe szúrva.",
+  "A tisztás mögött sötét, csipkézett hegyek hosszú sora emelkedik.",
+  "Fölöttük telihold ragyog a kék éjszakai ég közepén, sötét felhők között.",
+  "Kis, halvány, szárnyas sárkányok szállnak át az égen, kettő balra és egy jobbra.",
+  "A fény hideg és kék."
+ ],
+ "Nomads card": [
+  "Kék játékkártya, bal felső és jobb alsó sarkában sötét tengerészkék K betűvel és káróval.",
+  "Középen szakállas férfi áll, karját keresztbe fonva a mellkasán.",
+  "Lekerekített sisakot visel, a homlokán halvány szalaggal, hosszú, halvány szakálla a mellkasára hullik.",
+  "A közepén rövid, halvány csíkok sora húzódik át egy csatos öv fölött.",
+  "Hosszú köpeny omlik redőkben a kártya aljáig.",
+  "Mögötte, bal felül, egy sötét sárkány nyitott, fehér szélű állkapoccsal tekeredik a feje köré.",
+  "Jobb felül egy sötét, karmos kéz nyúl le.",
+  "Fehér szegélyű, sötét örvények kunkorodnak át a halványkék háttéren a bal oldalon és az alsó sarkokban."
+ ],
+ "Nomads face": [
+  "Kerek arckép kék árnyalatokban, közelről egy férfi arcáról.",
+  "Lekerekített sisakot visel, a tetején fehér folttal és a homlokán halvány szalaggal, amelynek az alsó széle bevágott.",
+  "A szalag alatt az arca árnyékban van, a jobb oldalon egy kis fényes csillanással.",
+  "Sötét szálakkal tarkított, hosszú, halvány szakáll tölti ki a kör alját."
+ ],
+ "Nomads rebellion": [
+  "Sérült játékkártya tompa szürkéskék színben, a felső szélébe és mindkét oldalába apró bevágások vannak szakítva.",
+  "Sötétvörös foltok terjednek szét a sarkokon és az alakon.",
+  "A bal felső sarka megsötétedett, a K betű majdnem eltűnt, a jobb alsó sarokban viszont sötét K betű és káró maradt.",
+  "Középen szakállas férfi áll, karját keresztbe fonva a mellkasán, a fején lekerekített sisak, hosszú köpenye pedig redőkben omlik az aljáig.",
+  "Sötét, függőleges csíkok futnak le az arcán, nagyrészt eltakarva azt.",
+  "Rövid, halvány csíkok sora húzódik át a közepén egy öv fölött.",
+  "Mögötte, bal felül, egy sötét sárkány nyitott állkapoccsal tekeredik a feje köré, jobb felül pedig egy sötét, karmos kéz nyúl le."
+ ],
+ "Nothing backdrop": [
+  "Zöld völgy három hófödte hegy lábánál.",
+  "Fenyőfák állnak a füvön a bal és a jobb szélen, elöl nagyok, hátrébb kisebbek.",
+  "A völgy közepén kis kék tó fekszik, belőle vékony patak folyik előre.",
+  "A partja közelében néhány kis fenyő áll.",
+  "A tó mögött sötét fenyőerdő húzódik a teljes szélességben.",
+  "Az erdő fölött három szürke, fehér csúcsú hegy emelkedik, egy balra, egy középen és egy jobbra.",
+  "A csúcsaik körül halvány felhők gyülekeznek.",
+  "Fölöttük az ég sima, tompa zöld.",
+  "A hely nyugodt és csendes, egészen lágy zöld és kékeszöld színekben."
+ ],
+ "Nothing card": [
+  "Halványzöld játékkártya, bal felső és jobb alsó sarkában sötétszürke K betűvel és káróval.",
+  "Középen király áll hosszú, sötét kékeszöld köpenyben, amely a földig ér.",
+  "A koronája magas pánt, a felső szélén szögletes bevágásokkal, halványkék körvonallal.",
+  "Sötét haja a vállára omlik az arca két oldalán.",
+  "A jobb oldali vállán világoskék kapocs ül.",
+  "A bal karja hajlatában nyitott könyvet tart halványkék lapokkal, a széleit fehér körvonal kíséri.",
+  "A feje és a válla mögött nagy, szürke spirál borítja a zöld hátteret, a peremén hegyes csúcsokkal.",
+  "A kártya szegélyét világosabb zöld foltok tarkítják."
+ ],
+ "Nothing face": [
+  "Kerek arckép egy király fejéről és válláról.",
+  "A koronája magas pánt, a felső szélén szögletes bevágásokkal, halványkék körvonallal.",
+  "Sötét haj lóg le a zölddel árnyékolt arc két oldalán.",
+  "Alatta sötét kékeszöld köpeny takarja a vállát, a jobb oldalon világoskék kapoccsal.",
+  "Szürke és zöld örvények töltik ki körülötte a hátteret."
+ ],
+ "Nothing rebellion": [
+  "Szakadt, halványzöld játékkártya, sötétvörös foltokkal fröcskölve, a jobb alsó sarkában sötétszürke K betűvel és káróval.",
+  "Vörös foltok borítják a bal felső sarkot.",
+  "A szélei rojtosak, a felső, a bal és a jobb oldalába hézagok vannak vágva.",
+  "Középen király áll hosszú, sötét kékeszöld köpenyben, amely a földig ér.",
+  "A koronája magas pánt, a felső szélén szögletes bevágásokkal, halványkék körvonallal.",
+  "Sötét csíkok futnak le az arcán, mellette pedig kerek, vörös folt ül.",
+  "A bal karja hajlatában nyitott könyvet tart halványkék lapokkal.",
+  "Hegyes csúcsú szürke spirál tölti ki a mögötte lévő teret.",
+  "Kerek, vörös cseppek fröccsennek szét a köpenyén, vastag vörös foltok pedig az alsó szélén terülnek el."
+ ],
+ "Progress backdrop": [
+  "Poros narancssárga síkság egy hosszú, felhalmozott gumiabroncs-halom előtt.",
+  "Az abroncsok sötétbarnák, alacsony falba rakva, amely a teljes szélességben végigfut.",
+  "Elöl különálló abroncsok hevernek szétszórva a száraz, foltos talajon.",
+  "A bal oldalon egy kerek sziklakupacnak látszó halom fekszik: egy nagy, halványszürke követ kisebb, narancsbarna kövek vesznek körül.",
+  "A jobb szélen egy kis, sötét, lánctalpas kotrógép emeli hosszú, hajlott karját az abroncshalom előtt.",
+  "Az ég halvány narancssárga, a tetején puha felhőkkel.",
+  "A fény meleg és párás, és minden narancssárga és barna árnyalatokban van."
+ ],
+ "Progress card": [
+  "Narancsbarna játékkártya, bal felső és jobb alsó sarkában fekete K betűvel és káróval.",
+  "Középen izmos, félmeztelen férfi áll sötét csuklyában és maszkban.",
+  "A maszkon egy kerek, mentazöld szem van és egy hosszú, hegyes csőr, amely jobbra lefelé dől.",
+  "A mellkasa és a hasa világos barnás színű, nagy, jól kirajzolódó izmokkal.",
+  "Vastag, sötét öv fogja át a derekát.",
+  "A bal oldali karja hajlított, a vállán kerek vállvédővel.",
+  "A másik karja jobbra lóg le, az alkarján és az ökölén mentazöld fénnyel.",
+  "Két hullámos cső, sötétbarna mentazöld szegéllyel, emelkedik a válla mögül a kártya tetejéig.",
+  "Bal alul sötét gumiabroncs fekszik.",
+  "A háttér mögötte sötétbarna."
+ ],
+ "Progress face": [
+  "Kerek arckép egy csuklyás, maszkos fejről, narancssárga háttéren.",
+  "A csuklya sötétbarna, és az egész fejet eltakarja.",
+  "A maszk közepén egy kerek, mentazöld szem van.",
+  "A szem alatt hosszú, halvány barnás csőr mutat jobbra lefelé, a tetején mentazöld éllel.",
+  "Mentazöld szélű, sötét cső ível le a jobb oldalon.",
+  "Sötét vállak töltik ki a kör alját."
+ ],
+ "Progress rebellion": [
+  "Szakadt, narancsbarna játékkártya, sötétvörössel foltosan, a jobb alsó sarkában fekete K betűvel és káróval.",
+  "Vörös foltok borítják a bal felső sarkot, a szélei rojtosak, a felső, a bal és a jobb oldalába hézagok vannak vágva.",
+  "Középen izmos, félmeztelen férfi áll sötét csuklyában és maszkban.",
+  "A maszkon egy kerek, mentazöld szem van és egy hosszú, hegyes csőr, amely jobbra lefelé dől.",
+  "Sötétvörös csíkok csorognak le a csuklyáján és a világos barnás mellkasán.",
+  "Vastag, sötét öv fogja át a derekát.",
+  "Az egyik karja hajlított, a másik jobbra lóg le, az alkarján mentazöld fénnyel.",
+  "Két hullámos, mentazöld szegélyű cső emelkedik a válla mögött.",
+  "Bal alul sötét gumiabroncs fekszik, és vörös foltok terülnek el az alsó széleken."
+ ],
+ "Spells backdrop": [
+  "Füves mező éjszaka, egy nagy telihold alatt.",
+  "A hold magasan ül az ég közepén, halvány ibolyaszínű és kráterekkel borított.",
+  "Sötét felhők függnek a bal felső és a jobb felső sarokban, lejjebb puhább ibolyaszínű felhők.",
+  "A mező közepén át hosszú, alacsony, sziklás gerinc fut.",
+  "Nagy, halvány kristályok merednek ferdén a gerinc mögül, némelyik egyedül, némelyik csoportban.",
+  "A tövükben tüskés, sötét növények nőnek.",
+  "Elöl, balra és jobbra kis kék kristályok állnak ki a sötét fűből.",
+  "Minden mélykék és lila árnyalatokban van, a fény hűvös és csendes."
+ ],
+ "Spells card": [
+  "Kékesibolya játékkártya, bal felső és jobb alsó sarkában sötét tengerészkék K betűvel és káróval.",
+  "Középen öreg király ül, szemben.",
+  "Magas, lapos tetejű koronát visel, a tetején kis gombbal.",
+  "A szemei kicsik és élénkkékek, hosszú, halvány szakálla a mellkasára hullik.",
+  "A válla mögött két nagy, tollas szárnynak látszó forma emelkedik.",
+  "Sötét, nehéz köntöst visel.",
+  "Az egyik keze a derekánál egy hosszú, fehér körvonalú botot markol.",
+  "A bot átível a testén, a bal alsó saroktól a jobb felsőig, a teteje göcsörtös, kerek gomb."
+ ],
+ "Spells face": [
+  "Kerek arckép egy öreg királyról, sötétvörös körvonallal.",
+  "Koronát visel, a tetején kis tüskével.",
+  "Két kis, élénkkék szem néz ki a korona alól.",
+  "Hosszú, halvány ibolyaszínű szakáll takarja az arca alsó felét, világosabb vonalakkal csíkozva.",
+  "Sötétvörös szegélyű csuklya keretezi a fejét mindkét oldalon.",
+  "A háttér kékesibolya."
+ ],
+ "Spells rebellion": [
+  "Szakadt, kékesibolya játékkártya, sötétvörössel foltosan, a jobb alsó sarkában sötét tengerészkék K betűvel és káróval.",
+  "Vörös foltok borítják a bal felső sarkot, a szélei rojtosak, a felső, a bal és a jobb oldalába hézagok vannak vágva.",
+  "Középen öreg király ül magas, lapos tetejű koronában és sötét, nehéz köntösben.",
+  "Sötétvörös csíkok csorognak le a koronájáról az arcán és a szakállán, eltakarva azokat.",
+  "Kerek, vörös foltok szennyezik a feje melletti teret és a mellkasa bal oldalát.",
+  "A válla mögött két nagy, tollas szárnynak látszó forma emelkedik.",
+  "Az egyik keze egy hosszú, fehér körvonalú botot markol, amely a bal alsó saroktól a jobb felső göcsörtös gombig fut.",
+  "Vörös foltok terülnek el az alsó szél mentén."
+ ],
+ "Stone backdrop": [
+  "Sivár szürke síkság magas, lapos tetejű sziklaoszlopok sora előtt.",
+  "Az oszlopok sötétszürkék, az oldalukon lefutó sötétvörös csíkokkal.",
+  "Alacsonyabb, törött sziklák töltik ki a köztük lévő réseket.",
+  "Az oszlopok előtt sötétvörös vonal fut át a talajon, oldaltól oldalig.",
+  "Kerek, szürke kőkupolák állnak ki a földből balra és jobbra, mellettük sekély, sötétvörös gödrökkel.",
+  "Az alsó középen repedések sötét foltja terül szét a szürke talajon.",
+  "Az ég sima, halványszürke, a tetején vékony felhőfoszlányokkal.",
+  "A fény tompa, és a hely üres."
+ ],
+ "Stone card": [
+  "Szürke játékkártya, bal felső és jobb alsó sarkában sötétszürke K betűvel és káróval.",
+  "Középen hatalmas, sötétszürke kőóriás görnyed előre dőlve, nagyon hosszú karokkal.",
+  "Durva kövekből álló korona emelkedik a tetejéből: magas, lekerekített tömb fehér repedéssel, kis gombokkal és éles tüskékkel.",
+  "A korona alatt egy kis, fehér, Y alakú repedés jelöli a feje közepét.",
+  "A válla széles és nehéz.",
+  "A bal oldali kar lehajlik egy nagy ökölhöz a kártya alja közelében.",
+  "A másik kar a jobb oldalon nyúlik le egy kézhez az alja közelében.",
+  "Vékony fehér vonal kíséri mindkét kar külső szélét.",
+  "Sötét, hegyes sziklák emelkednek a lábai között a háttérben."
+ ],
+ "Stone face": [
+  "Kerek közeli kép egy sötétszürke kőfejről.",
+  "A tetején magas, sötét kő áll fel, az elején fehér, szaggatott repedéssel.",
+  "A bal oldalán egy kisebb, lekerekített kő áll, a jobb oldalán pedig egy szögletes.",
+  "Alattuk a fej durva, ferde tömbökből áll, középen fehér, Y alakú repedéssel.",
+  "Bal alul egy kerek, faragott szemnek látszó forma van.",
+  "A tetején halványszürke háttér látszik."
+ ],
+ "Stone rebellion": [
+  "Szakadt, szürke játékkártya, sötétvörössel foltosan, a jobb alsó sarkában halvány szürke K betűvel.",
+  "Vörös foltok borítják a bal felső sarkot, a szélei rojtosak, a felső, a bal és a jobb oldalába hézagok vannak vágva.",
+  "Középen hatalmas, sötétszürke kőóriás görnyed előre dőlve, nagyon hosszú karokkal.",
+  "Durva kövekből és tüskékből álló korona emelkedik a tetejéből.",
+  "Sötétvörös csíkok csorognak le a fején, kerek, vörös foltok pedig a fejét és a mellkasát szennyezik.",
+  "A bal oldali kar lehajlik egy nagy ökölhöz, a másik a jobb oldalon nyúlik le egy kézhez.",
+  "Vékony, halvány vonal kíséri mindkét kar külső szélét.",
+  "Vastag vörös foltok terülnek el az alsó és a jobb szélen."
+ ],
+ "Time backdrop": [
+  "Lapos, halvány lila rácsos padló nyúlik hátra sötét éjszakai ég alatt.",
+  "Rózsaszín és lila dobozok állnak a padlón fehér körvonallal és apró szikrákkal, kettő nagy elöl balra és jobbra, mögöttük kisebbek.",
+  "A padlón túl lila felhők tömbje fekszik.",
+  "Három kis, sötét homokóra lebeg a felhők fölött ferde keretekben, mindegyikben a homok fehéren izzik.",
+  "A fenti sötét égen halvány, mutatós körök, kis rombuszok és apró rózsaszín csillagok szóródnak szét.",
+  "A fény tompa és lila."
+ ],
+ "Time card": [
+  "Lila játékkártya, bal felső és jobb alsó sarkában sötét K betűvel és káróval.",
+  "Középen magas alak áll cilinderben és hosszú kabátban, a feje egy óra.",
+  "A cilinder sötétlila, halvány rózsaszín szalaggal és az elején egy kis korona alakkal.",
+  "A karima alatt a fej kerek, rózsaszín óralap két mutatóval, az egyik felfelé, a másik balra mutat.",
+  "Rózsaszín cseppek lógnak az óra alsó széléről.",
+  "A sötét kabáton egyetlen gomb van és rojtos, szakadt szegély.",
+  "A bal oldali kezében fehér körvonalú sétabotot tart, a tetején kis óralappal.",
+  "A másik keze a csípője közelében nyugszik, és az ujjára kerek darab van rögzítve."
+ ],
+ "Time face": [
+  "Kerek közeli kép egy cilinder alatti, óralapú fejről.",
+  "A cilinder sötétlila, széles, halvány rózsaszín szalaggal.",
+  "A széles karimája átszeli a kör közepét.",
+  "Alatta kerek, rózsaszín óralap van sötétebb lila gyűrűvel, két fekete mutatóval, az egyik felfelé, a másik balra mutat.",
+  "Sötét árnyék vetül a jobb oldalra."
+ ],
+ "Time rebellion": [
+  "Szakadt, lila játékkártya, a jobb alsó sarkában sötét K betűvel és káróval.",
+  "Sötétlila foltok borítják a sarkokat, a felső, a bal és a jobb szélébe nagy hézagok vannak vágva.",
+  "Középen magas alak áll cilinderben és hosszú kabátban, a feje egy óra.",
+  "A cilinder sötétlila, halvány rózsaszín szalaggal, az elején sötét karmolásnyomok szelik át.",
+  "A karima alatt a kerek, rózsaszín óralapot sötét, függőleges karcolások hasítják, az alsó széléről pedig cseppek lógnak.",
+  "A sötét kabáton egyetlen gomb van és rojtos szegély.",
+  "A bal oldali kezében sétabotot tart, a tetején kis, megkarcolt óralappal.",
+  "A másik keze a csípője közelében nyugszik."
+ ]
+}
