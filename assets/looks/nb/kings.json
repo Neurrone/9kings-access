@@ -1,0 +1,375 @@
+{
+ "Blood backdrop": [
+  "En øde, rød slette under en rød himmel.",
+  "Vridde, bladløse svarte trær med mørkerøde striper står spredt over rødbrun grunn, de største foran til venstre og høyre.",
+  "Bak dem går et lavt belte av mørke, krattaktige busker over hele bredden.",
+  "Over dem er himmelen lagdelt i bølgete skybånd, klart rødt og oransje nær horisonten og mørkere rødt høyere opp.",
+  "Øverst blir den mørk rødbrun, med små mørkerøde skyer langs øvre kant.",
+  "Lyset er hett og rødt, og stedet er tørt og livløst."
+ ],
+ "Blood card": [
+  "Et rødt spillkort med en svart K og en svart ruter i øvre venstre og nedre høyre hjørne.",
+  "I midten står en tynn rød konge, bøyd fremover og vendt mot venstre.",
+  "Ansiktet er smalt og benete, med runde svarte øyehuler som hver har en liten oransje prikk.",
+  "En svart krone med pigger sitter på hodet, og langt rødt og oransje hår flyter bakover mot høyre fra den.",
+  "De tynne armene har rygger rundt seg, og bena er svarte.",
+  "Med begge hendene holder han en lang stang som går på skrå fra øvre venstre ned til bunnen av kortet.",
+  "I den nedre enden sitter et stort, halvmåneformet blad med hvit kant, der den ene spissen bøyer seg opp mot venstre.",
+  "Bakgrunnen er rød med mørkere røde flekker."
+ ],
+ "Blood face": [
+  "Et rundt portrett i rødt og svart, tett på en konge med hodeskalleansikt.",
+  "En svart krone med pigger går over toppen av sirkelen, på skrå mot venstre.",
+  "Under den er ansiktet mørkerødt og har kraftig svart kontur.",
+  "To runde svarte øyehuler har hver en liten oransje prikk, og en klar oransje flekk sitter på venstre side av ansiktet.",
+  "Oransje hårstrenger vises ved høyre kant.",
+  "Bakgrunnen er klar rød."
+ ],
+ "Blood rebellion": [
+  "Et skadet mørkerødt spillkort, med runde hakk skåret ut i overkanten og begge sidene, og et rundt hull nær nederst til høyre.",
+  "Øvre venstre hjørne er smurt mørkt, og K-en og ruteren der er nesten borte.",
+  "En svart K og ruter er igjen i nedre høyre hjørne.",
+  "I midten står en tynn rød konge, bøyd fremover og vendt mot venstre.",
+  "Svarte, loddrette riss går ned over den svarte kronen med pigger og over ansiktet, og skjuler det meste av det.",
+  "Langt rødt og oransje hår flyter bakover mot høyre.",
+  "Med begge hendene holder han en lang stang som går på skrå ned til bunnen av kortet.",
+  "I den nedre enden sitter et stort, halvmåneformet blad med blekgrå kant.",
+  "Mørke flekker ligger langs kanten og i hjørnene."
+ ],
+ "Greed backdrop": [
+  "En bred strekning av kupert, klar gul og brun grunn under en ravfarget himmel.",
+  "Langs horisonten går en lang rekke oransje steinsøyler under flate tak, i fire deler med mellomrom mellom.",
+  "Et klart gult lys stiger fra midten av horisonten, og bleke stråler sprer seg ut over det.",
+  "Tykke ravfargede skyer fyller de øvre hjørnene av himmelen.",
+  "Nærmere ligger brune sanddyner bak glatte bølger av klar gul.",
+  "Gylne skattekister står halvt nedsunket i det gule, to til venstre og én til høyre.",
+  "To åpne hender rekker opp av det, én til venstre og én like til høyre for midten.",
+  "Nederst til høyre er en tung, glisende mann med en høy, spiss krone sunket ned til brystet i det gule.",
+  "Lyset er varmt og gyllent."
+ ],
+ "Greed card": [
+  "Et gyllenoransje spillkort med en mørkebrun K og ruter i øvre venstre og nedre høyre hjørne.",
+  "I midten sitter en stor, tung konge med et bredt, rundt ansikt, og han gliser.",
+  "På hodet har han en høy, spiss krone med et rundt emblem foran.",
+  "Et mørkt tøystykke er viklet rundt nakken og skuldrene, og en klar gullkjede henger over brystet.",
+  "Under det er kroppen en bred, avrundet kappe.",
+  "Ved siden av seg, på høyre side av kortet, holder han en gullskattekiste med hvit kant og en liten lås foran.",
+  "Han sitter på en haug av mørke skattekister som fyller bunnen av kortet.",
+  "Svake oransje ringer prikker bakgrunnen."
+ ],
+ "Greed face": [
+  "Et rundt portrett i oransje og mørkebrunt, tett på ansiktet til en tung konge.",
+  "Han gliser bredt, med fyldige kinn og en bred nese.",
+  "Over pannen sitter den nedre delen av en krone, med et ringformet emblem øverst i midten.",
+  "Mørke folder rammer inn ansiktet på begge sider, og et mørkt tøystykke dekker halsen under haken.",
+  "Enkel oransje bakgrunn vises til venstre."
+ ],
+ "Greed rebellion": [
+  "Et skadet gyllenoransje spillkort, med takkete hakk revet ut av overkanten og begge sidene.",
+  "Mørkerøde flekker brer seg rundt kanten og opp i nedre høyre hjørne.",
+  "K-en og ruteren øverst til venstre er borte, og en mørkebrun K og ruter er igjen i nedre høyre hjørne.",
+  "I midten sitter en stor, tung konge i en høy, spiss krone med et rundt emblem foran.",
+  "Mørke loddrette linjer går ned over ansiktet, som de skjuler, og videre ned over kappen.",
+  "Et mørkt tøystykke er viklet rundt skuldrene, og en gullkjede krysser brystet.",
+  "Ved siden av seg holder han en gullskattekiste med blekgrå kant, med mørkerødt som renner ned under den.",
+  "Han sitter på en haug av mørke skattekister.",
+  "Fargene er matte og bleknede."
+ ],
+ "Joker backdrop": [
+  "Et tåkete grått ødeland med ruiner under en blek grå himmel.",
+  "Langt borte står ødelagte tårn og steinbuer i disen, og et klart lys lyser lavt midt på horisonten.",
+  "Spillkort svever i luften: et stort kort på skrå med en K til venstre, et oppreist til høyre og mindre kort spredt over himmelen.",
+  "Foran ligger en haug med steinrøys og rutete gulvfliser.",
+  "Til venstre for den stiger en kort steinpilar bak en kule med et glisende ansikt.",
+  "I midten ligger en mørk ramme på skrå og en stor urskive.",
+  "Til høyre for den er en kule til med glisende ansikt, en pilar til og en krone med kuletuppede spisser som hviler på en steinblokk.",
+  "En lang stang ligger nederst til høyre, ved siden av et tannhjul i hjørnet."
+ ],
+ "Joker card": [
+  "Et blekgrått spillkort med ordet JOKER i grå bokstaver som går nedover venstre og høyre kant.",
+  "Det har verken K eller fargetegn.",
+  "I midten sitter en hoffnarr med begge armene hevet utover.",
+  "Hatten har krøllede spisser på hver side, som hver ender i en liten kule.",
+  "Ansiktet er blekt, med en bred, bølget munn, og en stor krage med folder går rundt halsen.",
+  "Over ham svever ni små, firkantede blekblå kort i en bue, hvert med en prikk i midten.",
+  "Under midjen hans ligger en mørk haug med gjenstander: en stor, rund skive, en flat boks, en urskive nederst til venstre, en hodeskalle til høyre og en liten halvmåne.",
+  "Mørke, buede linjer går rundt haugen."
+ ],
+ "Joker face": [
+  "Et rundt portrett i blekt grått, lyseblått og mørk marineblått, tett på en hoffnarr.",
+  "Hatten har krøllede spisser som henger mot venstre og høyre, hver med en liten kule i enden, og den høyre siden ligger i mørk skygge.",
+  "Ansiktet er blekt, med en bred, bølget munn i lyseblått.",
+  "Under det fyller en tykk krage med bleke og grå folder bunnen av sirkelen."
+ ],
+ "Joker rebellion": [
+  "Et skadet, mørknet grått spillkort, med runde hakk skåret ut i øvre venstre hjørne, overkanten og høyre side.",
+  "Ordet JOKER nedover venstre og høyre kant er bleknet og delvis borte.",
+  "I midten sitter en hoffnarr med begge armene hevet utover.",
+  "Han har en hatt med krøllede spisser med kuler i enden, et blekt ansikt og en stor krage med folder.",
+  "Over ham svever ni små, firkantede blågrå kort i en bue, hvert med en prikk i midten.",
+  "Et høyt, enkelt grått felt med spiss topp dekker midten av den nedre delen av kortet og skjuler det meste av en mørk haug med gjenstander under hoffnarren.",
+  "En hodeskalle vises til høyre for det og en del av en flat boks til venstre.",
+  "Mørke flekker skyer kanten."
+ ],
+ "Nature backdrop": [
+  "En mørk skog om natten, sett fra kanten av en gresskledd lysning.",
+  "En rekke med seks runde, løvrike trær står over midten, lyst grønne mot dyp skygge.",
+  "Bak og mellom dem forsvinner tynne svarte stammer i mørket under et svartgrønt løvtak.",
+  "Par av små hvite øyne lyser i mørket mellom stammene.",
+  "Ved foten av fire av trærne står små grønne skikkelser mot stammene, hver med et rundt, lysende hode og tynne kvistarmer.",
+  "Foran strekker en lysning av mose og gress i grønne og olivenfargede flekker seg ned til bunnen, prikket med bleke blågrønne tuster.",
+  "Scenen er svakt opplyst og stille."
+ ],
+ "Nature card": [
+  "Et grønt spillkort med en svart K og ruter i øvre venstre og nedre høyre hjørne.",
+  "I midten sitter en konge laget av mørkegrønt tre, med bena i kors på en masse av vridde røtter.",
+  "Hodet er en trestamme med ansikt: store, stirrende øyne med lysegrønne sentre, en flat nese og en vidåpen munn.",
+  "Tynne kvister stikker opp fra toppen av hodet, og tykke greiner brer seg fra bak det til begge sider og danner et tak over toppen av kortet.",
+  "Kroppen er en stamme med rygger rundt seg.",
+  "Armene rekker ut til sidene og ender i bøyde klør.",
+  "To hvite, krøllede tråder stiger opp på hver side av de kryssede røttene.",
+  "Bakgrunnen er grønn med olivenfargede flekker."
+ ],
+ "Nature face": [
+  "Et rundt portrett i grønt og svart, tett på et ansikt laget av tre.",
+  "To store øyne med klare grønne sentre stirrer rett ut under en tung, ribbet panne.",
+  "Nesen er bred og flat, og under den gaper munnen åpen, bred og mørk.",
+  "Dype svarte furer skjærer gjennom kinnene og rundt ansiktet, og mørkegrønne greiner fyller toppen og sidene."
+ ],
+ "Nature rebellion": [
+  "Et skadet grønt spillkort, med små hakk revet ut av overkanten og begge sidene.",
+  "Mørke rødbrune flekker dekker kanten og brer seg opp fra nedre høyre hjørne.",
+  "K-en og ruteren øverst til venstre er borte, og en svart K og ruter er igjen i nedre høyre hjørne.",
+  "I midten sitter en konge laget av mørkegrønt tre, med bena i kors på vridde røtter.",
+  "Tykke greiner brer seg fra bak hodet til begge sider over toppen.",
+  "Svarte, loddrette striper går ned over ansiktet, som de skjuler det meste av, og en rødbrun flekk ligger over venstre side av hodet.",
+  "Kroppen er en stamme med rygger rundt seg, og armene rekker ut til sidene og ender i bøyde klør.",
+  "To blekgrå, krøllede tråder stiger opp på hver side av røttene."
+ ],
+ "Nomads backdrop": [
+  "En leir på en blek, åpen lysning om natten.",
+  "Tre stripete telt står der, ett til venstre og to til høyre, der det fjerneste er mindre.",
+  "Hvert telt har mørke og bleke loddrette striper, et spisst tak med en stang i toppen og en hvit bølgekant under taket.",
+  "Sverd står stukket i bakken nær teltene.",
+  "Bak lysningen stiger en lang rekke mørke, takkete fjell.",
+  "Over dem skinner en full måne midt på en blå nattehimmel blant mørke skyer.",
+  "Små, bleke, bevingede drager flyr over himmelen, to til venstre og én til høyre.",
+  "Lyset er kaldt og blått."
+ ],
+ "Nomads card": [
+  "Et blått spillkort med en mørk marineblå K og ruter i øvre venstre og nedre høyre hjørne.",
+  "I midten står en skjegget mann med armene i kors over brystet.",
+  "Han har på seg en avrundet hjelm med et blekt bånd over pannen, og et langt blekt skjegg faller ned på brystet.",
+  "En rad med korte, bleke striper går over midjen, over et belte med spenne.",
+  "En lang kappe faller i folder ned til bunnen av kortet.",
+  "Bak ham øverst til venstre buer en mørk drage med åpne kjefter med hvit kant seg rundt hodet hans.",
+  "Øverst til høyre rekker en mørk hånd med klør ned.",
+  "Mørke virvler med hvit kant krøller seg gjennom den blekblå bakgrunnen til venstre og i de nedre hjørnene."
+ ],
+ "Nomads face": [
+  "Et rundt portrett i nyanser av blått, tett på en manns ansikt.",
+  "Han har på seg en avrundet hjelm med en hvit flekk øverst og et blekt bånd over pannen, med hakk i nedre kant.",
+  "Under båndet ligger ansiktet i skygge, med et lite klart glimt til høyre.",
+  "Et langt blekt skjegg med mørke strenger fyller bunnen av sirkelen."
+ ],
+ "Nomads rebellion": [
+  "Et skadet spillkort i matt gråblått, med små hakk revet ut av overkanten og begge sidene.",
+  "Mørkerøde flekker brer seg over hjørnene og over skikkelsen.",
+  "Øvre venstre hjørne er mørknet og K-en der er nesten borte, mens en mørk K og ruter er igjen i nedre høyre hjørne.",
+  "I midten står en skjegget mann med armene i kors over brystet, en avrundet hjelm på hodet og en lang kappe som faller i folder ned til bunnen.",
+  "Mørke loddrette striper går ned over ansiktet og skjuler det meste av det.",
+  "En rad med korte, bleke striper går over midjen, over et belte.",
+  "Bak ham øverst til venstre buer en mørk drage med åpne kjefter seg rundt hodet hans, og en mørk hånd med klør rekker ned øverst til høyre."
+ ],
+ "Nothing backdrop": [
+  "En grønn dal ved foten av tre snødekte fjell.",
+  "Furutrær står på gresset langs venstre og høyre kant, store foran og mindre lenger bak.",
+  "Midt i dalen ligger en liten blå innsjø, med en tynn bekk som renner fra den mot forgrunnen.",
+  "Noen få små furutrær står nær bredden.",
+  "Bak innsjøen strekker en mørk furuskog seg over hele bredden.",
+  "Over skogen stiger tre grå fjell med hvite topper, ett til venstre, ett i midten og ett til høyre.",
+  "Bleke skyer samler seg rundt toppene.",
+  "Himmelen over er flat og dempet grønn.",
+  "Stedet er rolig og stille, i mykt grønt og blågrønt."
+ ],
+ "Nothing card": [
+  "Et blekgrønt spillkort med en mørkegrå K og ruter i øvre venstre og nedre høyre hjørne.",
+  "I midten står en konge i en lang, mørk blågrønn kappe som når ned til bakken.",
+  "Kronen er et høyt bånd med firkantede hakk langs overkanten, med blek blå kant.",
+  "Mørkt hår faller ned til skuldrene på begge sider av ansiktet.",
+  "En lyseblå spenne sitter på skulderen til høyre.",
+  "I armkroken til venstre holder han en oppslått bok med blekblå sider og hvit kant.",
+  "Bak hodet og skuldrene dekker en stor grå spiral med spisse tagger rundt kanten den grønne bakgrunnen.",
+  "Kanten på kortet er flekkete med lysere grønne felt."
+ ],
+ "Nothing face": [
+  "Et rundt portrett av en konges hode og skuldre.",
+  "Kronen er et høyt bånd med firkantede hakk langs overkanten, med blek blå kant.",
+  "Mørkt hår henger ned på begge sider av et ansikt med grønne skygger.",
+  "Under dekker en mørk blågrønn kappe skuldrene, med en lyseblå spenne på høyre side.",
+  "Grå og grønne virvler fyller bakgrunnen rundt ham."
+ ],
+ "Nothing rebellion": [
+  "Et revet blekgrønt spillkort, sprutet til med mørkerøde flekker, med en mørkegrå K og ruter i nedre høyre hjørne.",
+  "Røde flekker dekker øvre venstre hjørne.",
+  "Kantene er fillete, med åpninger skåret inn i toppen, venstre og høyre side.",
+  "I midten står en konge i en lang, mørk blågrønn kappe som når ned til bakken.",
+  "Kronen er et høyt bånd med firkantede hakk langs overkanten, med blek blå kant.",
+  "Mørke striper går ned over ansiktet, og en rund rød flekk sitter ved siden av det.",
+  "I armkroken til venstre holder han en oppslått bok med blekblå sider.",
+  "En grå spiral med spisse tagger fyller rommet bak ham.",
+  "Runde røde dråper er sprutet utover kappen, og tykke røde flekker brer seg langs nedre kant."
+ ],
+ "Progress backdrop": [
+  "En støvete oransje slette foran en lang haug av stablede dekk.",
+  "Dekkene er mørkebrune, stablet i en lav mur som går over hele bredden.",
+  "I forgrunnen ligger enkelte dekk spredt på den tørre, flekkete bakken.",
+  "Til venstre ligger det som ser ut som en rund haug med steiner: en stor, blek grå stein omringet av mindre oransjebrune steiner.",
+  "Ved høyre kant løfter en liten, mørk gravemaskin på belter en lang, bøyd arm foran dekkhaugen.",
+  "Himmelen er blek oransje, med myke skyer langs toppen.",
+  "Lyset er varmt og disig, og alt er i nyanser av oransje og brunt."
+ ],
+ "Progress card": [
+  "Et oransjebrunt spillkort med en svart K og ruter i øvre venstre og nedre høyre hjørne.",
+  "I midten står en muskuløs mann uten skjorte i en mørk hette og maske.",
+  "Masken har ett rundt mintgrønt øye og et langt, spisst nebb som peker på skrå ned mot høyre.",
+  "Brystet og magen er lysebrune, med store, tydelig markerte muskler.",
+  "Et tykt, mørkt belte går rundt midjen.",
+  "Armen til venstre er bøyd, med en rund pute på skulderen.",
+  "Den andre armen henger ned mot høyre, med mintgrønt lys langs underarmen og på knyttneven.",
+  "To bølgete rør, mørkebrune med mintgrønn kant, stiger fra bak skuldrene til toppen av kortet.",
+  "Et mørkt dekk ligger nederst til venstre.",
+  "Bakgrunnen bak ham er mørkebrun."
+ ],
+ "Progress face": [
+  "Et rundt portrett av et hode med hette og maske på en oransje bakgrunn.",
+  "Hetten er mørkebrun og dekker hele hodet.",
+  "Midt på masken sitter ett rundt mintgrønt øye.",
+  "Under øyet peker et langt, blekt lysebrunt nebb ned mot høyre, med en mintgrønn kant langs toppen.",
+  "Et mørkt rør med mintgrønn kant svinger ned langs høyre side.",
+  "Mørke skuldre fyller bunnen av sirkelen."
+ ],
+ "Progress rebellion": [
+  "Et revet oransjebrunt spillkort, flekket med mørkerødt, med en svart K og ruter i nedre høyre hjørne.",
+  "Røde flekker dekker øvre venstre hjørne, og kantene er fillete, med åpninger skåret inn i toppen, venstre og høyre side.",
+  "I midten står en muskuløs mann uten skjorte i en mørk hette og maske.",
+  "Masken har ett rundt mintgrønt øye og et langt, spisst nebb som peker på skrå ned mot høyre.",
+  "Mørkerøde dråper renner ned over hetten og det lysebrune brystet.",
+  "Et tykt, mørkt belte går rundt midjen.",
+  "Den ene armen er bøyd, og den andre henger ned mot høyre med mintgrønt lys langs underarmen.",
+  "To bølgete rør med mintgrønn kant stiger bak skuldrene.",
+  "Et mørkt dekk ligger nederst til venstre, og røde flekker brer seg langs de nedre kantene."
+ ],
+ "Spells backdrop": [
+  "En gresskledd mark om natten under en stor fullmåne.",
+  "Månen står høyt midt på himmelen, blek fiolett og merket med kratere.",
+  "Mørke skyer henger i øvre venstre og øvre høyre hjørne, med mykere fiolette skyer lenger ned.",
+  "Tvers over midten av marken går en lang, lav, steinete rygg.",
+  "Store, bleke krystaller stikker opp på skrå bak den, noen alene og noen i klynger.",
+  "Piggete, mørke planter vokser ved foten av dem.",
+  "I forgrunnen stikker små blå krystaller opp av det mørke gresset til venstre og høyre.",
+  "Alt er i dypt blått og lilla, og lyset er kjølig og stille."
+ ],
+ "Spells card": [
+  "Et blåfiolett spillkort med en mørk marineblå K og ruter i øvre venstre og nedre høyre hjørne.",
+  "I midten sitter en gammel konge og vender fram.",
+  "Han har på seg en høy krone med flat topp og en liten knott øverst.",
+  "Øynene er små og klart blå, og et langt, blekt skjegg faller over brystet.",
+  "Bak skuldrene stiger det som ser ut som to store, fjærkledde vinger.",
+  "Han har på seg en mørk, tung kappe.",
+  "Den ene hånden, ved midjen, griper en lang stav med hvit kant.",
+  "Staven går på skrå over kroppen fra nederst til venstre opp til øverst til høyre, og toppen er en ujevn, avrundet knott."
+ ],
+ "Spells face": [
+  "Et rundt portrett av en gammel konge, med mørkerød kontur.",
+  "Han har på seg en krone med en liten pigg øverst.",
+  "To små, klart blå øyne ser ut under kronen.",
+  "Et langt, blekt fiolett skjegg dekker nedre halvdel av ansiktet, med lysere streker i.",
+  "En hette med mørkerød kant rammer inn hodet på begge sider.",
+  "Bakgrunnen er blåfiolett."
+ ],
+ "Spells rebellion": [
+  "Et revet blåfiolett spillkort, flekket med mørkerødt, med en mørk marineblå K og ruter i nedre høyre hjørne.",
+  "Røde flekker dekker øvre venstre hjørne, og kantene er fillete, med åpninger skåret inn i toppen, venstre og høyre side.",
+  "I midten sitter en gammel konge i en høy krone med flat topp og en mørk, tung kappe.",
+  "Mørkerøde dråper renner ned fra kronen over ansiktet og skjegget og skjuler dem.",
+  "Runde røde flekker ligger i rommet ved siden av hodet og på venstre side av brystet.",
+  "Bak skuldrene stiger det som ser ut som to store, fjærkledde vinger.",
+  "Den ene hånden griper en lang stav med hvit kant, som går fra nederst til venstre opp til en ujevn knott øverst til høyre.",
+  "Røde flekker brer seg langs nedre kant."
+ ],
+ "Stone backdrop": [
+  "En øde grå slette foran en rekke høye steinpilarer med flat topp.",
+  "Pilarene er mørkegrå, med mørkerøde striper som renner nedover sidene.",
+  "Lavere, ødelagte steiner fyller mellomrommene mellom dem.",
+  "Foran pilarene går en mørkerød linje over bakken fra side til side.",
+  "Runde grå steinkupler stikker opp av bakken til venstre og høyre, med grunne mørkerøde groper ved siden av.",
+  "Nederst i midten brer et mørkt felt av sprekker seg utover den grå bakken.",
+  "Himmelen er flat og blekgrå, med tynne skystriper langs toppen.",
+  "Lyset er matt, og stedet er tomt."
+ ],
+ "Stone card": [
+  "Et grått spillkort med en mørkegrå K og ruter i øvre venstre og nedre høyre hjørne.",
+  "I midten sitter en enorm, mørkegrå steinkjempe sammenkrøpet og lener seg fremover, med svært lange armer.",
+  "En krone av grove steiner stiger fra toppen: en høy, avrundet heller med en hvit sprekk nedover, små knotter og skarpe pigger.",
+  "Under kronen markerer en liten hvit Y-formet sprekk midten av hodet.",
+  "Skuldrene er brede og tunge.",
+  "Armen til venstre bøyer seg ned til en stor knyttneve nær bunnen av kortet.",
+  "Den andre armen når ned langs høyre side til en hånd nær bunnen.",
+  "En tynn hvit linje følger de ytre kantene på begge armene.",
+  "Mørke, spisse steiner stiger mellom bena i bakgrunnen."
+ ],
+ "Stone face": [
+  "Et rundt utsnitt tett på et mørkegrått steinhode.",
+  "Øverst står en høy, mørk stein med en hvit, takkete sprekk nedover framsiden.",
+  "En mindre, avrundet stein står til venstre for den og en firkantet stein til høyre.",
+  "Under dem er hodet laget av grove, skrå heller, med en hvit Y-formet sprekk i midten.",
+  "Lavt til venstre er det som ser ut som et rundt, uthogd øye.",
+  "Blek grå bakgrunn vises øverst."
+ ],
+ "Stone rebellion": [
+  "Et revet grått spillkort, flekket med mørkerødt, med en svak grå K i nedre høyre hjørne.",
+  "Røde flekker dekker øvre venstre hjørne, og kantene er fillete, med åpninger skåret inn i toppen, venstre og høyre side.",
+  "I midten sitter en enorm, mørkegrå steinkjempe sammenkrøpet og lener seg fremover, med svært lange armer.",
+  "En krone av grove steiner og pigger stiger fra toppen.",
+  "Mørkerøde dråper renner ned over hodet, og runde røde flekker ligger på hodet og brystet.",
+  "Armen til venstre bøyer seg ned til en stor knyttneve, og den andre når ned langs høyre side til en hånd.",
+  "En tynn blek linje følger de ytre kantene på begge armene.",
+  "Tykke røde flekker brer seg langs nedre og høyre kant."
+ ],
+ "Time backdrop": [
+  "Et flatt, blekt lilla rutenettgulv som strekker seg bakover under en mørk nattehimmel.",
+  "Rosa og lilla bokser med hvit kant og små glimt står på gulvet, to store foran til venstre og høyre og mindre bak.",
+  "Bortenfor gulvet ligger en bank av lilla skyer.",
+  "Tre små, mørke timeglass i skråstilte rammer svever over skyene, med sanden i hvert av dem lysende hvit.",
+  "På den mørke himmelen over er svake sirkler med urvisere, små ruter og bittesmå rosa stjerner spredt utover.",
+  "Lyset er svakt og lilla."
+ ],
+ "Time card": [
+  "Et lilla spillkort med en mørk K og ruter i øvre venstre og nedre høyre hjørne.",
+  "I midten står en høy skikkelse i flosshatt og lang frakk, med en klokke som hode.",
+  "Flosshatten er mørk lilla, med et blekrosa bånd og en liten kroneform foran.",
+  "Under bremmen er hodet en rund rosa urskive med to visere, én som peker opp og én som peker mot venstre.",
+  "Rosa dråper henger fra nedre kant av klokken.",
+  "Den mørke frakken har én knapp og en fillete, revet kant nederst.",
+  "I hånden til venstre holder han en stokk med hvit kant, med en liten urskive øverst.",
+  "Den andre hånden hviler nær hoften, og en rund del er festet til ermet på den."
+ ],
+ "Time face": [
+  "Et rundt utsnitt tett på et hode med urskive under en flosshatt.",
+  "Flosshatten er mørk lilla med et bredt blekrosa bånd.",
+  "Den brede bremmen går over midten av sirkelen.",
+  "Under er en rund rosa urskive med mørkere lilla ring rundt, med to svarte visere, én som peker opp og én som peker mot venstre.",
+  "En mørk skygge faller nedover høyre side."
+ ],
+ "Time rebellion": [
+  "Et revet lilla spillkort med en mørk K og ruter i nedre høyre hjørne.",
+  "Mørkelilla flekker dekker hjørnene, og store åpninger er skåret inn i overkanten og venstre og høyre kant.",
+  "I midten står en høy skikkelse i flosshatt og lang frakk, med en klokke som hode.",
+  "Flosshatten er mørk lilla med et blekrosa bånd, og mørke kloremerker skjærer over framsiden.",
+  "Under bremmen er den runde rosa urskiven slått opp av mørke, loddrette riss, og dråper henger fra nedre kant.",
+  "Den mørke frakken har én knapp og en fillete kant.",
+  "I hånden til venstre holder han en stokk med en liten, ripet urskive øverst.",
+  "Den andre hånden hviler nær hoften."
+ ]
+}
