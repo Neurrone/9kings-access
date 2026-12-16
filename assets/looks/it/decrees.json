@@ -1,0 +1,629 @@
+{
+  "Abrakadabra": [
+    "Un medaglione rotondo viola scuro con al centro un simbolo viola chiaro, solo con il contorno.",
+    "Il simbolo è una cornice arrotondata con un piccolo anello in cima, brevi punte ai lati e il centro vuoto."
+  ],
+  "Agronomy": [
+    "Un medaglione rotondo verde acqua molto scuro con al centro un germoglio azzurro acqua vivo.",
+    "Due foglie si aprono dalla cima di un breve stelo, che sta sopra due linee orizzontali."
+  ],
+  "ArcanePinnacle": [
+    "Un medaglione rotondo viola scuro con al centro una stella a quattro punte viola chiaro, solo con il contorno.",
+    "La sua sezione in alto a sinistra è riempita di viola più chiaro."
+  ],
+  "Archaeology": [
+    "Un medaglione rotondo blu ardesia scuro con al centro un ampio contorno ovale appuntito azzurro pallido.",
+    "Forme scure stanno dentro l'ovale, e tre piccole scintille a quattro punte fluttuano sopra di esso."
+  ],
+  "Armory": [
+    "Un medaglione rotondo verde acqua molto scuro con un elmo da cavaliere azzurro acqua rivolto a sinistra.",
+    "L'elmo ha una visiera a sbarre e un pennacchio arricciato dietro, e due linee orizzontali corrono sotto di esso."
+  ],
+  "Athenaeum": [
+    "Un medaglione rotondo viola scuro con un simbolo viola più chiaro, solo con il contorno.",
+    "Una larga fascia curva è inclinata lungo il fondo, e sottili forme verticali stanno sopra di essa."
+  ],
+  "Augur": [
+    "Un medaglione rotondo blu ardesia scuro con una freccia azzurro pallido che punta dritta in alto.",
+    "Una breve linea orizzontale sta sotto il gambo della freccia."
+  ],
+  "BabyBoom": [
+    "Un medaglione rotondo verde scuro con due forme verticali verde vivo affiancate.",
+    "Tre piccole forme appuntite stanno sopra di esse, una sopra ciascuna e una nel mezzo."
+  ],
+  "Bargain": [
+    "Un medaglione rotondo blu ardesia scuro con al centro un rettangolo azzurro pallido, solo con il contorno.",
+    "La metà superiore contiene una forma a zigzag, e due lunghe barre orizzontali riempiono la metà inferiore."
+  ],
+  "Barricade": [
+    "Un medaglione rotondo grigio antracite con un simbolo grigio pallido.",
+    "Cinque blocchi a forma di rombo stanno in due file sfalsate nel mezzo, tre sotto e due sopra."
+  ],
+  "BigBang": [
+    "Un medaglione rotondo viola scuro con il bordo magenta vivo e al centro uno scoppio magenta.",
+    "Un piccolo anello quadrato sta al centro, con otto raggi che si allargano da esso, ciascuno terminante in brevi punte biforcute."
+  ],
+  "BlackMarket": [
+    "Un medaglione nero con i bordi sfrangiati e quello che sembra un volto mascherato.",
+    "Un anello bianco contorna la testa.",
+    "Una maschera scura con due fessure bianche per gli occhi copre la metà superiore, e la parte bassa del viso è bianca e grigia."
+  ],
+  "Blight": [
+    "Un medaglione rotondo verde scuro con una pianta verde vivo e afflosciata, probabilmente un albero appassito.",
+    "Brevi steli salgono da una sbarra trasversale in alto al centro, e molti sottili filamenti pendono da essa verso il fondo."
+  ],
+  "Blitzhaste": [
+    "Un medaglione rotondo blu ardesia scuro con uno stivale azzurro pallido, con la punta rivolta a sinistra.",
+    "Due piccole forme quadrate seguono dietro il tallone a destra."
+  ],
+  "Bloodbath": [
+    "Un medaglione rotondo rosso scuro con un'irregolare macchia rossa e rosa al centro.",
+    "Piccoli pezzi appuntiti sporgono intorno ai suoi bordi."
+  ],
+  "Bootcamp": [
+    "Un medaglione rotondo color prugna scuro con quello che sembra un braccio rosa flesso.",
+    "Il muscolo gonfio riempie il lato sinistro, il pugno si alza in cima e una breve linea rosa corre sotto il braccio."
+  ],
+  "Bounty": [
+    "Un medaglione rotondo oro scuro con una bilancia a due piatti oro pallido.",
+    "Due piatti pendono dalle estremità di una sbarra, che poggia su un montante dritto con un'ampia base."
+  ],
+  "Brickmaster": [
+    "Un medaglione rotondo grigio antracite con due mattoni grigio pallido affiancati al centro.",
+    "Piccoli punti grigi sono sparsi intorno ai mattoni."
+  ],
+  "BrokenEnrage": [
+    "Un medaglione viola scuro rotto, con i lati scheggiati, il bordo superiore magenta vivo e il bordo inferiore frastagliato.",
+    "Una spada rosa punta in alto a destra, con l'impugnatura e una breve guardia in basso a sinistra."
+  ],
+  "BrokenFastforward": [
+    "Un medaglione viola scuro rotto, con i lati scheggiati, il bordo superiore magenta vivo e il bordo inferiore frastagliato.",
+    "Due chevron rosa affiancati stanno al centro, entrambi rivolti a destra."
+  ],
+  "BrokenInterest": [
+    "Un medaglione viola scuro rotto, con i lati scheggiati, il bordo superiore magenta vivo e il bordo inferiore frastagliato.",
+    "Un segno del dollaro rosa sta al centro."
+  ],
+  "BrokenLoot": [
+    "Un medaglione viola scuro rotto, con i lati scheggiati, il bordo superiore magenta vivo e il bordo inferiore frastagliato.",
+    "Tre pezzi rosa stanno in un gruppo diagonale nel mezzo."
+  ],
+  "BrokenNullify": [
+    "Un medaglione viola scuro rotto, con i lati scheggiati, il bordo superiore magenta vivo e il bordo inferiore frastagliato.",
+    "Un sottile anello ovale rosa sta al centro, attraversato da una barra diritta dal basso a sinistra all'alto a destra."
+  ],
+  "BrokenProvisions": [
+    "Un medaglione viola scuro rotto, con i lati scheggiati, il bordo superiore magenta vivo e il bordo inferiore frastagliato.",
+    "Una forma rosa larga e piatta su due strati sta al centro, con alcune sottili linee che si alzano sopra di essa."
+  ],
+  "BrokenPunctuality": [
+    "Un medaglione viola scuro rotto, con i lati scheggiati, il bordo superiore magenta vivo e il bordo inferiore frastagliato.",
+    "Un sottile anello rosa riempie il centro, con dentro un segno di spunta spesso."
+  ],
+  "BrokenRecovery": [
+    "Un medaglione viola scuro rotto, con i lati scheggiati, il bordo superiore magenta vivo e il bordo inferiore frastagliato.",
+    "Uno spesso segno più rosa sta al centro, dentro un sottile anello rosa."
+  ],
+  "BrokenRedo": [
+    "Un medaglione viola scuro rotto, con i lati scheggiati, il bordo superiore magenta vivo e il bordo inferiore frastagliato.",
+    "Una spessa freccia curva rosa gira intorno al centro, aperta in alto a sinistra, con la punta a destra."
+  ],
+  "Bulldozers": [
+    "Un medaglione rotondo grigio antracite con quello che sembra un tornado grigio pallido.",
+    "È fatto di fasce orizzontali impilate, larghe in alto e che si restringono a punta in basso."
+  ],
+  "Burglary": [
+    "Un medaglione rotondo oro scuro con sottili linee oro pallido che formano una figura verticale con il contorno.",
+    "Una breve barra orizzontale ne attraversa la parte bassa centrale, e una linea alta scende lungo il suo lato destro."
+  ],
+  "CatchUp": [
+    "Un medaglione nero con i bordi sfrangiati e quello che sembra un uccello o un pipistrello bianco e grigio con le ali aperte.",
+    "Le due ampie ali si alzano e si allargano verso l'esterno, e uno stretto corpo punta in basso tra di esse."
+  ],
+  "Catharsis": [
+    "Un medaglione rotondo blu ardesia scuro con quello che sembra un ragno o uno scarabeo azzurro pallido visto dall'alto.",
+    "Una piccola testa rotonda sta su un corpo più largo, e sottili zampe curve si inarcano verso l'esterno e verso il basso su entrambi i lati."
+  ],
+  "Conscription": [
+    "Un medaglione rotondo blu ardesia scuro con un simbolo azzurro pallido.",
+    "Una lunga barra orizzontale attraversa il centro.",
+    "Sopra di essa sta un blocco con una sottile asta inclinata verso l'alto a destra, e forme arrotondate pendono sotto di essa."
+  ],
+  "Covenant": [
+    "Un medaglione rotondo rosso scuro con un simbolo a forma di V rosso e rosa.",
+    "Due ampie braccia si aprono verso l'esterno in alto, e la forma si restringe a punta in basso."
+  ],
+  "Darkness": [
+    "Un medaglione nero con i bordi sfrangiati e quello che sembra un volto bianco spaventato al centro.",
+    "Due occhi alti stanno affiancati in alto, e una bocca spalancata si apre sotto di essi."
+  ],
+  "DeathPool": [
+    "Un medaglione rotondo rosso scuro con al centro un ampio contorno ovale rosso e rosa.",
+    "Molte gocce pendono dal suo bordo inferiore."
+  ],
+  "Debris": [
+    "Un medaglione rotondo viola scuro con il bordo magenta vivo.",
+    "Cinque contorni quadrati rosa vivo di varie dimensioni stanno raggruppati al centro, alcuni con un punto o il centro pieno."
+  ],
+  "DemolitionCrew": [
+    "Un medaglione rotondo blu ardesia scuro con una grande forma a brocca azzurro pallido, solo con il contorno, con un ampio bordo in cima.",
+    "Accanto, sulla destra, sta una forma più piccola e stretta con un motivo a reticolo."
+  ],
+  "Development": [
+    "Un medaglione rotondo verde acqua molto scuro con una freccia azzurro acqua vivo che punta in alto a destra.",
+    "Brevi trattini azzurro acqua sono sparsi intorno ad essa."
+  ],
+  "Devolve": [
+    "Un medaglione rotondo viola scuro con il bordo magenta vivo e una forma verticale arrotondata rosa vivo.",
+    "Una piccola croce è incisa nella sua cima, segni scuri stanno vicino al fondo e una sottile barra sta sul lato destro."
+  ],
+  "Dismantling": [
+    "Un medaglione rotondo blu medio con il bordo azzurro pallido.",
+    "Frammenti azzurro pallido sono sparsi nel mezzo, con un piccolo rettangolo con il contorno vicino al fondo."
+  ],
+  "Distillery": [
+    "Un medaglione rotondo grigio antracite con al centro una forma grezza e arrotondata grigio pallido.",
+    "Pezzi angolari grigio pallido stanno intorno ad essa negli angoli."
+  ],
+  "Diversification": [
+    "Un medaglione rotondo color prugna scuro con due fogli quadrati rosa sovrapposti, quello dietro più alto.",
+    "Brevi barre corrono lungo il fondo, e una piccola scintilla a rombo sta in alto a destra e in basso a sinistra."
+  ],
+  "Dragonborn": [
+    "Un medaglione rotondo blu medio con il bordo chiaro e una creatura spinosa azzurro pallido, probabilmente un drago.",
+    "Il suo ampio corpo riempie il centro, con piccole spine lungo la schiena e una testa appuntita a destra."
+  ],
+  "Dynamites": [
+    "Un medaglione rotondo grigio antracite con una forma squadrata grigio pallido divisa in sezioni.",
+    "Piccoli pezzi sporgono dal bordo superiore."
+  ],
+  "Embalming": [
+    "Un medaglione rotondo rosso scuro con una spessa forma curva rossa e rosa.",
+    "Scende in obliquo dall'alto a destra al centro in basso, con un foro rotondo vicino alla cima."
+  ],
+  "Empower": [
+    "Un medaglione rotondo blu ardesia scuro con una spada azzurro pallido che punta dritta in alto.",
+    "Una breve guardia sta vicino al fondo della lama."
+  ],
+  "Engineering": [
+    "Un medaglione rotondo grigio antracite con quella che sembra una gru grigio pallido.",
+    "Una torre a traliccio verticale sta su un'ampia base, e un braccio si tende a destra da vicino alla sua cima."
+  ],
+  "Enrichment": [
+    "Un medaglione rotondo viola scuro con un rettangolo inclinato viola più chiaro.",
+    "Va in diagonale dall'alto a sinistra al basso a destra ed è diviso in due sezioni quadrate."
+  ],
+  "Exploration": [
+    "Un medaglione rotondo blu ardesia scuro con una bussola azzurro pallido.",
+    "Brevi tacche stanno in alto, in basso e ai lati del suo anello, e un sottile ago appuntito lo attraversa dal basso a sinistra all'alto a destra."
+  ],
+  "Eyeglass": [
+    "Un medaglione rotondo blu ardesia scuro con un grande anello azzurro pallido.",
+    "Dentro l'anello sta quello che sembra un occhio: un contorno appuntito intorno a un punto scuro."
+  ],
+  "Fireball": [
+    "Un medaglione rotondo verde acqua molto scuro con una forma rotonda azzurro acqua nella metà inferiore.",
+    "File di brevi trattini azzurro acqua sono impilate sopra la forma."
+  ],
+  "Fireworks": [
+    "Un medaglione rotondo rosso scuro.",
+    "Sottili linee rosa e rosse si incrociano in diverse piccole forme a stella sparse su di esso."
+  ],
+  "Foreclosure": [
+    "Un medaglione rotondo oro scuro con una forma oro pallido che va in diagonale dall'alto a sinistra al basso a destra.",
+    "È stretta in alto e più larga e bitorzoluta in basso."
+  ],
+  "Fracture": [
+    "Un medaglione rotondo viola scuro con il bordo magenta vivo.",
+    "Una cornice a forma di rombo rosa vivo riempie il centro, con dentro un rombo più piccolo e rosa più chiaro."
+  ],
+  "Freshmen": [
+    "Un medaglione rotondo verde acqua molto scuro con sei piccole forme azzurro acqua sparse al centro.",
+    "Ognuna è una cima larga e dentellata su uno stelo stretto."
+  ],
+  "Frostbite": [
+    "Un medaglione rotondo blu medio con il bordo chiaro.",
+    "Chiazze azzurro pallido e bianche sono sparse su di esso in strisce oblique."
+  ],
+  "Futurism": [
+    "Un medaglione rotondo marrone scuro con il bordo arancione ruggine.",
+    "Una fascia beige e arancione scende in obliquo dall'alto al centro al basso a destra, con due brevi barre verticali alla sua sinistra."
+  ],
+  "Gambling": [
+    "Un medaglione rotondo color prugna scuro con tre dadi rosa.",
+    "Un grande dado con punti scuri sta in basso a destra, e due dadi più piccoli con punti stanno sopra di esso a sinistra."
+  ],
+  "Gigafunghi": [
+    "Un medaglione rotondo verde scuro con quello che sembra un grande fungo verde vivo.",
+    "Il suo largo cappello bitorzoluto con macchie scure sta in alto, e un grosso gambo curva verso il basso a destra."
+  ],
+  "Gigasaur": [
+    "Un medaglione rotondo blu medio con il bordo chiaro.",
+    "Una grande forma azzurro pallido e bianca riempie quasi tutto, interrotta da chiazze blu scuro."
+  ],
+  "GoldenHour": [
+    "Un medaglione rotondo oro scuro.",
+    "Molte brevi barre verticali e pagliuzze oro pallido sono sparse su di esso."
+  ],
+  "Grace": [
+    "Un medaglione rotondo blu ardesia scuro.",
+    "Due strisce ondulate azzurro pallido scendono nel mezzo, con piccoli punti e chiazze sparsi intorno ad esse."
+  ],
+  "Gunpowder": [
+    "Un medaglione rotondo blu ardesia scuro con al centro un barattolo rotondo azzurro pallido.",
+    "Una larga fascia del coperchio attraversa la sua cima, e piccoli punti e una minuscola forma a V stanno sopra di essa."
+  ],
+  "Havoc": [
+    "Un medaglione rotondo color prugna scuro con al centro una macchia rosa frastagliata.",
+    "Pezzi rosa sparsi la circondano."
+  ],
+  "Heartvine": [
+    "Un medaglione rotondo verde scuro.",
+    "Quello che sembra un groviglio verde vivo di rampicanti incrociati riempie gran parte della sua faccia."
+  ],
+  "Homeschooling": [
+    "Un medaglione rotondo marrone scuro con il bordo arancione ruggine e un gruppo di edifici beige e arancioni.",
+    "File di finestre scure coprono le loro facciate.",
+    "L'edificio a sinistra ha la cima arrotondata, e il più alto sta a destra."
+  ],
+  "Horticulture": [
+    "Un medaglione rotondo verde scuro con il contorno di un fiore verde vivo.",
+    "Quattro petali arrotondati circondano un centro pieno."
+  ],
+  "Imperialism": [
+    "Un medaglione nero con i bordi sfrangiati.",
+    "Una forma bianca e grigia riempie il centro, con tre punte lungo la cima, una base arrotondata e un incavo scuro all'interno."
+  ],
+  "Implication": [
+    "Un medaglione rotondo rosso scuro con una forchetta a tre punte rossa e rosa.",
+    "Le punte sono rivolte in alto, le due esterne curvano verso l'esterno, e un lungo manico scende in basso."
+  ],
+  "Imports": [
+    "Un medaglione rotondo blu ardesia scuro con un contorno azzurro pallido, arrotondato in alto e appuntito in basso.",
+    "Un lembo piegato ne attraversa la parte alta."
+  ],
+  "Invisibility": [
+    "Un medaglione rotondo color prugna scuro.",
+    "Piccoli punti e quadrati rosa sono sparsi sul centro, disposti liberamente a forma di croce."
+  ],
+  "IronFist": [
+    "Un medaglione rotondo blu ardesia scuro con quello che sembra un pugno chiuso, disegnato con il contorno azzurro pallido.",
+    "Nocche sporgenti corrono lungo la cima, e un grosso pollice attraversa il davanti in obliquo dall'alto a sinistra al basso a destra."
+  ],
+  "Jumpstart": [
+    "Un medaglione rotondo marrone scuro con il bordo arancione ruggine.",
+    "Forme frastagliate beige e arancioni stanno raggruppate al centro, con piccole pagliuzze sparse sopra di esse."
+  ],
+  "Junkyard": [
+    "Un medaglione rotondo marrone scuro con il bordo color rame.",
+    "Al centro, quattro pezzi frastagliati arancioni e giallo pallido formano un quadrato grezzo, separati da crepe scure."
+  ],
+  "Khanate": [
+    "Un medaglione rotondo azzurro-verde chiaro con il bordo pallido.",
+    "Quelli che sembrano tre piccoli cavalli bianchi stanno in un triangolo sulla sua faccia, ognuno con la testa alzata."
+  ],
+  "Kintsugi": [
+    "Un medaglione rotondo viola scuro con il bordo viola vivo.",
+    "Un grumo arrotondato magenta vivo sta al centro, spaccato in diagonale da una sottile crepa scura.",
+    "Una breve scia puntinata magenta si allontana in alto a sinistra."
+  ],
+  "Loan": [
+    "Un medaglione rotondo grigio ardesia scuro.",
+    "Al centro sta una grande moneta azzurro pallido con un sottile anello scuro dentro il bordo.",
+    "Un segno del dollaro scuro è impresso sulla sua faccia."
+  ],
+  "Longtermism": [
+    "Un medaglione rotondo bordeaux scuro con il bordo rosa polveroso.",
+    "Al centro c'è un calendario rosa: un ampio rettangolo con piccole linguette lungo il bordo superiore e file di piccoli quadrati rosa sulla faccia scura."
+  ],
+  "Loophole": [
+    "Un medaglione rotondo viola scuro con il bordo viola vivo.",
+    "Un fiocco magenta vivo riempie il centro, con due anelli che si aprono a sinistra e a destra da un nodo a scacchi e una breve coda che pende sotto."
+  ],
+  "MagicBricks": [
+    "Un medaglione rotondo bordeaux scuro con il bordo rosa polveroso.",
+    "Un blocco rosa a scacchi sta su due barre piatte rosa nella metà inferiore.",
+    "Quattro sottili linee rosa ondulate si alzano sopra di esso."
+  ],
+  "Mecenate": [
+    "Un medaglione rotondo oro scuro.",
+    "File di pezzi dorati arrotondati a forma di rombo, in oro chiaro e oro intenso, sono ammucchiate in un triangolo grezzo al centro."
+  ],
+  "Megaminion": [
+    "Un medaglione rotondo viola scuro con il bordo viola vivo.",
+    "Una grande forma bitorzoluta magenta vivo riempie il centro.",
+    "È stretta e arrotondata in alto e si allarga in due ampi lobi in basso."
+  ],
+  "MenAtArms": [
+    "Un medaglione rotondo verde acqua scuro.",
+    "Due forme curve azzurro ciano e verde menta si incrociano al centro.",
+    "Ognuna curva in un uncino in basso e termina con una punta biforcuta in alto."
+  ],
+  "MinimumWage": [
+    "Un medaglione rotondo grigio ardesia scuro.",
+    "Due pile irregolari di barre piatte azzurro pallido stanno affiancate al centro, la pila a sinistra con una striscia azzurro ciano chiaro che la percorre nel mezzo."
+  ],
+  "Monopoly": [
+    "Un medaglione rotondo grigio antracite.",
+    "Una forma squadrata grigio pallido riempie il centro, con una punta rialzata in alto a sinistra e un'altra in alto a destra.",
+    "Poggia su una breve base piatta."
+  ],
+  "Multiculturalism": [
+    "Un medaglione rotondo bordeaux scuro con il bordo rosa polveroso.",
+    "Quattro frecce rosa puntano verso i quattro angoli da un piccolo quadrato rosa al centro."
+  ],
+  "Nativism": [
+    "Un medaglione rotondo verde acqua scuro.",
+    "Un'ampia freccia azzurro ciano e verde menta punta dritta in basso.",
+    "Sopra di essa sta il contorno di un quadrato vuoto con due piccole tacche sul bordo superiore."
+  ],
+  "Necromancy": [
+    "Un medaglione rotondo rosso scuro.",
+    "Una mano rosso pallido con le dita aperte si alza da un ampio cumulo in pendenza che riempie la metà inferiore."
+  ],
+  "Oddity": [
+    "Un medaglione rotondo bordeaux scuro con il bordo rosa polveroso.",
+    "Una testa rosa riempie il centro, con due grandi occhiali quadrati sopra gli occhi.",
+    "Sotto di essi il viso si restringe in un mento in basso a sinistra."
+  ],
+  "Outsourcing": [
+    "Un medaglione rotondo grigio ardesia scuro.",
+    "Un blocco rettangolare azzurro pallido inclinato sta in alto a sinistra.",
+    "In basso a destra di esso c'è un gruppo a scacchi di piccoli quadrati azzurro pallido."
+  ],
+  "Overgrowth": [
+    "Un medaglione rotondo verde scuro con il bordo verde vivo.",
+    "Filamenti arricciati verde vivo si avvolgono l'uno sull'altro al centro, formando una spirale larga."
+  ],
+  "Payroll": [
+    "Un medaglione rotondo bordeaux scuro con il bordo rosa polveroso.",
+    "Due pile irregolari di brevi barre orizzontali rosa stanno affiancate al centro."
+  ],
+  "Perforation": [
+    "Un medaglione rotondo grigio antracite con piccoli riflessi bianchi sul bordo.",
+    "Un cono appuntito grigio pallido sta al centro, con una sottile punta in cima e alcune sottili linee piatte alla base."
+  ],
+  "Pillage": [
+    "Un medaglione rotondo azzurro-verde chiaro con il bordo pallido.",
+    "Un groviglio di anelli bianchi con il contorno riempie la metà superiore della faccia.",
+    "Sotto di essi c'è una massa piena azzurro pallido."
+  ],
+  "Polemology": [
+    "Un medaglione rotondo viola intenso.",
+    "Un rettangolo lavanda inclinato con strisce diagonali sta al centro.",
+    "Una lunga e sottile punta si alza dalla sua cima, e un cuneo appuntito sporge alla sua destra."
+  ],
+  "Populate": [
+    "Un medaglione rotondo verde scuro con il bordo verde vivo.",
+    "Una folla di piccole figure in piedi verde vivo riempie la faccia, le più grandi davanti in basso e le più piccole dietro."
+  ],
+  "PowerGrid": [
+    "Un medaglione rotondo viola scuro con il bordo viola vivo.",
+    "Una cornice magenta vivo a forma di A sta al centro, con un piccolo anello in cima e due gambe che si allargano verso il basso."
+  ],
+  "PrimeMeat": [
+    "Un medaglione rotondo rosso scuro.",
+    "Due masse arrotondate rosso pallido stanno al centro, una in alto a sinistra e una in basso a destra.",
+    "Piccole macchioline sono sparse sopra di esse."
+  ],
+  "Proliferation": [
+    "Un medaglione rotondo marrone scuro con il bordo color rame.",
+    "Una forma giallo pallido e arancione riempie il centro, stretta nel mezzo e larga sia in alto sia alla base.",
+    "Un piccolo uncino sporge alla sua destra."
+  ],
+  "Purification": [
+    "Un medaglione rotondo viola intenso.",
+    "Croci lavanda sparse e brevi linee ramificate sono distribuite al centro della faccia."
+  ],
+  "Rambo": [
+    "Un medaglione rotondo marrone scuro con il bordo color rame.",
+    "Una piccola figura gialla e arancione sta al centro con le gambe divaricate e le braccia aperte.",
+    "Una fascia piatta attraversa la cima della sua testa quadrata."
+  ],
+  "Rapine": [
+    "Un medaglione rotondo grigio ardesia scuro.",
+    "Una lama curva azzurro pallido disegna un arco lungo il lato destro della faccia.",
+    "Alcuni piccoli anelli azzurro pallido sono sparsi alla sua sinistra."
+  ],
+  "RareGoods": [
+    "Un medaglione rotondo bordeaux scuro con il bordo rosa polveroso.",
+    "Fasce diagonali rosa salgono verso l'alto a destra sopra un blocco piatto rosa.",
+    "Piccoli rombi rosa punteggiano la zona intorno ad esse."
+  ],
+  "Rebirth": [
+    "Un medaglione rotondo grigio ardesia scuro.",
+    "Un uccello azzurro pallido apre le ali puntinate al centro.",
+    "Linee dritte azzurro pallido si aprono a ventaglio verso il basso sotto il suo corpo."
+  ],
+  "Rebound": [
+    "Un medaglione rotondo bordeaux scuro con il bordo rosa polveroso.",
+    "Una barra rosa si inclina verso l'alto a sinistra da una base piatta rosa.",
+    "Un gruppo a scacchi rosa sta in alto a destra, con piccoli quadrati rosa sparsi intorno."
+  ],
+  "Refraction": [
+    "Un medaglione rotondo bordeaux scuro con il bordo rosa polveroso.",
+    "Sottili linee rosa si ramificano da un punto vicino al basso a sinistra.",
+    "Si aprono come diversi raggi verso l'alto a destra, con un largo cuneo rosa alla base."
+  ],
+  "Reinforce": [
+    "Una piccola scena rettangolare scura, non un medaglione rotondo.",
+    "Due pilastri marroni sormontati da punte arancioni stanno ai lati, con un sottile palo tra di loro.",
+    "Linee verde pallido vanno dalle loro cime a una piccola figura arancione in basso."
+  ],
+  "Relics": [
+    "Un medaglione rotondo bordeaux scuro con il bordo rosa polveroso.",
+    "Un forziere rosa con un coperchio e un piccolo fermo sta al centro.",
+    "Piccoli rombi rosa fluttuano sopra, a sinistra e sotto di esso."
+  ],
+  "Repurpose": [
+    "Un medaglione rotondo marrone scuro con il bordo color rame.",
+    "Pezzi curvi arancioni e giallo pallido girano intorno a un rombo giallo a scacchi al centro."
+  ],
+  "Resilience": [
+    "Un medaglione rotondo grigio ardesia scuro.",
+    "Una croce azzurro pallido riempie il centro, con i quattro bracci che si allargano verso le estremità.",
+    "Il suo centro è un piccolo quadrato scuro a scacchi."
+  ],
+  "Revitalize": [
+    "Un medaglione rotondo verde scuro con il bordo verde vivo.",
+    "Un grande segno più verde vivo sta al centro.",
+    "Segni più verdi più piccoli sono sparsi intorno ad esso."
+  ],
+  "Ritual": [
+    "Un medaglione rotondo nero con tacche frastagliate ritagliate nel bordo.",
+    "Schegge frastagliate bianche e grigie stanno in file irregolari al centro della faccia."
+  ],
+  "Sabotage": [
+    "Un medaglione rotondo nero con tacche frastagliate ritagliate nel bordo e quello che sembra un martello bianco e grigio.",
+    "La sua testa corta sta in alto a sinistra, e il manico più lungo scende in basso a destra."
+  ],
+  "Salvage": [
+    "Un medaglione rotondo oro scuro.",
+    "Una cornice alta ad arco oro pallido con una fessura nel mezzo sta al centro.",
+    "Un piccolo anello e una breve barra stanno alla sua sinistra, e un breve montante dentellato alla sua destra."
+  ],
+  "Scimitar": [
+    "Un medaglione rotondo oro scuro.",
+    "Una grande forma curva oro pallido riempie il centro.",
+    "È larga in alto a destra e si assottiglia in una punta in basso a sinistra, con una piccola curva a uncino dentro il suo bordo sinistro."
+  ],
+  "Sectarism": [
+    "Un medaglione rotondo bordeaux scuro con il bordo rosa polveroso.",
+    "Una forma rosa arrotondata sta al centro: una cupola con il contorno, una larga fascia nel mezzo e una coppa piena in basso.",
+    "Piccoli rombi rosa la circondano."
+  ],
+  "Servitude": [
+    "Un medaglione rotondo oro scuro.",
+    "Una piccola figura oro pallido sta accovacciata al centro, china in avanti con un ginocchio alzato.",
+    "Un sottile arco dorato curva sopra di essa in alto a destra."
+  ],
+  "Settlement": [
+    "Un medaglione rotondo azzurro-verde chiaro con il bordo pallido.",
+    "Due forme squadrate azzurro pallido stanno sulla sua faccia, una in alto a sinistra e una in basso a destra.",
+    "Ognuna ha angoli appuntiti che sporgono verso l'alto."
+  ],
+  "Shuffle": [
+    "Un medaglione rotondo nero con tacche frastagliate ritagliate nel bordo.",
+    "Sottili linee bianche e grigie si arricciano e si avvolgono l'una sull'altra al centro."
+  ],
+  "SmithTower": [
+    "Un medaglione rotondo verde acqua scuro.",
+    "Un alto blocco azzurro ciano, diviso nel mezzo da una stretta fessura, sta su tre linee impilate azzurro ciano e verde menta.",
+    "Piccoli punti azzurro ciano stanno ai due lati."
+  ],
+  "Smithy": [
+    "Un medaglione rotondo azzurro-verde chiaro con il bordo pallido.",
+    "Un martello azzurro pallido attraversa il centro, con la larga testa in alto a sinistra e il manico che scende in basso a destra."
+  ],
+  "Speculation": [
+    "Un medaglione rotondo oro scuro.",
+    "Una linea oro pallido sale dal basso a sinistra fino a una punta in alto a destra.",
+    "File di brevi barre orizzontali dorate stanno sotto di essa."
+  ],
+  "Spikes": [
+    "Un medaglione rotondo grigio ardesia scuro.",
+    "Sottili linee frastagliate azzurro pallido formano una fila di alte punte aguzze nel mezzo.",
+    "Una punta più lunga pende al centro."
+  ],
+  "Spiremania": [
+    "Un medaglione rotondo viola intenso.",
+    "Tre anelli lavanda stanno l'uno dentro l'altro al centro, con un piccolo ovale scuro nel centro esatto."
+  ],
+  "Splicing": [
+    "Un medaglione rotondo marrone scuro con il bordo color rame.",
+    "Una siringa arancione e giallo pallido è appoggiata in diagonale al centro, con l'ago rivolto in basso a sinistra.",
+    "Una sottile linea a uncino si arriccia dalla sua estremità superiore."
+  ],
+  "Splurge": [
+    "Un medaglione rotondo bordeaux scuro con il bordo rosa polveroso.",
+    "Tre tessere quadrate rosa stanno in alto, ciascuna con un piccolo segno scuro in un angolo.",
+    "Sotto di esse giacciono tre barre piatte rosa."
+  ],
+  "Supplies": [
+    "Un medaglione rotondo grigio ardesia scuro.",
+    "Una forma azzurro pallido con la cima piatta sta al centro con il contorno di una piccola scatola quadrata sopra.",
+    "Una cornice aperta pende alla sua sinistra e un pezzo arrotondato sta in basso a destra."
+  ],
+  "Swiftfire": [
+    "Un medaglione rotondo grigio ardesia scuro.",
+    "Uno scudo azzurro pallido con la cima piatta e il fondo appuntito riempie il centro, bordato di azzurro ciano chiaro."
+  ],
+  "Tempest": [
+    "Un medaglione rotondo viola intenso.",
+    "Un fulmine lavanda scende a zigzag nel mezzo dall'alto a destra al basso a sinistra."
+  ],
+  "Towerdome": [
+    "Un medaglione rotondo grigio antracite con piccoli riflessi bianchi sul bordo.",
+    "Due blocchi grigio pallido stanno affiancati al centro, quello a destra più alto.",
+    "Entrambi sono coperti di piccoli fori quadrati scuri."
+  ],
+  "Transcendence": [
+    "Un medaglione rotondo nero con tacche frastagliate ritagliate nel bordo.",
+    "Un anello spezzato bianco e grigio con i bordi frastagliati sta al centro intorno a un centro scuro."
+  ],
+  "Transmutation": [
+    "Un medaglione rotondo rosso scuro.",
+    "Un contorno rosso pallido sale da una base rotonda fino a una punta alta e stretta al centro.",
+    "Una piccola spirale si arriccia dentro la sua parte inferiore rotonda."
+  ],
+  "TravelBoots": [
+    "Un medaglione rotondo azzurro-verde chiaro con il bordo pallido.",
+    "Tre masse arrotondate azzurro pallido stanno sulla sua faccia, una in alto a destra e due affiancate sotto di essa."
+  ],
+  "Twinshot": [
+    "Un medaglione rotondo verde acqua scuro.",
+    "Due alte aste azzurro ciano e verde menta stanno affiancate al centro.",
+    "Ognuna ha una piccola tacca vicino alla cima e un piede svasato in basso."
+  ],
+  "Ultragravity": [
+    "Un medaglione rotondo marrone scuro con il bordo color rame.",
+    "Diverse strisce curve impilate arancioni e giallo pallido attraversano la metà superiore.",
+    "Ognuna si inarca al centro e scende ai lati."
+  ],
+  "Upcycling": [
+    "Un medaglione rotondo grigio ardesia scuro.",
+    "Tre alti cristalli azzurro pallido con le estremità appuntite stanno al centro.",
+    "Quello centrale sta più in basso dei due accanto."
+  ],
+  "Venom": [
+    "Un medaglione rotondo grigio ardesia scuro.",
+    "Una fiaschetta azzurro pallido con il corpo rotondo sta al centro, con un breve collo stretto e un tappo in cima.",
+    "Brevi strisce verticali scure segnano il suo corpo."
+  ],
+  "WarHorns": [
+    "Un medaglione rotondo grigio ardesia scuro.",
+    "Un corno curvo azzurro pallido riempie il centro, con la larga estremità aperta in alto a destra.",
+    "Si arrotola fino a una punta stretta in basso a sinistra, con un piccolo anello al centro."
+  ],
+  "Weakspot": [
+    "Un medaglione rotondo grigio ardesia scuro.",
+    "Un mirino azzurro ciano chiaro sta al centro: un anello con quattro brevi segni che sporgono dal bordo e una sottile croce all'interno."
+  ],
+  "Wilderness": [
+    "Un medaglione rotondo verde scuro con il bordo verde vivo e quelli che sembrano sottili pini.",
+    "I loro rami si allargano sulla faccia, e un albero più luminoso e appuntito si alza in basso al centro."
+  ],
+  "WishingWell": [
+    "Un medaglione rotondo bordeaux scuro con il bordo rosa polveroso.",
+    "Una larga scatola rosa con una fessura scura che l'attraversa sta su una barra piatta rosa.",
+    "Tre sottili raggi rosa si aprono verso l'alto dalla sua cima."
+  ],
+  "Witchcraft": [
+    "Un medaglione rotondo nero con tacche frastagliate ritagliate nel bordo.",
+    "Un triangolo bianco e grigio sta al centro, con un occhio scuro nel mezzo."
+  ],
+  "Witchdoctor": [
+    "Un medaglione rotondo viola intenso.",
+    "Una figura lavanda sta al centro con due arti alzati e due aperti in basso.",
+    "Piccole croci lavanda stanno ai due lati."
+  ],
+  "Wormhole": [
+    "Un medaglione rotondo viola scuro con il bordo viola vivo.",
+    "Una spirale magenta vivo si avvolge verso l'interno al centro, con le spire esterne a forma di quadrato arrotondato."
+  ],
+  "Yield": [
+    "Un medaglione rotondo bordeaux scuro con il bordo rosa polveroso.",
+    "Una spessa freccia rosa punta in alto a destra.",
+    "La sua coda si spezza in piccoli quadrati rosa in basso a sinistra."
+  ]
+}

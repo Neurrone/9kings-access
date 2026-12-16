@@ -1,0 +1,572 @@
+{
+  "Admiral": [
+    "Un cappello beige largo, con una tesa lunga e piatta e la calotta a punta.",
+    "Una sottile linea curva arcua sopra la calotta.",
+    "Poggia su un distintivo ottagonale marrone scuro con il bordo color rame."
+  ],
+  "Aggressive": [
+    "Due armi azzurro chiaro incrociate a X.",
+    "Quella che va verso l'alto a destra ha la testa larga.",
+    "Poggiano su un distintivo ottagonale blu acciaio con il bordo azzurro chiaro."
+  ],
+  "Agile": [
+    "Due chevron magenta acceso rivolti a destra, uno dietro l'altro.",
+    "Tre piccoli quadrati vuoti stanno attorno a loro.",
+    "Il distintivo è ottagonale, viola scuro, con il bordo magenta."
+  ],
+  "Agricultural": [
+    "Una freccia ciano rivolta dritta verso l'alto, che sale da tre file di blocchi piatti su una lunga linea di base.",
+    "Il distintivo è ottagonale, verde acqua molto scuro."
+  ],
+  "Ambitious": [
+    "Un cumulo grigio-verde chiaro, largo alla base, con un piccolo blocco rialzato in cima.",
+    "Piccoli rombi punteggiati stanno attorno al cumulo.",
+    "Il distintivo è grigio-verde scuro, con quattro lobi arrotondati."
+  ],
+  "Arcane": [
+    "Una figura blu acceso con una lunga veste, la testa rotonda e le braccia spalancate.",
+    "Sottili raggi partono dal suo corpo in tutte le direzioni.",
+    "Il distintivo è ottagonale, blu marino scuro."
+  ],
+  "Armored": [
+    "Un elmo rotondo color rame con una griglia di sbarre verticali sul davanti.",
+    "Un riflesso beige scende lungo il lato sinistro.",
+    "Poggia su un distintivo ottagonale marrone scuro con il bordo color rame."
+  ],
+  "Authoritarian": [
+    "Un rombo rosa circondato da piccoli punti, in alto a sinistra.",
+    "In basso a destra, due sottili linee rosa si incrociano ad angolo retto.",
+    "Il distintivo è ottagonale, prugna scuro."
+  ],
+  "Ballisteer": [
+    "Un palo grigio opaco, dritto, con la cima arrotondata e il piede svasato.",
+    "Sta su due barre piatte.",
+    "Il distintivo è ottagonale, grigio antracite, con il simbolo appena visibile."
+  ],
+  "Banisher": [
+    "Una grande X rosa.",
+    "Piccoli rombi rosa sono sparsi attorno a essa.",
+    "Il distintivo è ottagonale, prugna scuro."
+  ],
+  "Benevolent": [
+    "Due uccelli ciano si fronteggiano con le ali alzate, ciascuno appoggiato su un breve trespolo.",
+    "Un piccolo cuore e una barra piatta stanno sopra di loro.",
+    "Il distintivo è ottagonale, verde acqua molto scuro."
+  ],
+  "Blighted": [
+    "Cinque quadrati vuoti rosso acceso di varie dimensioni, sparsi dall'alto a sinistra in basso a destra.",
+    "Il distintivo è ottagonale, rosso-marrone scuro."
+  ],
+  "Brewer": [
+    "Un'ampia pentola grigio opaco con un lungo mestolo piatto posato in diagonale sopra l'apertura.",
+    "Due piccole croci stanno sospese sopra la pentola.",
+    "Il distintivo è ottagonale, grigio antracite, con il simbolo appena visibile."
+  ],
+  "Brutal": [
+    "Quello che sembra un pugno chiuso magenta acceso, con le dita piegate in basso a sinistra.",
+    "Due punte aguzze salgono da esso verso l'alto a sinistra e l'alto a destra.",
+    "Il distintivo è ottagonale, viola scuro, con il bordo magenta."
+  ],
+  "Butcher": [
+    "Una runa rossa accesa, angolare.",
+    "Tre barre vanno verso destra da un tratto verticale alto, e le due in alto si piegano verso il basso alle estremità.",
+    "Il distintivo è ottagonale, rosso-marrone scuro."
+  ],
+  "Castellan": [
+    "Un castello azzurro chiaro con una torre a punta al centro e ampie mura ai lati.",
+    "Un portale ad arco si apre alla base.",
+    "Il distintivo è ottagonale, grigio ardesia scuro."
+  ],
+  "Cold": [
+    "Strisce a spirale azzurro chiaro, spezzate e frastagliate, che attraversano la superficie in diagonale.",
+    "Il distintivo è ottagonale, blu acciaio, con il bordo azzurro chiaro."
+  ],
+  "Cultist": [
+    "Una runa rossa accesa fatta di tratti angolari sovrapposti, con una piccola scatola aperta in cima e una barra larga in fondo.",
+    "Il distintivo è ottagonale, rosso-marrone scuro."
+  ],
+  "Defensive": [
+    "Quello che sembra uno scudo rotondo azzurro chiaro con un anello scuro al centro.",
+    "Punte frastagliate stanno lungo il bordo superiore.",
+    "Il distintivo è ottagonale, blu acciaio, con il bordo azzurro chiaro."
+  ],
+  "Destructive": [
+    "Quello che sembra un fulmine rosa acceso dai bordi frastagliati, a zigzag a forma di Z.",
+    "Due piccoli quadrati vuoti stanno accanto a esso.",
+    "Il distintivo è ottagonale, viola scuro, con il bordo magenta."
+  ],
+  "Diabolical": [
+    "Un anello quadrato rosso acceso con un piccolo quadrato al centro.",
+    "Due tratti verticali salgono dal bordo superiore, uniti alla base.",
+    "Il distintivo è ottagonale, rosso-marrone scuro."
+  ],
+  "Draculian": [
+    "Una runa rossa accesa: una scatola aperta in alto con uno zigzag all'interno.",
+    "Tre tratti salgono sopra la scatola e due brevi trattini pendono sotto.",
+    "Il distintivo è ottagonale, rosso-marrone scuro."
+  ],
+  "Ecofriendly": [
+    "Una spirale verde chiaro sopra un ampio arco curvo.",
+    "File di brevi tratti verdi verticali riempiono lo spazio sotto.",
+    "Il distintivo è ottagonale, verde oliva."
+  ],
+  "Eldritch": [
+    "Macchie blu acceso irregolari, sparse dall'alto a sinistra in basso a destra.",
+    "I loro bordi sono frastagliati.",
+    "Il distintivo è ottagonale, blu marino scuro."
+  ],
+  "Electric": [
+    "Una striscia blu acceso, frastagliata e biforcuta, che va dall'alto al basso.",
+    "Piccole scintille sono sparse attorno a essa.",
+    "Il distintivo è ottagonale, blu marino scuro."
+  ],
+  "Elevated": [
+    "Una forma azzurro chiaro che sale da una base piatta e curva fino a due alte punte arricciate.",
+    "Brevi trattini piatti sporgono da ogni lato.",
+    "Il distintivo è ottagonale, grigio ardesia scuro."
+  ],
+  "Elven": [
+    "Un arco a punta verde chiaro su due alte gambe.",
+    "Piccoli nodi di foglie stanno ai suoi angoli superiori.",
+    "Il distintivo è ottagonale, verde oliva."
+  ],
+  "EmptyPerk": [
+    "Un punto interrogativo grigio-blu spento.",
+    "Sta su un distintivo ottagonale quasi nero con il bordo grigio."
+  ],
+  "Entrepreneur": [
+    "Una moneta ottagonale azzurro chiaro con un bordo spesso.",
+    "Una croce diagonale segna la sua faccia.",
+    "Il distintivo è ottagonale, grigio ardesia scuro."
+  ],
+  "Exiler": [
+    "Quadrati rosa acceso disposti a X, con un piccolo anello vuoto al centro.",
+    "Il distintivo è ottagonale, viola scuro, con il bordo magenta."
+  ],
+  "Expander": [
+    "Una forma rosa arrotondata con un buco della serratura scuro al centro, dentro una cornice ottagonale.",
+    "Piccole frecce puntano a sinistra e a destra, e minuscoli rombi la circondano.",
+    "Il distintivo è ottagonale, prugna scuro."
+  ],
+  "Expansionism": [
+    "Una bandiera azzurro chiaro su un'asta sottile, con la bandiera rivolta a destra.",
+    "L'asta sta su una breve base piatta.",
+    "Il distintivo è ottagonale, grigio ardesia scuro."
+  ],
+  "Explosive": [
+    "Una pentola rotonda rosso acceso con un quadrato vuoto al centro e un coperchio sopra.",
+    "Tre piccoli quadrati vuoti stanno ad arco sopra la cima.",
+    "Il distintivo è ottagonale, rosso-marrone scuro."
+  ],
+  "Farsighted": [
+    "Una forma ciano a uncino a sinistra e un arco curvo attraversato da brevi linee a destra.",
+    "Entrambi stanno su due linee piatte.",
+    "Il distintivo è ottagonale, verde acqua molto scuro."
+  ],
+  "Fixer": [
+    "Una forma arancione e gialla fatta di costole oblique.",
+    "In alto si divide in due punte arrotondate, in basso in due brevi piedi.",
+    "Il distintivo è ottagonale, oro scuro."
+  ],
+  "Fortifier": [
+    "Una torre di castello azzurro chiaro con la cima merlata.",
+    "Due piccole finestre scure stanno sulla sua facciata, e un portale ad arco si apre alla base.",
+    "Il distintivo è ottagonale, grigio ardesia scuro."
+  ],
+  "Gardener": [
+    "Molti piccoli germogli verde chiaro sparsi su tutta la superficie, più fitti verso il basso.",
+    "Il distintivo è ottagonale, verde oliva."
+  ],
+  "Goon": [
+    "Una faccia arancione e gialla che ghigna, con sopracciglia oblique e arrabbiate.",
+    "Una bocca larga piena di denti si stende sulla metà inferiore.",
+    "Il distintivo è ottagonale, oro scuro."
+  ],
+  "Healer": [
+    "Un albero verde chiaro con la chioma squadrata e arrotondata.",
+    "Il tronco corto si divide in radici che si aprono in basso.",
+    "Il distintivo è ottagonale, verde oliva."
+  ],
+  "Heir": [
+    "Una corona arancione e gialla con un'alta punta al centro.",
+    "Un piccolo quadrato e un segno a forma di occhio stanno sotto di essa.",
+    "Il distintivo è ottagonale, oro scuro."
+  ],
+  "Holy": [
+    "Una piccola figura azzurro chiaro con la testa rotonda e le braccia aperte.",
+    "Un anello con brevi raggi sale dietro la testa.",
+    "Il distintivo è ottagonale, grigio ardesia scuro."
+  ],
+  "Horologist": [
+    "Un segno di spunta rosa acceso al centro.",
+    "Piccoli segni rosa formano un anello attorno a esso.",
+    "Il distintivo è ottagonale, viola scuro, con il bordo magenta."
+  ],
+  "Hunter": [
+    "Una fila di cinque brevi barre grigie verticali sopra tre lunghe linee piatte.",
+    "Il distintivo è ottagonale, grigio antracite, con il simbolo appena visibile."
+  ],
+  "Hurler": [
+    "Tre pietre grigie arrotondate di varie dimensioni.",
+    "Una piccola sta in alto, un grande ovale a destra e una di media grandezza in basso a sinistra.",
+    "Il distintivo è ottagonale, grigio antracite."
+  ],
+  "Immigrant": [
+    "Un'ascia azzurro chiaro con una larga testa curva in alto a sinistra.",
+    "Il manico scende verso il basso a destra.",
+    "Il distintivo è ottagonale, blu acciaio, con il bordo azzurro chiaro."
+  ],
+  "Impervious": [
+    "Tre lastre grigie verticali, la più alta a sinistra e la più bassa a destra.",
+    "Stanno in un angolo a forma di L.",
+    "Il distintivo è ottagonale, grigio antracite."
+  ],
+  "Incendiary": [
+    "Una fiamma grigia con alcune punte aguzze che sale da una base arrotondata.",
+    "Il distintivo è ottagonale, grigio antracite, con il simbolo appena visibile."
+  ],
+  "Ingenious": [
+    "Quattro pannelli azzurro chiaro con solo il contorno, in una griglia di due per due.",
+    "Il pannello in alto a sinistra contiene un segno di spunta, e quello in alto a destra ha un angolo tagliato.",
+    "Il distintivo è ottagonale, grigio ardesia scuro."
+  ],
+  "Innovator": [
+    "Una lampadina beige e color rame con un filamento scuro all'interno.",
+    "Una breve base a coste sta sotto, e linee curve incorniciano i suoi lati.",
+    "Il distintivo è ottagonale, marrone scuro, con il bordo color rame."
+  ],
+  "Invoker": [
+    "Una forma magenta acceso frastagliata, spezzata in blocchi, più larga in basso che in alto.",
+    "Il distintivo è ottagonale, viola scuro, con il bordo magenta."
+  ],
+  "Jurassic": [
+    "Una forma azzurro chiaro frastagliata, fatta di fasce orizzontali spezzate, più larga che alta.",
+    "Il distintivo è ottagonale, blu acciaio, con il bordo azzurro chiaro."
+  ],
+  "Khan": [
+    "Quella che sembra una testa di cavallo azzurro chiaro rivolta a sinistra.",
+    "Le orecchie puntano in alto, e il collo scende curvando verso il basso a destra.",
+    "Il distintivo è ottagonale, blu acciaio, con il bordo azzurro chiaro."
+  ],
+  "Leader": [
+    "Uno stendardo azzurro chiaro appeso a un'alta asta.",
+    "Una forma arrotondata più piccola sta in basso a destra dell'asta.",
+    "Il distintivo è ottagonale, blu acciaio, con il bordo azzurro chiaro."
+  ],
+  "Leftist": [
+    "Un cono rosa che si allarga da sinistra a destra e termina in una barra verticale alta.",
+    "Piccoli punti rosa lo circondano.",
+    "Il distintivo è ottagonale, prugna scuro."
+  ],
+  "Lucky": [
+    "Una scatola azzurro chiaro con solo il contorno e un piccolo chiavistello sul davanti.",
+    "Un blocco più largo sta sopra, e un triangolo rivolto verso il basso poggia sopra di esso.",
+    "Il distintivo è ottagonale, grigio ardesia scuro."
+  ],
+  "Lunatic": [
+    "Il contorno di un rombo rosa con una forma arrotondata al centro, segnata da una curva scura.",
+    "Minuscoli rombi stanno vicino ai suoi angoli.",
+    "Il distintivo è ottagonale, prugna scuro."
+  ],
+  "Mad": [
+    "Una creatura beige e color rame seduta dritta su una base piatta, con la testa piegata all'indietro.",
+    "Brevi linee escono dalla testa verso destra.",
+    "Il distintivo è ottagonale, marrone scuro, con il bordo color rame."
+  ],
+  "Manipulative": [
+    "Una forma ad arco magenta acceso con lunghe gocce che pendono dal bordo inferiore.",
+    "Due buchi scuri stanno vicino al lato sinistro.",
+    "Il distintivo è ottagonale, viola scuro, con il bordo magenta."
+  ],
+  "Martyr": [
+    "Una figura rossa accesa a forma di T, con una testa quadrata sopra e una base piatta sotto.",
+    "Piccoli punti rossi stanno accanto alle braccia.",
+    "Il distintivo è ottagonale, rosso-marrone scuro."
+  ],
+  "Mauler": [
+    "Un rombo ciano fatto di strisce orizzontali, con una fascia verde acceso che lo attraversa a metà.",
+    "Il distintivo è ottagonale, verde acqua molto scuro."
+  ],
+  "Moderate": [
+    "Quella che sembra una bilancia rosa, inclinata.",
+    "Il suo montante sta su un basso cumulo, e il braccio sale in diagonale verso destra.",
+    "Un piatto piatto pende sotto ogni estremità, quello a sinistra più in basso.",
+    "Il distintivo è ottagonale, prugna scuro."
+  ],
+  "MultiplayerAuthoritarian": [
+    "Un rombo grigio-verde chiaro in alto a sinistra.",
+    "In basso a destra, due linee si incrociano ad angolo retto.",
+    "Il distintivo è grigio-verde scuro, con quattro lobi arrotondati."
+  ],
+  "MultiplayerExpander": [
+    "Una forma arrotondata grigio-verde chiaro con un buco della serratura scuro al centro, dentro una cornice ottagonale.",
+    "Il distintivo è grigio-verde scuro, con quattro lobi arrotondati."
+  ],
+  "MultiplayerHardy": [
+    "Una scatola grigio-verde chiaro con una fascia scura a metà e un blocco rialzato in cima.",
+    "Il distintivo è grigio-verde scuro, con quattro lobi arrotondati."
+  ],
+  "MultiplayerLeftist": [
+    "Un cono grigio-verde chiaro che si allarga da sinistra a destra e termina in una barra verticale alta.",
+    "Il distintivo è grigio-verde scuro, con quattro lobi arrotondati."
+  ],
+  "MultiplayerModerate": [
+    "Quella che sembra una bilancia grigio-verde chiaro, inclinata.",
+    "Il suo montante sta su un basso cumulo, e il braccio sale in diagonale verso destra.",
+    "Un piatto pende sotto ogni estremità.",
+    "Il distintivo è grigio-verde scuro, con quattro lobi arrotondati."
+  ],
+  "MultiplayerVerticalist": [
+    "Un rombo grigio-verde chiaro diviso a metà da uno spazio vuoto.",
+    "La metà superiore punta in alto e la metà inferiore punta in basso.",
+    "Il distintivo è grigio-verde scuro, con quattro lobi arrotondati."
+  ],
+  "Mystic": [
+    "Un piccone blu acceso che va dal basso a sinistra all'alto a destra.",
+    "Ghirigori ondulati si arricciano attorno alla testa.",
+    "Il distintivo è ottagonale, blu marino scuro."
+  ],
+  "Nationalist": [
+    "Un rettangolo rosa con il contorno di un rombo scuro al centro e un punto luminoso all'interno.",
+    "Piccole croci rosa lo circondano.",
+    "Il distintivo è ottagonale, prugna scuro."
+  ],
+  "Nurturer": [
+    "Una forma arrotondata azzurro chiaro con un anello punteggiato al centro.",
+    "Gocce pendono dal bordo in basso a sinistra.",
+    "Il distintivo è ottagonale, grigio ardesia scuro."
+  ],
+  "Oligarch": [
+    "Una grande figura arancione con le braccia alzate in alto.",
+    "Sei piccole figure stilizzate stanno in due file sotto di essa.",
+    "Il distintivo è ottagonale, oro scuro."
+  ],
+  "Opportunist": [
+    "Una faccia beige e color rame incorniciata da lunghi capelli lisci.",
+    "Ha gli occhi scuri socchiusi e la bocca dritta.",
+    "Il distintivo è ottagonale, marrone scuro, con il bordo color rame."
+  ],
+  "Pagan": [
+    "Una mano alzata rosso acceso con quattro dita aperte.",
+    "Una fessura scura attraversa il palmo, e un piccolo punto sta alla sua destra.",
+    "Il distintivo è ottagonale, rosso-marrone scuro."
+  ],
+  "Patron": [
+    "Due mani arancioni a coppa attorno a una moneta rotonda segnata da una S.",
+    "Il distintivo è ottagonale, oro scuro."
+  ],
+  "Peddler": [
+    "Un globo rotondo arancione e giallo con segni scuri sopra.",
+    "Sta su un breve sostegno con il piede piatto.",
+    "Il distintivo è ottagonale, oro scuro."
+  ],
+  "Persistent": [
+    "Un anello quadrato azzurro chiaro disegnato con una sola linea.",
+    "Termina con una punta di freccia rivolta a destra, nell'angolo in basso a destra.",
+    "Il distintivo è ottagonale, grigio ardesia scuro."
+  ],
+  "Physicist": [
+    "Un paio di occhiali protettivi magenta acceso con due lenti quadrate.",
+    "Una cinghia fa un arco sopra la parte superiore.",
+    "Il distintivo è ottagonale, viola scuro, con il bordo magenta."
+  ],
+  "Planner": [
+    "Una moneta arancione con solo il contorno, segnata da una S.",
+    "Poggia sopra due ovali piatti.",
+    "Il distintivo è ottagonale, oro scuro."
+  ],
+  "Politician": [
+    "Una piccola figura azzurro chiaro con la testa rotonda, in piedi dietro un podio.",
+    "Il podio poggia su un'ampia base piatta.",
+    "Il distintivo è ottagonale, grigio ardesia scuro."
+  ],
+  "Pollinator": [
+    "Tre piccole figure verde chiaro con la testa rotonda e le gambe corte.",
+    "Quella in basso a sinistra è la più grande.",
+    "Il distintivo è ottagonale, verde oliva."
+  ],
+  "Prodigious": [
+    "Una ciotola bassa azzurro chiaro su una base piatta.",
+    "Sottili strisce verticali salgono da essa.",
+    "Il distintivo è ottagonale, grigio ardesia scuro."
+  ],
+  "Progressive": [
+    "Tre triangoli beige e color rame sovrapposti uno sopra l'altro, tutti rivolti verso l'alto.",
+    "Il distintivo è ottagonale, marrone scuro, con il bordo color rame."
+  ],
+  "Protector": [
+    "Uno scudo ciano con due punte lungo il bordo superiore.",
+    "Strisce attraversano la parte inferiore.",
+    "Il distintivo è ottagonale, verde acqua molto scuro."
+  ],
+  "Quick": [
+    "Due forme arrotondate azzurro chiaro inclinate verso l'alto a destra.",
+    "Ciascuna lascia dietro di sé, a sinistra, brevi strisce.",
+    "Il distintivo è ottagonale, grigio ardesia scuro."
+  ],
+  "Ranger": [
+    "Una piccola figura beige e color rame con un cappuccio a punta, in piedi a gambe divaricate.",
+    "Allunga le braccia per reggere una lunga barra davanti al corpo.",
+    "Il distintivo è ottagonale, marrone scuro, con il bordo color rame."
+  ],
+  "Rebellious": [
+    "Due lame curve azzurro chiaro incrociate a X, con le impugnature in basso.",
+    "Il distintivo è ottagonale, blu acciaio, con il bordo azzurro chiaro."
+  ],
+  "Recruiter": [
+    "Una forma ciano a uncino e una breve lama si incontrano a formare una V.",
+    "Sotto di loro sta una piccola base di barre.",
+    "Il distintivo è ottagonale, verde acqua molto scuro."
+  ],
+  "Reptilian": [
+    "Una testa azzurro chiaro rivolta a sinistra, con la cima a punta e segni scuri per gli occhi.",
+    "Piccole macchioline scendono lungo il lato destro.",
+    "Il distintivo è ottagonale, blu acciaio, con il bordo azzurro chiaro."
+  ],
+  "Resilient": [
+    "Un calice azzurro chiaro con il bordo frastagliato.",
+    "Sta su un breve stelo e un ampio piede.",
+    "Il distintivo è ottagonale, grigio ardesia scuro."
+  ],
+  "Ruthless": [
+    "Frammenti frastagliati blu acceso che si estendono dall'alto al basso, interrotti da vuoti scuri.",
+    "Il distintivo è ottagonale, blu marino scuro."
+  ],
+  "Scavenger": [
+    "Due blocchi di mattoni azzurro chiaro, quello a sinistra più alto.",
+    "Punte verticali irregolari salgono lungo la loro sommità.",
+    "Il distintivo è ottagonale, grigio ardesia scuro."
+  ],
+  "Scholar": [
+    "Una forma blu acceso, larga e frastagliata in alto, che si restringe in una lunga punta in basso.",
+    "Il distintivo è ottagonale, blu marino scuro."
+  ],
+  "Scientific": [
+    "Quello che sembra un topo beige e color rame rivolto a destra, con due orecchie rotonde.",
+    "Il corpo si allunga a sinistra e termina in una sottile coda.",
+    "Il distintivo è ottagonale, marrone scuro, con il bordo color rame."
+  ],
+  "Scrollmaster": [
+    "Una pergamena srotolata blu acceso con i bordi arricciati.",
+    "Linee scure di scrittura coprono la sua superficie.",
+    "Il distintivo è ottagonale, blu marino scuro."
+  ],
+  "Seasoned": [
+    "Due triangoli rosa sovrapposti uno sopra l'altro, ciascuno rivolto verso l'alto e poggiato su una barra piatta.",
+    "Piccoli rombi li circondano.",
+    "Il distintivo è ottagonale, prugna scuro."
+  ],
+  "Seer": [
+    "Una macchia blu acceso che va dall'alto a sinistra al basso a destra.",
+    "Sottili strisce scendono dal suo bordo inferiore.",
+    "Il distintivo è ottagonale, blu marino scuro."
+  ],
+  "Sentinel": [
+    "Un ovale ciano circondato da sottili linee.",
+    "Una freccia rivolta a destra sta al suo interno.",
+    "Il distintivo è ottagonale, verde acqua molto scuro."
+  ],
+  "Smuggler": [
+    "Una figura arancione e gialla con un cappello a tesa larga e un lungo cappotto.",
+    "Sta dietro un piccolo scudo segnato da due forme a T.",
+    "Il distintivo è ottagonale, oro scuro."
+  ],
+  "Sorcerous": [
+    "Tratti curvi blu acceso che girano a formare un anello.",
+    "Una forma spigolosa sta in alto al centro.",
+    "Il distintivo è ottagonale, blu marino scuro."
+  ],
+  "Spreader": [
+    "Strisce verticali e macchie verde chiaro irregolari.",
+    "Una fila di piccoli punti corre lungo il fondo.",
+    "Il distintivo è ottagonale, verde oliva."
+  ],
+  "Stubborn": [
+    "Tre punti ciano a triangolo, a sinistra.",
+    "Un numero 3 squadrato sta alla loro destra.",
+    "Il distintivo è ottagonale, verde acqua molto scuro."
+  ],
+  "Sturdy": [
+    "Un muro di mattoni grigi in file sfalsate.",
+    "Il distintivo è ottagonale, grigio antracite, con il simbolo appena visibile."
+  ],
+  "Summoner": [
+    "Una cornice quadrata rosso acceso con due piccoli quadrati vuoti all'interno.",
+    "Gocce scendono dal bordo inferiore.",
+    "Il distintivo è ottagonale, rosso-marrone scuro."
+  ],
+  "Swift": [
+    "Una forma rotonda azzurro chiaro al centro con un uncino scuro all'interno.",
+    "Archi curvi spezzati la circondano.",
+    "Il distintivo è ottagonale, grigio ardesia scuro."
+  ],
+  "Tactician": [
+    "Anelli grigi attorno a una piccola spirale al centro.",
+    "Gli anelli esterni sono spezzati in archi.",
+    "Il distintivo è ottagonale, grigio antracite, con il simbolo appena visibile."
+  ],
+  "Tamer": [
+    "Macchie verde chiaro si allargano attorno a un piccolo anello al centro.",
+    "I loro bordi sono frastagliati.",
+    "Il distintivo è ottagonale, verde oliva."
+  ],
+  "Tenacious": [
+    "Forme verde chiaro squadrate in due file.",
+    "Un piccolo segno a forma di coppa sta in alto a sinistra.",
+    "Il distintivo è ottagonale, verde oliva."
+  ],
+  "Thorough": [
+    "Quello che sembra un martello azzurro chiaro, inclinato.",
+    "La testa corre in alto dall'alto a sinistra verso destra, e il manico scende in diagonale verso il basso a sinistra.",
+    "Il distintivo è ottagonale, grigio ardesia scuro."
+  ],
+  "Toxic": [
+    "Una rana verde chiaro vista di fronte, con il corpo rotondo coperto di macchie scure.",
+    "Due grandi occhi a forma di anello sporgono dalla sommità della testa.",
+    "Il distintivo è ottagonale, verde oliva."
+  ],
+  "Trashy": [
+    "Un mucchio bitorzoluto beige e color rame con alcune macchie scure.",
+    "Piccole macchioline sono sparse attorno a esso.",
+    "Il distintivo è ottagonale, marrone scuro, con il bordo color rame."
+  ],
+  "Tycoon": [
+    "Quello che sembra il volto di un uomo ricco: un cappello giallo inclinato su un'ampia tesa, un monocolo quadrato sotto di esso e dei baffi arancioni arricciati.",
+    "Un sottile bastone sta alla sua destra.",
+    "Il distintivo è ottagonale e oro scuro."
+  ],
+  "Vain": [
+    "Una cornice ovale grigio-verde chiaro che racchiude una faccia con occhi scuri e la bocca aperta.",
+    "Piccoli rombi punteggiati la circondano.",
+    "Il distintivo è grigio-verde scuro, con quattro lobi arrotondati."
+  ],
+  "Valiant": [
+    "Quello che sembra uno stivale ciano in posizione verticale, con la punta rivolta a sinistra.",
+    "Brevi linee orizzontali si allungano alla sua destra e sotto di esso.",
+    "Il distintivo è ottagonale, verde acqua molto scuro."
+  ],
+  "Verticalist": [
+    "Un rombo rosa diviso a metà da uno spazio vuoto.",
+    "La metà superiore punta in alto e la metà inferiore punta in basso, e piccoli punti lo circondano.",
+    "Il distintivo è ottagonale, prugna scuro."
+  ],
+  "Vigilant": [
+    "Un grande scudo arrotondato grigio-verde chiaro con il contorno di punti più scuri.",
+    "Piccoli rombi punteggiati stanno attorno a esso.",
+    "Il distintivo è grigio-verde scuro, con quattro lobi arrotondati."
+  ],
+  "Warden": [
+    "Una torre grigia con la cima merlata, su un'ampia base piatta.",
+    "Il distintivo è ottagonale, grigio antracite, con il simbolo appena visibile."
+  ],
+  "Wise": [
+    "Una forma arrotondata magenta acceso con la cima ad arco.",
+    "Piccoli buchi quadrati sono ritagliati al suo interno, due in alto e due sotto.",
+    "Il distintivo è ottagonale, viola scuro, con il bordo magenta."
+  ],
+  "Wrathful": [
+    "Un uccello azzurro chiaro con entrambe le ali alzate in alto.",
+    "Sta su una breve base piatta.",
+    "Il distintivo è ottagonale, grigio ardesia scuro."
+  ]
+}

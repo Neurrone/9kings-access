@@ -1,0 +1,671 @@
+{
+  "Challenge_AgainstTheVoid": [
+    "Due eserciti uno di fronte all'altro su una distesa di sabbia arancione, visti dall'alto in diagonale.",
+    "In alto a sinistra sorge un palazzo marrone scuro con il tetto a gradoni a forma di piramide, una ringhiera bianca a metà altezza e una torre rotonda a ogni angolo.",
+    "Attorno al palazzo stanno circa settanta piccoli soldati beige in file sparse, molti con scudi neri.",
+    "In basso a destra, ben più di cento piccole creature verde acqua si ammassano in file oblique.",
+    "Una striscia di pavimentazione rosa chiaro a righe attraversa l'angolo in alto a sinistra, e un mucchio di tubi marroni corti e rotondi giace in alto a destra.",
+    "La luce è calda e arancione."
+  ],
+  "Challenge_Arboretum": [
+    "Una grande griglia di terreni a forma di rombo su un suolo di ciottoli grigio-azzurro, vista dall'alto in diagonale e tracciata con sottili linee bianche.",
+    "Su quasi tutti i terreni, diciotto in tutto, cresce un albero senza foglie con il tronco contorto verde scuro.",
+    "Strisce bianco-verdi luminose stanno accanto ad alcuni di essi.",
+    "Sul terreno centrale sta una creatura verde scuro con una testa rotonda di lobi verdi luminosi e radici aggrovigliate sotto.",
+    "In alto, un'erba verde acqua scuro sale fino a spessi tronchi d'albero grigio-azzurro, uno dei quali è tempestato di piccoli teschi bianchi.",
+    "Cespugli verdi frondosi riempiono gli angoli in basso.",
+    "La luce è fioca e fredda."
+  ],
+  "Challenge_Battlecamp": [
+    "Un accampamento militare su ghiaccio azzurro chiaro, visto dall'alto in diagonale, su una griglia di terreni a forma di rombo con il contorno bianco e verde scuro.",
+    "Sedici tende blu con il tetto a punta a quattro lati stanno a coppie, otto a sinistra della griglia e otto a destra.",
+    "I loro tetti sono blu scuro con i bordi azzurro chiaro.",
+    "Nello spazio libero al centro, circa sette piccoli cavalieri blu a cavallo stanno in un gruppo sparso.",
+    "Puntini bianchi di neve punteggiano il ghiaccio.",
+    "Sul bordo superiore, una roccia blu-verde scuro con segni arricciati entra nella scena.",
+    "La luce è fredda e pallida."
+  ],
+  "Challenge_BeaconValley": [
+    "Un gruppo di terreni a forma di rombo disposto a croce, su sabbia dorata, visto dall'alto in diagonale e tracciato con un contorno verde acqua scuro.",
+    "Al centro sorge un basso edificio marrone scuro con rifiniture dorate e un portale ad arco dorato.",
+    "Sei torri marrone scuro lo circondano: due sopra, due sotto, una all'estrema sinistra e una all'estrema destra.",
+    "Ognuna ha una base squadrata e due alte guglie a punta con una luce gialla luminosa in mezzo.",
+    "Bassi muri di pietra con archi e muschio verde in cima corrono lungo gli angoli superiori.",
+    "Una roccia muschiosa giace in alto a sinistra, e un cumulo muschioso sta a metà sepolto in basso.",
+    "La luce è calda e dorata."
+  ],
+  "Challenge_Blitz": [
+    "Uno schermo viola molto scuro, quasi nero verso il basso, con il contorno sbiadito di un regno dietro di esso.",
+    "In alto a destra, numeri digitali bianchi indicano 00:09:00.",
+    "Dietro l'oscurità, il regno si vede solo come deboli contorni rosso scuro.",
+    "Una torre di legno alta con pioli da scala sta su ciascun lato.",
+    "Al centro, una grande cornice a forma di U poggia su una lastra piatta, e due piccole frecce accanto a essa puntano in alto e a destra.",
+    "Sottili linee diagonali di una griglia di terreni attraversano la metà inferiore.",
+    "Una striscia rosso scuro corre lungo il bordo superiore.",
+    "L'atmosfera è buia e silenziosa."
+  ],
+  "Challenge_BloodMoney": [
+    "Due grandi eserciti su una distesa di sabbia dorata, visti dall'alto in diagonale, senza terreni in vista.",
+    "In alto a sinistra, circa duecento piccoli soldati beige stanno ammassati in un blocco a forma di rombo.",
+    "Un blocco più grande e più fitto di figure rosso scuro con piccole corna riempie il lato destro, con una sottile fila di figure nere davanti.",
+    "Una roccia muschiosa verde sta tra i due eserciti.",
+    "Due colonne di rocce marroni impilate salgono in basso a sinistra.",
+    "Un muro di pietra con archi e muschio verde in cima attraversa l'angolo in alto a destra.",
+    "La luce è calda e dorata."
+  ],
+  "Challenge_BloodRevolt": [
+    "Un esercito di fronte a una grande folla scura su un suolo rosso-marrone, visto dall'alto in diagonale.",
+    "In alto a sinistra, circa cento piccole figure nere con i bordi rossi stanno in file oblique, con sei creature alate rosso scuro più grandi in mezzo a loro.",
+    "Una fitta folla di centinaia di figure nere e grigio scuro riempie il lato destro.",
+    "Al suo fronte sta una grande figura grigia, che tiene un'arma nera bordata d'oro tesa di lato.",
+    "Alberi contorti senza foglie, con i tronchi scuri striati di rosso acceso, stanno in alto a sinistra e in basso.",
+    "Una lastra rosso scuro spezzata giace in alto a destra.",
+    "La luce è calda e rossa."
+  ],
+  "Challenge_BloodTotalWar": [
+    "Due eserciti su un suolo rosso-marrone, visti dall'alto in diagonale.",
+    "In alto a sinistra, circa cento piccole figure nere con i bordi rossi stanno in file oblique, con sei creature alate rosso scuro più grandi in mezzo a loro.",
+    "A destra e in basso si estende un enorme esercito in lunghe fasce oblique di colore.",
+    "Dall'alto a destra al basso a sinistra, le fasce sono grigia, rosso scuro, dorata, verde, verde acqua, blu, blu scuro e viola, e ognuna contiene centinaia di piccole figure.",
+    "Alberi contorti senza foglie, con i tronchi scuri striati di rosso acceso, stanno in alto a sinistra e in basso.",
+    "La luce è calda e rossa."
+  ],
+  "Challenge_Boarnanza": [
+    "Una piccola griglia di terreni a forma di rombo su un suolo di ciottoli grigio-azzurro, vista dall'alto in diagonale e tracciata con sottili linee bianche.",
+    "Sul terreno all'estrema sinistra sta una creatura verde scuro con una testa rotonda di lobi verdi luminosi e radici aggrovigliate sotto.",
+    "Il terreno accanto è coperto di fitte file di piante frondose verde scuro.",
+    "Tre terreni sono zolle rialzate d'erba circondate da massi muschiosi, una con piccoli fiori gialli.",
+    "Gli altri terreni sono vuoti.",
+    "In alto, un'erba verde acqua scuro sale fino a spessi tronchi d'albero grigio-azzurro tempestati di piccoli teschi bianchi, e cespugli frondosi stanno negli angoli in basso.",
+    "La luce è fioca e fredda."
+  ],
+  "Challenge_Bombermen": [
+    "Una piccola griglia di terreni a forma di rombo su un suolo di ciottoli rosso salmone, vista dall'alto in diagonale e tracciata in bianco e verde scuro.",
+    "Sul terreno a sinistra sorge una pagoda rosso scuro con tre tetti sovrapposti che si arricciano verso l'alto agli angoli, striata di rosso acceso.",
+    "Altri tre terreni, alla sua destra e sotto, sono pieni di fitte file di alti e sottili pali neri con brevi punte laterali, rosso scuro alla base.",
+    "Il resto della griglia è vuoto.",
+    "Sopra e sotto la griglia stanno alberi contorti senza foglie con i tronchi scuri striati di rosso acceso.",
+    "La luce è calda e rossa."
+  ],
+  "Challenge_BreakEven": [
+    "Una griglia di terreni a forma di rombo su sabbia dorata, vista dall'alto in diagonale e tracciata in verde acqua scuro.",
+    "Vicino al lato sinistro sorge un edificio marrone scuro con rifiniture dorate e un portale ad arco dorato.",
+    "Sette edifici bassi di casse verdi e blu con coperchi gialli stanno su altri terreni, ognuno sormontato da quello che sembra un imbuto bianco con una tesa scura.",
+    "Circa sei altri terreni contengono fitte folle di piccoli soldati beige, circa cinquanta per terreno.",
+    "Muri di pietra con archi e muschio verde in cima corrono lungo gli angoli superiori.",
+    "Un cumulo muschioso sta a metà sepolto in basso.",
+    "La luce è calda e dorata."
+  ],
+  "Challenge_BrokeAsHell": [
+    "Un piccolo regno in una foresta di pini verde scuro, visto dall'alto in diagonale, su una griglia di terreni a forma di rombo tracciata con sottili linee bianche.",
+    "All'angolo sinistro della griglia sorge un castello di pietra grigia con i tetti grigio-blu scuro, una piccola bandiera e una porta rossa.",
+    "Due piccoli forti arancioni con merli e fiamme gialle agli angoli stanno sui terreni alla sua destra.",
+    "Il resto della griglia è erba vuota.",
+    "Pini verde scuro si affollano tutto intorno, più fitti in basso.",
+    "Un muro di pietra grigia corre lungo il bordo in alto a sinistra, accanto a due piccoli cristalli verde acqua luminosi.",
+    "La luce è fredda e verde."
+  ],
+  "Challenge_Caravan": [
+    "Truppe blu su una griglia di sette terreni a forma di rombo su ghiaccio azzurro chiaro, vista dall'alto in diagonale e tracciata in bianco e verde scuro.",
+    "I terreni in alto e in basso contengono ciascuno tre file oblique di animali blu a quattro zampe.",
+    "I terreni a sinistra e in basso a sinistra contengono ciascuno una folla di circa venti piccole figure blu.",
+    "I terreni a destra e in basso a destra contengono file di figure blu alte e sottili con lunghe lance.",
+    "Sul terreno centrale, circa sette cavalieri blu a cavallo stanno in un gruppo sparso.",
+    "Rocce grigio-verde scuro entrano nella scena a sinistra, e fiocchi di neve scendono sulla scena.",
+    "La luce è fredda e pallida."
+  ],
+  "Challenge_Chasm": [
+    "Una griglia di terreni a forma di rombo su un suolo pietroso grigio chiaro, vista dall'alto in diagonale, quasi tutti sprofondati in fosse profonde.",
+    "Sette terreni sono buche quadrate con pareti marrone scuro che scendono a punta.",
+    "A destra restano due terreni su suolo solido, con il contorno bianco e verde scuro.",
+    "Sul primo sta un piccolo edificio di pietra rosso scuro con merli bianchi e sbuffi giallo chiaro accanto.",
+    "Il secondo, in parte tagliato dal bordo, contiene quella che sembra una catapulta di legno sopra una pietra rotonda chiara.",
+    "Pietre rotonde scure stanno in crateri marroni screpolati in alto e in basso.",
+    "La luce è piatta e grigia."
+  ],
+  "Challenge_CoinAge": [
+    "Due eserciti su un pavimento di piastrelle color lavanda con un fine motivo a rombi, visti dall'alto in diagonale.",
+    "In alto a sinistra, circa cento piccole figure viola stanno in un blocco a forma di rombo, un misto di figure alte magenta con cappelli a punta e figure basse, rotonde e scure.",
+    "In basso a destra, circa centocinquanta piccole figure marrone dorato stanno ammassate in un altro blocco.",
+    "Grandi cubi magenta luminosi, bordati di bianco e segnati da sottili linee ciano, sospesi appena sopra il pavimento in alto a destra e in basso a sinistra.",
+    "L'angolo in alto a destra sfuma nell'oscurità.",
+    "La luce è fredda e viola."
+  ],
+  "Challenge_Colorfoe": [
+    "Uno sfondo semplice, screziato, verde scuro, con un piccolo ritratto rotondo nella metà inferiore.",
+    "Il ritratto è un cerchio viola che contiene la testa di una creatura con la corona, probabilmente una rana, in arancione, verde, blu scuro e rosso scuro.",
+    "Una corona giallo chiaro con tre punte sta sulla sua testa.",
+    "Sotto la corona sporgono due grandi occhi rotondi, o occhialoni, ciascuno un anello arancione attorno a un centro verde.",
+    "Sotto di essi, una bocca arancione curva sorride accanto a una guancia verde chiaro, sopra un colletto di foglie verde chiaro e verde acqua.",
+    "Una piccola scintilla giallo chiaro brilla in alto a sinistra del cerchio, e un triangolo verde acqua chiaro sta fuori, in basso a destra."
+  ],
+  "Challenge_Crossroads": [
+    "Una grande griglia di terreni a forma di rombo su un suolo di ciottoli rosso salmone, vista dall'alto in diagonale, quasi tutti sprofondati in profonde fosse nere.",
+    "Due file di terreni solidi si incrociano a X nel mezzo, una dall'alto a sinistra al basso a destra e una dall'alto a destra al basso a sinistra.",
+    "Dove si incontrano sorge una piccola pagoda rosso scuro con tetti sovrapposti che si arricciano verso l'alto agli angoli, su un terreno con il contorno bianco e verde scuro.",
+    "Ogni altro terreno è una buca quadrata con pareti scure in pendenza.",
+    "Alberi contorti senza foglie, striati di rosso acceso, stanno sotto la griglia e negli angoli.",
+    "La luce è calda e rossa."
+  ],
+  "Challenge_Deforestation": [
+    "Un grande rombo di terreni coperti da una fitta foresta verde, posato su sabbia dorata e visto dall'alto in diagonale.",
+    "Al centro, una piccola zona di sabbia nuda contiene un edificio marrone scuro con rifiniture dorate e un portale ad arco dorato, con un breve palo dorato a righe a ciascun angolo anteriore.",
+    "Attorno ad esso, fitte chiome di alberi circondano piccole radure erbose punteggiate di minuscole scintille gialle.",
+    "Quattro radure vicine all'edificio contengono piccoli mucchi di cristalli ciano acceso luminosi.",
+    "Muri di pietra con archi e muschio verde in cima corrono lungo gli angoli superiori, e una roccia muschiosa giace in alto a sinistra.",
+    "La luce è calda e dorata."
+  ],
+  "Challenge_Elftopia": [
+    "Una griglia di terreni a forma di rombo su un suolo di ciottoli grigio-azzurro, vista dall'alto in diagonale e tracciata con sottili linee bianche.",
+    "Tre terreni nella parte centrale in basso contengono piccoli arcieri verdi, ciascuno con un arco tenuto di lato.",
+    "Circa sette stanno sul terreno in basso a sinistra, circa dodici su quello centrale e circa otto su quello a destra.",
+    "I terreni sopra di loro sono vuoti.",
+    "Lungo il bordo superiore crescono file di morbide piante frondose verde acqua, con un ciuffo di foglie verde acqua più scuro tagliato all'angolo in alto a destra.",
+    "Il resto del suolo è fatto di ciottoli nudi blu e verde acqua.",
+    "La luce è fredda e calma."
+  ],
+  "Challenge_Farmlands": [
+    "Un regno agricolo in una pineta, visto dall'alto in diagonale, su una griglia di terreni a forma di rombo tracciata in bianco.",
+    "All'angolo sinistro sorge un piccolo castello di pietra grigia con una bandiera e le cime delle torri azzurro chiaro.",
+    "Cinque terreni sono fattorie, disposte a croce: una in alto, tre al centro e una in basso.",
+    "Ognuna è un campo grigio-blu scuro con file di colture verdi, basse torri scure con tetti azzurro chiaro agli angoli e una rimessa scura sul retro.",
+    "Pini verde scuro stanno tutto intorno.",
+    "La luce è fredda e verde."
+  ],
+  "Challenge_FeebleArmy": [
+    "Una griglia di terreni a forma di rombo su un tratto di pavimentazione di pietra lilla chiaro, vista dall'alto in diagonale, con erba viola tutto intorno.",
+    "Al centro sorge un piccolo castello viola scuro con tre torri sormontate da cupole scure a forma di cipolla.",
+    "Sui quattro terreni ai suoi angoli stanno folle di piccole figure blu scuro, circa venticinque su ciascuno.",
+    "Gli altri terreni sono vuoti, e la pavimentazione è screpolata e spezzata ai bordi.",
+    "Due ciuffi di foglie blu con fiori rosa chiaro crescono agli angoli in alto, e piccoli germogli arricciati verde acqua e rossi punteggiano l'erba.",
+    "La luce è morbida e viola."
+  ],
+  "Challenge_Fugitive": [
+    "Una vista ravvicinata di sabbia dorata con un lungo muro di pietra e due contatori di gioco in alto a sinistra.",
+    "In alto a sinistra, una piccola gemma arancione a forma di rombo sta accanto al numero bianco 930.",
+    "Sotto di essa c'è una moneta rotonda verde acqua segnata da un simbolo del dollaro, con una piccola etichetta nera che dice 9x.",
+    "In tutta la metà inferiore, un muro di pietra con aperture ad arco scure e un camminamento muschioso in cima va dal basso a sinistra fino al bordo destro.",
+    "Sotto il muro, in basso a destra, una mano marrone con strisce verdi sporge dalla sabbia.",
+    "La luce è calda e crepuscolare."
+  ],
+  "Challenge_Furnaces": [
+    "Un regno affollato in una pineta, visto dall'alto in diagonale, dentro una recinzione a forma di rombo di pali di legno rosso scuro.",
+    "Un piccolo castello di pietra grigia con una bandiera sorge vicino al centro dei suoi nove terreni.",
+    "Attorno ad esso stanno due edifici bassi e tozzi verde acqua scuro con un teschio bianco sulla facciata, un'alta torre blu scuro con finestre blu luminose, due capanne blu scuro con il tetto a punta e un edificio scuro ad arco.",
+    "A destra e in basso stanno due piccole capanne rosso scuro, ciascuna accanto a una pila di tronchi e a pali di legno chiaro appuntiti.",
+    "Pini stanno dentro e fuori la recinzione.",
+    "La luce è fredda e verde."
+  ],
+  "Challenge_Futurists": [
+    "Un piccolo regno su un'ampia piattaforma di assi rosa chiaro a righe, posata nel deserto arancione e vista dall'alto in diagonale.",
+    "Una griglia di nove terreni a forma di rombo, con il contorno verde acqua scuro, copre la piattaforma.",
+    "Sul terreno centrale sorge un edificio rotondo marrone scuro con la cima a punta, una breve torre rotonda su ciascun lato e linee color crema luminose sul davanti.",
+    "I terreni in alto, in basso, a sinistra e a destra contengono ciascuno due casse verdi con il coperchio giallo accanto a quello che sembra un imbuto bianco con una tesa scura.",
+    "I terreni agli angoli sono vuoti.",
+    "Rocce marroni sono sparse sulla sabbia.",
+    "La luce è calda e arancione."
+  ],
+  "Challenge_Gigantafield": [
+    "Una griglia di nove terreni a forma di rombo su una pavimentazione di pietra lilla chiaro, vista dall'alto in diagonale, con erba viola attorno.",
+    "A sinistra sorge un piccolo castello viola scuro con torri sottili sormontate da cupole scure a forma di cipolla.",
+    "Accanto ad esso si affollano circa cinquanta piccole figure blu scuro.",
+    "Il terreno centrale contiene un ampio cumulo rosso a scacchi di rosso acceso e rosso scuro, che supera i bordi del terreno, con aperture nere e costole rosso scuro attorno alla base.",
+    "Alla sua destra, un sostegno viola scuro regge una sfera rotonda blu scuro.",
+    "Ciuffi di foglie blu con fiori rosa crescono nell'erba sopra.",
+    "La luce è morbida e viola."
+  ],
+  "Challenge_Goats": [
+    "Una griglia di nove terreni a forma di rombo su sabbia dorata, vista dall'alto in diagonale e tracciata con sottili linee verde acqua scuro.",
+    "Sul terreno a sinistra sorge un edificio marrone scuro con rifiniture dorate e un portale ad arco dorato.",
+    "Altri tre terreni, in alto a destra, in basso a sinistra e in basso a destra, contengono ciascuno circa dodici piccoli animali rossi a quattro zampe in fila.",
+    "Il resto della griglia è sabbia vuota.",
+    "La sabbia è segnata tutto intorno da linee ondulate arancioni.",
+    "Una roccia marrone muschiosa giace in alto a sinistra, con l'angolo di una struttura marrone scuro sul bordo in alto a sinistra.",
+    "La luce è calda e dorata."
+  ],
+  "Challenge_GreatLibrary": [
+    "Una griglia di nove terreni a forma di rombo su una pavimentazione di pietra lilla chiaro, vista dall'alto in diagonale, con erba viola attorno.",
+    "Sul terreno a sinistra sorge un piccolo castello viola scuro con tre torri sormontate da cupole scure a forma di cipolla.",
+    "Altri tre terreni contengono alte librerie di legno rosso scuro su pavimenti rosa.",
+    "In alto a destra, due pareti di scaffali si incontrano ad angolo attorno a un tappeto rosa decorato.",
+    "In basso a sinistra, due scaffali formano una L, e in basso a destra quattro scaffali bassi stanno in cerchio.",
+    "Germogli arricciati verde acqua e rossi e grandi cristalli verde acqua punteggiano l'erba sopra.",
+    "La luce è morbida e viola."
+  ],
+  "Challenge_GreedRevolt": [
+    "Due eserciti uno di fronte all'altro su sabbia dorata, visti dall'alto in diagonale.",
+    "A sinistra sta un blocco di alcune centinaia di piccoli soldati marroni in file serrate.",
+    "A destra, un grande gigante grigio con la testa calva e il petto nudo emerge da una pozza nera, con le braccia spalancate.",
+    "Circa duecento piccoli soldati grigio scuro si affollano in file sotto di lui.",
+    "Una roccia marrone muschiosa giace tra gli eserciti.",
+    "Linee ondulate arancioni segnano la sabbia, parte di un muro beige con un'apertura ad arco sta in alto a destra, e una mano marrone sporge in basso a sinistra.",
+    "La luce è calda e dorata."
+  ],
+  "Challenge_GreedTotalWar": [
+    "Due eserciti uno di fronte all'altro su sabbia dorata, visti dall'alto in diagonale.",
+    "In alto a sinistra sta un blocco di alcune centinaia di piccoli soldati marroni in file serrate.",
+    "In basso a destra si estende un esercito molto più grande, in lunghe fasce diagonali di soldati, cavalieri e bestie, ogni fascia di un solo colore.",
+    "Dall'alto a destra al basso a sinistra, le fasce sono grigia, rosso scuro, marrone, gialla, verde, verde acqua, blu, blu scuro, viola e magenta.",
+    "Una roccia marrone muschiosa giace tra gli eserciti.",
+    "Linee ondulate arancioni segnano la sabbia, e parte di un muro beige sta in alto a destra.",
+    "La luce è calda e dorata."
+  ],
+  "Challenge_HuntingGame": [
+    "Un piccolo regno in una radura di una foresta verde, visto dall'alto in diagonale, su una griglia a rombi di terreni segnata da sottili linee bianche.",
+    "Vicino al lato sinistro, un terreno contiene un piccolo castello di pietra grigio-blu con finestre blu luminose e un sottile palo in cima.",
+    "Circa otto terreni sono coperti da aiuole rialzate di cespugli verdi.",
+    "Due a destra hanno fiori gialli, e uno in basso a sinistra ha un bagliore ciano al centro.",
+    "Gli altri sono erba nuda.",
+    "Pini verde scuro stanno attorno alla griglia, e un muro di pietra grigia corre lungo il bordo superiore.",
+    "La luce è fredda e verde."
+  ],
+  "Challenge_Imperium": [
+    "Un grande regno su terra rosso-marrone, visto dall'alto in diagonale, con una griglia a rombi di circa due dozzine di terreni che si estende oltre entrambi i lati.",
+    "Ogni terreno è pieno di piccoli soldati neri segnati di rosso, in file serrate.",
+    "I terreni in alto e in basso contengono figure rosso scuro più alte con la sommità a punte.",
+    "Sul terreno centrale sorge una torre rosso scuro con due ordini di tetti curvi.",
+    "Alberi scuri contorti, striati di rosso acceso, stanno in alto e agli angoli in basso.",
+    "Punte rosse curve salgono dal suolo in alto a destra.",
+    "La luce è fioca e rossa."
+  ],
+  "Challenge_Incantation": [
+    "Un piccolo regno su una griglia a rombi di terreni lastricati di pietra lilla chiaro, visto dall'alto in diagonale, circondato da erba viola-blu.",
+    "In alto a sinistra sorge un castello viola scuro con torri a punta, tra due muri d'angolo di legno rosso-marrone.",
+    "Alla sua destra, un terreno contiene circa quaranta lancieri blu, e un terreno davanti circa venti altri.",
+    "In basso corre una fila di quattro carte tagliate.",
+    "Una blu dice Fros, con una luna crescente chiara, e una rossa dice Carna, con una faccia rossa.",
+    "Una marrone dice Precis, con un occhio cerchiato, e una viola mostra parte di una figura bianca."
+  ],
+  "Challenge_Infertility": [
+    "Un piccolo regno su un deserto arancione, visto dall'alto in diagonale, con una griglia a rombi di terreni su un tratto di suolo rosa-marrone a righe.",
+    "Sul terreno centrale sorge un edificio rotondo marrone scuro con la cima color crema luminosa e piccoli serbatoi su ciascun lato.",
+    "Circa dieci terreni lungo il bordo della griglia contengono ciascuno un baccello rotondo arancione su tre sottili gambe nere.",
+    "I terreni tra di essi sono nudi.",
+    "Rocce marroni punteggiano la sabbia, con un mucchio di massi in alto a destra.",
+    "La luce è calda e velata."
+  ],
+  "Challenge_Landfill": [
+    "Un piccolo regno su un deserto arancione, visto dall'alto in diagonale, con una griglia a rombi di terreni su un tratto di suolo rosa-marrone a righe.",
+    "A sinistra del centro sorge un alto edificio marrone scuro a due ordini con rifiniture color crema.",
+    "In cima ad esso sta un barattolo di vetro con il coperchio scuro, che contiene pezzi marroni.",
+    "Altri sette barattoli simili stanno sui terreni attorno, tre di essi tagliati dal bordo sinistro, ciascuno su una base scura con manici arricciati.",
+    "Rocce marroni punteggiano la sabbia, con un mucchio di massi in alto a destra.",
+    "La luce è calda e velata."
+  ],
+  "Challenge_LastStand": [
+    "Un pavimento viola con un motivo a rombi, visto dall'alto in diagonale, con una colonna di distintivi rotondi colorati lungo il lato sinistro.",
+    "Ogni distintivo ha un'etichetta nera che dice 2x.",
+    "Dall'alto al basso sono viola, dorato con un ricciolo, rosso con un teschio chiaro, verde con file di minuscole figure, grigio scuro con una torre chiara, azzurro chiaro e arancione.",
+    "Dietro di loro sta una scatola viola scuro con il contorno rosa e verde acqua luminoso.",
+    "Due strette pietre viola scuro stanno sul pavimento, ciascuna con una cavità dal bordo rosa sulla faccia.",
+    "Un muro scuro scende in basso a sinistra, e la luce è fioca e viola."
+  ],
+  "Challenge_Minefield": [
+    "Un piccolo regno su un suolo grigio piatto, visto dall'alto in diagonale, con parte di una griglia a rombi di terreni in alto a sinistra.",
+    "Due terreni contengono ciascuno circa venti piccoli soldati neri con le braccia aperte.",
+    "Gli altri terreni sono nudi.",
+    "Una larga scia di circa settanta piccoli dischi bianchi con il centro scuro, probabilmente mine, va dal basso a sinistra verso il bordo destro, fitta nel mezzo e sparsa alle estremità.",
+    "Un cratere bruciato con un masso scuro dentro giace in basso a sinistra, e alcune rocce scure stanno in alto a destra e in basso.",
+    "La luce è piatta e grigia."
+  ],
+  "Challenge_Mycotocracy": [
+    "Un piccolo regno su un suolo muschioso verde-azzurro chiaro, visto dall'alto in diagonale, con una griglia a rombi di terreni segnata da sottili linee bianche.",
+    "Sul terreno centrale sta una creatura verde scuro con una testa lobata verde acceso e radici scure arricciate.",
+    "I terreni in alto e in basso contengono ciascuno tre grandi funghi verdi.",
+    "Quattro terreni attorno al centro contengono ciascuno un fungo di media grandezza e tre minuscoli.",
+    "Grandi funghi verdi stanno all'estrema sinistra e all'estrema destra, tagliati dai bordi.",
+    "Erba verde scuro e un tronco d'albero con facce chiare corrono lungo la parte alta, e la luce è fredda e verde-azzurra."
+  ],
+  "Challenge_NatureRevolt": [
+    "Due eserciti uno di fronte all'altro su un suolo muschioso verde-azzurro chiaro, visti dall'alto in diagonale.",
+    "In alto a sinistra sta un esercito verde di alcune centinaia in file diagonali, con figure alte e sottili dietro e bestie a quattro zampe davanti.",
+    "A destra sta un esercito grigio scuro di bestie e soldati in lunghe file diagonali.",
+    "Davanti ad esso cammina un grande gigante grigio scuro con la parte superiore larga e bitorzoluta e gambe grosse.",
+    "Alberi con facce chiare sul tronco stanno in alto sopra circa venti piccoli funghi chiari, e alberi con la chioma verde stanno in basso.",
+    "La luce è fredda e verde-azzurra."
+  ],
+  "Challenge_NatureTotalWar": [
+    "Due eserciti uno di fronte all'altro su un suolo muschioso verde-azzurro chiaro, visti dall'alto in diagonale.",
+    "In alto a sinistra sta un esercito verde di alcune centinaia in file diagonali, con figure alte e sottili dietro e bestie a quattro zampe davanti.",
+    "In basso a destra si estende un esercito molto più grande in lunghe fasce diagonali, ogni fascia di un solo colore.",
+    "Dall'alto a destra al basso a sinistra, le fasce sono grigia, rosso scuro, marrone, gialla, verde, verde acqua, blu, blu scuro, viola e magenta.",
+    "Alberi con facce chiare sul tronco stanno in alto sopra circa venti piccoli funghi chiari.",
+    "La luce è fredda e verde-azzurra."
+  ],
+  "Challenge_Necropolis": [
+    "Un regno cimitero su terra rosso-marrone, visto dall'alto in diagonale, con una griglia a rombi di circa una dozzina di terreni circondati da sottili recinzioni di legno scuro.",
+    "All'angolo sinistro sorge una torre rosso scuro con due ordini di tetti curvi e una bandiera in cima.",
+    "Quattro terreni contengono ciascuno circa sei lapidi rosse arrotondate in file.",
+    "I terreni tra di essi contengono croci di legno scuro avvolte in stoffa rossa, con piccoli germogli rossi.",
+    "Alberi scuri contorti striati di rosso stanno in alto e in basso, e punte rosse curve salgono vicino alla parte alta.",
+    "La luce è fioca e rossa."
+  ],
+  "Challenge_NomadsRevolt": [
+    "Due eserciti uno di fronte all'altro su una pianura pallida e gelata, visti dall'alto in diagonale.",
+    "In alto a sinistra sta un esercito blu di circa duecento piccoli soldati in file diagonali.",
+    "Sopra di esso vola un grande drago blu con ali lunghe e larghe e una coda frastagliata.",
+    "A destra sta un esercito scuro in lunghe file diagonali.",
+    "Davanti ad esso sta una grande bestia grigia e nera su due zampe, con punte lungo la schiena e una coda pesante.",
+    "Un masso scuro giace vicino alla parte alta.",
+    "Piccole macchioline bianche fluttuano nell'aria, e la luce è fredda e azzurro pallido."
+  ],
+  "Challenge_NomadsTotalWar": [
+    "Due eserciti uno di fronte all'altro su una pianura pallida e gelata, visti dall'alto in diagonale.",
+    "In alto a sinistra sta un esercito blu di circa duecento piccoli soldati in file diagonali.",
+    "Sopra di esso vola un grande drago blu con ali lunghe e larghe e una coda frastagliata.",
+    "In basso a destra si estende un esercito molto più grande in lunghe fasce diagonali, ogni fascia di un solo colore.",
+    "Dall'alto a destra al basso a sinistra, le fasce sono grigia, rosso scuro, marrone, gialla, verde, verde acqua, blu, blu scuro, viola e magenta.",
+    "Piccole macchioline bianche fluttuano nell'aria, e la luce è fredda e azzurro pallido."
+  ],
+  "Challenge_Northlands": [
+    "Due eserciti uno di fronte all'altro su un campo viola-blu scuro, visti dall'alto in diagonale.",
+    "In alto a sinistra sta un esercito di piccoli soldati blu marino scuro in circa una dozzina di file diagonali.",
+    "In basso a destra sta un esercito più grande di soldati blu acceso e bestie a quattro zampe in lunghe file, più fitte davanti.",
+    "Una pavimentazione lilla chiaro occupa l'angolo in alto a sinistra.",
+    "Un alto gruppo di cristalli blu acceso sta in alto a destra, e piante arricciate verde acqua punteggiano l'erba.",
+    "La luce è fioca e fredda, in blu intenso e viola."
+  ],
+  "Challenge_NothingRevolt": [
+    "Due eserciti uno di fronte all'altro su un prato verde, visti dall'alto in diagonale.",
+    "In alto a sinistra sta un esercito grigio-azzurro in file diagonali, con piccoli arcieri dietro e grandi portascudi squadrati davanti.",
+    "A destra una fitta folla di soldati grigio scuro riempie il bordo.",
+    "Davanti ad essa sta un grande cavaliere nero con un elmo cornuto con due fessure bianche per gli occhi, che alza una spada larga.",
+    "Pini verde scuro stanno lungo il bordo superiore e quello inferiore.",
+    "La luce è morbida e verde."
+  ],
+  "Challenge_NothingTotalWar": [
+    "Due eserciti uno di fronte all'altro su un prato verde, visti dall'alto in diagonale.",
+    "In alto a sinistra sta un esercito grigio-azzurro in file diagonali, con piccoli arcieri dietro e grandi portascudi squadrati davanti.",
+    "In basso a destra si estende un esercito molto più grande in lunghe fasce diagonali, ogni fascia di un solo colore.",
+    "Dall'alto a destra al basso a sinistra, le fasce sono grigia, rosso scuro, marrone, gialla, verde, verde acqua, blu, blu scuro, viola e magenta.",
+    "Pini verde scuro stanno lungo il bordo superiore e quello inferiore.",
+    "La luce è morbida e verde."
+  ],
+  "Challenge_Nowhereland": [
+    "Due eserciti uno di fronte all'altro su una pianura pallida e gelata, visti dall'alto in diagonale.",
+    "In alto a sinistra sta un esercito blu di circa centocinquanta piccoli soldati in file diagonali, ciascuno con entrambe le braccia alzate.",
+    "In basso a destra sta un esercito verde acqua scuro molto più grande, ammassato in una fitta folla a forma di rombo con file ordinate sul retro.",
+    "Un masso scuro giace in alto a destra, e l'angolo di un tetto di legno marrone si vede in alto a sinistra.",
+    "Piccole macchioline bianche fluttuano nell'aria, e la luce è fredda e azzurro pallido."
+  ],
+  "Challenge_Overproduction": [
+    "Una vista ravvicinata di un suolo ruvido arancione-marrone, visto dall'alto in diagonale.",
+    "A sinistra del centro sta quella che sembra un'alta gru marrone su una base quadrata a gradoni.",
+    "Il suo braccio sale, si piega verso destra e termina in un artiglio ad uncino rivolto verso il basso.",
+    "Un sentiero chiaro a righe corre in diagonale sotto di essa.",
+    "Un mucchio di tubi marroni rotondi giace sul sentiero a destra, e una pila di blocchi di pietra spezzati sta in basso a destra.",
+    "In alto a sinistra c'è un distintivo rotondo viola scuro con tre dadi rosa, uno grande e due piccoli.",
+    "La luce è calda e marrone."
+  ],
+  "Challenge_ProgressBad": [
+    "Due eserciti uno di fronte all'altro su un suolo muschioso verde-azzurro chiaro, visti dall'alto in diagonale.",
+    "In alto a sinistra sta un esercito verde in file diagonali, con figure alte e sottili dietro e bestie a quattro zampe davanti.",
+    "In basso a destra sta un esercito beige in un fitto blocco di figure rotonde e accovacciate.",
+    "Davanti ad esso corrono file di soldati beige sottili che reggono lunghi fucili scuri.",
+    "Un albero con facce chiare sul tronco sta in alto, e alberi con la chioma verde stanno in basso.",
+    "La luce è fredda e verde-azzurra."
+  ],
+  "Challenge_ProgressRevolt": [
+    "Due eserciti uno di fronte all'altro su un deserto arancione, visti dall'alto in diagonale.",
+    "A sinistra sorge un edificio marrone scuro con il tetto a punta, rifiniture color crema e torri agli angoli.",
+    "Accanto ad esso sta un esercito beige in file diagonali di soldati sdraiati con lunghi fucili, figure rotonde accovacciate e piccole figure nere.",
+    "In basso a destra sta un esercito nero in lunghe file diagonali.",
+    "Davanti ad esso sta una grande macchina nera su due grosse gambe, con una piastra bianca rotonda sul petto.",
+    "Un mucchio di tubi marroni rotondi sta in alto a destra, e la luce è calda e velata."
+  ],
+  "Challenge_ProgressTotalWar": [
+    "Due eserciti uno di fronte all'altro su un deserto arancione, visti dall'alto in diagonale.",
+    "In alto a sinistra sorge un edificio marrone scuro con il tetto a punta, rifiniture color crema e torri agli angoli.",
+    "Accanto ad esso sta un esercito beige in file diagonali di soldati sdraiati con lunghi fucili e figure rotonde accovacciate.",
+    "In basso a destra si estende un esercito molto più grande in lunghe fasce diagonali, ogni fascia di un solo colore.",
+    "Dall'alto a destra al basso a sinistra, le fasce sono grigia, rosso scuro, marrone, gialla, verde, verde acqua, blu, blu scuro, viola e magenta.",
+    "La luce è calda e velata."
+  ],
+  "Challenge_Replication": [
+    "Un piccolo regno su un suolo muschioso verde-azzurro chiaro, visto dall'alto in diagonale, con una griglia a rombi di terreni segnata da sottili linee bianche.",
+    "Sul terreno centrale sta una creatura verde scuro con una testa lobata verde acceso e radici scure arricciate.",
+    "Quattro terreni attorno ad essa contengono truppe rosso acceso: sette piccole creature rotonde, probabilmente slime, in alto a sinistra, sei figure massicce in alto a destra, circa dodici bestie a quattro zampe in basso a sinistra e sette soldati rossi e neri in basso a destra.",
+    "I terreni esterni sono coperti da aiuole rialzate di cespugli verdi.",
+    "La luce è fredda e verde-azzurra."
+  ],
+  "Challenge_Restructuring": [
+    "Un piccolo regno su una piattaforma quadrata rialzata di suolo grigio, visto dall'alto in diagonale, tutto in grigio, crema e marrone scuro.",
+    "Un muro di mattoni scuri scende lungo i suoi due bordi anteriori.",
+    "Sulla griglia stanno una porta fortificata di pietra color crema in alto, una torre quadrata di mattoni, due mucchi di blocchi di pietra e una struttura di travi incrociate.",
+    "Un terreno a destra contiene circa trenta soldati scuri, e un altro circa dieci figure sottili.",
+    "Una figura viola con il cappuccio è tagliata dal bordo sinistro.",
+    "In basso corre una fila di tre carte grigie intitolate Earthworks, ciascuna con una crepa frastagliata color crema che attraversa roccia scura."
+  ],
+  "Challenge_Ridge": [
+    "Un regno su un prato verde, visto dall'alto in diagonale, dove la maggior parte della griglia a rombi di terreni è sprofondata in profonde fosse quadrate e scure.",
+    "Una sola striscia dritta di quattro terreni resta a livello del suolo, e va dal lato sinistro verso il basso a destra.",
+    "Sul suo terreno più a sinistra sorge un piccolo castello di pietra grigio-blu con finestre blu luminose e un sottile palo in cima.",
+    "Pini verde scuro stanno fitti in basso e in alto, con muri di pietra grigia agli angoli in alto.",
+    "La luce è fredda e verde."
+  ],
+  "Challenge_Riots": [
+    "Un piccolo regno su una pianura pallida e gelata, visto dall'alto in diagonale, con una griglia a rombi di terreni segnata da sottili linee scure.",
+    "Cinque terreni contengono piccole truppe blu.",
+    "In alto a sinistra circa trentacinque soldati con bastoni biforcuti si affollano insieme, e in alto a destra ce ne sono circa diciotto altri.",
+    "Il terreno centrale contiene circa nove cavalieri, e ciascun terreno in basso contiene circa otto arcieri.",
+    "Lastre di pietra scura con spirali incise giacciono attorno alla griglia.",
+    "Piccole macchioline bianche fluttuano nell'aria, e la luce è fredda e azzurro pallido."
+  ],
+  "Challenge_Rite": [
+    "Un regno di nove terreni su una pavimentazione di pietra chiara, visto dall'alto in diagonale, con erba viola scuro attorno.",
+    "In alto sta una breve torre rossa, e al centro un piedistallo viola scuro regge una sfera blu.",
+    "In alto a sinistra si alza un castello viola scuro con torri a punta, e in alto a destra stanno quattro piastrelle verdi luminose.",
+    "Un forte arancione sta a destra, e un edificio verde acqua su sottili pali in basso a sinistra.",
+    "Tre terreni contengono piccole figure scure, da circa quindici a quaranta ciascuno.",
+    "Cristalli blu stanno vicino alla parte alta, e la luce è fredda e fioca."
+  ],
+  "Challenge_RootsAndVeins": [
+    "Due grandi eserciti uno di fronte all'altro su una terra nuda rosso-marrone, visti dall'alto in diagonale.",
+    "In alto a sinistra, ben più di cento piccole figure nere con i bordi rossi stanno in lunghe file oblique.",
+    "In basso a destra sta un esercito verde in lunghe file di creature verdi basse e bitorzolute, con figure alte e sottili verde scuro lungo il bordo in basso a destra.",
+    "Alberi contorti senza foglie, con i tronchi scuri striati di rosso acceso, stanno in alto a sinistra e vicino al fondo.",
+    "Macchie rosso scuro giacciono agli angoli in alto a destra e in basso a sinistra.",
+    "La luce è calda e rossastra."
+  ],
+  "Challenge_RoyalGuard": [
+    "Un piccolo regno su un prato verde, visto dall'alto in diagonale, con i suoi nove terreni delimitati a rombo da sottili linee bianche.",
+    "All'angolo in alto sorge un castello grigio scuro con un cortile murato e una torre quadrata che porta una piccola bandiera.",
+    "In basso a sinistra rispetto ad esso stanno quattro piastrelle grigie tra due brevi pali.",
+    "Il terreno centrale contiene un fitto blocco di circa trenta soldati grigi con scudi quadrati.",
+    "Sotto le piastrelle sta un'incudine scura su un sostegno, con un attrezzo dalla testa bianca posato su ciascun lato.",
+    "Gli altri terreni sono vuoti.",
+    "Pini verde scuro stanno tutto intorno, e la luce è fredda e verde-azzurra."
+  ],
+  "Challenge_RubbleKingdom": [
+    "Un regno di nove terreni su una pianura gelata, visto dall'alto in diagonale, con i terreni delimitati a rombo da sottili linee verde scuro.",
+    "Otto terreni contengono ciascuno un mucchio di pietra spezzata, azzurro chiaro con crepe blu scuro.",
+    "Il terreno centrale contiene sei piccoli cavalieri blu a cavallo, che portano lunghe lance.",
+    "Attorno ai terreni il suolo è grigio-azzurro chiaro.",
+    "Grandi massi grigio-verde scuro con spirali incise stanno in alto a sinistra, in alto a destra, a sinistra e in basso a sinistra.",
+    "Piccole macchioline chiare di neve stanno sospese nell'aria, e la luce è fredda e pallida."
+  ],
+  "Challenge_RushHour": [
+    "Un regno su un pavimento di piastrelle viola chiaro, visto dall'alto in diagonale, con i suoi nove terreni delimitati da sottili linee verde scuro.",
+    "All'angolo sinistro sorge un edificio quadrato rosa con la cima aperta e un ingranaggio bianco rotondo su ogni parete anteriore.",
+    "Sotto di esso sta una macchina marrone scuro a forma di botte su piccole ruote bianche.",
+    "Al centro poggia una macchina bassa verde acqua scuro con un pannello di vetro in cima e un piccolo teschio bianco sul davanti.",
+    "Due terreni a destra contengono truppe viola, circa venticinque figure tozze e trenta sottili.",
+    "La luce è morbida e uniforme, in viola e lilla."
+  ],
+  "Challenge_SalvationDay": [
+    "Un'ampia griglia di terreni quadrati su una pianura gelata, vista dall'alto in diagonale, dove la maggior parte dei terreni sono profonde fosse marrone scuro.",
+    "Tra le fosse, una striscia a zigzag di circa otto terreni chiari e a livello va dall'alto a sinistra verso il basso a destra.",
+    "Vicino al suo centro stanno circa trenta piccole figure blu con le braccia alzate.",
+    "Alla sua estremità in basso, un fitto blocco di circa ottanta figure blu riempie un terreno.",
+    "Massi grigio-verde scuro con spirali incise giacciono in alto a destra e in basso a sinistra.",
+    "Macchioline bianche di neve fluttuano su tutto, e la luce è fredda e pallida."
+  ],
+  "Challenge_Sanctum": [
+    "Un piccolo gruppo di edifici rossi su terra nuda rosso-marrone, visto dall'alto in diagonale, su una griglia di terreni segnata da sottili linee bianche.",
+    "Al centro sorge una pagoda rosso scuro con due ordini di tetti i cui angoli si arricciano verso l'alto.",
+    "Quattro santuari stanno attorno ad essa, uno per lato.",
+    "Ciascuno è una piattaforma quadrata con la cima arancione segnata da una stella chiara e da un anello, con una piccola candela a ogni angolo.",
+    "Due stanno su alte basi rosso scuro, e due sono bassi e piatti.",
+    "Alberi contorti senza foglie, striati di rosso acceso, stanno in alto e in basso, e la luce è calda e rossastra."
+  ],
+  "Challenge_ShoppingSpree": [
+    "Una grande carta da gioco appesa a due catene, tutto in sfumature di oro e marrone scuro.",
+    "La carta è un fante di quadri, con una J e un quadro in due dei suoi angoli.",
+    "Su di essa sta una figura con una lunga veste ampia con il cappuccio, il viso quasi del tutto in ombra.",
+    "Sulle spalle porta un lungo fagotto arrotolato, con una spirale visibile all'estremità destra.",
+    "Un mucchio di sacchi chiari e bitorzoluti con macchie rotonde scure sta sopra il fagotto.",
+    "Piccole bottiglie e borselli pendono da cordoncini sul suo lato destro.",
+    "Il muro dietro è oro scuro e punteggiato, e la luce è fioca e calda."
+  ],
+  "Challenge_Siege": [
+    "Una vista ravvicinata di un suolo grigio chiaro e polveroso con un solo palo corto e rotondo al centro.",
+    "Il palo è grigio scuro, con piccole scheggiature e tacche chiare sui lati.",
+    "La sua cima piatta è grigio chiaro, attraversata da due linee scure a X.",
+    "Non si vedono terreni né linee di griglia.",
+    "Nella parte alta giace un mucchio di grandi massi arrotondati, piatti in cima e a fasce grigio scuro e marroni.",
+    "Il suolo è striato da deboli segni più scuri.",
+    "I colori sono sbiaditi fino a un grigio quasi uniforme, e la luce è fioca e piatta."
+  ],
+  "Challenge_Slaughterhouse": [
+    "Un regno su terra nuda rosso-marrone, visto dall'alto in diagonale, su un'ampia griglia di terreni segnata da sottili linee bianche.",
+    "Una piccola pagoda rosso scuro con tetti a più ordini sorge da sola al centro, con terreni vuoti attorno.",
+    "Dieci tini rotondi rossi stanno in cerchio lungo il bordo della griglia: piccoli in alto e in basso, medi in mezzo, e grandi e bitorzoluti sui lati, con portelli rotondi che brillano di giallo.",
+    "Una piccola figura rosso scuro con la faccia da teschio sta in alto a sinistra.",
+    "Alberi contorti senza foglie, striati di rosso, stanno in alto e in basso, e la luce è calda e rossastra."
+  ],
+  "Challenge_SlimeRanch": [
+    "Una vista ravvicinata di alcuni grandi terreni su un suolo blu-verde acqua, visti dall'alto in diagonale, delimitati da sottili linee bianche.",
+    "Il terreno in alto a sinistra contiene una creatura verde scuro con una testa rotonda a quattro lobi di un verde acceso luminoso e un groviglio di sottili arti sotto.",
+    "Sul terreno centrale stanno sei piccole creature rosa arrotondate, probabilmente slime.",
+    "Tre terreni, in alto a destra, in basso a sinistra e in basso a destra, sono coperti da cumuli rialzati di muschio verde acceso.",
+    "Foglie verdi pendono lungo il bordo superiore.",
+    "La luce è fredda e morbida."
+  ],
+  "Challenge_SpellsRevolt": [
+    "Due eserciti uno di fronte all'altro su un campo viola-blu scuro di notte, visti dall'alto in diagonale.",
+    "In alto a sinistra, circa cento piccoli soldati blu stanno in lunghe file oblique.",
+    "In basso a destra, un esercito ancora più grande di figure grigie sta ammassato in file.",
+    "Davanti ad esso, una grande figura grigia con un cappello largo e a punta si sporge in avanti su lunghe gambe sottili, tendendo un bastone con in cima una luce bianca luminosa.",
+    "Una pavimentazione chiara si vede all'angolo in alto a sinistra, e cristalli blu acceso stanno in alto a destra e lungo il fondo.",
+    "La luce è fioca e fredda."
+  ],
+  "Challenge_SpellsTotalWar": [
+    "Due eserciti uno di fronte all'altro su un campo viola-blu scuro di notte, visti dall'alto in diagonale.",
+    "In alto a sinistra, circa cento piccoli soldati blu stanno in lunghe file oblique.",
+    "Di fronte a loro, nella metà inferiore, sta una schiera molto più grande di diverse centinaia di figure, ammassate in file e raggruppate per colore.",
+    "Dal bordo destro verso il basso a sinistra, i gruppi sono grigio, rosso e nero, arancione, giallo, verde, blu, viola scuro e magenta.",
+    "Una pavimentazione chiara si vede all'angolo in alto a sinistra, e cristalli blu acceso stanno in alto a destra e lungo il fondo.",
+    "La luce è fioca e fredda."
+  ],
+  "Challenge_Spired": [
+    "Un piccolo regno su una pavimentazione di pietra chiara, visto dall'alto in diagonale, con i terreni delimitati a rombo da sottili linee bianche.",
+    "Al centro sorge un castello viola scuro con un'alta e sottile torre centrale circondata da cinque torri a punta più basse.",
+    "Quattro piedistalli viola scuro stanno attorno ad esso, uno a ciascun angolo del rombo, ognuno con sopra una sfera rotonda blu scuro.",
+    "Quello in alto è il più grande e quello in basso il più piccolo.",
+    "Gli altri terreni sono vuoti.",
+    "Erba blu-viola scuro circonda la pavimentazione, con cristalli blu acceso agli angoli in alto.",
+    "La luce è fredda e fioca."
+  ],
+  "Challenge_StoneRevolt": [
+    "Due eserciti uno di fronte all'altro su un suolo grigio chiaro e polveroso, visti dall'alto in diagonale.",
+    "In alto a sinistra sta un esercito marrone scuro: sei lunghe file di figure unite da pali con punte, e circa quaranta figure basse in file accanto a loro.",
+    "Pali di pietra rotondi e due torri squadrate rosso-marrone scuro stanno in mezzo a loro.",
+    "In basso a destra, un esercito grigio di ben più di cento figure si ammassa in file.",
+    "Davanti ad esso sta accovacciata una grande creatura fatta di blocchi di pietra grigia, con pugni pesanti.",
+    "Massi scuri giacciono in alto, e i colori sono sbiaditi fino a un grigio quasi uniforme."
+  ],
+  "Challenge_StoneTotalWar": [
+    "Due eserciti uno di fronte all'altro su un suolo grigio chiaro e polveroso, visti dall'alto in diagonale.",
+    "In alto a sinistra sta un esercito marrone scuro: sei lunghe file di figure unite da pali con punte, e circa quaranta figure basse in file accanto a loro.",
+    "Pali di pietra rotondi e due torri squadrate rosso-marrone scuro stanno in mezzo a loro.",
+    "Di fronte a loro, nella metà inferiore, sta una schiera molto più grande di diverse centinaia di figure, ammassate in file e raggruppate per colore.",
+    "Dal bordo destro verso il basso a sinistra, i gruppi sono grigio, rosso e nero, arancione, giallo, verde, blu, viola scuro e magenta.",
+    "La luce è piatta e grigia."
+  ],
+  "Challenge_Terraforming": [
+    "Uno sfondo blu marino scuro, appena punteggiato, con un solo distintivo rotondo vicino all'angolo in alto a sinistra.",
+    "Il distintivo è verde acqua scuro con il bordo più chiaro.",
+    "Su di esso, una larga striscia azzurro chiaro si piega ad arco partendo da sinistra.",
+    "Una piccola zona a scacchi di quadrati azzurro chiaro e verde acqua scuro sta in basso a destra della striscia.",
+    "Una piccola etichetta nera arrotondata sotto il lato destro del distintivo dice 99x in bianco.",
+    "Il resto dello spazio è vuoto e scuro, un po' più chiaro in alto.",
+    "Non si vedono terreni, edifici o truppe."
+  ],
+  "Challenge_TheWall": [
+    "Un regno su una piattaforma quadrata rialzata di suolo grigio chiaro, visto dall'alto in diagonale, con i terreni segnati da sottili linee verdi.",
+    "Alti muri di mattoni rosso-marrone scuro scendono dai suoi bordi.",
+    "Tre terreni contengono fortezze di pietra grigio scuro, ciascuna un blocco quadrato con un portale ad arco e due piccole torri rotonde accanto.",
+    "Una fortezza sta vicino alla parte alta, una a destra e una in basso a sinistra.",
+    "A sinistra del centro sorge un piccolo forte di pietra chiara con bassi muri merlati attorno a un cortile aperto.",
+    "Suolo grigio si estende oltre i muri, e i colori sono sbiaditi in grigio e rosso scuro."
+  ],
+  "Challenge_TimeRevolt": [
+    "Due eserciti uno di fronte all'altro su un pavimento di piastrelle viola chiaro a griglia fine, visti dall'alto in diagonale.",
+    "In alto a sinistra, circa cento truppe viola stanno in una folla sparsa, figure alte magenta con cappelli mescolate a figure basse, rotonde e scure.",
+    "In basso a destra, un esercito grigio sta in lunghe file oblique.",
+    "Davanti ad esso sta un grande robot grigio con un cappello a punta, due piccoli occhi, braccia pesanti e un quadrante di orologio rotondo sul petto.",
+    "Grandi cubi viola luminosi bordati di bianco stanno in alto, sul bordo destro e in basso a sinistra.",
+    "La luce è morbida e uniforme."
+  ],
+  "Challenge_TimeTotalWar": [
+    "Due eserciti uno di fronte all'altro su un pavimento di piastrelle viola chiaro a griglia fine, visti dall'alto in diagonale.",
+    "In alto a sinistra, circa cento truppe viola stanno in una folla sparsa, figure alte magenta con cappelli mescolate a figure basse, rotonde e scure.",
+    "Di fronte a loro, nella metà inferiore, sta una schiera molto più grande di diverse centinaia di figure, ammassate in file e raggruppate per colore.",
+    "Dal bordo destro verso il basso a sinistra, i gruppi sono grigio, rosso e nero, arancione, giallo, verde, blu, viola scuro e magenta.",
+    "Grandi cubi viola luminosi bordati di bianco stanno in alto e sul bordo destro."
+  ],
+  "Challenge_TimeTraveler": [
+    "Un regno su un pavimento di piastrelle viola chiaro a griglia fine, visto dall'alto in diagonale, con un'ampia griglia di terreni segnata da sottili linee bianche.",
+    "Al centro sorge un piccolo edificio quadrato viola con un quadrante di orologio rotondo su ogni parete anteriore.",
+    "Attorno ad esso, in cerchio, stanno otto alte mezzelune viola, ciascuna che sale da una bassa base scura con le due punte in alto.",
+    "Tra di esse stanno circa sedici strette cornici scure, alcune con tubi di liquido viola, e piccole frecce scure sul pavimento puntano in alto a destra.",
+    "La luce è morbida e uniforme."
+  ],
+  "Challenge_Tomeland": [
+    "Un piccolo regno su un pavimento di piastrelle viola chiaro, visto dall'alto in diagonale, con i suoi nove terreni delimitati a rombo da sottili linee bianche.",
+    "Sul terreno in alto a sinistra sorge un piccolo edificio quadrato viola con un quadrante di orologio rotondo su ogni parete anteriore.",
+    "Il terreno centrale contiene sei piccole creature rosse e tozze, e gli altri terreni sono vuoti.",
+    "In basso corre una fila di carte, tagliate ai bordi.",
+    "Due verdi dicono Clone, con una scala bianca contorta, e Procreate, con un albero bianco.",
+    "Una blu dice Swords, con una lama azzurro chiaro, e una quarta carta blu è tagliata."
+  ],
+  "Challenge_TotalDefense": [
+    "Un regno su un grande tratto a forma di rombo di suolo rosa chiaro a righe color crema, visto dall'alto in diagonale, su una pianura arancione polverosa.",
+    "I suoi terreni sono delimitati da sottili linee verdi e bianche, e la griglia esce dal bordo sinistro.",
+    "Ogni terreno visibile contiene una squadra di sei soldati beige in due file, ciascuno con uno scudo marrone scuro.",
+    "Sei squadre si vedono per intero, e due altre sono tagliate.",
+    "Sopra la squadra centrale fluttua il numero 10 in bianco.",
+    "Alcuni piccoli sassi punteggiano la pianura, e la luce è calda e brillante."
+  ],
+  "Challenge_TrebuchetValley": [
+    "Un piccolo regno su un suolo grigio chiaro e polveroso, visto dall'alto in diagonale, con i suoi nove terreni delimitati a rombo da sottili linee verdi.",
+    "Al centro sorge un piccolo forte di pietra chiara con bassi muri merlati attorno a un cortile aperto e gradini che salgono a un portone ad arco.",
+    "Quattro catapulte di legno stanno attorno ad esso, sui terreni in alto a sinistra, in alto a destra, in basso a sinistra e in basso a destra.",
+    "Ciascuna ha una lunga trave scura su un telaio verticale, con un peso chiaro appeso all'estremità sinistra.",
+    "Gli altri terreni sono vuoti, e i colori sono sbiaditi in grigio e marrone scuro."
+  ],
+  "Challenge_Unification": [
+    "Un regno su una pianura gelata, visto dall'alto in diagonale, con i suoi nove terreni delimitati da sottili linee verde scuro e tutti pieni di truppe.",
+    "Sette terreni contengono ciascuno un fitto blocco di circa trenta piccole figure scure con i bordi blu.",
+    "Il terreno in alto a destra contiene una folla più fitta di circa ottanta figure blu più chiaro.",
+    "Il terreno in basso a sinistra contiene circa otto cavalieri blu a cavallo, che portano lunghe lance.",
+    "Massi grigio-verde scuro con spirali incise giacciono attorno ai terreni.",
+    "Macchioline di neve fluttuano nell'aria, e la luce è fredda e pallida."
+  ],
+  "Challenge_Universe25": [
+    "Un regno su una pianura arancione polverosa, visto dall'alto in diagonale, con i terreni segnati da sottili linee bianche su un'ampia fascia di suolo rosa chiaro.",
+    "Quattro terreni contengono ciascuno circa dodici piccoli ratti beige con la coda sottile: uno vicino alla parte alta, due a destra e uno in basso a sinistra.",
+    "I terreni tra di loro sono vuoti.",
+    "Parte di un edificio marrone scuro si vede sul bordo sinistro, tagliata.",
+    "Un mucchio di sacchi marroni e rocce giace in alto.",
+    "La luce è calda e brillante."
+  ],
+  "Gachaland": [
+    "Un piccolo regno su un suolo grigio chiaro e polveroso, visto dall'alto in diagonale, con i suoi nove terreni delimitati a rombo da sottili linee verdi.",
+    "Al centro sorge un piccolo forte di pietra chiara con bassi muri merlati attorno a un cortile aperto.",
+    "Quattro pali vivaci stanno attorno ad esso, uno per lato.",
+    "Ciascuno è corto, arrotondato e giallo vivace, sormontato da una cupola verde punteggiata di giallo chiaro.",
+    "Sotto la cupola corrono una fascia blu scuro e una fascia color crema, entrambe che scendono a punta sul davanti.",
+    "Gli altri terreni sono vuoti, e i pali risaltano contro il suolo grigio."
+  ]
+}

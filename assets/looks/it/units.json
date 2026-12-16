@@ -1,0 +1,789 @@
+{
+  "Archer 1": [
+    "Un minuscolo arciere in piedi a sinistra, rivolto a destra, con un piccolo arco tenuto davanti a sé.",
+    "La testa è liscia e di tono medio, senza volto, sopra un corpo più largo.",
+    "Una piccola sporgenza esce in alto a sinistra, accanto alla testa, probabilmente il gomito che tira la corda o una faretra.",
+    "Due gambe scure poggiano su piedi pallidi.",
+    "L'arco è una breve curva che si gonfia verso destra, con le punte piegate all'indietro verso l'arciere.",
+    "Una freccia è posata al centro dell'arco, puntata a destra."
+  ],
+  "Archer 2": [
+    "Un minuscolo arciere in piedi a sinistra, rivolto a destra, con un arco tenuto davanti a sé.",
+    "Una punta molto pallida sta in cima alla testa, probabilmente un berretto.",
+    "Una macchia scura sta sul davanti del volto, e una piccola sporgenza esce a sinistra della testa, probabilmente il gomito che tira la corda o una faretra.",
+    "Sotto, un corpo più largo poggia su due gambe scure con piedi pallidi.",
+    "L'arco è una curva che si gonfia verso destra, con le punte chiare in alto e in basso.",
+    "Una freccia è posata al centro dell'arco, puntata a destra."
+  ],
+  "Archer 3": [
+    "Un minuscolo arciere in piedi a sinistra, rivolto a destra, con un alto arco tenuto davanti a sé.",
+    "Tre quadratini molto pallidi formano una cima appuntita sopra la testa, probabilmente un cappuccio o un berretto.",
+    "Una macchia scura sta sul davanti del volto, e una piccola sporgenza esce a sinistra della testa.",
+    "Sotto, un corpo più largo poggia su due gambe scure con piedi pallidi.",
+    "L'arco è più alto dell'arciere e si gonfia verso destra.",
+    "Una freccia è posata al centro dell'arco, con la punta molto pallida vicino all'arco."
+  ],
+  "Ballista 1": [
+    "Una piccola macchina da guerra su un sostegno, vista di lato, probabilmente una grande balestra montata.",
+    "La parte principale è una lunga trave pallida che scende in diagonale dall'alto a sinistra fino al bordo destro, con la parte inferiore scura.",
+    "Un cappuccio scuro copre l'estremità in alto a sinistra della trave, e sotto di esso sporge un breve pezzo pallido.",
+    "Un grosso palo scuro sta dritto vicino all'estremità destra.",
+    "Sotto il centro, un sostegno pallido scende fino a una base scura."
+  ],
+  "Ballista 2": [
+    "Una piccola macchina da guerra su un sostegno, vista di lato, probabilmente una grande balestra montata.",
+    "La parte principale è una lunga trave pallida che scende in diagonale dall'alto a sinistra fino al bordo destro, con la parte inferiore scura.",
+    "Un cappuccio scuro copre l'estremità in alto a sinistra, e sotto di esso sporge un breve pezzo pallido.",
+    "Un alto palo scuro sale per tutta l'altezza della macchina all'estremità destra.",
+    "Sotto il centro, un sostegno pallido scende fino a una base molto scura."
+  ],
+  "Ballista 3": [
+    "Una pesante macchina da guerra su un sostegno, vista di lato, probabilmente una grande balestra montata.",
+    "La parte principale è una lunga trave pallida che scende in diagonale dall'alto a sinistra fino al bordo destro.",
+    "Bordi scuri corrono lungo la parte superiore e quella inferiore, e la rendono spessa.",
+    "Un breve pezzo pallido sporge in basso a sinistra.",
+    "Un alto palo scuro sale per tutta l'altezza della macchina all'estremità destra.",
+    "Sotto il centro, un sostegno pallido scende fino a una base lunga, larga e molto scura."
+  ],
+  "Boar Enemy 1": [
+    "Un cinghiale tozzo di tono medio, su quattro zampe corte, visto di lato e rivolto a destra.",
+    "Il dorso sale a gradini da una groppa bassa fino a una spalla e una testa alte.",
+    "La testa ha un occhio scuro, e sotto di esso una zanna pallida sta sul davanti del muso.",
+    "Una breve coda sporge in su dalla groppa, in alto a sinistra.",
+    "Il ventre è una fascia pallida lungo il fondo del corpo.",
+    "Le quattro zampe sono pallide in alto e in ombra vicino agli zoccoli, divaricate a metà passo."
+  ],
+  "Boar Enemy 2": [
+    "Un cinghiale lungo e basso di tono medio, su quattro zampe corte, visto di lato e rivolto a destra.",
+    "Il dorso sale a gradini dalla groppa fino a una testa alta, con una cresta più chiara lungo la parte superiore.",
+    "La testa ha un occhio scuro e una fascia pallida lungo il davanti del muso.",
+    "Due brevi zanne pallide escono dal muso, una in alto e una in basso.",
+    "Una sottile coda si alza in diagonale dalla groppa, in alto a sinistra.",
+    "Il ventre è una fascia pallida, e le zampe sono pallide in alto e in ombra vicino agli zoccoli, divaricate a metà passo."
+  ],
+  "Boar Enemy 3": [
+    "Un cinghiale lungo e basso di tono medio, su quattro zampe corte, visto di lato e rivolto a destra.",
+    "Due punte pallide stanno in cima alla testa, e una terza punta pallida si alza sopra il centro del dorso.",
+    "Il dorso sale a gradini dalla groppa fino alla testa.",
+    "La testa ha un occhio scuro e una fascia pallida lungo il davanti del muso.",
+    "Due lunghe zanne pallide puntano in avanti dal muso, una in alto e una in basso.",
+    "Una sottile coda si alza in diagonale dalla groppa, e le quattro zampe sono pallide con gli zoccoli in ombra."
+  ],
+  "Bomber 1": [
+    "Una figura stretta e molto scura, in piedi e dritta, con le braccia tese in fuori ai lati.",
+    "La testa sale fino a un cappuccio a punta, con un gradino verso destra sotto la punta.",
+    "Il corpo è una colonna alta e scura.",
+    "Dalla mano destra un ricciolo pallido sale verso l'alto e verso destra, probabilmente fumo.",
+    "Due brevi gambe scure poggiano su piedi pallidi."
+  ],
+  "Bomber 2": [
+    "Una figura stretta e molto scura, in piedi e dritta, con le braccia tese in fuori ai lati.",
+    "La testa sale fino a un cappuccio a punta, con un gradino verso destra sotto la punta, e un piccolo quadrato scuro sta sospeso in aria in alto a destra.",
+    "Il corpo è una colonna alta e scura.",
+    "A ogni mano un ricciolo pallido a uncino sale e si allontana dal corpo, probabilmente fumo.",
+    "Due brevi gambe scure poggiano su piedi pallidi."
+  ],
+  "Bomber 3": [
+    "Una figura stretta e molto scura, in piedi e dritta, con le braccia tese in fuori ai lati.",
+    "La testa ha una piccola punta in cima, e sotto di essa si aprono ampie spalle scure.",
+    "Il corpo è una colonna alta e scura.",
+    "A ogni mano un ricciolo pallido a uncino sale e si allontana dal corpo, probabilmente fumo.",
+    "Un piccolo quadrato pallido sta sospeso in aria sopra ogni ricciolo.",
+    "Due brevi gambe scure poggiano su piedi pallidi."
+  ],
+  "Defender 1": [
+    "Un cavaliere basso e largo visto di fronte, con un alto scudo scuro per lato.",
+    "L'elmo è scuro, con dentro un volto a scacchi chiaro e di tono medio e sotto un paraganasce scuro.",
+    "Braccia chiare escono dalle spalle sopra la cima degli scudi.",
+    "Il corpo è chiaro, con il petto in ombra.",
+    "Sotto stanno due brevi gambe scure.",
+    "Lo scudo a sinistra poggia contro il corpo, e quello a destra sta un po' staccato."
+  ],
+  "Defender 2": [
+    "Un cavaliere basso e largo visto di fronte, con uno scudo scuro per lato.",
+    "L'elmo ha i lati scuri, un volto a scacchi chiaro e di tono medio, e un paraganasce scuro sotto il volto.",
+    "Braccia chiare escono dalle spalle sopra la cima degli scudi.",
+    "Il corpo è chiaro, con il petto in ombra e una cintura molto scura attorno alla vita.",
+    "Sotto stanno due brevi gambe scure.",
+    "Lo scudo a destra è più largo di quello a sinistra."
+  ],
+  "Defender 3": [
+    "Un cavaliere basso e largo visto di fronte, con un alto scudo molto scuro per lato.",
+    "L'elmo ha i lati molto scuri, un volto a scacchi e un paraganasce molto scuro sotto il volto.",
+    "Braccia chiare escono dalle spalle sopra la cima degli scudi.",
+    "Il corpo è chiaro, con il petto in ombra.",
+    "Una larga cintura molto scura attraversa la vita e si unisce allo scudo a sinistra.",
+    "Sotto stanno due brevi gambe scure, ed entrambi gli scudi arrivano fino a terra."
+  ],
+  "Demon 1": [
+    "Un demone molto scuro visto di fronte, in piedi e dritto, con ampie ali spiegate da entrambi i lati.",
+    "Due corna dritte e scure si alzano dalla cima della testa, con una fascia chiara tra di esse.",
+    "Il corpo è una stretta colonna scura al centro.",
+    "Ogni ala sale a gradini fino a una punta rialzata in alto e ha un bordo molto scuro, con pannelli in ombra e chiari all'interno.",
+    "Sotto stanno due sottili gambe scure, con un paio di piccole macchie pallide accanto a quella di sinistra."
+  ],
+  "Dragon 1": [
+    "Un drago in volo, con il corpo in diagonale dall'alto a sinistra verso il basso a destra.",
+    "Un lungo collo porta alla piccola testa in basso a destra, che ha un occhio scuro e una sottile punta chiara che sale dietro di esso.",
+    "Due grandi ali di tono medio sono spiegate, una verso l'alto a destra e una verso sinistra.",
+    "Un uncino molto scuro sta sul bordo anteriore dell'ala in alto.",
+    "Una sottile zampa pende sotto il corpo.",
+    "La coda scura si allontana verso l'alto a sinistra, con una fila di brevi punte lungo il dorso."
+  ],
+  "Dwarf 1": [
+    "Un nano basso e tozzo visto di fronte, in piedi con le braccia aperte ai lati.",
+    "L'elmo ha un corno che si piega verso l'alto per lato e una protezione chiara al centro, tra due occhi scuri.",
+    "Una breve barba di tono medio finisce a punta sul petto.",
+    "Il corpo è molto scuro, con bretelle in ombra sulle spalle e spalline scure sopra di esse.",
+    "Braccia in ombra terminano in mani chiare.",
+    "La mano destra regge un martello molto scuro, con il manico orizzontale e la testa dritta.",
+    "Sotto stanno due gambe in ombra."
+  ],
+  "Dwarf 2": [
+    "Un nano basso e tozzo visto di fronte, in piedi con le braccia aperte ai lati.",
+    "L'elmo ha un corno che si piega verso l'alto per lato e una protezione chiara al centro, tra due occhi scuri.",
+    "Una larga barba di tono medio copre gran parte del petto e finisce a punta vicino alla vita.",
+    "Il corpo è molto scuro, con bretelle in ombra e grandi spalline scure.",
+    "Braccia in ombra terminano in mani chiare.",
+    "La mano destra regge un martello molto scuro, con il manico orizzontale e la testa dritta.",
+    "Sotto stanno due gambe in ombra."
+  ],
+  "Dwarf 3": [
+    "Un nano basso e tozzo visto di fronte, in piedi con le braccia aperte ai lati.",
+    "L'elmo ha un alto corno che si alza per lato e una cresta chiara in cima.",
+    "Una protezione chiara scende al centro tra due occhi scuri.",
+    "Una grande barba di tono medio copre tutto il petto e arriva fino alla vita.",
+    "Il corpo è molto scuro, con bretelle in ombra e grandi spalline scure con piccole punte più chiare.",
+    "Braccia in ombra terminano in mani chiare, e la mano destra regge un alto martello molto scuro.",
+    "Sotto stanno due gambe in ombra."
+  ],
+  "Elf 1": [
+    "Un arciere alto e magro in toni medi e chiari, in piedi e dritto, con un alto arco scuro tenuto a destra.",
+    "La testa è lunga e stretta e sale fino a un'unica punta in cima, probabilmente un cappuccio.",
+    "Un breve pezzo scuro pende sul lato sinistro del corpo, probabilmente una faretra.",
+    "Due sottili gambe stanno divaricate sotto il corpo.",
+    "Una freccia va dal petto fino all'arco.",
+    "L'arco è alto quanto l'arciere, e le sue punte scure si piegano all'indietro verso di lui, in alto e in basso."
+  ],
+  "Elf 2": [
+    "Un arciere alto e magro in toni medi e chiari, in piedi e dritto, con un alto arco scuro tenuto a destra.",
+    "La testa è lunga e stretta e sale fino a un'unica punta in cima, probabilmente un cappuccio.",
+    "Le spalle si allargano da entrambi i lati sotto la testa, e un breve pezzo scuro pende sul lato sinistro del corpo, probabilmente una faretra.",
+    "Due sottili gambe stanno divaricate sotto il corpo.",
+    "Una freccia va dal petto fino all'arco.",
+    "L'arco è scuro, con le punte più chiare che si piegano all'indietro verso l'arciere."
+  ],
+  "Elf 3": [
+    "Un arciere alto e magro in toni chiari e scuri, in piedi e dritto, con un alto arco a strisce tenuto a destra.",
+    "La testa è lunga, stretta e molto pallida, e sale fino a un'unica punta in cima, probabilmente un cappuccio.",
+    "Un pezzo scuro si piega attorno alla parte in basso a sinistra del corpo, probabilmente una faretra, e linee scure attraversano il petto.",
+    "Due gambe scure stanno divaricate sotto il corpo.",
+    "Una freccia va dal petto fino all'arco.",
+    "L'arco ha strisce scure e più chiare lungo tutta la sua lunghezza, con le punte più chiare che si piegano all'indietro verso l'arciere."
+  ],
+  "Executioner 1": [
+    "Una figura incappucciata vista di fronte, che regge un'arma lunga e molto scura in orizzontale davanti alla vita.",
+    "Il cappuccio è alto e chiaro, con una striscia molto pallida nella parte bassa dove si vede il volto.",
+    "Sotto, il petto è scuro, e braccia chiare si aprono dalle spalle.",
+    "Il braccio sinistro pende lungo il fianco.",
+    "L'arma è una lunga e pesante barra che si protende verso destra, probabilmente una lama, con un breve manico sotto la sua estremità sinistra.",
+    "Due gambe scure terminano in piedi chiari, quella destra più corta."
+  ],
+  "Executioner 2": [
+    "Una figura incappucciata vista di fronte, che regge un'arma lunga e molto scura in orizzontale davanti alla vita.",
+    "Il cappuccio è alto e chiaro, con una striscia molto pallida nella parte bassa dove si vede il volto.",
+    "Sotto, il petto è scuro, con braccia chiare e spallacci scuri a ciascuna estremità.",
+    "Il braccio sinistro, scuro, pende lungo il fianco.",
+    "L'arma è una lunghissima e pesante barra che si protende molto a destra, probabilmente una lama, con un breve manico sotto la sua estremità sinistra.",
+    "Due lunghe gambe scure stanno divaricate sotto."
+  ],
+  "Executioner 3": [
+    "Una figura incappucciata vista di fronte, che regge un'arma lunga e molto scura in orizzontale davanti al petto.",
+    "L'alto cappuccio chiaro si allarga in basso, con una striscia molto pallida dove si vede il volto.",
+    "Sotto, il petto è scuro, con spallacci scuri che sporgono da entrambi i lati.",
+    "L'arma è una lunga barra che si protende molto a destra, dove la sua estremità si piega dritta verso l'alto, probabilmente la testa di un'ascia.",
+    "Un breve manico pende sotto la sua estremità sinistra, accanto a una mano chiara.",
+    "Due gambe scure stanno divaricate sotto, la sinistra più lunga."
+  ],
+  "Frog 1": [
+    "Una minuscola rana bassa vista di fronte, più larga che alta.",
+    "Il corpo è un largo quadrato scuro al centro.",
+    "Due piccoli occhi pallidi spuntano dalla cima del corpo, uno vicino a ciascun angolo, con uno spazio in mezzo.",
+    "Una zampa di tono medio scende lungo ogni lato, partendo a metà altezza del corpo e arrivando sotto di esso.",
+    "Lo spazio sotto il corpo, tra le zampe, è aperto."
+  ],
+  "Garrison 1": [
+    "Una piccola figura tozza rivolta in avanti sotto un largo elmo a cupola.",
+    "L'elmo chiaro copre la metà superiore della figura ed è più largo all'orlo.",
+    "Due quadratini pallidi stanno lungo l'orlo, con un quadratino più scuro in mezzo, e sotto si vede uno stretto volto.",
+    "Un'asta pallida attraversa il corpo in diagonale, dalla parte in basso a sinistra del petto fino oltre la spalla destra, dove sporge verso destra.",
+    "Il corpo è di tono medio, con una piccola mano per lato e due piedi pallidi sotto."
+  ],
+  "Ghost 1": [
+    "Un piccolo fantasma molto pallido, più alto che largo, con la cima arrotondata.",
+    "Due occhi quadrati più scuri stanno affiancati vicino alla cima della testa.",
+    "Sotto di essi il corpo scende dritto, poi si allarga vicino al fondo.",
+    "Il bordo inferiore è sfrangiato, spezzato da vuoti in strisce irregolari che pendono.",
+    "Il lato destro del corpo è appena in ombra.",
+    "Non si vedono né braccia né gambe."
+  ],
+  "Gigafunghi 1": [
+    "Un'alta creatura-fungo scura a piani che si allargano verso il basso.",
+    "In cima sta un cappello a punta con due grandi macchie chiare, la cui punta si arriccia a spirale in alto a destra.",
+    "Sotto l'ampia tesa del cappello c'è un piano più rotondo con una macchia chiara per lato.",
+    "La parte centrale si restringe attorno a un'alta apertura molto scura, bordata da sottili linee chiare.",
+    "Sotto, il corpo si allarga in un'ampia base con chiazze chiare.",
+    "Sottili radici scure si arricciano a spirale da entrambi i lati in basso, e altre più corte pendono verso il basso."
+  ],
+  "Golem 1": [
+    "Una figura larga e pesante, quasi quadrata, rivolta in avanti su due brevi gambe scure.",
+    "Una piccola testa quadrata di tono medio sta in cima, con una fascia scura sulla fronte e due occhi luminosi sotto di essa.",
+    "Ampie spalle di tono medio si aprono da entrambi i lati della testa, ciascuna con un angolo scuro all'estremità.",
+    "Il petto e il ventre sono molto scuri.",
+    "Spesse braccia scure pendono lungo il corpo fino a grandi pugni quadrati di tono medio all'altezza dei fianchi."
+  ],
+  "Golem 2": [
+    "Una figura larga e pesante, più larga che alta, rivolta in avanti su due brevi gambe scure.",
+    "Una piccola testa quadrata di tono medio sta in cima, con una fascia scura sulla fronte e due occhi luminosi sotto di essa.",
+    "Ampie spalle si aprono da entrambi i lati della testa, ciascuna con una punta luminosa che sporge in alto e in fuori all'estremità.",
+    "Il petto e il ventre sono molto scuri.",
+    "Spesse braccia scure pendono lungo il corpo fino a grandi pugni quadrati di tono medio all'altezza dei fianchi."
+  ],
+  "Golem 3": [
+    "Una figura larga, pesante e quasi quadrata, rivolta in avanti su due sottili gambe scure molto distanziate.",
+    "Una piccola testa quadrata di tono medio sta in cima, con una fascia scura sulla fronte e due occhi luminosi sotto di essa.",
+    "Ampie spalle si aprono da entrambi i lati della testa, ciascuna coperta all'estremità esterna da una grande chiazza luminosa a gradini.",
+    "Il petto e il ventre sono molto scuri.",
+    "Spesse braccia scure pendono fino a grandi pugni quadrati, ciascuno con una striscia luminosa lungo il lato esterno."
+  ],
+  "Hound 1": [
+    "Un piccolo cane scuro in piedi di lato, rivolto a destra, con la testa alta.",
+    "Un solo orecchio a punta si alza in cima alla testa, e sotto di esso c'è un occhio molto scuro.",
+    "Il muso sporge verso destra, con una macchia chiara sotto.",
+    "Il corpo è corto e orizzontale, e una breve coda si alza dietro, a sinistra.",
+    "Si vedono tre zampe, di tono medio con zoccoli scuri: due sotto la metà posteriore e una sotto il petto."
+  ],
+  "Hound 2": [
+    "Un cane lungo, basso e scuro in piedi di lato, rivolto a destra.",
+    "Un alto orecchio a punta si alza dietro la testa, con un occhio molto scuro davanti.",
+    "Una striscia chiara scende in diagonale lungo il davanti della testa fino al muso, e una macchia chiara sta sotto l'occhio.",
+    "Il corpo è lungo e orizzontale, con una breve coda che si alza dietro, a sinistra.",
+    "Quattro sottili zampe di tono medio stanno sotto di esso, tre con zoccoli scuri."
+  ],
+  "Hound 3": [
+    "Un cane lungo, basso e scuro in piedi di lato, rivolto a destra, con una striscia di tono medio lungo il dorso dalla coda al collo.",
+    "La testa è per lo più chiara, con un occhio molto scuro al centro e un orecchio scuro che si alza dietro.",
+    "Un bordo di tono medio scende lungo il retro dell'orecchio fino al collo, con una striscia chiara accanto.",
+    "Una breve coda di tono medio si alza dietro, a sinistra.",
+    "Quattro sottili zampe stanno sotto il corpo, tre con zoccoli scuri."
+  ],
+  "Imp 1": [
+    "Una piccola creatura cornuta molto scura in piedi e dritta, che stringe un alto bastone scuro alla sua destra.",
+    "La testa quadrata sta in alto a sinistra, con un breve corno che sale dalla cima.",
+    "Un braccio scuro corre dritto sotto la testa verso il bastone.",
+    "Il bastone sale fino in cima, con un breve uncino che sporge a destra vicino all'estremità superiore, probabilmente un forcone o una lancia.",
+    "Sotto il braccio la parte bassa del corpo è chiara, con due brevi gambe scure e un largo piede scuro lungo il fondo, a sinistra."
+  ],
+  "Imp 2": [
+    "Una piccola creatura cornuta molto scura in piedi e dritta, che stringe un alto bastone scuro alla sua destra.",
+    "La testa quadrata sta in alto a sinistra, con un alto corno chiaro lungo il lato sinistro e un breve corno chiaro in alto a destra.",
+    "Un braccio scuro corre dritto sotto la testa fino al bastone, che ha un breve uncino vicino alla cima, probabilmente un forcone o una lancia.",
+    "Sotto il braccio la parte bassa del corpo è chiara, con due brevi gambe scure e un largo piede scuro lungo il fondo, a sinistra."
+  ],
+  "Imp 3": [
+    "Una piccola creatura cornuta molto scura in piedi e dritta, che stringe un alto bastone scuro alla sua destra.",
+    "Tre alte punte chiare si alzano lungo la parte superiore.",
+    "Le prime due sono corna, una lungo il lato sinistro della testa quadrata e una in alto a destra, e la terza sta in cima al bastone.",
+    "Un braccio scuro corre dritto sotto la testa fino al bastone, che ha un breve uncino vicino alla cima, probabilmente un forcone o una lancia.",
+    "Sotto il braccio la parte bassa del corpo è chiara, con un largo piede scuro lungo il fondo, a sinistra."
+  ],
+  "Lab Rat 1": [
+    "Un piccolo animale lungo, basso e di tono chiaro, in piedi di lato, rivolto a destra.",
+    "Il dorso forma una leggera gobba al centro e scende verso le due estremità.",
+    "All'estremità destra la testa ha un occhio molto scuro, un orecchio chiaro che si alza sopra di esso e una punta scura al naso.",
+    "Una breve punta scura di coda sporge all'estremità sinistra.",
+    "Due brevi zampe scure stanno sotto il corpo, una vicino al centro e una vicino al davanti."
+  ],
+  "Leech 1": [
+    "Una creatura grassa e senza zampe, con un corpo basso e arrotondato e una bocca rotonda rivolta a destra.",
+    "Il corpo è chiaro sopra e di tono medio sotto.",
+    "Un bordo molto scuro si curva lungo l'estremità posteriore a sinistra, e una striscia scura corre lungo la parte inferiore.",
+    "All'estremità destra la bocca ha la forma di una croce molto scura con un dente pallido in ciascuno dei suoi quattro angoli."
+  ],
+  "Leech 2": [
+    "Una creatura grassa e senza zampe, con un corpo lungo, basso e arrotondato e una bocca rotonda rivolta a destra.",
+    "Il corpo è chiaro sopra e di tono medio sotto.",
+    "Un bordo molto scuro si curva lungo l'estremità posteriore a sinistra, e una striscia scura corre lungo la parte inferiore.",
+    "All'estremità destra la bocca ha la forma di una croce molto scura circondata da otto denti pallidi.",
+    "Un dente sta in ogni angolo della croce e uno alla punta di ogni braccio."
+  ],
+  "Leech 3": [
+    "Una grande creatura grassa e senza zampe, con un corpo lungo, basso e arrotondato e un'ampia bocca rotonda rivolta a destra.",
+    "Il corpo è chiaro sopra e di tono medio sotto.",
+    "Un bordo molto scuro si curva lungo l'estremità posteriore a sinistra, e una striscia scura corre lungo la parte inferiore.",
+    "All'estremità destra la bocca è un largo disco molto scuro.",
+    "Denti pallidi ne circondano il bordo, e altri quattro stanno dentro, disposti a quadrato attorno al centro."
+  ],
+  "MeatTroll 1": [
+    "Una creatura tozza fatta di carne rossa cruda, rivolta in avanti, senza collo e senza un volto distinto.",
+    "La testa è una cupola arrotondata che scende dritta in ampie spalle spioventi.",
+    "Il davanti è chiazzato di macchie rosso rosato e di strisce rosso scuro.",
+    "Un sottile braccio pende da ogni spalla, staccato dal corpo e con la punta più scura.",
+    "Sotto le spalle il corpo si restringe in un tronco corto e spesso su due gambe tozze.",
+    "Una striscia di rosso più chiaro corre lungo il lato esterno di ogni gamba."
+  ],
+  "Mercenary 1": [
+    "Un piccolo soldato rivolto in avanti, con uno scudo quadrato a sinistra e un alto bastone molto scuro dritto a destra, probabilmente una lancia.",
+    "La testa ha la cima scura, il volto di tono medio e il mento molto scuro.",
+    "Il petto è chiaro, con una spallina scura a sinistra.",
+    "Il braccio destro si protende per stringere la lancia.",
+    "Lo scudo è di tono medio con il centro scuro e copre la parte bassa del corpo a sinistra.",
+    "Due gambe scure terminano in piedi chiari."
+  ],
+  "Mercenary 2": [
+    "Un piccolo soldato rivolto in avanti, con uno scudo quadrato a sinistra e un alto bastone molto scuro a destra, probabilmente una lancia.",
+    "La testa ha il volto di tono medio, con un elmo scuro che ne copre la cima e il lato destro, e un mento molto scuro.",
+    "Una grande spallina scura copre la spalla sinistra, e il petto è chiaro.",
+    "Il braccio destro stringe la lancia, che sale per tutta l'altezza del soldato.",
+    "Lo scudo ha il centro scuro e un angolo inferiore chiaro e copre la parte bassa del corpo.",
+    "Due gambe scure terminano in piedi scuri."
+  ],
+  "Mercenary 3": [
+    "Un piccolo soldato largo, rivolto in avanti, con uno scudo quadrato a sinistra e un alto bastone molto scuro a destra, probabilmente una lancia.",
+    "Un elmo molto scuro copre la cima e il lato destro della testa e lascia a sinistra un piccolo volto di tono medio.",
+    "Ampie spalline scure si aprono verso sinistra, e il petto è chiaro.",
+    "Il braccio destro stringe la lancia, che sale per tutta l'altezza del soldato.",
+    "Lo scudo ha il centro scuro con macchie chiare attorno.",
+    "Due gambe scure terminano in piedi molto scuri."
+  ],
+  "Mob 1": [
+    "Una piccola persona di tono chiaro in piedi di fronte, con entrambe le braccia tese in fuori.",
+    "Dalla cima della testa fino al petto, la metà sinistra è di tono medio e quella destra è chiara.",
+    "La mano sinistra regge dritto un breve bastone scuro.",
+    "La mano destra stringe un alto attrezzo scuro, con la testa fatta di un pezzo di tono medio con una punta scura inclinata in alto a sinistra.",
+    "Una cintura pallida attraversa in diagonale la parte bassa del corpo, e sotto stanno due gambe divaricate."
+  ],
+  "Mob 2": [
+    "Una piccola persona di tono chiaro in piedi di fronte, con entrambe le braccia tese in fuori.",
+    "Capelli scuri o un berretto scuro coprono la cima della testa.",
+    "Sotto, fino al petto, la metà sinistra è di tono medio e quella destra è chiara.",
+    "La mano sinistra regge dritto un breve bastone scuro.",
+    "La mano destra stringe dritto un alto forcone scuro, con due rebbi in cima.",
+    "Una cintura pallida attraversa in diagonale la parte bassa del corpo, e sotto stanno due gambe divaricate."
+  ],
+  "Mob 3": [
+    "Una piccola persona di tono chiaro in piedi di fronte, che regge dritto un alto attrezzo per mano.",
+    "Capelli scuri o un berretto scuro coprono la cima della testa, e sotto di essa la metà sinistra è di tono medio e quella destra è chiara.",
+    "La mano sinistra stringe un bastone scuro sormontato da un pezzo di tono medio e da una punta scura inclinata in alto a sinistra, probabilmente una zappa o un'ascia.",
+    "La mano destra stringe un alto forcone scuro con due rebbi.",
+    "Una cintura pallida attraversa in diagonale la parte bassa del corpo, e sotto stanno due gambe divaricate."
+  ],
+  "Ogre 1": [
+    "Un grosso bruto pesante con un ampio corpo molto scuro e una piccola testa di tono medio, rivolto in avanti.",
+    "La testa ha due occhi scuri, un naso chiaro in mezzo, una bocca scura sotto e una macchia scura in cima.",
+    "Un piccolo orecchio a punta sporge per lato.",
+    "Le spalle scure sono larghe, e braccia corte e spesse sporgono dritte in fuori all'altezza del petto, molto scure sopra e scure sotto.",
+    "Il corpo poggia su due sottili gambe scure ai suoi bordi esterni."
+  ],
+  "Ogre 2": [
+    "Un grosso bruto alto con un ampio corpo molto scuro e una piccola testa di tono medio, rivolto in avanti.",
+    "La testa ha due occhi scuri, un lungo naso chiaro in mezzo, una bocca scura sotto e una macchia scura in cima.",
+    "Un piccolo orecchio a punta sporge per lato.",
+    "Le spalle scure sono larghe, e spesse braccia sporgono ai lati.",
+    "Ogni braccio è molto scuro in alto e scuro sotto, con un pugno di tono medio che pende all'estremità.",
+    "Il corpo poggia su due sottili gambe scure ai suoi bordi esterni."
+  ],
+  "Ogre 3": [
+    "Un grosso bruto largo con un ampio corpo molto scuro e una testa di tono medio, rivolto in avanti.",
+    "La testa ha due occhi scuri, un largo naso chiaro in mezzo, una bocca scura sotto e un'ampia mascella.",
+    "Un piccolo orecchio a punta sporge per lato.",
+    "Le spalle scure sono larghe, e ognuna termina in una punta più chiara.",
+    "Spesse braccia sporgono ai lati, molto scure in alto e scure sotto, ciascuna con un grosso pugno di tono medio.",
+    "Il corpo poggia su due sottili gambe scure ai suoi bordi esterni."
+  ],
+  "Orbiter 1": [
+    "Una minuscola figura in piedi con entrambe le mani alzate e una breve barra sospesa per lato.",
+    "La testa è un piccolo quadrato chiaro con una striscia scura al centro.",
+    "Sotto la testa, una mano molto scura punta verso l'alto per lato, con uno spazio in mezzo.",
+    "Il corpo sotto le mani è molto scuro, con un'estremità chiara per lato e un bordo inferiore chiaro.",
+    "Due piedi scuri quadrati stanno divaricati sotto, non uniti al corpo.",
+    "Le due strette barre scure sono sospese all'altezza della parte bassa del corpo, senza toccarlo."
+  ],
+  "Orbiter 2": [
+    "Una minuscola figura in piedi con entrambe le mani alzate e una barra scura sospesa per lato.",
+    "La testa è un piccolo quadrato chiaro con una striscia molto scura al centro.",
+    "Sotto la testa, una mano molto scura punta verso l'alto per lato, con uno spazio in mezzo.",
+    "Il corpo sotto le mani è molto scuro, con un'estremità scura per lato e un bordo inferiore scuro.",
+    "Due piedi scuri quadrati stanno divaricati sotto.",
+    "La barra a sinistra è corta, e quella a destra arriva alla cima del corpo."
+  ],
+  "Orbiter 3": [
+    "Una minuscola figura in piedi in toni scuri, con entrambe le mani alzate e una barra sospesa per lato.",
+    "La testa è un quadrato molto scuro con una piccola tacca di tono medio al centro in alto.",
+    "Sotto la testa, una mano molto scura punta verso l'alto per lato, con uno spazio in mezzo.",
+    "Il corpo sotto le mani è molto scuro, con estremità scure e un bordo inferiore scuro.",
+    "Due piedi quadrati stanno divaricati sotto, scuri sopra e molto scuri sotto.",
+    "La barra a sinistra è corta, e quella a destra, più alta, ha la cima molto scura."
+  ],
+  "Paladin 1": [
+    "Un piccolo cavaliere in armatura rivolto a destra dietro un alto scudo.",
+    "La testa è liscia e chiara, senza volto.",
+    "Una spallina scura copre la spalla sinistra e scende a gradini verso la schiena.",
+    "Il corpo è chiaro, con un bordo di tono medio a sinistra.",
+    "Lo scudo copre il lato destro, con un bordo di tono medio, una faccia chiara e un gradino in alto a sinistra.",
+    "Una lunga spada scura, tenuta in orizzontale, attraversa la parte bassa del corpo dal bordo sinistro fino allo scudo.",
+    "Sotto stanno un piccolo piede e uno più largo."
+  ],
+  "Paladin 2": [
+    "Un piccolo cavaliere in armatura rivolto a destra dietro un alto scudo.",
+    "La testa è un elmo scuro con un'apertura chiara in basso sul davanti.",
+    "Una striscia scura scende dall'elmo lungo il lato sinistro fino alla vita.",
+    "Il corpo è chiaro, con il lato sinistro di tono medio.",
+    "Lo scudo copre il lato destro, con un bordo di tono medio, una faccia chiara e un gradino in alto a sinistra.",
+    "Una lunga spada scura, tenuta in orizzontale, attraversa la parte bassa del corpo fino allo scudo.",
+    "Sotto stanno un piccolo piede e uno più largo."
+  ],
+  "Paladin 3": [
+    "Un piccolo cavaliere in armatura rivolto a destra dietro un alto scudo.",
+    "La testa è un alto elmo scuro con una fessura quadrata molto scura vicino al davanti.",
+    "Una striscia scura scende lungo il lato sinistro del corpo.",
+    "Il corpo è chiaro, con il lato sinistro di tono medio.",
+    "Lo scudo copre il lato destro, con un bordo di tono medio, una faccia chiara e un gradino in alto a sinistra.",
+    "Una lunga spada scura, tenuta in orizzontale, attraversa la parte bassa del corpo e sporge oltre la schiena.",
+    "Sotto stanno un piccolo piede e uno più largo."
+  ],
+  "Raptor 1": [
+    "Un piccolo rettile bipede che corre verso destra, con il corpo inclinato verso l'alto dalla coda alla testa.",
+    "La testa, in alto a destra, è lunga e bassa, con un occhio scuro vicino al davanti.",
+    "Una striscia scura corre lungo la parte superiore del collo e della schiena in alto.",
+    "Il corpo è di tono medio, con un piccolo braccio chiaro che si protende in avanti sotto il collo.",
+    "Una lunga coda si assottiglia verso sinistra, pallida in punta.",
+    "Due sottili gambe scure sporgono sotto, una piegata all'indietro e una che avanza."
+  ],
+  "Raptor 2": [
+    "Un piccolo rettile bipede che corre verso destra, con il corpo inclinato verso l'alto dalla coda alla testa.",
+    "Una cresta scura di due blocchi sormonta la testa, che ha un occhio scuro vicino al davanti.",
+    "Un'ampia striscia scura corre lungo la parte superiore del collo e della schiena.",
+    "Il corpo di tono medio ha un piccolo braccio chiaro sotto il collo e una macchia scura sul petto.",
+    "Una lunga coda si assottiglia verso sinistra, pallida in punta.",
+    "Due lunghe e sottili gambe scure vanno all'indietro e avanzano."
+  ],
+  "Raptor 3": [
+    "Un piccolo rettile bipede che corre verso destra, con il corpo inclinato verso l'alto dalla coda alla testa.",
+    "Una cresta scura di due blocchi sormonta la testa.",
+    "Il muso ha la punta scura e un occhio scuro, e la mascella inferiore scura regge un blocco pallido.",
+    "Strisce scure attraversano in diagonale il collo e la schiena.",
+    "Un braccio chiaro si protende in avanti sotto il collo.",
+    "Una lunga coda si assottiglia verso sinistra, pallida in punta.",
+    "Due spesse gambe, chiare davanti e scure dietro, vanno all'indietro e avanzano."
+  ],
+  "Replicator 1": [
+    "Una piccola figura di costruzione quadrata in piedi e dritta, con le braccia tese in fuori ai lati.",
+    "La testa quadrata è a scacchi, con gli angoli chiari, un quadrato scuro a metà di ogni lato e il centro chiaro.",
+    "Il corpo ha strisce verticali scure e molto scure, e le due strisce esterne continuano in basso come gambe.",
+    "Un breve braccio molto scuro sporge a sinistra.",
+    "A destra, un braccio molto scuro si protende fino a una mano scura all'estremità.",
+    "Le due gambe scure stanno divaricate."
+  ],
+  "Replicator 2": [
+    "Una piccola figura di costruzione quadrata in piedi e dritta, con le braccia tese in fuori ai lati.",
+    "La testa quadrata è a scacchi, con gli angoli chiari, un quadrato scuro a metà di ogni lato e il centro chiaro.",
+    "Il largo corpo ha strisce verticali scure e molto scure, e le due strisce esterne continuano in basso come gambe.",
+    "Un braccio molto scuro, alto due quadrati, sporge a sinistra.",
+    "A destra, un breve braccio scuro punta in fuori, con una mano scura che pende sotto il punto in cui si unisce al corpo."
+  ],
+  "Replicator 3": [
+    "Una piccola figura di costruzione quadrata in piedi e dritta.",
+    "La testa quadrata ha gli angoli chiari e il centro chiaro, attraversata da un segno più scuro.",
+    "I bracci del più sporgono oltre la testa, un quadrato in alto e uno in fuori per lato.",
+    "Il corpo largo e alto ha strisce verticali scure e molto scure, e le due strisce esterne continuano in basso come gambe.",
+    "A destra, un breve braccio scuro punta in fuori, con una mano scura che pende sotto il punto in cui si unisce al corpo."
+  ],
+  "Scapegoat 1": [
+    "Un piccolo animale a quattro zampe con un corpo lungo e basso, che cammina verso destra.",
+    "La testa si alza su un breve collo all'estremità destra, con un occhio scuro e una macchia pallida in basso sul davanti del muso.",
+    "Un corno piatto corre dritto all'indietro dalla cima della testa.",
+    "Il dorso è di tono medio e il ventre è pallido.",
+    "La zampa posteriore sporge in diagonale dietro e una zampa centrale scende verso il basso, entrambe con zoccoli scuri, mentre le altre due sono moncherini scuri."
+  ],
+  "Scapegoat 2": [
+    "Un piccolo animale a quattro zampe con un corpo lungo e basso, che cammina verso destra.",
+    "La testa si alza su un breve collo all'estremità destra, con un occhio scuro e una macchia pallida in basso sul davanti.",
+    "Un corno corre all'indietro dalla testa e finisce con una piccola punta rivolta in su.",
+    "Il dorso si alza in una bassa gobba, di tono medio con macchie più chiare, e il ventre è pallido.",
+    "La zampa posteriore sporge in diagonale dietro e una zampa centrale scende verso il basso, entrambe con zoccoli scuri, mentre le altre due sono moncherini scuri."
+  ],
+  "Scapegoat 3": [
+    "Un piccolo animale a quattro zampe con un corpo lungo e piatto, che cammina verso destra.",
+    "La testa all'estremità destra ha un occhio scuro e una macchia pallida sotto di esso.",
+    "Un lungo corno chiaro corre all'indietro dalla testa e si piega verso l'alto alla punta.",
+    "Un piccolo blocco pallido sta poco davanti e sotto il mento.",
+    "Il dorso è di tono medio con macchie più chiare, e il ventre è pallido.",
+    "La zampa posteriore sporge in diagonale dietro e una zampa centrale scende verso il basso, entrambe con zoccoli scuri, mentre le altre due sono moncherini scuri."
+  ],
+  "Shaman 1": [
+    "Una piccola figura in tunica con un alto cappuccio a punta, con un braccio alzato a destra.",
+    "Il cappuccio è pallido, con una stretta apertura scura sul davanti e sotto di esso una macchia di tono medio sul petto.",
+    "La tunica è chiara a destra e pallida a sinistra, dove si allarga a gradini fino a un ampio orlo.",
+    "Una fascia scura attraversa la parte bassa della tunica.",
+    "Un braccio scuro esce dal lato destro e si piega verso l'alto."
+  ],
+  "Shaman 2": [
+    "Una piccola figura in tunica con un alto cappuccio a punta, con un braccio alzato a destra.",
+    "Due piccoli quadrati scuri fluttuano in alto, uno per lato della punta del cappuccio.",
+    "Il cappuccio è pallido, con una stretta apertura scura sul davanti e una macchia di tono medio sul petto.",
+    "La tunica è chiara a destra e pallida a sinistra, dove si allarga a gradini fino a un lungo orlo.",
+    "Una fascia scura attraversa la parte bassa della tunica.",
+    "Un braccio scuro esce dal lato destro e si piega verso l'alto."
+  ],
+  "Shaman 3": [
+    "Una piccola figura in tunica con un alto cappuccio a punta, con un braccio alzato a destra.",
+    "Un piccolo pezzo scuro a forma di L sta per lato della punta del cappuccio, senza toccarla, con il piede rivolto in fuori.",
+    "Il cappuccio è pallido, con una stretta apertura scura sul davanti e una macchia di tono medio sul petto.",
+    "La tunica è chiara a destra e pallida a sinistra, dove si distende a gradini fino a un lungo orlo.",
+    "Una cintura scura attraversa la parte bassa della tunica.",
+    "Un braccio scuro esce dal lato destro e si piega verso l'alto."
+  ],
+  "Skeleton 1": [
+    "Quello che sembra un minuscolo scheletro in piedi di fronte, fatto di ossa chiare e pallide separate, con spazi tra l'una e l'altra.",
+    "Il teschio è una larga barra chiara in alto, con un quadrato pallido sotto il suo centro, probabilmente la mandibola.",
+    "Sotto, due quadrati chiari stanno affiancati come spalle, con un solo quadrato sotto lo spazio in mezzo per la colonna vertebrale.",
+    "Una larga barra pallida attraversa il centro, probabilmente il bacino.",
+    "Sotto di essa pende al centro un quadrato chiaro, con una mano chiara in fuori per lato.",
+    "Due piedi pallidi stanno divaricati in fondo."
+  ],
+  "Slime 1": [
+    "Una melma bassa e semplice, con la cima arrotondata e la parte inferiore piatta, più larga che alta.",
+    "Non ha volto né arti.",
+    "Il corpo è di un unico tono medio e sale a gradini da una larga parte centrale a una cima stretta.",
+    "Un bordo chiaro scende lungo il lato in alto a destra.",
+    "Gli angoli in basso sono tagliati, quindi il fondo è un po' più stretto del centro."
+  ],
+  "SmallSlime 1": [
+    "Una piccola melma semplice, con la cima a cupola e la parte inferiore piatta, più larga che alta.",
+    "Non ha volto né arti.",
+    "Il corpo è di un unico tono medio e si restringe a gradini fino a una cima corta e stretta.",
+    "Un bordo chiaro scende lungo il lato in alto a destra.",
+    "Gli angoli in basso sono tagliati, quindi il fondo è un po' più stretto del centro."
+  ],
+  "Soldier 1": [
+    "Un minuscolo soldato in piedi e dritto, con un'arma lunga accanto a sé sulla destra, probabilmente una lancia.",
+    "La testa è liscia e di tono medio, senza volto, sopra un corpo più largo.",
+    "Due gambe scure poggiano su piedi pallidi.",
+    "La lancia non tocca il soldato.",
+    "Sta dritta con l'estremità inferiore, poi si inclina verso l'alto a destra, con la cima all'altezza della cima della testa."
+  ],
+  "Soldier 2": [
+    "Un minuscolo soldato in piedi e dritto, rivolto a destra, con un'arma lunga accanto a sé sulla destra, probabilmente una lancia.",
+    "Un cimiero pallido sta sopra la testa, verso la parte posteriore.",
+    "La testa è di tono medio, con una macchia scura in basso sul davanti.",
+    "Una striscia chiara attraversa la parte alta del corpo, probabilmente un braccio.",
+    "Due gambe scure poggiano su piedi pallidi.",
+    "La lancia sta dritta con l'estremità inferiore, poi si inclina verso l'alto a destra, con la cima all'altezza della testa."
+  ],
+  "Soldier 3": [
+    "Un minuscolo soldato in piedi e dritto, rivolto a destra, con un'arma lunga accanto a sé sulla destra, probabilmente una lancia.",
+    "Un pennacchio pallido si alza dalla cima della testa e corre all'indietro verso l'alto a sinistra a zigzag.",
+    "La testa è di tono medio, con una macchia scura in basso sul davanti.",
+    "Una striscia chiara attraversa la parte alta del corpo, probabilmente un braccio.",
+    "Due gambe scure poggiano su piedi pallidi.",
+    "La lancia sta dritta con l'estremità inferiore, poi si inclina verso l'alto a destra, con un bordo pallido lungo la parte inclinata."
+  ],
+  "Thief 1": [
+    "Una piccola figura accovacciata, a gambe larghe, con quelli che sembrano due pugnali pallidi, uno per mano.",
+    "La testa è liscia e chiara, in alto a destra, senza volto.",
+    "Un corpo scuro è incurvato dietro e sotto la testa.",
+    "Il braccio sinistro si protende a sinistra, e il suo pugnale punta dritto verso l'alto, appena sopra e oltre la mano.",
+    "Il braccio destro è teso in orizzontale, e il suo pugnale pende dritto verso il basso dalla mano.",
+    "Due sottili gambe stanno divaricate sotto, con piedi pallidi."
+  ],
+  "Thief 2": [
+    "Una piccola figura accovacciata, a gambe larghe, con quelli che sembrano due pugnali pallidi, uno per mano.",
+    "La testa sta in alto a destra, chiara in cima, con una maschera scura che copre la parte bassa del davanti.",
+    "Un corpo scuro è incurvato dietro e sotto la testa.",
+    "Il braccio sinistro si protende a sinistra, e il suo pugnale punta dritto verso l'alto, appena sopra e oltre la mano.",
+    "Il braccio destro è teso in orizzontale, e il suo pugnale pende dritto verso il basso dalla mano.",
+    "Due sottili gambe scure stanno divaricate sotto, con piedi pallidi."
+  ],
+  "Thief 3": [
+    "Una piccola figura ben eretta a gambe larghe, con quelli che sembrano due pugnali pallidi, uno per mano.",
+    "La testa ha un berretto scuro in cima, sotto di esso un volto chiaro, e una maschera scura attraverso la parte bassa del volto.",
+    "Una cinghia pallida attraversa in diagonale il petto scuro.",
+    "Il braccio sinistro si protende in fuori, e il suo pugnale punta dritto verso l'alto, appena sopra e oltre la mano.",
+    "Il braccio destro è teso in orizzontale, e il suo pugnale pende dritto verso il basso dalla mano.",
+    "Due lunghe gambe scure stanno divaricate sotto."
+  ],
+  "Trapper 1": [
+    "Una piccola figura in piedi, vista di fronte, con le mani tenute in basso e le gambe molto divaricate.",
+    "Un cappello scuro a punta sta sulla testa, con la punta che si alza a sinistra.",
+    "Sotto il cappello c'è un volto chiaro, un po' più in ombra nella metà destra.",
+    "Una larga fascia scura attraversa le spalle.",
+    "Sotto di essa il corpo chiaro ha una mano chiara in fuori per lato, con uno spazio in mezzo.",
+    "Due gambe di tono medio stanno divaricate e arrivano fino in fondo."
+  ],
+  "Trapper 2": [
+    "Una piccola figura in piedi, vista di fronte, con le mani tenute in basso e le gambe molto divaricate.",
+    "Un cappello scuro a punta sta sulla testa, con la punta che si alza a sinistra.",
+    "Il cappello scende sulla metà sinistra del volto, e si vede solo la metà destra, di tono medio.",
+    "Una larga fascia scura attraversa le spalle.",
+    "Sotto di essa il corpo chiaro ha una mano scura in fuori per lato, con uno spazio in mezzo.",
+    "Due gambe di tono medio terminano in stivali scuri."
+  ],
+  "Trapper 3": [
+    "Una piccola figura in piedi in toni scuri e profondi, vista di fronte, con le mani tenute in basso e le gambe molto divaricate.",
+    "Un cappello molto scuro a punta sta sulla testa, con la punta che si alza a sinistra.",
+    "Sotto il cappello il volto è scuro nella metà sinistra e di tono medio in quella destra.",
+    "Una larga fascia molto scura attraversa le spalle.",
+    "Sotto di essa il corpo scuro ha una mano scura in fuori per lato, con uno spazio in mezzo.",
+    "Due gambe di tono medio terminano in stivali scuri."
+  ],
+  "Walls 1": [
+    "Un oggetto dritto, bordeaux molto scuro, a forma di uovo con la cima a punta.",
+    "Vicino alla cima sta una macchia arrotondata grigio caldo con i bordi di un grigio più scuro.",
+    "Dal fondo di quella macchia una sottile striscia grigio scuro scende quasi fino al bordo inferiore.",
+    "Una macchia grigio scuro più larga si estende accanto alla striscia, a sinistra, con due piccole macchie di grigio più chiaro lungo il suo lato sinistro.",
+    "La metà destra dell'oggetto è semplicemente bordeaux scuro."
+  ],
+  "Walls 2": [
+    "Un oggetto dritto, bordeaux molto scuro, alto e con i lati diritti, con la cima e il fondo arrotondati.",
+    "Vicino alla cima sta una croce grigio caldo, con i bracci bordati di un grigio più scuro.",
+    "Lungo la metà sinistra corre una colonna di tre gradini grigio scuro, uno sotto l'altro.",
+    "Ogni gradino scende dalla sua parte in alto a sinistra alla sua parte in basso a destra.",
+    "La metà destra dell'oggetto è semplicemente bordeaux scuro."
+  ],
+  "Walls 3": [
+    "Un oggetto dritto, bordeaux molto scuro, alto e stretto, con i lati diritti e la cima e il fondo arrotondati.",
+    "In alto sta un'ampia macchia grigio caldo, con gli angoli superiori grigio scuro e gli angoli inferiori grigio rosato pallido.",
+    "Due quadratini grigio rosato pallido pendono dal suo bordo inferiore.",
+    "Lungo la metà sinistra corre una colonna di tre coppie di quadrati sfalsati, uno grigio rosato pallido e uno grigio scuro, che scendono verso destra.",
+    "La metà destra dell'oggetto è semplicemente bordeaux scuro."
+  ],
+  "Warlock 1": [
+    "Una piccola figura in piedi, vista di fronte, che regge un alto bastone di tono medio a destra.",
+    "Un piccolo berretto di tono medio sta sulla testa, con una fascia scura sotto.",
+    "Il volto ha una macchia scura sul lato sinistro e un mento scuro.",
+    "Un braccio del corpo di tono medio scende a sinistra.",
+    "L'altro si tende dritto fino al bastone, che va dall'altezza della testa quasi fino a terra.",
+    "Gambe scure si dividono dentro un orlo chiaro che si allarga in fondo."
+  ],
+  "Warlock 2": [
+    "Una piccola figura in piedi, vista di fronte, che regge un alto bastone di tono medio a destra.",
+    "Il cappello ha una larga cima piatta sopra una calotta più stretta.",
+    "Sotto di esso il volto è scuro.",
+    "Un braccio del corpo di tono medio scende a sinistra, e un piccolo quadrato luminoso brilla alla sua mano.",
+    "L'altro si tende dritto fino al bastone, che ha una punta luminosa e arriva quasi a terra.",
+    "Gambe scure si dividono dentro un orlo chiaro che si allarga in fondo."
+  ],
+  "Warlock 3": [
+    "Una piccola figura in piedi, vista di fronte, che regge un alto bastone a destra.",
+    "Un arco pallido e luminoso si curva sopra la testa di tono medio, con i due lati che scendono accanto ad essa.",
+    "Il volto e il mento sotto sono scuri.",
+    "Un braccio del corpo scende a sinistra e regge una piccola scintilla luminosa, tre quadrati pallidi disposti a zigzag.",
+    "L'altro si tende dritto fino al bastone, che è luminoso all'estremità superiore e di tono medio sotto.",
+    "Gambe scure si dividono dentro un orlo chiaro in fondo."
+  ],
+  "Warlord 1": [
+    "Un cavaliere su un animale a quattro zampe al galoppo, rivolto a destra.",
+    "Il cavaliere, verso la parte posteriore, ha un berretto piatto molto scuro su una testa di tono medio.",
+    "Un braccio si alza verso l'alto a sinistra, e una gamba scura pende verso il basso.",
+    "Il corpo di tono medio dell'animale è lungo e orizzontale.",
+    "La testa si alza in alto a destra, con bordi scuri davanti e dietro e un orecchio chiaro in cima.",
+    "Una coda pallida scende in diagonale verso il basso a sinistra.",
+    "Quattro zampe scure si divaricano sotto."
+  ],
+  "Warlord 2": [
+    "Un cavaliere su un animale a quattro zampe al galoppo, rivolto a destra.",
+    "Il cavaliere, verso la parte posteriore, ha un berretto a punta molto scuro su una testa di tono medio.",
+    "Una striscia molto scura corre dal volto giù attraverso il petto.",
+    "Un braccio si alza verso l'alto a sinistra, e una gamba scura pende verso il basso.",
+    "Il corpo dell'animale è lungo e orizzontale.",
+    "La sua testa in alto a destra è scura, con un orecchio chiaro e un naso di tono medio.",
+    "Una coda pallida scende in diagonale verso il basso a sinistra.",
+    "Quattro zampe scure si divaricano sotto."
+  ],
+  "Warlord 3": [
+    "Un cavaliere su un animale a quattro zampe al galoppo, rivolto a destra.",
+    "Il cavaliere, verso la parte posteriore, porta un berretto a punta molto scuro che copre il lato sinistro della testa e lascia un volto chiaro.",
+    "Un braccio molto scuro si alza verso l'alto a sinistra, e una gamba scura pende verso il basso.",
+    "Il corpo dell'animale è lungo e orizzontale.",
+    "La sua testa in alto a destra è scura, con un orecchio chiaro e un naso di tono medio.",
+    "Una coda pallida scende in diagonale verso il basso a sinistra.",
+    "Quattro zampe scure si divaricano sotto."
+  ],
+  "Warlord 4": [
+    "Un cavaliere su un animale a quattro zampe al galoppo, rivolto a destra.",
+    "Il cavaliere, verso la parte posteriore, porta un elmo molto scuro con un breve cimiero, i cui lati incorniciano un piccolo volto chiaro.",
+    "Un braccio molto scuro è piegato con l'avambraccio alzato dritto verso l'alto, e una gamba scura pende verso il basso.",
+    "Il corpo dell'animale è lungo e orizzontale.",
+    "La sua testa in alto a destra è scura, bordata di un tono chiaro lungo la parte superiore e il davanti.",
+    "Una coda pallida scende in diagonale verso il basso a sinistra.",
+    "Quattro zampe scure si divaricano sotto."
+  ],
+  "Warper 1": [
+    "Una figura magra in piedi, vista di fronte, con un cappello scuro, ampie spalle scure e un corpo lungo.",
+    "Il cappello ha una breve calotta quadrata e una larga tesa.",
+    "Sotto di esso c'è un volto chiaro, con una fascia scura attraverso il mento.",
+    "Ampie spalle scure si aprono ai due lati di un petto di tono medio.",
+    "Un breve braccio scuro pende sotto ogni spalla, e una piccola mano scura sta più in fuori a ciascun bordo.",
+    "Una semplice colonna di tono medio va dal petto fino in fondo, senza gambe separate."
+  ],
+  "Warper 2": [
+    "Una figura magra in piedi, vista di fronte, con un alto cappello scuro, ampie spalle scure e un corpo lungo.",
+    "Il cappello ha un'alta calotta quadrata e una larga tesa.",
+    "Sotto di esso c'è un volto chiaro, con una fascia scura attraverso il mento.",
+    "Ampie spalle scure si aprono ai due lati di un petto di tono medio.",
+    "Un breve braccio scuro pende sotto ogni spalla, e una lunga mano scura pende più in fuori a ciascun bordo.",
+    "Una semplice colonna di tono medio va dal petto fino in fondo, senza gambe separate."
+  ],
+  "Warper 3": [
+    "Una figura magra in piedi, vista di fronte, con un altissimo cappello scuro, ampie spalle scure e un corpo lungo.",
+    "Il cappello ha un'altissima calotta quadrata e una larga tesa.",
+    "Sotto di esso c'è un volto chiaro, con una fascia scura attraverso il mento.",
+    "Le spalle si aprono attorno a un piccolo petto di tono medio, e una fascia scura attraversa la vita.",
+    "Un breve braccio scuro pende sotto ogni spalla, e una lunga mano scura pende più in fuori a ciascun bordo.",
+    "Una semplice colonna di tono medio va dalla vita fino in fondo."
+  ],
+  "WarperMinnion 1": [
+    "Una creatura scura, bassa e larga, vista di fronte, con sottili braccia e due brevi gambe.",
+    "Il corpo sale a gradini da entrambi i lati fino a una cima piatta.",
+    "Al centro del corpo sta un piccolo quadrato a scacchi in toni chiari e medi.",
+    "Sottili braccia scendono in diagonale dai lati del corpo fino a una piccola mano scura a ciascun bordo estremo.",
+    "Una striscia scura corre sotto il quadrato a scacchi, e sotto stanno divaricate due brevi gambe scure."
+  ],
+  "WarperMinnion 2": [
+    "Una piccola creatura scura con un corpo alto e quadrato e gambe corte, vista di fronte.",
+    "Una stretta striscia scura attraversa la parte alta del corpo.",
+    "Il davanti del corpo è un grande quadrato chiaro e semplice, con i lati scuri.",
+    "Un braccio molto scuro sporge da ogni lato vicino al fondo del corpo, con una piccola mano scura sotto e oltre di esso.",
+    "Una striscia scura corre sotto il quadrato chiaro, e sotto stanno divaricate due gambe scure."
+  ],
+  "WarperMinnion 3": [
+    "Una creatura bassa e larga, vista di fronte, con braccia e due brevi gambe.",
+    "Il corpo scuro sale a gradini da entrambi i lati fino a una stretta cima piatta.",
+    "Il centro del corpo è chiaro, attraversato da una linea piegata molto scura che scende dalla cima e poi gira a destra.",
+    "Braccia scure scendono in diagonale da ogni lato fino a una piccola mano scura a ciascun bordo estremo.",
+    "Sotto il corpo stanno divaricate due brevi gambe scure."
+  ],
+  "Wizard 1": [
+    "Una piccola figura in tunica sotto un grande cappello storto, con un breve bastone a destra.",
+    "Il cappello di tono medio si piega, con la punta rivolta in alto a sinistra e una seconda breve punta che si alza a destra.",
+    "La sua tesa si protende a sinistra.",
+    "Sotto la tesa sta un volto scuro, con sotto una barba di tono medio.",
+    "La tunica scura ha braccia scure che pendono ai due lati e un orlo pallido spezzato da pieghe scure.",
+    "Sopra la mano destra sale una breve verga con la punta luminosa."
+  ],
+  "Wizard 2": [
+    "Una piccola figura in tunica sotto un grande cappello storto, con un lungo bastone a destra.",
+    "Il cappello di tono medio si piega, con la punta rivolta in alto a sinistra e una seconda breve punta che si alza a destra.",
+    "Sotto la tesa c'è un ampio volto scuro, con sotto una barba di tono medio.",
+    "La tunica scura ha spalle più chiare, braccia scure che pendono ai due lati e un orlo pallido spezzato da pieghe scure.",
+    "Accanto alla mano destra sta un lungo bastone con la punta luminosa, che arriva a terra."
+  ],
+  "Wizard 3": [
+    "Una piccola figura in tunica sotto un alto cappello storto, con un lungo bastone a destra.",
+    "Il cappello di tono medio si piega a gradini, con la punta che arriva all'angolo in alto a sinistra e una seconda punta che si alza a destra.",
+    "Sotto la tesa c'è un ampio volto scuro, con sotto una barba di tono medio.",
+    "La tunica scura ha spalle pallide, braccia scure ai due lati e un orlo pallido spezzato da pieghe scure.",
+    "Un lungo bastone sta accanto alla mano destra, sormontato da una stella pallida a quattro punte con il centro luminoso."
+  ]
+}
