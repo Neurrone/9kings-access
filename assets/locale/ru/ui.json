@@ -109,6 +109,7 @@
   "perks.loadouts": "Наборы",
   "perks.removed": "Убрано: {perk}",
   "plot.damage": "нанесено урона: {value}",
+  "plot.change": "{plot}: {change}",
   "quest.change_view": "Вид карты",
   "quest.completed": "Выполнено заданий: {count}",
   "quest.daily_completed": "Выполнено ежедневных заданий: {count}",

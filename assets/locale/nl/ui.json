@@ -109,6 +109,7 @@
   "perks.loadouts": "Loadouts",
   "perks.removed": "{perk} verwijderd",
   "plot.damage": "{value} schade toegebracht",
+  "plot.change": "{plot}: {change}",
   "quest.change_view": "Kaartweergave",
   "quest.completed": "Voltooide quests: {count}",
   "quest.daily_completed": "Voltooide dagelijkse quests: {count}",

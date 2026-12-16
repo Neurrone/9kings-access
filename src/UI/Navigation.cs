@@ -51,5 +51,8 @@ namespace NineKingsAccess.UI
 
         /// <summary>The Tab-stop the focused node belongs to, or null.</summary>
         public static object FocusedStopKey => Active?.FocusedStopKey;
+
+        /// <summary>Take the focused node's live parts as already said (see Navigator.RebaselineLive).</summary>
+        public static void RebaselineLive() => Active?.RebaselineLive();
     }
 }

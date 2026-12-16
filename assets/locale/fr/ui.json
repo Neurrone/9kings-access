@@ -109,6 +109,7 @@
   "perks.loadouts": "Configurations",
   "perks.removed": "{perk} retiré",
   "plot.damage": "{value} DÉG infligés",
+  "plot.change": "{plot} : {change}",
   "quest.change_view": "Vue de la carte",
   "quest.completed": "Quêtes terminées : {count}",
   "quest.daily_completed": "Quêtes quotidiennes terminées : {count}",

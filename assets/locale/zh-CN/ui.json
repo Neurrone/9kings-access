@@ -109,6 +109,7 @@
   "perks.loadouts": "配置方案",
   "perks.removed": "已移除{perk}",
   "plot.damage": "造成了{value}点伤害",
+  "plot.change": "{plot}，{change}",
   "quest.change_view": "地图视图",
   "quest.completed": "已完成{count}个冒险任务",
   "quest.daily_completed": "已完成{count}个每日冒险任务",

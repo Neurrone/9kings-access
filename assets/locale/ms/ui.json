@@ -109,6 +109,7 @@
   "perks.loadouts": "Set perlengkapan",
   "perks.removed": "{perk} dialih keluar",
   "plot.damage": "menyebabkan {value} kerosakan",
+  "plot.change": "{plot}: {change}",
   "quest.change_view": "Paparan peta",
   "quest.completed": "{count} pencarian selesai",
   "quest.daily_completed": "{count} pencarian harian selesai",

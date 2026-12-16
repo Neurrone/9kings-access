@@ -109,6 +109,7 @@
   "perks.loadouts": "Összeállítások",
   "perks.removed": "Eltávolítva: {perk}",
   "plot.damage": "sebzés: {value}",
+  "plot.change": "{plot}: {change}",
   "quest.change_view": "Térképnézet",
   "quest.completed": "Teljesített küldetések: {count}",
   "quest.daily_completed": "Teljesített napi küldetések: {count}",

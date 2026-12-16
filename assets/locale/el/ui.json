@@ -109,6 +109,7 @@
   "perks.loadouts": "Σετ",
   "perks.removed": "Αφαιρέθηκε: {perk}",
   "plot.damage": "προκάλεσε ζημιά {value}",
+  "plot.change": "{plot}: {change}",
   "quest.change_view": "Προβολή χάρτη",
   "quest.completed": "Ολοκληρωμένες αποστολές: {count}",
   "quest.daily_completed": "Ολοκληρωμένες ημερήσιες αποστολές: {count}",

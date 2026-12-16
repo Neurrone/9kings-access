@@ -73,6 +73,10 @@ namespace NineKingsAccess.UI
         /// where focus is — e.g. Escape drills back only from the page stop, closes from the tree).</summary>
         public virtual object FocusedStopKey => null;
 
+        /// <summary>Take the focused node's live parts as already said, so a change made while they were
+        /// held is not read out.</summary>
+        public virtual void RebaselineLive() { }
+
         // interrupt: true for focus MOVES (so held key-repeat reads the item you land on instead of
         // backing up a queue); false for screen-entry / landing readouts.
         protected static void Speak(string text, bool interrupt = false)

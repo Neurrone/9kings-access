@@ -109,6 +109,7 @@
   "perks.loadouts": "Loadouts",
   "perks.removed": "{perk} fjernet",
   "plot.damage": "gjorde {value} skade",
+  "plot.change": "{plot}: {change}",
   "quest.change_view": "Kartvisning",
   "quest.completed": "Fullførte oppdrag: {count}",
   "quest.daily_completed": "Fullførte daglige oppdrag: {count}",

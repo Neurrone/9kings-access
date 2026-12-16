@@ -109,6 +109,7 @@
   "perks.loadouts": "Loadouts",
   "perks.removed": "{perk} borttagen",
   "plot.damage": "gjorde {value} skada",
+  "plot.change": "{plot}: {change}",
   "quest.change_view": "Kartvy",
   "quest.completed": "Avklarade uppdrag: {count}",
   "quest.daily_completed": "Avklarade dagliga uppdrag: {count}",

@@ -109,6 +109,7 @@
   "perks.loadouts": "Seturi",
   "perks.removed": "{perk} eliminat",
   "plot.damage": "a provocat {value} daune",
+  "plot.change": "{plot}: {change}",
   "quest.change_view": "Vedere hartă",
   "quest.completed": "Expediții încheiate: {count}",
   "quest.daily_completed": "Expediții zilnice încheiate: {count}",

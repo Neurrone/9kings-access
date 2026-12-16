@@ -109,6 +109,7 @@
   "perks.loadouts": "Zestawy",
   "perks.removed": "Usunięto: {perk}",
   "plot.damage": "zadane obrażenia: {value}",
+  "plot.change": "{plot}: {change}",
   "quest.change_view": "Widok mapy",
   "quest.completed": "Ukończone zadania: {count}",
   "quest.daily_completed": "Ukończone zadania dzienne: {count}",

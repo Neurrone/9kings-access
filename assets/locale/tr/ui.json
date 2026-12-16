@@ -109,6 +109,7 @@
   "perks.loadouts": "Donanımlar",
   "perks.removed": "{perk} kaldırıldı",
   "plot.damage": "{value} hasar verdi",
+  "plot.change": "{plot}: {change}",
   "quest.change_view": "Harita görünümü",
   "quest.completed": "{count} görev tamamlandı",
   "quest.daily_completed": "{count} günlük görev tamamlandı",

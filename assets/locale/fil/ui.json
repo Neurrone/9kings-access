@@ -109,6 +109,7 @@
   "perks.loadouts": "Mga loadout",
   "perks.removed": "Inalis ang {perk}",
   "plot.damage": "nakapinsala ng {value}",
+  "plot.change": "{plot}: {change}",
   "quest.change_view": "Tanaw ng mapa",
   "quest.completed": "{count} quest ang natapos",
   "quest.daily_completed": "{count} araw-araw na quest ang natapos",

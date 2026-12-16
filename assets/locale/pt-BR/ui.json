@@ -109,6 +109,7 @@
   "perks.loadouts": "Conjuntos",
   "perks.removed": "{perk} removida",
   "plot.damage": "causou {value} de dano",
+  "plot.change": "{plot}: {change}",
   "quest.change_view": "Visão do mapa",
   "quest.completed": "Desafios concluídos: {count}",
   "quest.daily_completed": "Desafios diários concluídos: {count}",

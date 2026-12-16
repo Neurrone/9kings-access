@@ -109,6 +109,7 @@
   "perks.loadouts": "Sady",
   "perks.removed": "Odebráno: {perk}",
   "plot.damage": "způsobené poškození: {value}",
+  "plot.change": "{plot}: {change}",
   "quest.change_view": "Pohled na mapu",
   "quest.completed": "Splněné úkoly: {count}",
   "quest.daily_completed": "Splněné denní úkoly: {count}",

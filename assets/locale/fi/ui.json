@@ -109,6 +109,7 @@
   "perks.loadouts": "Sarjat",
   "perks.removed": "Poistettu: {perk}",
   "plot.damage": "teki vahinkoa {value}",
+  "plot.change": "{plot}: {change}",
   "quest.change_view": "Karttanäkymä",
   "quest.completed": "Suoritetut tehtävät: {count}",
   "quest.daily_completed": "Suoritetut päivätehtävät: {count}",

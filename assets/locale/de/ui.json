@@ -109,6 +109,7 @@
   "perks.loadouts": "Loadouts",
   "perks.removed": "{perk} entfernt",
   "plot.damage": "{value} Schaden verursacht",
+  "plot.change": "{plot}: {change}",
   "quest.change_view": "Kartenansicht",
   "quest.completed": "Abgeschlossene Quests: {count}",
   "quest.daily_completed": "Abgeschlossene tägliche Quests: {count}",

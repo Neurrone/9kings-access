@@ -109,6 +109,7 @@
   "perks.loadouts": "Комплекти",
   "perks.removed": "Премахнато: {perk}",
   "plot.damage": "нанесе {value} щети",
+  "plot.change": "{plot}: {change}",
   "quest.change_view": "Изглед на картата",
   "quest.completed": "Изпълнени куестове: {count}",
   "quest.daily_completed": "Изпълнени дневни куестове: {count}",

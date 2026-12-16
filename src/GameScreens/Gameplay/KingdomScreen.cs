@@ -90,6 +90,7 @@ namespace NineKingsAccess.GameScreens.Gameplay
             Construction.Reset();
             Warnings.Reset();
             MultiplayerFaces.Reset();
+            PlacementReport.Reset();
             _hp = -1;
             _goldSpoken = _goldSeen = -1;
             _goldAt = -1f;
@@ -258,7 +259,7 @@ namespace NineKingsAccess.GameScreens.Gameplay
                 highlight: () => { _lastPlot = area; CardDrag.PointAt(area); },
                 activate: () => OnPlot(area),
                 details: () => PlotStats.Open(area),
-                state: () => PlotState(area),
+                state: () => PlacementReport.Holds(area) ? PlacementReport.FrozenState : PlotState(area),
                 position: GraphNodes.GridPosition(g.x + GridOffset, g.y + GridOffset),
                 look: () => area.Placed != null ? NineKingsAccess.Looks.Looks.Placed(area.Placed) : Ground());
         }
@@ -410,6 +411,7 @@ namespace NineKingsAccess.GameScreens.Gameplay
             Construction.Tick();
             Warnings.Tick();
             MultiplayerFaces.Tick();
+            PlacementReport.Tick();
 
             // The game ended the drag by itself (a battle began, the card was used up).
             if (CardDrag.Holding && !CardDrag.Dragging)
@@ -432,6 +434,7 @@ namespace NineKingsAccess.GameScreens.Gameplay
                     var said = _placingPit
                         ? Loc.T("drag.placed_in", new { item = name, target = GameUi.Text(pit.m_DiscardCardsPopupTitle) })
                         : Loc.T("drag.placed", new { item = name });
+                    if (!_placingPit) PlacementReport.Begin(_placing, PlotState(_placing));
                     CardDrag.Release();
                     _placing = null;
                     _placingPit = false;

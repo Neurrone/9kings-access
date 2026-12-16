@@ -30,6 +30,12 @@ The one exception is the Distillery decree, which makes Cauldrons affect diagona
 
 On the kingdom grid, the arrow keys move along rows and columns, so the plot one arrow press away is adjacent. The exception is a locked, hidden plot: the arrows skip over it to the next shown plot, which is not adjacent. A plot is adjacent when its coordinates differ from yours by exactly 1 in one of the two numbers, and not at all in the other.
 
+## Placing a card
+
+When you drop a card on an empty plot, the plot is read with its new card, level and units.
+
+When you drop a card on a plot that already has one, such as an upgrade, an enchantment or a boost, you hear only what changed. First come the changes the game shows floating over the plots, such as "+20% Damage". A change on another plot, such as a boost to an adjacent troop, starts with that plot's card. Then comes any enchantment the plot gains, with how many it now has when that is more than one. When the game shows nothing over the plot, you hear the lines of its details that changed instead, such as "Level 2".
+
 ## How a battle works
 
 A battle is an automatic fight between your troops and one enemy king's army. During it you control only your base's attack and the game's speed. Everything else comes from what you built beforehand.

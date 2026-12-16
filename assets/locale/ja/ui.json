@@ -109,6 +109,7 @@
   "perks.loadouts": "ロードアウト",
   "perks.removed": "{perk}を削除",
   "plot.damage": "{value}ダメージを与えた",
+  "plot.change": "{plot}、{change}",
   "quest.change_view": "マップ表示",
   "quest.completed": "クエスト{count}件クリア",
   "quest.daily_completed": "デイリークエスト{count}件クリア",

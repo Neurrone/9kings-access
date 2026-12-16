@@ -228,6 +228,8 @@ namespace NineKingsAccess.UI
         private ControlId _liveKey;
         private readonly List<string> _liveValues = new List<string>();
 
+        public override void RebaselineLive() => _liveKey = null;
+
         private void WatchLive(GraphNode node)
         {
             var anns = GraphAnnouncer.EffectiveAnnouncements(node); // type-merged + settings-filtered

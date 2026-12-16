@@ -109,6 +109,7 @@
   "perks.loadouts": "Набори",
   "perks.removed": "Прибрано: {perk}",
   "plot.damage": "завдано шкоди: {value}",
+  "plot.change": "{plot}: {change}",
   "quest.change_view": "Вигляд карти",
   "quest.completed": "Виконано завдань: {count}",
   "quest.daily_completed": "Виконано щоденних завдань: {count}",
