@@ -1,0 +1,572 @@
+{
+  "Admiral": [
+    "Ein breiter beigefarbener Hut mit langer, flacher Krempe und spitzem Kopfteil.",
+    "Eine dünne, gebogene Linie wölbt sich über seine Oberseite.",
+    "Er liegt auf einer dunkelbraunen achteckigen Plakette mit Kupferrand."
+  ],
+  "Aggressive": [
+    "Zwei hellblaue Waffen, die sich in einem X kreuzen.",
+    "Die Waffe, die nach rechts oben reicht, hat einen breiten Kopf.",
+    "Sie liegen auf einer stahlblauen achteckigen Plakette mit hellblauem Rand."
+  ],
+  "Agile": [
+    "Zwei leuchtend magentafarbene Winkel, die nach rechts zeigen, einer hinter dem anderen.",
+    "Drei kleine hohle Quadrate sitzen um sie herum.",
+    "Die Plakette ist achteckig, dunkelviolett und hat einen magentafarbenen Rand."
+  ],
+  "Agricultural": [
+    "Ein türkiser Pfeil, der gerade nach oben zeigt und aus drei Reihen flacher Blöcke auf einer langen Grundlinie aufsteigt.",
+    "Die Plakette ist achteckig und sehr dunkel blaugrün."
+  ],
+  "Ambitious": [
+    "Ein blass graugrüner Hügel, unten breit, mit einem kleinen erhöhten Block auf der Spitze.",
+    "Kleine gepunktete Rauten verteilen sich um ihn herum.",
+    "Die Plakette ist dunkel graugrün und hat vier abgerundete Ausbuchtungen."
+  ],
+  "Arcane": [
+    "Eine leuchtend blaue Gestalt in einem langen Gewand mit rundem Kopf und weit ausgebreiteten Armen.",
+    "Dünne Strahlen gehen von ihrem Körper in alle Richtungen aus.",
+    "Die Plakette ist achteckig und dunkel marineblau."
+  ],
+  "Armored": [
+    "Ein runder kupferfarbener Helm mit einem Gitter aus senkrechten Stäben vor dem Gesicht.",
+    "Ein beigefarbener Lichtstreifen verläuft an seiner linken Seite nach unten.",
+    "Er liegt auf einer dunkelbraunen achteckigen Plakette mit Kupferrand."
+  ],
+  "Authoritarian": [
+    "Eine rosa Raute oben links, von kleinen Punkten umgeben.",
+    "Unten rechts davon kreuzen sich zwei dünne rosa Linien im rechten Winkel.",
+    "Die Plakette ist achteckig und dunkel pflaumenfarben."
+  ],
+  "Ballisteer": [
+    "Ein matt grauer senkrechter Pfosten mit rundem oberem Ende und ausgestelltem Fuß.",
+    "Er steht auf zwei flachen Balken.",
+    "Die Plakette ist achteckig und anthrazitgrau, das Symbol darauf ist kaum zu erkennen."
+  ],
+  "Banisher": [
+    "Ein großes rosa X.",
+    "Kleine rosa Rauten sind um es herum verstreut.",
+    "Die Plakette ist achteckig und dunkel pflaumenfarben."
+  ],
+  "Benevolent": [
+    "Zwei türkise Vögel, die einander ansehen und die Flügel erhoben haben, jeder auf einer kurzen Stange.",
+    "Ein kleines Herz und ein flacher Balken sitzen über ihnen.",
+    "Die Plakette ist achteckig und sehr dunkel blaugrün."
+  ],
+  "Blighted": [
+    "Fünf leuchtend rote hohle Quadrate in verschiedenen Größen, verstreut von links oben nach rechts unten.",
+    "Die Plakette ist achteckig und dunkel rotbraun."
+  ],
+  "Brewer": [
+    "Ein breiter, matt grauer Topf, auf dessen Oberseite schräg ein langes Paddel liegt.",
+    "Zwei kleine Kreuze schweben darüber.",
+    "Die Plakette ist achteckig und anthrazitgrau, das Symbol darauf ist kaum zu erkennen."
+  ],
+  "Brutal": [
+    "Was aussieht wie eine leuchtend magentafarbene geballte Faust, die gekrümmten Finger unten links.",
+    "Zwei spitze Stacheln ragen daraus nach links oben und nach rechts oben.",
+    "Die Plakette ist achteckig, dunkelviolett und hat einen magentafarbenen Rand."
+  ],
+  "Butcher": [
+    "Eine leuchtend rote eckige Rune.",
+    "Drei Balken gehen von einem hohen senkrechten Strich nach rechts ab, und die oberen zwei knicken an ihren Enden nach unten.",
+    "Die Plakette ist achteckig und dunkel rotbraun."
+  ],
+  "Castellan": [
+    "Eine hellblaue Burg mit einem spitzen Turm in der Mitte und breiten Mauern auf beiden Seiten.",
+    "Unten öffnet sich ein Torbogen.",
+    "Die Plakette ist achteckig und dunkel schiefergrau."
+  ],
+  "Cold": [
+    "Hellblaue wirbelnde Streifen, unterbrochen und ausgefranst, die diagonal über die Fläche laufen.",
+    "Die Plakette ist achteckig, stahlblau und hat einen hellblauen Rand."
+  ],
+  "Cultist": [
+    "Eine leuchtend rote Rune aus übereinandergestellten eckigen Strichen, mit einem kleinen offenen Kasten oben und einem breiten Balken unten.",
+    "Die Plakette ist achteckig und dunkel rotbraun."
+  ],
+  "Defensive": [
+    "Was aussieht wie ein hellblauer runder Schild mit einem dunklen Ring in der Mitte.",
+    "Zackige Spitzen stehen entlang seiner Oberkante.",
+    "Die Plakette ist achteckig, stahlblau und hat einen hellblauen Rand."
+  ],
+  "Destructive": [
+    "Was aussieht wie ein leuchtend rosa Blitz mit gezackten Kanten, der in Form eines Z hin und her läuft.",
+    "Zwei kleine hohle Quadrate sitzen daneben.",
+    "Die Plakette ist achteckig, dunkelviolett und hat einen magentafarbenen Rand."
+  ],
+  "Diabolical": [
+    "Ein leuchtend roter quadratischer Ring mit einem kleinen Quadrat in der Mitte.",
+    "Zwei senkrechte Striche ragen von seiner Oberseite auf und sind an ihrem Ansatz verbunden.",
+    "Die Plakette ist achteckig und dunkel rotbraun."
+  ],
+  "Draculian": [
+    "Eine leuchtend rote Rune: ein oben offener Kasten mit einem Zickzack darin.",
+    "Drei Striche ragen darüber auf, und zwei kurze Striche hängen darunter.",
+    "Die Plakette ist achteckig und dunkel rotbraun."
+  ],
+  "Ecofriendly": [
+    "Eine hellgrüne Spirale über einem breiten, gebogenen Bogen.",
+    "Reihen kurzer senkrechter grüner Striche füllen den Raum darunter.",
+    "Die Plakette ist achteckig und olivgrün."
+  ],
+  "Eldritch": [
+    "Unregelmäßige leuchtend blaue Flecken, verstreut von links oben nach rechts unten.",
+    "Ihre Ränder sind ausgefranst.",
+    "Die Plakette ist achteckig und dunkel marineblau."
+  ],
+  "Electric": [
+    "Ein gezackter, sich gabelnder leuchtend blauer Strahl, der von oben nach unten verläuft.",
+    "Kleine Funken verteilen sich um ihn herum.",
+    "Die Plakette ist achteckig und dunkel marineblau."
+  ],
+  "Elevated": [
+    "Eine hellblaue Form, die von einem flachen, gebogenen Sockel in zwei hohe, gekrümmte Spitzen aufsteigt.",
+    "Kurze flache Striche stehen an beiden Seiten ab.",
+    "Die Plakette ist achteckig und dunkel schiefergrau."
+  ],
+  "Elven": [
+    "Ein hellgrüner Spitzbogen auf zwei langen Beinen.",
+    "Kleine Blattknoten sitzen an seinen oberen Ecken.",
+    "Die Plakette ist achteckig und olivgrün."
+  ],
+  "EmptyPerk": [
+    "Ein mattes blaugraues Fragezeichen.",
+    "Es liegt auf einer fast schwarzen achteckigen Plakette mit grauem Rand."
+  ],
+  "Entrepreneur": [
+    "Eine hellblaue achteckige Münze mit dickem Rand.",
+    "Ein diagonales Kreuz markiert ihre Fläche.",
+    "Die Plakette ist achteckig und dunkel schiefergrau."
+  ],
+  "Exiler": [
+    "Leuchtend rosa Quadrate, die ein X bilden, mit einem kleinen hohlen Ring in der Mitte.",
+    "Die Plakette ist achteckig, dunkelviolett und hat einen magentafarbenen Rand."
+  ],
+  "Expander": [
+    "Eine rosa abgerundete Form mit einem dunklen Schlüsselloch in der Mitte, innerhalb eines achteckigen Rahmens.",
+    "Kleine Pfeile zeigen nach links und rechts, und winzige Rauten umgeben sie.",
+    "Die Plakette ist achteckig und dunkel pflaumenfarben."
+  ],
+  "Expansionism": [
+    "Eine hellblaue Fahne an einer dünnen Stange, die Fahne zeigt nach rechts.",
+    "Die Stange steht auf einem kurzen flachen Sockel.",
+    "Die Plakette ist achteckig und dunkel schiefergrau."
+  ],
+  "Explosive": [
+    "Ein leuchtend roter runder Topf mit einem hohlen Quadrat in der Mitte und einem Deckel darüber.",
+    "Drei kleine hohle Quadrate sitzen in einem Bogen über der Oberseite.",
+    "Die Plakette ist achteckig und dunkel rotbraun."
+  ],
+  "Farsighted": [
+    "Eine türkise Hakenform links und ein gebogener Bogen, den kurze Linien kreuzen, rechts.",
+    "Beide stehen auf zwei flachen Linien.",
+    "Die Plakette ist achteckig und sehr dunkel blaugrün."
+  ],
+  "Fixer": [
+    "Eine orange und gelbe Form aus schrägen Rippen.",
+    "Sie teilt sich oben in zwei abgerundete Spitzen und unten in zwei kurze Füße.",
+    "Die Plakette ist achteckig und dunkelgold."
+  ],
+  "Fortifier": [
+    "Ein hellblauer Burgturm mit gezackter Oberkante.",
+    "Zwei kleine dunkle Fenster sitzen in seiner Vorderseite, und unten öffnet sich ein Torbogen.",
+    "Die Plakette ist achteckig und dunkel schiefergrau."
+  ],
+  "Gardener": [
+    "Viele kleine hellgrüne Sprossen, über die ganze Fläche verteilt, nach unten hin dichter.",
+    "Die Plakette ist achteckig und olivgrün."
+  ],
+  "Goon": [
+    "Ein orange und gelbes grinsendes Gesicht mit wütenden, schrägen Brauen.",
+    "Ein breiter Mund voller Zähne zieht sich über seine untere Hälfte.",
+    "Die Plakette ist achteckig und dunkelgold."
+  ],
+  "Healer": [
+    "Ein hellgrüner Baum mit einer eckigen, abgerundeten Krone.",
+    "Sein kurzer Stamm teilt sich unten in sich ausbreitende Wurzeln.",
+    "Die Plakette ist achteckig und olivgrün."
+  ],
+  "Heir": [
+    "Eine orange und gelbe Krone mit einer hohen Spitze in der Mitte.",
+    "Ein kleines Quadrat und ein augenförmiges Zeichen sitzen darunter.",
+    "Die Plakette ist achteckig und dunkelgold."
+  ],
+  "Holy": [
+    "Eine kleine hellblaue Gestalt mit rundem Kopf und ausgebreiteten Armen.",
+    "Ein Ring mit kurzen Strahlen erhebt sich hinter dem Kopf.",
+    "Die Plakette ist achteckig und dunkel schiefergrau."
+  ],
+  "Horologist": [
+    "Ein leuchtend rosa Häkchen in der Mitte.",
+    "Kleine rosa Zeichen bilden einen Ring darum.",
+    "Die Plakette ist achteckig, dunkelviolett und hat einen magentafarbenen Rand."
+  ],
+  "Hunter": [
+    "Eine Reihe von fünf kurzen senkrechten grauen Balken über drei langen flachen Linien.",
+    "Die Plakette ist achteckig und anthrazitgrau, das Symbol darauf ist kaum zu erkennen."
+  ],
+  "Hurler": [
+    "Drei graue runde Steine in verschiedenen Größen.",
+    "Ein kleiner sitzt oben, ein großes Oval rechts und ein mittelgroßer unten links.",
+    "Die Plakette ist achteckig und anthrazitgrau."
+  ],
+  "Immigrant": [
+    "Eine hellblaue Axt mit breitem, gebogenem Kopf oben links.",
+    "Ihr Stiel verläuft nach rechts unten.",
+    "Die Plakette ist achteckig, stahlblau und hat einen hellblauen Rand."
+  ],
+  "Impervious": [
+    "Drei senkrechte graue Platten, links die höchste und rechts die niedrigste.",
+    "Sie stehen in einer L-förmigen Ecke.",
+    "Die Plakette ist achteckig und anthrazitgrau."
+  ],
+  "Incendiary": [
+    "Eine graue Flamme mit einigen spitzen Enden, die aus einem runden Fuß aufsteigt.",
+    "Die Plakette ist achteckig und anthrazitgrau, das Symbol darauf ist kaum zu erkennen."
+  ],
+  "Ingenious": [
+    "Vier hellblau umrandete Felder in einem Raster aus zwei mal zwei.",
+    "Das Feld oben links enthält ein Häkchen, und das Feld oben rechts hat eine abgeschnittene Ecke.",
+    "Die Plakette ist achteckig und dunkel schiefergrau."
+  ],
+  "Innovator": [
+    "Eine beige und kupferfarbene Glühbirne mit einem dunklen Glühfaden darin.",
+    "Ein kurzer gerippter Sockel sitzt darunter, und gebogene Linien rahmen ihre Seiten.",
+    "Die Plakette ist achteckig, dunkelbraun und hat einen Kupferrand."
+  ],
+  "Invoker": [
+    "Eine gezackte, leuchtend magentafarbene Form, in Blöcke zerbrochen, unten breiter als oben.",
+    "Die Plakette ist achteckig, dunkelviolett und hat einen magentafarbenen Rand."
+  ],
+  "Jurassic": [
+    "Eine ausgefranste hellblaue Form aus unterbrochenen waagerechten Streifen, breiter als hoch.",
+    "Die Plakette ist achteckig, stahlblau und hat einen hellblauen Rand."
+  ],
+  "Khan": [
+    "Was aussieht wie ein hellblauer Pferdekopf, der nach links gewandt ist.",
+    "Die Ohren zeigen oben nach oben, und der Hals biegt sich nach rechts unten.",
+    "Die Plakette ist achteckig, stahlblau und hat einen hellblauen Rand."
+  ],
+  "Leader": [
+    "Ein hellblaues Banner, das an einer hohen Stange hängt.",
+    "Eine kleinere runde Form sitzt unten rechts an der Stange.",
+    "Die Plakette ist achteckig, stahlblau und hat einen hellblauen Rand."
+  ],
+  "Leftist": [
+    "Ein rosa Kegel, der von links nach rechts breiter wird und an einem hohen senkrechten Balken endet.",
+    "Kleine rosa Punkte umgeben ihn.",
+    "Die Plakette ist achteckig und dunkel pflaumenfarben."
+  ],
+  "Lucky": [
+    "Eine hellblau umrandete Kiste mit einem kleinen Riegel an der Vorderseite.",
+    "Ein breiterer Block sitzt obenauf, und darüber ruht ein nach unten zeigendes Dreieck.",
+    "Die Plakette ist achteckig und dunkel schiefergrau."
+  ],
+  "Lunatic": [
+    "Eine rosa Rautenumrandung mit einer runden Form in der Mitte, die eine dunkle Kurve zeichnet.",
+    "Winzige Rauten sitzen nahe ihren Ecken.",
+    "Die Plakette ist achteckig und dunkel pflaumenfarben."
+  ],
+  "Mad": [
+    "Ein beige und kupferfarbenes Wesen, das aufrecht auf einem flachen Sockel sitzt und den Kopf zurückgeworfen hat.",
+    "Kurze Linien strömen von seinem Kopf nach rechts.",
+    "Die Plakette ist achteckig, dunkelbraun und hat einen Kupferrand."
+  ],
+  "Manipulative": [
+    "Eine leuchtend magentafarbene gewölbte Form, an deren Unterkante lange Tropfen hängen.",
+    "Zwei dunkle Löcher sitzen nahe ihrer linken Seite.",
+    "Die Plakette ist achteckig, dunkelviolett und hat einen magentafarbenen Rand."
+  ],
+  "Martyr": [
+    "Eine leuchtend rote Gestalt in Form eines T, mit einem quadratischen Kopf oben und einem flachen Fuß unten.",
+    "Kleine rote Punkte sitzen neben ihren Armen.",
+    "Die Plakette ist achteckig und dunkel rotbraun."
+  ],
+  "Mauler": [
+    "Eine türkise Raute aus waagerechten Streifen, mit einem leuchtend grünen Band quer durch die Mitte.",
+    "Die Plakette ist achteckig und sehr dunkel blaugrün."
+  ],
+  "Moderate": [
+    "Was aussieht wie eine rosa Waage, die sich neigt.",
+    "Ihr Pfosten steht auf einem niedrigen Hügel, und ihr Balken steigt nach rechts an.",
+    "Unter jedem Ende hängt eine flache Schale, die linke tiefer.",
+    "Die Plakette ist achteckig und dunkel pflaumenfarben."
+  ],
+  "MultiplayerAuthoritarian": [
+    "Eine blass graugrüne Raute oben links.",
+    "Unten rechts davon kreuzen sich zwei Linien im rechten Winkel.",
+    "Die Plakette ist dunkel graugrün und hat vier abgerundete Ausbuchtungen."
+  ],
+  "MultiplayerExpander": [
+    "Eine blass graugrüne runde Form mit einem dunklen Schlüsselloch in der Mitte, innerhalb eines achteckigen Rahmens.",
+    "Die Plakette ist dunkel graugrün und hat vier abgerundete Ausbuchtungen."
+  ],
+  "MultiplayerHardy": [
+    "Ein blass graugrüner Kasten mit einem dunklen Band quer durch die Mitte und einem erhöhten Block oben.",
+    "Die Plakette ist dunkel graugrün und hat vier abgerundete Ausbuchtungen."
+  ],
+  "MultiplayerLeftist": [
+    "Ein blass graugrüner Kegel, der von links nach rechts breiter wird und an einem hohen senkrechten Balken endet.",
+    "Die Plakette ist dunkel graugrün und hat vier abgerundete Ausbuchtungen."
+  ],
+  "MultiplayerModerate": [
+    "Was aussieht wie eine blass graugrüne Waage, die sich neigt.",
+    "Ihr Pfosten steht auf einem niedrigen Hügel, und ihr Balken steigt nach rechts an.",
+    "Unter jedem Ende hängt eine Schale.",
+    "Die Plakette ist dunkel graugrün und hat vier abgerundete Ausbuchtungen."
+  ],
+  "MultiplayerVerticalist": [
+    "Eine blass graugrüne Raute, die in der Mitte durch eine Lücke geteilt ist.",
+    "Ihre obere Hälfte zeigt nach oben und ihre untere nach unten.",
+    "Die Plakette ist dunkel graugrün und hat vier abgerundete Ausbuchtungen."
+  ],
+  "Mystic": [
+    "Eine leuchtend blaue Spitzhacke, die von links unten nach rechts oben schräg verläuft.",
+    "Wellige Schnörkel winden sich um ihren Kopf.",
+    "Die Plakette ist achteckig und dunkel marineblau."
+  ],
+  "Nationalist": [
+    "Ein rosa Rechteck mit einer dunklen Rautenumrandung in der Mitte und einem hellen Punkt darin.",
+    "Kleine rosa Kreuze umgeben es.",
+    "Die Plakette ist achteckig und dunkel pflaumenfarben."
+  ],
+  "Nurturer": [
+    "Eine hellblaue runde Form mit einem gepunkteten Ring in der Mitte.",
+    "Tropfen hängen an ihrer linken unteren Kante.",
+    "Die Plakette ist achteckig und dunkel schiefergrau."
+  ],
+  "Oligarch": [
+    "Eine große orange Gestalt mit hoch erhobenen Armen.",
+    "Sechs kleine Strichmännchen stehen in zwei Reihen darunter.",
+    "Die Plakette ist achteckig und dunkelgold."
+  ],
+  "Opportunist": [
+    "Ein beige und kupferfarbenes Gesicht, von langem glattem Haar umrahmt.",
+    "Es hat dunkle, zusammengekniffene Augen und einen geraden Mund.",
+    "Die Plakette ist achteckig, dunkelbraun und hat einen Kupferrand."
+  ],
+  "Pagan": [
+    "Eine leuchtend rote erhobene Hand mit vier gespreizten Fingern.",
+    "Ein dunkler Schlitz kreuzt die Handfläche, und ein kleiner Punkt sitzt rechts davon.",
+    "Die Plakette ist achteckig und dunkel rotbraun."
+  ],
+  "Patron": [
+    "Zwei orange Hände, die eine runde Münze mit einem S umschließen.",
+    "Die Plakette ist achteckig und dunkelgold."
+  ],
+  "Peddler": [
+    "Eine runde orange und gelbe Kugel mit dunklen Zeichen darauf.",
+    "Sie steht auf einem kurzen Ständer mit flachem Fuß.",
+    "Die Plakette ist achteckig und dunkelgold."
+  ],
+  "Persistent": [
+    "Eine hellblaue quadratische Schleife, aus einer einzigen Linie gezeichnet.",
+    "Sie endet an ihrer unteren rechten Ecke in einer Pfeilspitze, die nach rechts zeigt.",
+    "Die Plakette ist achteckig und dunkel schiefergrau."
+  ],
+  "Physicist": [
+    "Eine leuchtend magentafarbene Schutzbrille mit zwei quadratischen Gläsern.",
+    "Ein Band wölbt sich über die Oberseite.",
+    "Die Plakette ist achteckig, dunkelviolett und hat einen magentafarbenen Rand."
+  ],
+  "Planner": [
+    "Eine orange umrandete Münze mit einem S.",
+    "Sie ruht auf zwei flachen Ovalen.",
+    "Die Plakette ist achteckig und dunkelgold."
+  ],
+  "Politician": [
+    "Eine kleine hellblaue Gestalt mit rundem Kopf, die hinter einem Rednerpult steht.",
+    "Das Pult ruht auf einem breiten flachen Sockel.",
+    "Die Plakette ist achteckig und dunkel schiefergrau."
+  ],
+  "Pollinator": [
+    "Drei kleine hellgrüne Gestalten mit runden Köpfen und kurzen Beinen.",
+    "Die unten links ist die größte.",
+    "Die Plakette ist achteckig und olivgrün."
+  ],
+  "Prodigious": [
+    "Eine hellblaue flache Schale auf einem flachen Sockel.",
+    "Dünne senkrechte Streifen steigen daraus auf.",
+    "Die Plakette ist achteckig und dunkel schiefergrau."
+  ],
+  "Progressive": [
+    "Drei beige und kupferfarbene Dreiecke, übereinandergestapelt, alle nach oben zeigend.",
+    "Die Plakette ist achteckig, dunkelbraun und hat einen Kupferrand."
+  ],
+  "Protector": [
+    "Ein türkiser Schild mit zwei Spitzen an der Oberkante.",
+    "Streifen verlaufen über seinen unteren Teil.",
+    "Die Plakette ist achteckig und sehr dunkel blaugrün."
+  ],
+  "Quick": [
+    "Zwei hellblaue runde Formen, die nach rechts oben schräg verlaufen.",
+    "Jede zieht kurze Streifen nach links hinter sich her.",
+    "Die Plakette ist achteckig und dunkel schiefergrau."
+  ],
+  "Ranger": [
+    "Eine kleine beige und kupferfarbene Gestalt mit spitzer Kapuze, die mit gespreizten Beinen steht.",
+    "Ihre Arme strecken sich aus und halten eine lange Stange quer vor dem Körper.",
+    "Die Plakette ist achteckig, dunkelbraun und hat einen Kupferrand."
+  ],
+  "Rebellious": [
+    "Zwei hellblaue gebogene Klingen, die sich in einem X kreuzen, die Griffe unten.",
+    "Die Plakette ist achteckig, stahlblau und hat einen hellblauen Rand."
+  ],
+  "Recruiter": [
+    "Eine türkise Hakenform und eine kurze Klinge treffen sich in einem V.",
+    "Darunter sitzt ein kleiner Sockel aus Balken.",
+    "Die Plakette ist achteckig und sehr dunkel blaugrün."
+  ],
+  "Reptilian": [
+    "Ein hellblauer Kopf, nach links gewandt, mit spitzer Oberseite und dunklen Augenzeichen.",
+    "Kleine Sprenkel verlaufen an seiner rechten Seite nach unten.",
+    "Die Plakette ist achteckig, stahlblau und hat einen hellblauen Rand."
+  ],
+  "Resilient": [
+    "Ein hellblauer Kelch mit gezacktem Rand.",
+    "Er steht auf einem kurzen Stiel und einem breiten Fuß.",
+    "Die Plakette ist achteckig und dunkel schiefergrau."
+  ],
+  "Ruthless": [
+    "Gezackte leuchtend blaue Bruchstücke, die sich von oben nach unten verteilen und von dunklen Lücken unterbrochen sind.",
+    "Die Plakette ist achteckig und dunkel marineblau."
+  ],
+  "Scavenger": [
+    "Zwei hellblaue Backsteinblöcke, der linke höher.",
+    "Ungleichmäßige senkrechte Spitzen ragen an ihren Oberkanten auf.",
+    "Die Plakette ist achteckig und dunkel schiefergrau."
+  ],
+  "Scholar": [
+    "Eine leuchtend blaue Form, oben breit und ausgefranst, die sich nach unten zu einer langen Spitze verjüngt.",
+    "Die Plakette ist achteckig und dunkel marineblau."
+  ],
+  "Scientific": [
+    "Was aussieht wie eine beige und kupferfarbene Maus, die nach rechts gewandt ist, mit zwei runden Ohren.",
+    "Ihr Körper streckt sich nach links und endet in einem dünnen Schwanz.",
+    "Die Plakette ist achteckig, dunkelbraun und hat einen Kupferrand."
+  ],
+  "Scrollmaster": [
+    "Eine leuchtend blaue aufgerollte Schriftrolle mit eingerollten Rändern.",
+    "Dunkle Schriftzeilen bedecken ihre Fläche.",
+    "Die Plakette ist achteckig und dunkel marineblau."
+  ],
+  "Seasoned": [
+    "Zwei rosa Dreiecke, übereinandergestapelt, beide zeigen nach oben und ruhen auf einem flachen Balken.",
+    "Kleine Rauten umgeben sie.",
+    "Die Plakette ist achteckig und dunkel pflaumenfarben."
+  ],
+  "Seer": [
+    "Ein leuchtend blauer Klecks, der von links oben nach rechts unten schräg verläuft.",
+    "Dünne Streifen ziehen von seiner Unterkante nach.",
+    "Die Plakette ist achteckig und dunkel marineblau."
+  ],
+  "Sentinel": [
+    "Ein türkises Oval, von dünnen Linien umringt.",
+    "Ein Pfeil, der nach rechts zeigt, liegt darin.",
+    "Die Plakette ist achteckig und sehr dunkel blaugrün."
+  ],
+  "Smuggler": [
+    "Eine orange und gelbe Gestalt mit breitkrempigem Hut und langem Mantel.",
+    "Sie steht hinter einem kleinen Schild, das mit zwei T-Formen gezeichnet ist.",
+    "Die Plakette ist achteckig und dunkelgold."
+  ],
+  "Sorcerous": [
+    "Leuchtend blaue gebogene Striche, die sich in einem Ring winden.",
+    "Eine zackige Form sitzt oben in der Mitte.",
+    "Die Plakette ist achteckig und dunkel marineblau."
+  ],
+  "Spreader": [
+    "Unregelmäßige hellgrüne senkrechte Streifen und Flecken.",
+    "Eine Reihe kleiner Punkte verläuft am unteren Rand.",
+    "Die Plakette ist achteckig und olivgrün."
+  ],
+  "Stubborn": [
+    "Drei türkise Punkte im Dreieck links.",
+    "Eine eckige Ziffer 3 steht rechts daneben.",
+    "Die Plakette ist achteckig und sehr dunkel blaugrün."
+  ],
+  "Sturdy": [
+    "Eine Mauer aus grauen Backsteinen in versetzten Reihen.",
+    "Die Plakette ist achteckig und anthrazitgrau, das Symbol darauf ist kaum zu erkennen."
+  ],
+  "Summoner": [
+    "Ein leuchtend roter quadratischer Rahmen mit zwei kleinen hohlen Quadraten darin.",
+    "Tropfen laufen von seiner Unterkante nach unten.",
+    "Die Plakette ist achteckig und dunkel rotbraun."
+  ],
+  "Swift": [
+    "Eine hellblaue runde Form in der Mitte mit einem dunklen Haken darin.",
+    "Unterbrochene gebogene Bögen kreisen um sie.",
+    "Die Plakette ist achteckig und dunkel schiefergrau."
+  ],
+  "Tactician": [
+    "Graue Ringe um eine kleine Spirale in der Mitte.",
+    "Die äußeren Ringe sind in Bögen zerbrochen.",
+    "Die Plakette ist achteckig und anthrazitgrau, das Symbol darauf ist kaum zu erkennen."
+  ],
+  "Tamer": [
+    "Hellgrüne Flecken, die sich um einen kleinen Ring in der Mitte ausbreiten.",
+    "Ihre Ränder sind ausgefranst.",
+    "Die Plakette ist achteckig und olivgrün."
+  ],
+  "Tenacious": [
+    "Hellgrüne eckige Formen in zwei Reihen.",
+    "Ein kleines becherförmiges Zeichen sitzt oben links.",
+    "Die Plakette ist achteckig und olivgrün."
+  ],
+  "Thorough": [
+    "Was aussieht wie ein hellblauer Hammer, der geneigt ist.",
+    "Sein Kopf verläuft oben von links oben nach rechts, und sein Stiel neigt sich nach links unten.",
+    "Die Plakette ist achteckig und dunkel schiefergrau."
+  ],
+  "Toxic": [
+    "Ein hellgrüner Frosch von vorn gesehen, sein runder Körper ist mit dunklen Flecken bedeckt.",
+    "Zwei große ringförmige Augen wölben sich oben auf seinem Kopf.",
+    "Die Plakette ist achteckig und olivgrün."
+  ],
+  "Trashy": [
+    "Ein klumpiger beige und kupferfarbener Haufen mit einigen dunklen Flecken.",
+    "Kleine Krümel sind um ihn verstreut.",
+    "Die Plakette ist achteckig, dunkelbraun und hat einen Kupferrand."
+  ],
+  "Tycoon": [
+    "Was aussieht wie das Gesicht eines reichen Mannes: ein schräger gelber Hut auf breiter Krempe, darunter ein eckiges Monokel und ein gedrehter oranger Schnurrbart.",
+    "Ein dünner Stock steht rechts daneben.",
+    "Die Plakette ist dunkelgold und achteckig."
+  ],
+  "Vain": [
+    "Ein blass graugrüner ovaler Rahmen, der ein Gesicht mit dunklen Augen und offenem Mund enthält.",
+    "Kleine gepunktete Rauten umgeben ihn.",
+    "Die Plakette ist dunkel graugrün und hat vier abgerundete Ausbuchtungen."
+  ],
+  "Valiant": [
+    "Was aussieht wie ein türkiser Stiefel, der aufrecht steht, die Spitze zeigt nach links.",
+    "Kurze waagerechte Linien ziehen rechts von ihm und unter ihm nach.",
+    "Die Plakette ist achteckig und sehr dunkel blaugrün."
+  ],
+  "Verticalist": [
+    "Eine rosa Raute, die in der Mitte durch eine Lücke geteilt ist.",
+    "Ihre obere Hälfte zeigt nach oben und ihre untere nach unten, und kleine Punkte umgeben sie.",
+    "Die Plakette ist achteckig und dunkel pflaumenfarben."
+  ],
+  "Vigilant": [
+    "Ein großer blass graugrüner runder Schild, mit dunkleren Punkten umrandet.",
+    "Kleine gepunktete Rauten sitzen um ihn herum.",
+    "Die Plakette ist dunkel graugrün und hat vier abgerundete Ausbuchtungen."
+  ],
+  "Warden": [
+    "Ein grauer Turm mit gezackter Oberkante, der auf einem breiten flachen Sockel steht.",
+    "Die Plakette ist achteckig und anthrazitgrau, das Symbol darauf ist kaum zu erkennen."
+  ],
+  "Wise": [
+    "Eine runde leuchtend magentafarbene Form mit gewölbter Oberseite.",
+    "Kleine quadratische Löcher sind hineingeschnitten, zwei nahe der Oberseite und zwei darunter.",
+    "Die Plakette ist achteckig, dunkelviolett und hat einen magentafarbenen Rand."
+  ],
+  "Wrathful": [
+    "Ein hellblauer Vogel mit beiden Flügeln hoch erhoben.",
+    "Er steht auf einem kurzen flachen Sockel.",
+    "Die Plakette ist achteckig und dunkel schiefergrau."
+  ]
+}

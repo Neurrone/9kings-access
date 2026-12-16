@@ -1,0 +1,100 @@
+{
+  "Map_KingOfNothing": [
+    "Eine weite grüne Wiese, von oben gesehen, von Kiefern umgeben.",
+    "Das Gras ist weich grün mit schwachen dunkleren Flecken, und die Mitte ist frei.",
+    "Oben verläuft eine dicke Mauer aus grauen Steinen.",
+    "Sie steigt vom linken Rand zum oberen Rand an, senkt sich oben rechts zu einer Spitze und steigt dann zum rechten Rand hin wieder an.",
+    "Dunkelgrüne Kiefern stehen dicht an der linken Seite und am unteren Rand entlang.",
+    "Weitere Kiefern stehen in einer lockeren Gruppe rechts und am Fuß der Mauer, mit ein paar niedrigen, runden Büschen zwischen den Bäumen.",
+    "Unten links liegt ein blauer See mit rötlich braunem Ufer, und ganz links am Rand steht ein grauer Felsbrocken.",
+    "Das Licht ist weich und grün, und kleine gelbe Pünktchen schweben in der Luft."
+  ],
+  "Map_KingOfSpells": [
+    "Ein dunkles violettblaues Feld bei Nacht mit einer breiten Fläche blasser Pflastersteine in der Mitte.",
+    "Das Pflaster besteht aus fliedergrauem Stein, an den Rändern rissig und gebrochen, mit kleinen Grasbüscheln zwischen den Platten.",
+    "Ringsum ist der Boden mit dunkel blauvioletten Gras bedeckt.",
+    "Gruppen hoher, hellblauer Kristalle stehen um den Rand des Feldes: mehrere links, eine Reihe oben, drei große rechts und ein paar unten.",
+    "Kleine, sich einrollende Pflanzen wachsen im Gras, die meisten blaugrün und einige dunkelrot.",
+    "In der oberen linken und der oberen rechten Ecke verlaufen dunkle Steinmauern mit dünnen blauen Rissen an den Rändern entlang, dahinter liegt flacher graubrauner Boden.",
+    "Das Licht ist schwach und kühl, in tiefem Blau und Violett."
+  ],
+  "Map_KingOfGreed": [
+    "Eine weite, offene Fläche goldenen Sandes mit Reihen wellenförmiger oranger Linien.",
+    "Zwei lange, niedrige Mauern aus gelbbraunem Stein verlaufen am oberen linken und am oberen rechten Rand.",
+    "Jede hat eine Reihe von Bogenöffnungen und oben einen flachen Gang mit olivgrüner Einfassung.",
+    "Die Ecke einer dritten Mauer ragt weiter unten vom linken Rand herein.",
+    "Ein paar braune Felsen liegen halb im Sand versunken.",
+    "Links steckt eine große, massige Gestalt in Sandfarbe bis zur Brust im Sand, mit rundem Gesicht und einer offenen Hand, die auf jeder Seite aus dem Sand ragt.",
+    "Unten ragt eine einzelne Hand aus dem Sand, und unten rechts liegt eine zweite halb vergrabene Gestalt schräg auf der Seite.",
+    "Das Licht ist warm und golden, in der Mitte am hellsten."
+  ],
+  "Map_KingOfBlood": [
+    "Eine karge Ebene aus rotbrauner Erde mit einer großen Fläche zerbrochener Steinplatten in der Mitte.",
+    "Die Platten sind dunkelrotbraun, rissig und an den Rändern uneben, mit kleinen trockenen orangen Grasbüscheln dazwischen.",
+    "Ein paar Risse unten links glühen orangerot.",
+    "Ringsum stehen verdrehte, blattlose Bäume mit dunklen Stämmen, die hellrot gestreift sind.",
+    "Vier stehen an der linken Seite, eine Reihe oben, zwei oben rechts und eine Gruppe unten.",
+    "Dunkelrote Flecken mit orangen Tupfen liegen auf dem Boden nahe dem oberen und am rechten Rand, und links liegt eine kleine runde Grube.",
+    "In der oberen linken und der oberen rechten Ecke verlaufen dunkelrote Steinmauern mit kleinen Totenschädeln zwischen den Steinen.",
+    "Das Licht ist schwach und rot, und der Ort ist trocken und tot."
+  ],
+  "Map_KingOfNature": [
+    "Eine neblige Lichtung in einem alten Wald, mit einer weiten Fläche blass blaugrünen Mooses in der Mitte.",
+    "Dunkleres grünes Gras wächst an den Rändern der Lichtung.",
+    "Große Bäume stehen darum herum, mit dicken blaugrauen Stämmen, die von Ringen umgeben sind, und Wurzeln, die sich über den Boden ausbreiten.",
+    "Kleine blasse runde Gesichter mit dunklen Augen sind in die Rinde vieler Stämme eingelassen.",
+    "Jeder Baum hat eine flache, breite Krone aus hellgrünen Blättern.",
+    "Die Bäume drängen sich oben und an der linken Seite entlang, und ein hoher, dünner Baum steht ein Stück vor ihnen.",
+    "Mehrere weitere stehen oben rechts, und eine Reihe von ihnen verläuft am unteren Rand.",
+    "Das Licht ist schwach und blaugrün, und der Ort ist still."
+  ],
+  "Map_KingOfNomads": [
+    "Eine weite, blasse Ebene aus frostigem Boden, übersät mit großen dunklen Felsbrocken.",
+    "Der Boden ist blass graublau, mit schwachen Verwehungen und Streifen.",
+    "Die Felsbrocken sind dunkel graugrün, mit eingeschnitzten Wirbelmustern und einer Schicht Frost obenauf.",
+    "Große stehen oben links, oben, oben rechts und am rechten Rand.",
+    "Kleinere, runde liegen links von der Mitte, unten links und am unteren Rand, mit einem großen flachen unten in der Mitte.",
+    "Ein dünner, spitzer Fels steht rechts von der Mitte, weiter oben.",
+    "Am linken Rand reicht dunkel blaugrünes Wasser an zwei Stellen herein, mit blassen Streifen am Ufer.",
+    "Das Licht ist kalt und blass, in der Mitte am hellsten, und kleine helle Pünktchen schweben in der Luft."
+  ],
+  "Map_KingOfStone": [
+    "Eine weite, blassgraue Ebene aus staubigem Boden, in der Mitte frei.",
+    "Dunkelgraue Felsbrocken liegen verstreut darauf, rund und oben flach, die meisten zu den Rändern hin.",
+    "Flecken trockenen, stachligen graubraunen Grases liegen hier und da, einige davon um einen Felsbrocken.",
+    "Oben, etwas rechts von der Mitte, liegt eine niedrige, runde Kuppel aus dunklem Stein mit gestuften Ringen.",
+    "Am rechten Rand sind drei runde Steine mit flacher Oberseite zu einer Gruppe verbunden.",
+    "Hinter der Ebene, in der oberen linken und der oberen rechten Ecke und unten links, liegen Haufen großer, dunkler, runder Felsen, unscharf und dunkel.",
+    "Das Licht ist matt und grau, und der Ort ist kahl und still."
+  ],
+  "Map_KingOfProgress": [
+    "Eine staubige orange Ebene mit einer großen rautenförmigen Fläche blassrosa Bodens in der Mitte.",
+    "Die Fläche ist mit dünnen rosa und cremefarbenen Linien gestreift.",
+    "Darum liegen kleine braune Steine und blasse Kieselsteine.",
+    "Haufen brauner Säcke und Kisten stehen in beiden oberen Ecken, unten links und am unteren Rand entlang.",
+    "Stapel von etwas, das aussieht wie große braune Metallmuttern, liegen oben links und rechts.",
+    "Oben rechts liegt etwas, das aussieht wie ein runder Haufen Steine: ein großer blassgrauer Stein, umgeben von kleineren orangebraunen Steinen.",
+    "Gebogene Maschinenarme mit Klauen reichen oben links, neben diesem Haufen und am linken Rand herein.",
+    "Unten links steht eine ganze dunkle Grabmaschine auf einer gestreiften Plattform.",
+    "Das Licht ist warm und diesig orange."
+  ],
+  "Map_KingOfTime": [
+    "Ein erhöhter Boden aus blassvioletten Fliesen in einem feinen Raster, in der Mitte frei.",
+    "Seine vordere Kante verläuft über die untere linke Seite, wo eine Wand aus dunklen Rasterquadraten ins Schwarze abfällt.",
+    "Seine hintere Kante verläuft oben rechts entlang, und dahinter liegt ein dunkelvioletter Himmel mit schwachen Wolken.",
+    "Große violette Blöcke stehen rings um die freie Mitte, jeder weiß umrandet und mit kleinen Funken besetzt.",
+    "Mehrere stehen oben, einer rechts, ein paar links und zwei nahe der vorderen Kante.",
+    "Am linken Rand und vorn entlang lehnen hohe, schmale, dunkelviolette Kästen mit spitzen Oberseiten schräg.",
+    "Jeder hat auf seiner Vorderseite eine leuchtende weiße Tafel mit einem rosa Schein darum.",
+    "Das Licht ist schwach und violett, in der Mitte am hellsten."
+  ],
+  "Map_MultiplayerEnd": [
+    "Ein flacher Boden aus glattem, blassgrauem Stein, über einer schwarzen Leere erhöht.",
+    "Oben links steigt eine lange Stufe zu einer höheren Ebene an, ihre Seite ist mit grauen Ziegeln verkleidet.",
+    "Oben rechts verläuft ein niedriger erhöhter Rand über die ganze hintere Kante, dahinter ist es schwarz.",
+    "Die vordere Kante verläuft über die untere linke Seite, wo der Boden in einem dunklen Streifen über dem Schwarz endet.",
+    "Nahe den Rändern liegen dünne quadratische Fliesen erhöht auf dem Boden, einige mit kleinen Rissen, und quadratische Gruben sind in ihn eingesenkt, oft nebeneinander.",
+    "Die freie Mitte ist kahl und glatt.",
+    "Das Licht ist blass und kalt, in der Mitte am hellsten und zu den Rändern hin dunkelgrau auslaufend."
+  ]
+}

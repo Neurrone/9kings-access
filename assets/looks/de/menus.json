@@ -1,0 +1,108 @@
+{
+  "MenuMap_KingOfBlood": [
+    "Ein kleines Königreich aus dunkelroten Gebäuden auf einer Fläche aus zerbrochenen Steinplatten, in einer kargen Ebene aus rotbrauner Erde.",
+    "Links steht ein breiter Tempel mit schrägen Seiten, einem flachen orangefarbenen Dach und Stufen an einer Seite, daneben ein kleineres quadratisches Gebäude.",
+    "Rechts davon ragt ein hoher, dunkelroter Turm mit drei Stockwerken aus geschwungenen Dächern auf, dahinter stehen rote Grabsteine.",
+    "Ganz rechts steht ein großer, runder roter Turm, der oben offen ist.",
+    "Vor dem Tempel stehen etwa ein Dutzend dünner schwarzer Figuren, und beim runden Turm stehen etwa vierzig kleine schwarze Figuren.",
+    "Niedrige dunkle Mauern vorn umschließen weitere rote Grabsteine.",
+    "Verdrehte, kahle Bäume mit leuchtend roten Streifen stehen rund um die Ebene, links am dichtesten.",
+    "Eine dunkelrote Steinmauer verläuft durch die obere linke Ecke.",
+    "Das Licht ist schwach und rot."
+  ],
+  "MenuMap_KingOfGreed": [
+    "Ein kleines Königreich aus goldenen und braunen Gebäuden auf offenem, goldgelbem Sand.",
+    "Links steht eine breite goldene Halle mit Säulen an der Vorderseite, dahinter ein schlichter goldener Würfel mit einer schmalen Tür.",
+    "Daneben steht eine lange braune Halle mit einem Torbogen.",
+    "Zwei große, dunkelbraune Kanonen mit Doppelrohr stehen auf gestuften Sockeln, eine hinter den Hallen und eine ganz rechts.",
+    "Zwei weitere Gebäude laufen in je zwei hohe, gebogene Hörner aus, eines oben rechts und eines vorn.",
+    "Vorn rennen etwa zehn kleine gelbe Figuren ungeordnet umher, und daneben stehen etwa dreißig olivgrüne Figuren dicht gedrängt.",
+    "Lange hellbraune Steinmauern mit Reihen von Bögen verlaufen an der linken Seite und oben.",
+    "Vier schwere, sandfarbene Figuren liegen halb vergraben rund um die Stadt.",
+    "Das Licht ist warm und golden."
+  ],
+  "MenuMap_KingOfNature": [
+    "Ein kleines Königreich aus grünen, wachsenden Dingen auf einer nebligen Waldlichtung, die mit blassem blaugrünem Moos bedeckt ist.",
+    "Links liegt eine rautenförmige Moosfläche mit einem leuchtenden, blassblauen Teich in der Mitte.",
+    "Daneben ringelt sich eine dunkle, verdrehte Wurzel nach oben.",
+    "In der Mitte sitzt ein großer grüner Kopf mit einem bärtigen Gesicht, dessen Wurzeln sich hinter ihm ausbreiten.",
+    "Runde grüne Pilze stehen in Gruppen unter dem Kopf, und rechts liegt eine zweite Moosfläche mit gelben Blumen.",
+    "Zwei Blöcke aus etwa zehn dünnen hellgrünen Figuren stehen über und unter dem Kopf, und etwa zehn blassgrüne vierbeinige Wesen kauern oben rechts davon.",
+    "Große Bäume mit dicken blaugrauen Stämmen mit Ringen und flachen grünen Kronen stehen rund um die Lichtung.",
+    "Das Licht ist schwach und blaugrün, und der Ort ist still."
+  ],
+  "MenuMap_KingOfNomads": [
+    "Ein kleines Lager aus Zelten und Haufen aus bereiftem Fels auf einer weiten, blassen Ebene aus gefrorenem Boden.",
+    "Links stehen zwei kleine dunkelblaue Zelte, und rechts davon zwei große Hügel aus blauem Fels, dick mit Raureif bedeckt.",
+    "In der Mitte ragt ein großes gestreiftes Zelt auf, das mit Seilen gehalten wird. Dahinter rechts liegt ein dritter bereifter Hügel, und davor steht eine niedrige, dunkelgrüne Hütte.",
+    "Etwa zehn dunkelgraue vierbeinige Tiere stehen oben in Reihen, und ein Block aus etwa zwanzig grauen Figuren hebt vor dem großen Zelt beide Arme.",
+    "Rechts halten etwa zehn dunkle Reiter auf Pferden aufrechte Speere.",
+    "Große dunkle Felsbrocken mit eingeritzten Wirbeln stehen rund um das Lager, und ganz links trifft dunkles blaugrünes Wasser auf das Ufer.",
+    "Das Licht ist kalt und blass."
+  ],
+  "MenuMap_KingOfNothing": [
+    "Ein kleines Königreich aus dunklen Steingebäuden auf einer grünen Wiese, die von Kiefern umgeben ist.",
+    "Links steht ein runder dunkelblauer Turm mit leuchtenden, blassblauen Schlitzen an der Vorderseite.",
+    "Daneben stehen zwei dunkelgraue Windmühlen mit gekreuzten Flügeln auf quadratischen, umzäunten Grundstücken.",
+    "In der Mitte steht eine graue Steinburg mit einem hohen Bergfried und einer orangefarbenen Tür.",
+    "Rechts davon stehen ein kleiner spitzer Turm und eine niedrige, dunkle Hütte.",
+    "Etwa zehn graue Figuren mit Bögen stehen hinter der Burg, und ein Block aus etwa zwanzig Figuren mit Speeren steht davor.",
+    "Rechts stehen etwa zwölf graugrüne Figuren mit rundem Rücken in einer lockeren Gruppe.",
+    "Eine dicke Mauer aus grauen Steinen verläuft oben quer, und unten links liegt ein blauer See.",
+    "Das Licht ist weich und grün."
+  ],
+  "MenuMap_KingOfProgress": [
+    "Ein kleines Königreich aus dunklen Maschinen auf einer gestreiften Fläche aus blassrosa Boden, in einer staubigen orangefarbenen Ebene.",
+    "Links steht ein breiter, dunkler, runder Tank mit durchsichtigen Seiten, an dessen Fuß sich schwarze Kabel ringeln.",
+    "Zwei orangefarbene Scheiben stehen auf drei Beinen, eine auf einer dunklen Plattform hinter der Mitte und eine vorn.",
+    "In der Mitte schwebt eine kleine kastenförmige Maschine mit leuchtenden blauen Linien über ihrem Schatten.",
+    "Rechts steht ein niedriger orangefarbener Tank mit einem dunklen Deckel.",
+    "Drei Gruppen aus etwa zehn kleinen Figuren stehen um sie herum: eine mit schwarzen Gewehren, eine dunkel und aufrecht, eine orange und auf allen vieren kriechend.",
+    "Vorn steht ein Block aus etwa zwölf eckigen orangefarbenen und schwarzen Figuren.",
+    "In den Ecken liegen Haufen aus braunen Säcken und Kisten.",
+    "Das Licht ist warm und orange."
+  ],
+  "MenuMap_KingOfSpells": [
+    "Ein kleines Königreich aus dunklem Stein und braunem Holz auf einer Fläche aus blassem fliederfarbenem Pflaster, in einem dunklen purpurblauen Feld bei Nacht.",
+    "Links steht eine Ecke aus hohen braunen Holzregalen auf einem rosa Boden.",
+    "Drei hohe, dunkle Ständer tragen große, leuchtende blaue Kugeln, eine hinter der Mitte und zwei davor.",
+    "Zwischen den vorderen beiden ragt ein dunkelviolettes Schloss mit dünnen, spitzen Türmen auf.",
+    "Rechts steht eine Reihe brauner Regale um kleine rosa Böden.",
+    "Etwa zwölf kleine dunkelblaue Figuren stehen links, und etwa zehn blassblaue Figuren mit Kapuzen stehen hinter dem Schloss.",
+    "Vorn trägt ein Block aus etwa zwölf Figuren hohe Stäbe.",
+    "Gruppen aus hohen, leuchtend blauen Kristallen stehen über das ganze Feld verteilt.",
+    "Das Licht ist schwach und kühl, in tiefem Blau und Violett."
+  ],
+  "MenuMap_KingOfStone": [
+    "Ein kleines ummauertes Königreich auf einer weiten, blassgrauen Ebene aus staubigem Boden.",
+    "Eine niedrige Mauer aus dunkel rotbraunen Steinen umschließt einen rautenförmigen Hof.",
+    "Auf jeder Seite innerhalb der Mauer steht ein Katapult, ein Holzgestell mit einem langen Arm, neben einem Haufen blasser runder Steine.",
+    "Links von der Mitte steht ein dunkles Gebäude mit einem quadratischen Turm, und davor steht ein dunkler Kessel mit rosa Flüssigkeit.",
+    "In der Mitte steht ein steinernes Fort mit gezackten Mauern, die cremefarben eingefasst sind.",
+    "Davor steht ein hoher dunkler Turm auf kleinen Rädern, wahrscheinlich ein Belagerungsturm.",
+    "Etwa zehn kleine schwarzweiße Figuren stehen hinter dem Fort, und etwa zehn dünne schwarze Figuren stehen davor.",
+    "Dunkelgraue Felsbrocken liegen verstreut außerhalb der Mauer, in den Ecken liegen Haufen aus dunklen Steinen.",
+    "Das Licht ist trüb und grau."
+  ],
+  "MenuMap_KingOfTime": [
+    "Ein kleines Königreich aus violetten Maschinen auf einem erhöhten Boden aus blassvioletten Fliesen in einem feinen Raster.",
+    "Links ruht eine große blassviolette Kugel auf einem niedrigen dunklen Sockel, und davor steht ein hoher ovaler Spiegel.",
+    "In der Mitte steht ein quadratisches violettes Gebäude mit offenem Dach und runden weißen Zifferblättern rund um den oberen Rand.",
+    "Rechts steht eine hohe, gebogene Mondsichel zwischen zwei schmalen dunklen Pfosten.",
+    "Etwa zehn kleine violette Figuren mit ausgebreiteten Armen stehen links, und etwa zehn dunkle Figuren mit runden Köpfen stehen vor dem Gebäude.",
+    "Rechts stehen etwa zwölf dünne violette Figuren mit hohen Hüten in Reihen.",
+    "Große violette Blöcke mit weißem Rand stehen rund um den Boden, und hinter seinem fernen Rand liegt ein dunkelvioletter Himmel.",
+    "Das Licht ist schwach und violett."
+  ],
+  "MenuMap_MultiplayerEnd": [
+    "Ein kleines Königreich aus leuchtend gelben, grünen, blauen und dunkelroten Gebäuden auf einem Boden aus blassgrauem Stein.",
+    "Links erhebt sich ein runder, gelb und grün gestreifter Turm aus einem dunklen, zackigen Sockel.",
+    "Daneben stehen drei kurze gelbgrüne Säulen und ein gelber Stuhl mit hoher Lehne auf einer blauen Matte.",
+    "Dahinter ragt ein dunkelrotes Gebäude mit schrägen Seiten und einer gelben Tür auf.",
+    "Rechts steht eine gelb und blau gestreifte Trommel mit einer grünen Kuppel, und davor sitzt eine kleine dunkle Figur auf einem gestuften Sockel.",
+    "Etwa fünfzehn kleine runde rote Hügel liegen links verstreut.",
+    "Davor stehen etwa achtzehn kleine dunkelrote Figuren, und rechts stehen etwa zehn größere mit gehörnten Köpfen.",
+    "Dahinter liegen Reihen von etwas, das wie rote Kanonen aussieht.",
+    "Das Licht ist blass und kalt."
+  ]
+}

@@ -1,0 +1,629 @@
+{
+  "Abrakadabra": [
+    "Eine dunkelviolette runde Plakette mit einem blassvioletten, umrandeten Symbol in der Mitte.",
+    "Das Symbol ist ein abgerundeter Rahmen mit einer kleinen Schlaufe oben, kurzen Spitzen an jeder Seite und einer hohlen Mitte."
+  ],
+  "Agronomy": [
+    "Eine sehr dunkle petrolfarbene runde Plakette mit einem hellen türkisen Spross in der Mitte.",
+    "Zwei Blätter breiten sich vom oberen Ende eines kurzen Stiels aus, der über zwei waagerechten Linien steht."
+  ],
+  "ArcanePinnacle": [
+    "Eine dunkelviolette runde Plakette mit einem blassvioletten, umrandeten vierzackigen Stern in der Mitte.",
+    "Sein oberer linker Abschnitt ist mit einem helleren Violett gefüllt."
+  ],
+  "Archaeology": [
+    "Eine dunkle schieferblaue runde Plakette mit dem Umriss eines breiten, spitzen Ovals in Blassblau quer durch die Mitte.",
+    "Dunkle Formen liegen im Oval, und drei kleine vierzackige Funken schweben darüber."
+  ],
+  "Armory": [
+    "Eine sehr dunkle petrolfarbene runde Plakette mit einem türkisen Ritterhelm, der nach links schaut.",
+    "Der Helm hat ein Gittervisier und einen eingerollten Federbusch hinten, und zwei waagerechte Linien verlaufen darunter."
+  ],
+  "Athenaeum": [
+    "Eine dunkelviolette runde Plakette mit einem helleren violetten, umrandeten Symbol.",
+    "Ein breites gebogenes Band verläuft schräg am unteren Rand, und dünne aufrechte Formen stehen darüber."
+  ],
+  "Augur": [
+    "Eine dunkle schieferblaue runde Plakette mit einem blassblauen Pfeil, der gerade nach oben zeigt.",
+    "Eine kurze waagerechte Linie sitzt unter dem Schaft des Pfeils."
+  ],
+  "BabyBoom": [
+    "Eine dunkelgrüne runde Plakette mit zwei hellgrünen aufrechten Formen, die nebeneinander stehen.",
+    "Drei kleine spitze Formen sitzen darüber, eine über jeder und eine dazwischen."
+  ],
+  "Bargain": [
+    "Eine dunkle schieferblaue runde Plakette mit einem blassblau umrandeten Rechteck in der Mitte.",
+    "In seiner oberen Hälfte ist eine Zickzackform, und zwei lange waagerechte Balken füllen seine untere Hälfte."
+  ],
+  "Barricade": [
+    "Eine anthrazitgraue runde Plakette mit einem blassgrauen Symbol.",
+    "Fünf rautenförmige Blöcke sitzen in zwei versetzten Reihen quer durch die Mitte, drei unten und zwei oben."
+  ],
+  "BigBang": [
+    "Eine dunkelviolette runde Plakette mit einem hellmagentafarbenen Rand und einem magentafarbenen Strahlenstern in der Mitte.",
+    "Ein kleiner quadratischer Ring sitzt im Zentrum, von dem acht Strahlen ausgehen, die jeweils in kurzen gegabelten Spitzen enden."
+  ],
+  "BlackMarket": [
+    "Eine schwarze Plakette mit ausgefransten, zerfetzten Rändern und etwas, das aussieht wie ein maskiertes Gesicht.",
+    "Ein weißer Ring umrandet den Kopf.",
+    "Eine dunkle Maske mit zwei weißen Augenschlitzen bedeckt die obere Hälfte, und das untere Gesicht ist weiß und grau."
+  ],
+  "Blight": [
+    "Eine dunkelgrüne runde Plakette mit einer hellgrünen, hängenden Pflanze, wahrscheinlich ein verdorrter Baum.",
+    "Kurze Halme ragen aus einem Querbalken oben in der Mitte, und viele dünne Fäden hängen davon nach unten."
+  ],
+  "Blitzhaste": [
+    "Eine dunkle schieferblaue runde Plakette mit einem blassblauen Stiefel, dessen Spitze nach links zeigt.",
+    "Zwei kleine quadratische Formen ziehen rechts hinter der Ferse her."
+  ],
+  "Bloodbath": [
+    "Eine dunkelrote runde Plakette mit einem unregelmäßigen roten und rosa Spritzer quer durch die Mitte.",
+    "Kleine spitze Stücke ragen rings um seine Ränder heraus."
+  ],
+  "Bootcamp": [
+    "Eine dunkle pflaumenfarbene runde Plakette mit etwas, das aussieht wie ein rosa angewinkelter Arm.",
+    "Der gewölbte Muskel füllt die linke Seite, die Faust ragt oben auf, und eine kurze rosa Linie verläuft unter dem Arm."
+  ],
+  "Bounty": [
+    "Eine dunkelgoldene runde Plakette mit einer blassgoldenen Waage.",
+    "Zwei Schalen hängen an den Enden eines Querbalkens, der auf einem aufrechten Pfosten mit breitem Fuß ruht."
+  ],
+  "Brickmaster": [
+    "Eine anthrazitgraue runde Plakette mit zwei blassgrauen Ziegeln nebeneinander in der Mitte.",
+    "Kleine graue Punkte sind um die Ziegel verstreut."
+  ],
+  "BrokenEnrage": [
+    "Eine zerbrochene dunkelviolette Plakette mit abgeplatzten Seiten, einem hellmagentafarbenen oberen Rand und einer gezackten Unterkante.",
+    "Ein rosa Schwert zeigt nach oben rechts, mit seinem Griff und der kurzen Parierstange unten links."
+  ],
+  "BrokenFastforward": [
+    "Eine zerbrochene dunkelviolette Plakette mit abgeplatzten Seiten, einem hellmagentafarbenen oberen Rand und einer gezackten Unterkante.",
+    "Zwei rosa Winkelzeichen sitzen nebeneinander in der Mitte, beide zeigen nach rechts."
+  ],
+  "BrokenInterest": [
+    "Eine zerbrochene dunkelviolette Plakette mit abgeplatzten Seiten, einem hellmagentafarbenen oberen Rand und einer gezackten Unterkante.",
+    "Ein rosa Dollarzeichen sitzt in der Mitte."
+  ],
+  "BrokenLoot": [
+    "Eine zerbrochene dunkelviolette Plakette mit abgeplatzten Seiten, einem hellmagentafarbenen oberen Rand und einer gezackten Unterkante.",
+    "Drei rosa Brocken sitzen in einer diagonalen Gruppe quer durch die Mitte."
+  ],
+  "BrokenNullify": [
+    "Eine zerbrochene dunkelviolette Plakette mit abgeplatzten Seiten, einem hellmagentafarbenen oberen Rand und einer gezackten Unterkante.",
+    "Ein dünner rosa ovaler Ring sitzt in der Mitte, mit einem geraden Strich von unten links nach oben rechts hindurch."
+  ],
+  "BrokenProvisions": [
+    "Eine zerbrochene dunkelviolette Plakette mit abgeplatzten Seiten, einem hellmagentafarbenen oberen Rand und einer gezackten Unterkante.",
+    "Eine breite, flache rosa Form in zwei Lagen sitzt in der Mitte, mit ein paar dünnen Linien, die darüber aufsteigen."
+  ],
+  "BrokenPunctuality": [
+    "Eine zerbrochene dunkelviolette Plakette mit abgeplatzten Seiten, einem hellmagentafarbenen oberen Rand und einer gezackten Unterkante.",
+    "Ein dünner rosa Ring füllt die Mitte, mit einem dicken Häkchen darin."
+  ],
+  "BrokenRecovery": [
+    "Eine zerbrochene dunkelviolette Plakette mit abgeplatzten Seiten, einem hellmagentafarbenen oberen Rand und einer gezackten Unterkante.",
+    "Ein dickes rosa Pluszeichen sitzt in der Mitte, in einem dünnen rosa Ring."
+  ],
+  "BrokenRedo": [
+    "Eine zerbrochene dunkelviolette Plakette mit abgeplatzten Seiten, einem hellmagentafarbenen oberen Rand und einer gezackten Unterkante.",
+    "Ein dicker rosa gebogener Pfeil schlingt sich um die Mitte, oben links offen, mit der Spitze rechts."
+  ],
+  "Bulldozers": [
+    "Eine anthrazitgraue runde Plakette mit etwas, das aussieht wie ein blassgrauer Tornado.",
+    "Er besteht aus übereinandergestapelten waagerechten Bändern, oben breit und nach unten zu einer Spitze zulaufend."
+  ],
+  "Burglary": [
+    "Eine dunkelgoldene runde Plakette mit dünnen blassgoldenen Linien, die eine aufrechte umrandete Form bilden.",
+    "Ein kurzer waagerechter Balken kreuzt ihre untere Mitte, und eine hohe Linie verläuft an ihrer rechten Seite nach unten."
+  ],
+  "CatchUp": [
+    "Eine schwarze Plakette mit ausgefransten, zerfetzten Rändern und etwas, das aussieht wie ein weiß-grauer Vogel oder eine Fledermaus mit ausgebreiteten Flügeln.",
+    "Die zwei breiten Flügel reichen nach oben und außen, und ein schmaler Körper zeigt dazwischen nach unten."
+  ],
+  "Catharsis": [
+    "Eine dunkle schieferblaue runde Plakette mit etwas, das aussieht wie eine blassblaue Spinne oder ein Käfer von oben.",
+    "Ein kleiner runder Kopf sitzt auf einem breiteren Körper, und dünne gebogene Beine wölben sich auf beiden Seiten nach außen und unten."
+  ],
+  "Conscription": [
+    "Eine dunkle schieferblaue runde Plakette mit einem blassblauen Symbol.",
+    "Ein langer waagerechter Balken kreuzt die Mitte.",
+    "Darüber sitzt ein Block mit einer dünnen Stange, die schräg nach rechts oben ragt, und abgerundete Formen hängen darunter."
+  ],
+  "Covenant": [
+    "Eine dunkelrote runde Plakette mit einem rot-rosa V-förmigen Symbol.",
+    "Zwei breite Arme spreizen sich oben nach außen, und die Form läuft unten spitz zu."
+  ],
+  "Darkness": [
+    "Eine schwarze Plakette mit ausgefransten, zerfetzten Rändern und etwas, das aussieht wie ein erschrockenes weißes Gesicht in der Mitte.",
+    "Zwei hohe Augen sitzen oben nebeneinander, und ein weit offener Mund klafft darunter."
+  ],
+  "DeathPool": [
+    "Eine dunkelrote runde Plakette mit dem Umriss eines breiten roten und rosa Ovals in der Mitte.",
+    "Viele Tropfen hängen von seinem unteren Rand."
+  ],
+  "Debris": [
+    "Eine dunkelviolette runde Plakette mit einem hellmagentafarbenen Rand.",
+    "Fünf hellrosa quadratische Umrisse in unterschiedlichen Größen liegen in der Mitte beieinander, einige mit einem Punkt oder gefüllter Mitte."
+  ],
+  "DemolitionCrew": [
+    "Eine dunkle schieferblaue runde Plakette mit dem großen blassblauen Umriss einer krugförmigen Form mit breitem Rand oben.",
+    "Rechts daneben steht eine kleinere schmale Form mit Kreuzschraffur."
+  ],
+  "Development": [
+    "Eine sehr dunkle petrolfarbene runde Plakette mit einem hellen türkisen Pfeil, der nach oben rechts zeigt.",
+    "Kurze türkise Striche sind um ihn verstreut."
+  ],
+  "Devolve": [
+    "Eine dunkelviolette runde Plakette mit einem hellmagentafarbenen Rand und einer hellrosa abgerundeten aufrechten Form.",
+    "Ein kleines Kreuz ist in ihre Oberseite eingeschnitten, dunkle Flecken sitzen nahe ihrem unteren Ende, und ein dünner Balken steht an ihrer rechten Seite."
+  ],
+  "Dismantling": [
+    "Eine mittelblaue runde Plakette mit einem blassen Rand.",
+    "Blassblaue Bruchstücke sind über die Mitte verstreut, mit einem kleinen umrandeten Rechteck nahe dem unteren Ende."
+  ],
+  "Distillery": [
+    "Eine anthrazitgraue runde Plakette mit einer rauen, abgerundeten blassgrauen Form in der Mitte.",
+    "Eckige blassgraue Stücke sitzen in den Ecken darum herum."
+  ],
+  "Diversification": [
+    "Eine dunkle pflaumenfarbene runde Plakette mit zwei sich überlappenden rosa quadratischen Blättern, das hintere höher.",
+    "Kurze Balken verlaufen am unteren Rand, und ein kleiner rautenförmiger Funke sitzt oben rechts und unten links."
+  ],
+  "Dragonborn": [
+    "Eine mittelblaue runde Plakette mit einem blassen Rand und einem blassblauen, stacheligen Wesen, wahrscheinlich ein Drache.",
+    "Sein breiter Körper füllt die Mitte, mit kleinen Stacheln auf dem Rücken und einem spitzen Kopf rechts."
+  ],
+  "Dynamites": [
+    "Eine anthrazitgraue runde Plakette mit einer blassgrauen kastenförmigen Form, die in Abschnitte geteilt ist.",
+    "Kleine Teile ragen aus ihrer Oberkante."
+  ],
+  "Embalming": [
+    "Eine dunkelrote runde Plakette mit einer dicken roten und rosa gebogenen Form.",
+    "Sie verläuft schräg von oben rechts nach unten in die Mitte, mit einem runden Loch nahe ihrem oberen Ende."
+  ],
+  "Empower": [
+    "Eine dunkle schieferblaue runde Plakette mit einem blassblauen Schwert, das gerade nach oben zeigt.",
+    "Eine kurze Parierstange sitzt nahe dem unteren Ende der Klinge."
+  ],
+  "Engineering": [
+    "Eine anthrazitgraue runde Plakette mit etwas, das aussieht wie ein blassgrauer Kran.",
+    "Ein aufrechter Gitterturm steht auf einem breiten Fuß, und ein Ausleger reicht von nahe seiner Spitze nach rechts."
+  ],
+  "Enrichment": [
+    "Eine dunkelviolette runde Plakette mit einem helleren violetten, schräg gestellten Rechteck.",
+    "Es verläuft diagonal von oben links nach unten rechts und ist in zwei quadratische Abschnitte geteilt."
+  ],
+  "Exploration": [
+    "Eine dunkle schieferblaue runde Plakette mit einem blassblauen Kompass.",
+    "Kurze Striche sitzen oben, unten und an den Seiten seines Rings, und eine dünne spitze Nadel kreuzt ihn von unten links nach oben rechts."
+  ],
+  "Eyeglass": [
+    "Eine dunkle schieferblaue runde Plakette mit einem großen blassblauen Ring.",
+    "Im Ring sitzt etwas, das aussieht wie ein Auge: eine spitze Schleife um einen dunklen Punkt."
+  ],
+  "Fireball": [
+    "Eine sehr dunkle petrolfarbene runde Plakette mit einer runden türkisen Form in der unteren Hälfte.",
+    "Reihen kurzer türkiser Striche sind über der Form gestapelt."
+  ],
+  "Fireworks": [
+    "Eine dunkelrote runde Plakette.",
+    "Dünne rosa und rote Linien kreuzen sich zu mehreren kleinen Sternen, die über die Plakette verteilt sind."
+  ],
+  "Foreclosure": [
+    "Eine dunkelgoldene runde Plakette mit einer blassgoldenen Form, die diagonal von oben links nach unten rechts verläuft.",
+    "Sie ist oben schmal und unten breiter und klumpig."
+  ],
+  "Fracture": [
+    "Eine dunkelviolette runde Plakette mit einem hellmagentafarbenen Rand.",
+    "Ein hellrosa rautenförmiger Rahmen füllt die Mitte, mit einer kleineren, helleren rosa Raute darin."
+  ],
+  "Freshmen": [
+    "Eine sehr dunkle petrolfarbene runde Plakette mit sechs kleinen türkisen Formen, die in der Mitte verstreut sind.",
+    "Jede hat einen breiten, eingekerbten Oberteil auf einem schmalen Stiel."
+  ],
+  "Frostbite": [
+    "Eine mittelblaue runde Plakette mit einem blassen Rand.",
+    "Blassblaue und weiße Flecken sind in schrägen Streifen über sie verteilt."
+  ],
+  "Futurism": [
+    "Eine dunkelbraune runde Plakette mit einem rostorangen Rand.",
+    "Ein hellbraunes und oranges Band verläuft schräg von der oberen Mitte nach unten rechts, mit zwei kurzen aufrechten Balken links daneben."
+  ],
+  "Gambling": [
+    "Eine dunkle pflaumenfarbene runde Plakette mit drei rosa Würfeln.",
+    "Ein großer Würfel mit dunklen Punkten sitzt unten rechts, und zwei kleinere Würfel mit Punkten sitzen links darüber."
+  ],
+  "Gigafunghi": [
+    "Eine dunkelgrüne runde Plakette mit etwas, das aussieht wie ein großer hellgrüner Pilz.",
+    "Sein breiter, klumpiger Hut mit dunklen Flecken sitzt oben, und ein dicker Stiel biegt sich nach unten rechts."
+  ],
+  "Gigasaur": [
+    "Eine mittelblaue runde Plakette mit einem blassen Rand.",
+    "Eine große blassblaue und weiße Form füllt den größten Teil aus, von dunkelblauen Flecken unterbrochen."
+  ],
+  "GoldenHour": [
+    "Eine dunkelgoldene runde Plakette.",
+    "Viele kurze blassgoldene aufrechte Balken und Flecken sind über sie verstreut."
+  ],
+  "Grace": [
+    "Eine dunkle schieferblaue runde Plakette.",
+    "Zwei blassblaue wellige Streifen verlaufen durch die Mitte nach unten, mit kleinen Punkten und Flecken darum verstreut."
+  ],
+  "Gunpowder": [
+    "Eine dunkle schieferblaue runde Plakette mit einem blassblauen runden Gefäß in der Mitte.",
+    "Ein breites Deckelband verläuft quer über seine Oberseite, und kleine Punkte und eine winzige V-Form sitzen darüber."
+  ],
+  "Havoc": [
+    "Eine dunkle pflaumenfarbene runde Plakette mit einem zerfetzten rosa Spritzer in der Mitte.",
+    "Verstreute rosa Stücke umgeben ihn."
+  ],
+  "Heartvine": [
+    "Eine dunkelgrüne runde Plakette.",
+    "Etwas, das aussieht wie ein hellgrünes Gewirr aus sich kreuzenden Ranken, füllt den größten Teil ihrer Fläche."
+  ],
+  "Homeschooling": [
+    "Eine dunkelbraune runde Plakette mit einem rostorangen Rand und einer Gruppe hellbrauner und oranger Gebäude.",
+    "Reihen dunkler Fenster bedecken ihre Vorderseiten.",
+    "Das linke Gebäude hat ein abgerundetes Dach, und das höchste steht rechts."
+  ],
+  "Horticulture": [
+    "Eine dunkelgrüne runde Plakette mit dem Umriss einer hellgrünen Blume.",
+    "Vier abgerundete Blütenblätter umgeben eine ausgefüllte Mitte."
+  ],
+  "Imperialism": [
+    "Eine schwarze Plakette mit ausgefransten, zerfetzten Rändern.",
+    "Eine weiß-graue Form füllt die Mitte, mit drei Spitzen an der Oberseite, einem abgerundeten Boden und einer dunklen Höhlung im Inneren."
+  ],
+  "Implication": [
+    "Eine dunkelrote runde Plakette mit einer rot-rosa dreizinkigen Gabel.",
+    "Die Zinken zeigen nach oben, die äußeren zwei biegen sich nach außen, und ein langer Stiel führt nach unten."
+  ],
+  "Imports": [
+    "Eine dunkle schieferblaue runde Plakette mit einem blassblauen Umriss, oben abgerundet und unten spitz.",
+    "Eine gefaltete Klappe kreuzt seinen oberen Teil."
+  ],
+  "Invisibility": [
+    "Eine dunkle pflaumenfarbene runde Plakette.",
+    "Kleine rosa Punkte und Quadrate sind über die Mitte verstreut, locker in Form eines Kreuzes angeordnet."
+  ],
+  "IronFist": [
+    "Eine dunkle schieferblaue runde Plakette mit etwas, das aussieht wie eine geballte Faust, gezeichnet im blassblauen Umriss.",
+    "Knotige Fingerknöchel verlaufen an ihrer Oberseite, und ein dicker Daumen verläuft schräg über die Vorderseite von oben links nach unten rechts."
+  ],
+  "Jumpstart": [
+    "Eine dunkelbraune runde Plakette mit einem rostorangen Rand.",
+    "Hellbraune und orange gezackte Formen drängen sich in der Mitte, mit kleinen Flecken, die darüber verstreut sind."
+  ],
+  "Junkyard": [
+    "Eine dunkelbraune runde Plakette mit einem kupferfarbenen Rand.",
+    "In der Mitte bilden vier gezackte orange und blassgelbe Stücke ein grobes Quadrat, durch dunkle Risse auseinandergeteilt."
+  ],
+  "Khanate": [
+    "Eine hell blaugrüne runde Plakette mit einem blassen Rand.",
+    "Etwas, das aussieht wie drei kleine weiße Pferde, steht in einem Dreieck auf ihrer Fläche, jedes mit erhobenem Kopf."
+  ],
+  "Kintsugi": [
+    "Eine dunkelviolette runde Plakette mit einem hellvioletten Rand.",
+    "Ein abgerundeter hellmagentafarbener Klumpen sitzt in der Mitte, diagonal von einem dünnen dunklen Riss gespalten.",
+    "Eine kurze gepunktete magentafarbene Spur verläuft von ihm nach oben links."
+  ],
+  "Loan": [
+    "Eine dunkle schiefergraue runde Plakette.",
+    "In der Mitte sitzt eine große blassblaue Münze mit einem dünnen dunklen Ring innerhalb ihres Rands.",
+    "Ein dunkles Dollarzeichen ist auf ihrer Fläche eingezeichnet."
+  ],
+  "Longtermism": [
+    "Eine dunkle kastanienbraune runde Plakette mit einem altrosa Rand.",
+    "In der Mitte ist ein rosa Kalender: ein breites Rechteck mit kleinen Laschen an der Oberkante und Reihen kleiner rosa Quadrate auf seiner dunklen Fläche."
+  ],
+  "Loophole": [
+    "Eine dunkelviolette runde Plakette mit einem hellvioletten Rand.",
+    "Eine hellmagentafarbene Schleife füllt die Mitte, mit zwei Schlaufen, die sich von einem karierten Knoten nach links und rechts ausbreiten, und einem kurzen Ende, das darunter hängt."
+  ],
+  "MagicBricks": [
+    "Eine dunkle kastanienbraune runde Plakette mit einem altrosa Rand.",
+    "Ein rosa karierter Block sitzt auf zwei flachen rosa Balken in der unteren Hälfte.",
+    "Vier dünne wellige rosa Linien steigen darüber auf."
+  ],
+  "Mecenate": [
+    "Eine dunkelgoldene runde Plakette.",
+    "Reihen abgerundeter, rautenförmiger Goldstücke in blassem und tiefem Gold sind zu einem groben Dreieck quer durch die Mitte aufgehäuft."
+  ],
+  "Megaminion": [
+    "Eine dunkelviolette runde Plakette mit einem hellvioletten Rand.",
+    "Eine große klumpige hellmagentafarbene Form füllt die Mitte.",
+    "Sie ist oben schmal und abgerundet und breitet sich unten in zwei breite Lappen aus."
+  ],
+  "MenAtArms": [
+    "Eine dunkel petrolfarbene runde Plakette.",
+    "Zwei gebogene cyanfarbene und mintgrüne Formen kreuzen sich in der Mitte.",
+    "Jede biegt sich unten zu einem Haken und endet oben in einer gegabelten Spitze."
+  ],
+  "MinimumWage": [
+    "Eine dunkle schiefergraue runde Plakette.",
+    "Zwei ungleiche Stapel blassblauer flacher Balken stehen nebeneinander in der Mitte, der linke Stapel mit einem blass cyanfarbenen Streifen in seiner Mitte."
+  ],
+  "Monopoly": [
+    "Eine anthrazitgraue runde Plakette.",
+    "Eine blassgraue, blockige Form füllt die Mitte, mit einer erhöhten Spitze oben links und einer weiteren oben rechts.",
+    "Sie steht auf einem kurzen flachen Sockel."
+  ],
+  "Multiculturalism": [
+    "Eine dunkle kastanienbraune runde Plakette mit einem altrosa Rand.",
+    "Vier rosa Pfeile zeigen von einem kleinen rosa Quadrat in der Mitte nach außen zu den vier Ecken."
+  ],
+  "Nativism": [
+    "Eine dunkel petrolfarbene runde Plakette.",
+    "Ein breiter cyanfarbener und mintgrüner Pfeil zeigt gerade nach unten.",
+    "Darauf sitzt der Umriss eines hohlen Quadrats mit zwei kleinen Kerben in der Oberkante."
+  ],
+  "Necromancy": [
+    "Eine dunkelrote runde Plakette.",
+    "Eine blassrote Hand mit gespreizten Fingern ragt aus einem breiten, abfallenden Hügel, der die untere Hälfte füllt."
+  ],
+  "Oddity": [
+    "Eine dunkle kastanienbraune runde Plakette mit einem altrosa Rand.",
+    "Ein rosa Kopf füllt die Mitte, mit zwei großen quadratischen Brillengläsern über den Augen.",
+    "Darunter läuft das Gesicht unten links zu einem Kinn zu."
+  ],
+  "Outsourcing": [
+    "Eine dunkle schiefergraue runde Plakette.",
+    "Ein schräg gestellter blassblauer rechteckiger Block liegt oben links.",
+    "Unten rechts davon sitzt eine karierte Gruppe kleiner blassblauer Quadrate."
+  ],
+  "Overgrowth": [
+    "Eine dunkelgrüne runde Plakette mit einem hellgrünen Rand.",
+    "Hellgrüne, sich einrollende Ranken schlingen sich in der Mitte umeinander und winden sich zu einer lockeren Spirale."
+  ],
+  "Payroll": [
+    "Eine dunkle kastanienbraune runde Plakette mit einem altrosa Rand.",
+    "Zwei ungleiche Stapel kurzer rosa waagerechter Balken stehen nebeneinander in der Mitte."
+  ],
+  "Perforation": [
+    "Eine anthrazitgraue runde Plakette mit kleinen weißen Lichtreflexen am Rand.",
+    "Ein blassgrauer spitzer Kegel steht in der Mitte, mit einem dünnen Dorn an der Spitze und ein paar dünnen flachen Linien an der Basis."
+  ],
+  "Pillage": [
+    "Eine hell blaugrüne runde Plakette mit einem blassen Rand.",
+    "Ein Gewirr weiß umrandeter Schlaufen füllt die obere Hälfte der Fläche.",
+    "Darunter liegt eine massive blassblaue Masse."
+  ],
+  "Polemology": [
+    "Eine tiefviolette runde Plakette.",
+    "Ein schräg gestelltes lavendelfarbenes Rechteck mit diagonalen Streifen sitzt in der Mitte.",
+    "Ein hoher dünner Dorn ragt aus seiner Oberseite, und ein spitzer Keil ragt rechts heraus."
+  ],
+  "Populate": [
+    "Eine dunkelgrüne runde Plakette mit einem hellgrünen Rand.",
+    "Eine Menge kleiner hellgrüner stehender Gestalten füllt die Fläche, die größeren vorn unten und kleinere dahinter."
+  ],
+  "PowerGrid": [
+    "Eine dunkelviolette runde Plakette mit einem hellvioletten Rand.",
+    "Ein hellmagentafarbener A-förmiger Rahmen steht in der Mitte, mit einem kleinen Ring an der Spitze und zwei Beinen, die sich nach unten spreizen."
+  ],
+  "PrimeMeat": [
+    "Eine dunkelrote runde Plakette.",
+    "Zwei abgerundete blassrote Klumpen sitzen in der Mitte, einer oben links und einer unten rechts.",
+    "Kleine Flecken sind darüber verstreut."
+  ],
+  "Proliferation": [
+    "Eine dunkelbraune runde Plakette mit einem kupferfarbenen Rand.",
+    "Eine blassgelbe und orange Form füllt die Mitte, in der Mitte schmal und oben wie unten an der Basis breit.",
+    "Ein kleiner Haken ragt rechts heraus."
+  ],
+  "Purification": [
+    "Eine tiefviolette runde Plakette.",
+    "Verstreute lavendelfarbene Kreuzformen und kurze verzweigte Linien sind über die Mitte ihrer Fläche verteilt."
+  ],
+  "Rambo": [
+    "Eine dunkelbraune runde Plakette mit einem kupferfarbenen Rand.",
+    "Eine kleine gelbe und orange Gestalt steht in der Mitte mit auseinanderstehenden Beinen und weit ausgebreiteten Armen.",
+    "Ein flaches Band verläuft quer über die Oberseite ihres eckigen Kopfes."
+  ],
+  "Rapine": [
+    "Eine dunkle schiefergraue runde Plakette.",
+    "Eine blassblaue gebogene Klinge wölbt sich an der rechten Seite der Fläche nach unten.",
+    "Ein paar kleine blassblaue Ringe sind links davon verstreut."
+  ],
+  "RareGoods": [
+    "Eine dunkle kastanienbraune runde Plakette mit einem altrosa Rand.",
+    "Rosa diagonale Bänder steigen über einem flachen rosa Block nach oben rechts an.",
+    "Kleine rosa Rauten sind um sie herum verteilt."
+  ],
+  "Rebirth": [
+    "Eine dunkle schiefergraue runde Plakette.",
+    "Ein blassblauer Vogel breitet seine gepunkteten Flügel weit über die Mitte aus.",
+    "Gerade blassblaue Linien fächern sich unter seinem Körper nach unten auf."
+  ],
+  "Rebound": [
+    "Eine dunkle kastanienbraune runde Plakette mit einem altrosa Rand.",
+    "Ein rosa Balken lehnt sich von einer flachen rosa Basis nach links oben.",
+    "Eine karierte rosa Gruppe sitzt oben rechts, mit kleinen rosa Quadraten darum verstreut."
+  ],
+  "Refraction": [
+    "Eine dunkle kastanienbraune runde Plakette mit einem altrosa Rand.",
+    "Dünne rosa Linien verzweigen sich von einem Punkt nahe unten links.",
+    "Sie breiten sich als mehrere Strahlen nach oben rechts aus, mit einem breiten rosa Keil an ihrer Basis."
+  ],
+  "Reinforce": [
+    "Eine kleine dunkle rechteckige Szene, keine runde Plakette.",
+    "Zwei braune Pfeiler, oben mit orangen Zinken, stehen an den Seiten, dazwischen eine dünne Stange.",
+    "Blassgrüne Linien führen von ihren Spitzen zu einer kleinen orangen Gestalt unten."
+  ],
+  "Relics": [
+    "Eine dunkle kastanienbraune runde Plakette mit einem altrosa Rand.",
+    "Eine rosa Truhe mit Deckel und einem kleinen Riegel sitzt in der Mitte.",
+    "Kleine rosa Rauten schweben darüber, links davon und darunter."
+  ],
+  "Repurpose": [
+    "Eine dunkelbraune runde Plakette mit einem kupferfarbenen Rand.",
+    "Orange und blassgelbe gebogene Stücke kreisen um eine karierte gelbe Raute in der Mitte."
+  ],
+  "Resilience": [
+    "Eine dunkle schiefergraue runde Plakette.",
+    "Ein blassblaues Kreuz füllt die Mitte, seine vier Arme werden zu ihren Enden hin breiter.",
+    "Seine Mitte ist ein kleines dunkles kariertes Quadrat."
+  ],
+  "Revitalize": [
+    "Eine dunkelgrüne runde Plakette mit einem hellgrünen Rand.",
+    "Ein großes hellgrünes Pluszeichen sitzt in der Mitte.",
+    "Kleinere grüne Pluszeichen sind darum verstreut."
+  ],
+  "Ritual": [
+    "Eine schwarze runde Plakette mit ausgefransten Kerben im Rand.",
+    "Gezackte weiße und graue Splitter stehen in lockeren Reihen quer durch die Mitte ihrer Fläche."
+  ],
+  "Sabotage": [
+    "Eine schwarze runde Plakette mit ausgefransten Kerben im Rand und etwas, das aussieht wie ein weiß-grauer Hammer.",
+    "Sein kurzer Kopf liegt oben links, und sein längerer Stiel verläuft nach unten rechts."
+  ],
+  "Salvage": [
+    "Eine dunkelgoldene runde Plakette.",
+    "Ein hoher blassgoldener Bogenrahmen mit einem Schlitz in der Mitte steht im Zentrum.",
+    "Ein kleiner Ring und ein kurzer Balken sitzen links davon und ein kurzer gekerbter Pfosten rechts."
+  ],
+  "Scimitar": [
+    "Eine dunkelgoldene runde Plakette.",
+    "Eine große gebogene blassgoldene Form füllt die Mitte.",
+    "Sie ist oben rechts breit und läuft unten links spitz zu, mit einer kleinen hakenförmigen Biegung innerhalb ihres linken Rands."
+  ],
+  "Sectarism": [
+    "Eine dunkle kastanienbraune runde Plakette mit einem altrosa Rand.",
+    "Eine rosa abgerundete Form sitzt in der Mitte: eine umrandete Kuppel, ein breites Band quer durch ihre Mitte und eine ausgefüllte Schale unten.",
+    "Kleine rosa Rauten umgeben sie."
+  ],
+  "Servitude": [
+    "Eine dunkelgoldene runde Plakette.",
+    "Eine kleine blassgoldene Gestalt hockt in der Mitte, nach vorn gebeugt, mit einem erhobenen Knie.",
+    "Ein dünner goldener Bogen wölbt sich oben rechts darüber."
+  ],
+  "Settlement": [
+    "Eine hell blaugrüne runde Plakette mit einem blassen Rand.",
+    "Zwei blassblaue blockige Formen sitzen auf ihrer Fläche, eine oben links und eine unten rechts.",
+    "Jede hat spitze Ecken, die nach oben ragen."
+  ],
+  "Shuffle": [
+    "Eine schwarze runde Plakette mit ausgefransten Kerben im Rand.",
+    "Dünne weiße und graue Linien kringeln sich in der Mitte und schlingen sich umeinander."
+  ],
+  "SmithTower": [
+    "Eine dunkel petrolfarbene runde Plakette.",
+    "Ein hoher cyanfarbener Block, durch einen schmalen Spalt in der Mitte geteilt, steht auf drei gestapelten cyanfarbenen und mintgrünen Linien.",
+    "Kleine cyanfarbene Punkte sitzen auf beiden Seiten."
+  ],
+  "Smithy": [
+    "Eine hell blaugrüne runde Plakette mit einem blassen Rand.",
+    "Ein blassblauer Hammer liegt quer durch die Mitte, mit seinem breiten Kopf oben links und seinem Stiel nach unten rechts."
+  ],
+  "Speculation": [
+    "Eine dunkelgoldene runde Plakette.",
+    "Eine blassgoldene Linie steigt von unten links zu einer Spitze oben rechts an.",
+    "Reihen kurzer goldener waagerechter Balken sitzen darunter."
+  ],
+  "Spikes": [
+    "Eine dunkle schiefergraue runde Plakette.",
+    "Dünne blassblaue gezackte Linien bilden eine Reihe hoher scharfer Spitzen quer durch die Mitte.",
+    "Eine längere Spitze hängt in der Mitte nach unten."
+  ],
+  "Spiremania": [
+    "Eine tiefviolette runde Plakette.",
+    "Drei lavendelfarbene Ringe sitzen in der Mitte ineinander, mit einem kleinen dunklen Oval ganz im Zentrum."
+  ],
+  "Splicing": [
+    "Eine dunkelbraune runde Plakette mit einem kupferfarbenen Rand.",
+    "Eine orange und blassgelbe Spritze liegt diagonal quer durch die Mitte, ihre Nadel zeigt nach unten links.",
+    "Eine dünne hakenförmige Linie kringelt sich von ihrem oberen Ende."
+  ],
+  "Splurge": [
+    "Eine dunkle kastanienbraune runde Plakette mit einem altrosa Rand.",
+    "Drei rosa quadratische Kacheln sitzen oben, jede mit einer kleinen dunklen Markierung in einer Ecke.",
+    "Darunter liegen drei flache rosa Balken."
+  ],
+  "Supplies": [
+    "Eine dunkle schiefergraue runde Plakette.",
+    "Eine blassblaue Form mit flacher Oberseite sitzt in der Mitte, mit dem Umriss einer kleinen quadratischen Kiste obenauf.",
+    "Ein offener Rahmen hängt links davon und ein abgerundetes Teil unten rechts."
+  ],
+  "Swiftfire": [
+    "Eine dunkle schiefergraue runde Plakette.",
+    "Ein blassblauer Schild mit flacher Oberkante und spitzem Unterende füllt die Mitte, in Blasscyan umrandet."
+  ],
+  "Tempest": [
+    "Eine tiefviolette runde Plakette.",
+    "Ein lavendelfarbener Blitz zackt von oben rechts nach unten links durch die Mitte."
+  ],
+  "Towerdome": [
+    "Eine anthrazitgraue runde Plakette mit kleinen weißen Lichtreflexen am Rand.",
+    "Zwei blassgraue Blöcke stehen nebeneinander in der Mitte, der rechte höher.",
+    "Beide sind von kleinen dunklen quadratischen Löchern bedeckt."
+  ],
+  "Transcendence": [
+    "Eine schwarze runde Plakette mit ausgefransten Kerben im Rand.",
+    "Ein zerbrochener weiß-grauer Ring mit zerfetzten Rändern sitzt in der Mitte um ein dunkles Zentrum."
+  ],
+  "Transmutation": [
+    "Eine dunkelrote runde Plakette.",
+    "Ein blassroter Umriss steigt von einer runden Basis zu einer hohen schmalen Spitze in der Mitte auf.",
+    "Eine kleine Spirale rollt sich in seinem runden unteren Teil ein."
+  ],
+  "TravelBoots": [
+    "Eine hell blaugrüne runde Plakette mit einem blassen Rand.",
+    "Drei blassblaue abgerundete Klumpen sitzen auf ihrer Fläche, einer oben rechts und zwei nebeneinander darunter."
+  ],
+  "Twinshot": [
+    "Eine dunkel petrolfarbene runde Plakette.",
+    "Zwei hohe cyanfarbene und mintgrüne Schäfte stehen nebeneinander in der Mitte.",
+    "Jeder hat eine kleine Kerbe nahe der Spitze und einen ausgestellten Fuß unten."
+  ],
+  "Ultragravity": [
+    "Eine dunkelbraune runde Plakette mit einem kupferfarbenen Rand.",
+    "Mehrere gestapelte orange und blassgelbe gebogene Streifen queren die obere Hälfte.",
+    "Jeder wölbt sich in der Mitte nach oben und fällt an den Seiten ab."
+  ],
+  "Upcycling": [
+    "Eine dunkle schiefergraue runde Plakette.",
+    "Drei hohe blassblaue Kristalle mit spitzen Enden stehen in der Mitte.",
+    "Der mittlere sitzt tiefer als die beiden daneben."
+  ],
+  "Venom": [
+    "Eine dunkle schiefergraue runde Plakette.",
+    "Ein blassblauer Kolben mit rundem Bauch sitzt in der Mitte, mit einem kurzen schmalen Hals und einem Stöpsel obenauf.",
+    "Kurze dunkle senkrechte Streifen zeichnen seinen Bauch."
+  ],
+  "WarHorns": [
+    "Eine dunkle schiefergraue runde Plakette.",
+    "Ein blassblaues gebogenes Horn füllt die Mitte, sein weites offenes Ende oben rechts.",
+    "Es rollt sich bis zu einer schmalen Spitze unten links, mit einem kleinen Ring in seiner Mitte."
+  ],
+  "Weakspot": [
+    "Eine dunkle schiefergraue runde Plakette.",
+    "Ein blasscyanfarbenes Fadenkreuz sitzt in der Mitte: ein Ring mit vier kurzen Strichen, die von seinem Rand abstehen, und einem dünnen Kreuz darin."
+  ],
+  "Wilderness": [
+    "Eine dunkelgrüne runde Plakette mit einem hellgrünen Rand und etwas, das aussieht wie dünne Kiefern.",
+    "Ihre verzweigten Äste breiten sich über ihre Fläche aus, und ein hellerer, spitzer Baum ragt unten in der Mitte auf."
+  ],
+  "WishingWell": [
+    "Eine dunkle kastanienbraune runde Plakette mit einem altrosa Rand.",
+    "Ein breiter rosa Kasten mit einem dunklen Schlitz quer darüber sitzt auf einem flachen rosa Balken.",
+    "Drei dünne rosa Strahlen breiten sich von seiner Oberseite nach oben aus."
+  ],
+  "Witchcraft": [
+    "Eine schwarze runde Plakette mit ausgefransten Kerben im Rand.",
+    "Ein weiß-graues Dreieck sitzt in der Mitte, mit einem dunklen Auge in seinem Zentrum."
+  ],
+  "Witchdoctor": [
+    "Eine tiefviolette runde Plakette.",
+    "Eine lavendelfarbene Gestalt steht in der Mitte, mit zwei erhobenen und zwei unten gespreizten Gliedmaßen.",
+    "Kleine lavendelfarbene Kreuze sitzen auf beiden Seiten von ihr."
+  ],
+  "Wormhole": [
+    "Eine dunkelviolette runde Plakette mit einem hellvioletten Rand.",
+    "Eine hellmagentafarbene Spirale windet sich in der Mitte nach innen, ihre äußeren Windungen sind zu einem abgerundeten Quadrat geformt."
+  ],
+  "Yield": [
+    "Eine dunkle kastanienbraune runde Plakette mit einem altrosa Rand.",
+    "Ein dicker rosa Pfeil zeigt nach oben rechts.",
+    "Sein Ende zerfällt unten links in kleine rosa Quadrate."
+  ]
+}

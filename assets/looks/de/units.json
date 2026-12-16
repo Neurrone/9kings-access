@@ -1,0 +1,789 @@
+{
+  "Archer 1": [
+    "Ein winziger Bogenschütze, der links steht, nach rechts blickt und einen kleinen Bogen vor sich hält.",
+    "Der Kopf ist schlicht und mittelfarbig, ohne Gesicht, über einem breiteren Körper.",
+    "Oben links neben dem Kopf steht eine kleine Beule ab, wahrscheinlich der Ellbogen des Spannarms oder ein Köcher.",
+    "Zwei dunkle Beine stehen auf hellen Füßen.",
+    "Der Bogen ist eine kurze Krümmung, die sich nach rechts wölbt, seine Enden sind zum Schützen zurückgebogen.",
+    "Ein Pfeil liegt quer über seiner Mitte und zeigt nach rechts."
+  ],
+  "Archer 2": [
+    "Ein winziger Bogenschütze, der links steht, nach rechts blickt und einen Bogen vor sich hält.",
+    "Eine sehr helle Spitze sitzt oben auf dem Kopf, wahrscheinlich eine Kappe.",
+    "Ein dunkler Punkt sitzt vorn im Gesicht, und links am Kopf steht eine kleine Beule ab, wahrscheinlich der Ellbogen des Spannarms oder ein Köcher.",
+    "Darunter steht ein breiterer Körper auf zwei dunklen Beinen mit hellen Füßen.",
+    "Der Bogen ist eine Krümmung, die sich nach rechts wölbt, mit hellen Enden oben und unten.",
+    "Ein Pfeil liegt quer über seiner Mitte und zeigt nach rechts."
+  ],
+  "Archer 3": [
+    "Ein winziger Bogenschütze, der links steht, nach rechts blickt und einen hohen Bogen vor sich hält.",
+    "Drei sehr helle Quadrate bilden über dem Kopf eine spitze Form, wahrscheinlich eine Kapuze oder Kappe.",
+    "Ein dunkler Punkt sitzt vorn im Gesicht, und links am Kopf steht eine kleine Beule ab.",
+    "Darunter steht ein breiterer Körper auf zwei dunklen Beinen mit hellen Füßen.",
+    "Der Bogen ist höher als der Bogenschütze und wölbt sich nach rechts.",
+    "Ein Pfeil liegt quer über seiner Mitte, die sehr helle Spitze am Bogen."
+  ],
+  "Ballista 1": [
+    "Eine kleine Kriegsmaschine auf einem Gestell, von der Seite gesehen, wahrscheinlich eine große aufgestellte Armbrust.",
+    "Ihr Hauptteil ist ein langer heller Balken, der von links oben nach rechts zum Rand abfällt und eine dunkle Unterseite hat.",
+    "Eine dunkle Kappe bedeckt das obere linke Ende des Balkens, und darunter steht ein kurzes helles Stück ab.",
+    "Nahe dem rechten Ende steht ein dicker dunkler Pfosten aufrecht.",
+    "Unter der Mitte führt ein helles Bein zu einem dunklen Sockel."
+  ],
+  "Ballista 2": [
+    "Eine kleine Kriegsmaschine auf einem Gestell, von der Seite gesehen, wahrscheinlich eine große aufgestellte Armbrust.",
+    "Ihr Hauptteil ist ein langer heller Balken, der von links oben nach rechts zum Rand abfällt und eine dunkle Unterseite hat.",
+    "Eine dunkle Kappe bedeckt das obere linke Ende, und darunter steht ein kurzes helles Stück ab.",
+    "Am rechten Ende ragt ein hoher dunkler Pfosten über die ganze Höhe der Maschine auf.",
+    "Unter der Mitte führt ein helles Bein zu einem sehr dunklen Sockel."
+  ],
+  "Ballista 3": [
+    "Eine schwere Kriegsmaschine auf einem Gestell, von der Seite gesehen, wahrscheinlich eine große aufgestellte Armbrust.",
+    "Ihr Hauptteil ist ein langer heller Balken, der von links oben nach rechts zum Rand abfällt.",
+    "Dunkle Kanten verlaufen an seiner Oberseite und Unterseite und machen ihn dick.",
+    "Unten links steht ein kurzes helles Stück ab.",
+    "Am rechten Ende ragt ein hoher dunkler Pfosten über die ganze Höhe der Maschine auf.",
+    "Unter der Mitte führt ein helles Bein zu einem langen, breiten, sehr dunklen Sockel."
+  ],
+  "Boar Enemy 1": [
+    "Ein stämmiges Wildschwein in einem mittleren Farbton auf vier kurzen Beinen, von der Seite gesehen und nach rechts blickend.",
+    "Sein Rücken steigt in Stufen von der niedrigen Hinterpartie zur hohen Schulter und zum Kopf an.",
+    "Der Kopf hat ein dunkles Auge, und darunter sitzt vorn an der Schnauze ein heller Hauer.",
+    "Oben links am Hinterteil steht ein kurzer Schwanz nach oben.",
+    "Der Bauch ist ein heller Streifen am unteren Rand des Körpers.",
+    "Die vier Beine sind oben hell und an den Füßen schattiert, weit auseinander mitten im Schritt."
+  ],
+  "Boar Enemy 2": [
+    "Ein langes, niedriges Wildschwein in einem mittleren Farbton auf vier kurzen Beinen, von der Seite gesehen und nach rechts blickend.",
+    "Sein Rücken steigt in Stufen von der Hinterpartie zum hohen Kopf an, mit einem helleren Kamm oben entlang.",
+    "Der Kopf hat ein dunkles Auge und einen hellen Streifen über die Vorderseite des Gesichts.",
+    "Zwei kurze helle Hauer stehen von der Schnauze ab, einer oben und einer unten.",
+    "Ein dünner Schwanz ragt schräg nach oben vom Hinterteil links.",
+    "Der Bauch ist ein heller Streifen, und die Beine sind oben hell und an den Füßen schattiert, weit auseinander mitten im Schritt."
+  ],
+  "Boar Enemy 3": [
+    "Ein langes, niedriges Wildschwein in einem mittleren Farbton auf vier kurzen Beinen, von der Seite gesehen und nach rechts blickend.",
+    "Zwei helle Stacheln stehen oben auf seinem Kopf, und ein dritter heller Stachel ragt über der Mitte seines Rückens auf.",
+    "Sein Rücken steigt in Stufen von der Hinterpartie zum Kopf an.",
+    "Der Kopf hat ein dunkles Auge und einen hellen Streifen über die Vorderseite des Gesichts.",
+    "Zwei lange helle Hauer zeigen von der Schnauze nach vorn, einer oben und einer unten.",
+    "Ein dünner Schwanz ragt schräg nach oben vom Hinterteil, und die vier Beine sind hell mit schattierten Füßen."
+  ],
+  "Bomber 1": [
+    "Eine schmale, sehr dunkle Gestalt, die aufrecht steht und die Arme gerade zu den Seiten ausstreckt.",
+    "Ihr Kopf läuft in eine spitze Kapuze aus, mit einem Absatz nach rechts unter der Spitze.",
+    "Der Körper ist eine hohe dunkle Säule.",
+    "Von der rechten Hand steigt eine helle Windung nach oben und rechts auf, wahrscheinlich Rauch.",
+    "Zwei kurze dunkle Beine stehen auf hellen Füßen."
+  ],
+  "Bomber 2": [
+    "Eine schmale, sehr dunkle Gestalt, die aufrecht steht und die Arme gerade zu den Seiten ausstreckt.",
+    "Ihr Kopf läuft in eine spitze Kapuze aus, mit einem Absatz nach rechts unter der Spitze, und ein kleines dunkles Quadrat schwebt in der Luft rechts über ihr.",
+    "Der Körper ist eine hohe dunkle Säule.",
+    "An jeder Hand steigt eine helle, gehakte Windung vom Körper weg nach oben auf, wahrscheinlich Rauch.",
+    "Zwei kurze dunkle Beine stehen auf hellen Füßen."
+  ],
+  "Bomber 3": [
+    "Eine schmale, sehr dunkle Gestalt, die aufrecht steht und die Arme gerade zu den Seiten ausstreckt.",
+    "Der Kopf hat oben eine kleine Spitze, und darunter breiten sich breite dunkle Schultern aus.",
+    "Der Körper ist eine hohe dunkle Säule.",
+    "An jeder Hand steigt eine helle, gehakte Windung vom Körper weg nach oben auf, wahrscheinlich Rauch.",
+    "Über jeder Windung schwebt ein kleines helles Quadrat in der Luft.",
+    "Zwei kurze dunkle Beine stehen auf hellen Füßen."
+  ],
+  "Defender 1": [
+    "Ein kleiner, breiter Ritter von vorn gesehen, der an jeder Seite einen hohen dunklen Schild hält.",
+    "Der Helm ist dunkel, mit einem karierten Gesicht aus hellen und mittleren Feldern darin und einem dunklen Kinnschutz darunter.",
+    "Helle Arme reichen an den Schultern über die Oberkanten der Schilde.",
+    "Der Körper ist hell, mit schattierter Brust.",
+    "Darunter stehen zwei kurze dunkle Beine.",
+    "Der linke Schild lehnt am Körper, und der rechte steht ein Stück abseits."
+  ],
+  "Defender 2": [
+    "Ein kleiner, breiter Ritter von vorn gesehen, der an jeder Seite einen dunklen Schild hält.",
+    "Der Helm hat dunkle Seiten, ein kariertes Gesicht aus hellen und mittleren Feldern und unter dem Gesicht einen dunklen Kinnschutz.",
+    "Helle Arme reichen an den Schultern über die Oberkanten der Schilde.",
+    "Der Körper ist hell, mit schattierter Brust und einem sehr dunklen Gürtel um die Taille.",
+    "Darunter stehen zwei kurze dunkle Beine.",
+    "Der rechte Schild ist breiter als der linke."
+  ],
+  "Defender 3": [
+    "Ein kleiner, breiter Ritter von vorn gesehen, der an jeder Seite einen hohen, sehr dunklen Schild hält.",
+    "Der Helm hat sehr dunkle Seiten, ein kariertes Gesicht und unter dem Gesicht einen sehr dunklen Kinnschutz.",
+    "Helle Arme reichen an den Schultern über die Oberkanten der Schilde.",
+    "Der Körper ist hell, mit schattierter Brust.",
+    "Ein breiter, sehr dunkler Gürtel läuft um die Taille und stößt an den linken Schild.",
+    "Darunter stehen zwei kurze dunkle Beine, und beide Schilde reichen bis zum Boden."
+  ],
+  "Demon 1": [
+    "Ein sehr dunkler Dämon von vorn gesehen, der aufrecht steht und breite Flügel zu beiden Seiten ausgebreitet hat.",
+    "Zwei gerade dunkle Hörner ragen oben aus seinem Kopf, mit einem hellen Streifen dazwischen.",
+    "Der Körper ist eine schmale dunkle Säule in der Mitte.",
+    "Jeder Flügel steigt oben in Stufen zu einer erhöhten Spitze an und hat einen sehr dunklen Rand, mit schattierten und hellen Feldern darin.",
+    "Darunter stehen zwei dünne dunkle Beine, neben dem linken ein paar kleine helle Punkte."
+  ],
+  "Dragon 1": [
+    "Ein Drache im Flug, dessen Körper von links oben nach rechts unten abfällt.",
+    "Ein langer Hals führt zum kleinen Kopf unten rechts, der ein dunkles Auge hat und hinter dem ein dünner heller Dorn aufragt.",
+    "Zwei große Flügel in einem mittleren Farbton sind ausgebreitet, einer ragt nach rechts oben und einer reicht nach links hinaus.",
+    "Ein sehr dunkler Haken sitzt an der Vorderkante des oberen Flügels.",
+    "Ein dünnes Bein hängt unter dem Körper.",
+    "Der dunkle Schwanz zieht sich nach links oben, mit einer Reihe kurzer Stacheln an seiner Oberseite."
+  ],
+  "Dwarf 1": [
+    "Ein kleiner, breiter Zwerg von vorn gesehen, der mit seitlich ausgestreckten Armen steht.",
+    "Der Helm hat auf jeder Seite ein nach oben gebogenes Horn und in der Mitte einen hellen Schutz zwischen zwei dunklen Augen.",
+    "Ein kurzer Bart in einem mittleren Farbton läuft auf der Brust spitz zu.",
+    "Der Körper ist sehr dunkel, mit schattierten Riemen über den Schultern und dunklen Polstern darauf.",
+    "Schattierte Arme enden in hellen Händen.",
+    "Die rechte Hand hält einen sehr dunklen Hammer, dessen Stiel waagerecht liegt und dessen Kopf aufrecht steht.",
+    "Darunter stehen zwei schattierte Beine."
+  ],
+  "Dwarf 2": [
+    "Ein kleiner, breiter Zwerg von vorn gesehen, der mit seitlich ausgestreckten Armen steht.",
+    "Der Helm hat auf jeder Seite ein nach oben gebogenes Horn und in der Mitte einen hellen Schutz zwischen zwei dunklen Augen.",
+    "Ein breiter Bart in einem mittleren Farbton bedeckt den größten Teil der Brust und läuft nahe der Taille spitz zu.",
+    "Der Körper ist sehr dunkel, mit schattierten Riemen und großen dunklen Schulterpolstern.",
+    "Schattierte Arme enden in hellen Händen.",
+    "Die rechte Hand hält einen sehr dunklen Hammer, dessen Stiel waagerecht liegt und dessen Kopf aufrecht steht.",
+    "Darunter stehen zwei schattierte Beine."
+  ],
+  "Dwarf 3": [
+    "Ein kleiner, breiter Zwerg von vorn gesehen, der mit seitlich ausgestreckten Armen steht.",
+    "Der Helm hat auf jeder Seite ein hohes, aufragendes Horn und oben einen hellen Kamm.",
+    "Ein heller Schutz verläuft in der Mitte zwischen zwei dunklen Augen.",
+    "Ein großer Bart in einem mittleren Farbton bedeckt die ganze Brust und reicht bis zur Taille.",
+    "Der Körper ist sehr dunkel, mit schattierten Riemen und großen dunklen Schulterpolstern, die in kleinen helleren Spitzen enden.",
+    "Schattierte Arme enden in hellen Händen, und die rechte Hand hält einen hohen, sehr dunklen Hammer.",
+    "Darunter stehen zwei schattierte Beine."
+  ],
+  "Elf 1": [
+    "Ein hoher, dünner Bogenschütze in mittleren und hellen Tönen, der aufrecht steht und rechts einen hohen dunklen Bogen hält.",
+    "Der Kopf ist lang und schmal und läuft oben in eine einzelne Spitze aus, wahrscheinlich eine Kapuze.",
+    "Links am Körper hängt ein kurzes dunkles Teil, wahrscheinlich ein Köcher.",
+    "Unter dem Körper stehen zwei dünne Beine auseinander.",
+    "Ein Pfeil läuft von der Brust quer zum Bogen.",
+    "Der Bogen reicht über die ganze Höhe des Bogenschützen, und seine dunklen Enden biegen sich oben und unten zu ihm zurück."
+  ],
+  "Elf 2": [
+    "Ein hoher, dünner Bogenschütze in mittleren und hellen Tönen, der aufrecht steht und rechts einen hohen dunklen Bogen hält.",
+    "Der Kopf ist lang und schmal und läuft oben in eine einzelne Spitze aus, wahrscheinlich eine Kapuze.",
+    "Unter dem Kopf breiten sich die Schultern nach beiden Seiten aus, und links am Körper hängt ein kurzes dunkles Teil, wahrscheinlich ein Köcher.",
+    "Unter dem Körper stehen zwei dünne Beine auseinander.",
+    "Ein Pfeil läuft von der Brust quer zum Bogen.",
+    "Der Bogen ist dunkel, mit helleren Enden, die sich zum Bogenschützen zurückbiegen."
+  ],
+  "Elf 3": [
+    "Ein hoher, dünner Bogenschütze in hellen und dunklen Tönen, der aufrecht steht und rechts einen hohen gestreiften Bogen hält.",
+    "Der Kopf ist lang, schmal und sehr hell und läuft oben in eine einzelne Spitze aus, wahrscheinlich eine Kapuze.",
+    "Ein dunkles Teil biegt sich um den linken unteren Körper, wahrscheinlich ein Köcher, und dunkle Linien kreuzen die Brust.",
+    "Unter dem Körper stehen zwei dunkle Beine auseinander.",
+    "Ein Pfeil läuft von der Brust quer zum Bogen.",
+    "Der Bogen hat dunkle und hellere Streifen über seine Länge, mit helleren Enden, die sich zum Bogenschützen zurückbiegen."
+  ],
+  "Executioner 1": [
+    "Eine Gestalt mit Kapuze von vorn gesehen, die eine lange, sehr dunkle Waffe waagerecht vor der Taille hält.",
+    "Die Kapuze ist hoch und hell, mit einem sehr hellen Streifen über ihrem unteren Teil, wo das Gesicht zu sehen ist.",
+    "Darunter ist die Brust dunkel, und helle Arme gehen von den Schultern ab.",
+    "Der linke Arm hängt seitlich herab.",
+    "Die Waffe ist eine lange, schwere Stange, die nach rechts hinausreicht, wahrscheinlich eine Klinge, mit einem kurzen Griff unter ihrem linken Ende.",
+    "Zwei dunkle Beine enden in hellen Füßen, das rechte ist kürzer."
+  ],
+  "Executioner 2": [
+    "Eine Gestalt mit Kapuze von vorn gesehen, die eine lange, sehr dunkle Waffe waagerecht vor der Taille hält.",
+    "Die Kapuze ist hoch und hell, mit einem sehr hellen Streifen über ihrem unteren Teil, wo das Gesicht zu sehen ist.",
+    "Darunter ist die Brust dunkel, mit hellen Armen und dunklen Schulterschützern an beiden Enden.",
+    "Der linke Arm ist dunkel und hängt seitlich herab.",
+    "Die Waffe ist eine sehr lange, schwere Stange, die weit nach rechts hinausreicht, wahrscheinlich eine Klinge, mit einem kurzen Griff unter ihrem linken Ende.",
+    "Zwei lange dunkle Beine stehen darunter auseinander."
+  ],
+  "Executioner 3": [
+    "Eine Gestalt mit Kapuze von vorn gesehen, die eine lange, sehr dunkle Waffe waagerecht vor der Brust hält.",
+    "Die hohe, helle Kapuze wird unten breiter, mit einem sehr hellen Streifen darüber, wo das Gesicht zu sehen ist.",
+    "Darunter ist die Brust dunkel, mit dunklen Schulterschützern, die auf beiden Seiten abstehen.",
+    "Die Waffe ist eine lange Stange, die weit nach rechts hinausreicht, wo ihr Ende senkrecht nach oben knickt, wahrscheinlich der Kopf einer Axt.",
+    "Ein kurzer Griff hängt unter ihrem linken Ende, neben einer hellen Hand.",
+    "Zwei dunkle Beine stehen darunter auseinander, das linke ist länger."
+  ],
+  "Frog 1": [
+    "Ein winziger, flacher Frosch von vorn gesehen, breiter als hoch.",
+    "Sein Körper ist ein breites dunkles Quadrat in der Mitte.",
+    "Zwei kleine helle Augen ragen oben aus dem Körper, eines nahe jeder Ecke, mit einer Lücke dazwischen.",
+    "An jeder Seite läuft ein mittelfarbiges Bein herab, das auf halber Höhe des Körpers beginnt und unter ihn reicht.",
+    "Der Raum unter dem Körper zwischen den Beinen ist offen."
+  ],
+  "Garrison 1": [
+    "Eine kleine, stämmige Gestalt, die nach vorn blickt, unter einem breiten, gewölbten Helm.",
+    "Der helle Helm bedeckt die obere Hälfte der Gestalt und ist an seinem Rand am breitesten.",
+    "Zwei blasse Quadrate sitzen am Rand mit einem dunkleren Quadrat dazwischen, und darunter ist ein schmales Gesicht zu sehen.",
+    "Ein blasser Schaft kreuzt den Körper schräg, von der linken unteren Brust nach oben an der rechten Schulter vorbei, wo er nach rechts absteht.",
+    "Der Körper ist mittelfarbig, mit einer kleinen Hand an jeder Seite und zwei blassen Füßen darunter."
+  ],
+  "Ghost 1": [
+    "Ein kleiner, sehr blasser Geist, höher als breit, mit gerundeter Oberseite.",
+    "Zwei dunklere quadratische Augen sitzen nebeneinander nahe der Oberseite seines Kopfes.",
+    "Darunter geht der Körper gerade nach unten und wird dann nahe dem unteren Ende breiter.",
+    "Der untere Rand ist ausgefranst, durch Lücken in ungleiche Streifen zerteilt, die herabhängen.",
+    "Die rechte Seite des Körpers ist leicht schattiert.",
+    "Arme oder Beine sind nicht zu sehen."
+  ],
+  "Gigafunghi 1": [
+    "Ein hohes, dunkles Pilzwesen in Stufen, die nach unten breiter werden.",
+    "Oben sitzt eine spitze Kappe mit zwei großen hellen Flecken, deren Spitze sich oben rechts zu einer Spirale rollt.",
+    "Unter dem breiten Rand der Kappe liegt eine rundere Stufe mit einem hellen Fleck an jeder Seite.",
+    "Die Mitte verengt sich um eine hohe, sehr dunkle Öffnung, die von dünnen hellen Linien eingefasst ist.",
+    "Darunter weitet sich der Körper zu einem breiten Fuß mit hellen Flecken.",
+    "Dünne dunkle Wurzeln rollen sich unten auf beiden Seiten zu Spiralen, und kurze hängen herab."
+  ],
+  "Golem 1": [
+    "Eine breite, schwere, fast quadratische Gestalt, die nach vorn blickt und auf zwei kurzen dunklen Beinen steht.",
+    "Ein kleiner quadratischer mittelfarbiger Kopf sitzt oben, mit einem dunklen Streifen über der Stirn und zwei hellen Augen darunter.",
+    "Breite mittelfarbige Schultern gehen von beiden Seiten des Kopfes ab und enden jeweils in einer dunklen Ecke.",
+    "Brust und Bauch sind sehr dunkel.",
+    "Dicke dunkle Arme hängen am Körper herab bis zu großen, quadratischen, mittelfarbigen Fäusten in Hüfthöhe."
+  ],
+  "Golem 2": [
+    "Eine breite, schwere Gestalt, breiter als hoch, die nach vorn blickt und auf zwei kurzen dunklen Beinen steht.",
+    "Ein kleiner quadratischer mittelfarbiger Kopf sitzt oben, mit einem dunklen Streifen über der Stirn und zwei hellen Augen darunter.",
+    "Breite Schultern gehen von beiden Seiten des Kopfes ab, jede mit einer hellen Spitze, die an ihrem Ende nach oben und außen absteht.",
+    "Brust und Bauch sind sehr dunkel.",
+    "Dicke dunkle Arme hängen am Körper herab bis zu großen, quadratischen, mittelfarbigen Fäusten in Hüfthöhe."
+  ],
+  "Golem 3": [
+    "Eine breite, schwere, fast quadratische Gestalt, die nach vorn blickt und auf zwei dünnen dunklen Beinen steht, die weit auseinander stehen.",
+    "Ein kleiner quadratischer mittelfarbiger Kopf sitzt oben, mit einem dunklen Streifen über der Stirn und zwei hellen Augen darunter.",
+    "Breite Schultern gehen von beiden Seiten des Kopfes ab, jede an ihrem äußeren Ende von einem großen, gestuften hellen Fleck bedeckt.",
+    "Brust und Bauch sind sehr dunkel.",
+    "Dicke dunkle Arme hängen bis zu großen, quadratischen Fäusten herab, jede mit einem hellen Streifen an der Außenseite."
+  ],
+  "Hound 1": [
+    "Ein kleiner dunkler Hund, der seitlich steht, nach rechts blickt und den Kopf hoch trägt.",
+    "Ein einzelnes spitzes Ohr steht oben auf dem Kopf, und darunter sitzt ein sehr dunkles Auge.",
+    "Die Schnauze ragt nach rechts, mit einem hellen Fleck darunter.",
+    "Der Körper ist kurz und waagerecht, und hinten links steht ein kurzer Schwanz nach oben.",
+    "Drei Beine sind zu sehen, mittelfarbig mit dunklen Füßen: zwei unter der hinteren Hälfte und eines unter der Brust."
+  ],
+  "Hound 2": [
+    "Ein langer, niedriger, dunkler Hund, der seitlich steht und nach rechts blickt.",
+    "Ein hohes spitzes Ohr steht hinten am Kopf, mit einem sehr dunklen Auge davor.",
+    "Ein heller Streifen läuft schräg über die Vorderseite des Kopfes zur Schnauze, und unter dem Auge sitzt ein heller Fleck.",
+    "Der Körper ist lang und waagerecht, hinten links steht ein kurzer Schwanz nach oben.",
+    "Vier dünne mittelfarbige Beine stehen darunter, drei davon mit dunklen Füßen."
+  ],
+  "Hound 3": [
+    "Ein langer, niedriger, dunkler Hund, der seitlich steht und nach rechts blickt, mit einem mittelfarbigen Streifen auf dem Rücken vom Schwanz bis zum Nacken.",
+    "Der Kopf ist überwiegend hell, mit einem sehr dunklen Auge in der Mitte und einem dunklen Ohr, das dahinter aufragt.",
+    "Ein mittelfarbiger Rand läuft an der Rückseite des Ohrs auf den Nacken hinab, mit einem hellen Streifen daneben.",
+    "Hinten links steht ein kurzer mittelfarbiger Schwanz nach oben.",
+    "Vier dünne Beine stehen unter dem Körper, drei davon mit dunklen Füßen."
+  ],
+  "Imp 1": [
+    "Ein kleines, sehr dunkles gehörntes Wesen, das aufrecht steht und rechts eine hohe dunkle Stange umfasst.",
+    "Der quadratische Kopf sitzt oben links, mit einem kurzen Horn, das aus seiner Oberseite ragt.",
+    "Ein dunkler Arm läuft unter dem Kopf gerade zur Stange.",
+    "Die Stange reicht bis nach oben, mit einem kurzen Haken, der nahe ihrem oberen Ende nach rechts absteht, wahrscheinlich eine Mistgabel oder ein Speer.",
+    "Unter dem Arm ist der Unterkörper hell, mit zwei kurzen dunklen Beinen und einem breiten dunklen Fuß am unteren Rand links."
+  ],
+  "Imp 2": [
+    "Ein kleines, sehr dunkles gehörntes Wesen, das aufrecht steht und rechts eine hohe dunkle Stange umfasst.",
+    "Der quadratische Kopf sitzt oben links, mit einem hohen hellen Horn an seiner linken Seite und einem kurzen hellen Horn oben rechts.",
+    "Ein dunkler Arm läuft unter dem Kopf gerade zur Stange, die nahe ihrem oberen Ende einen kurzen Haken hat, wahrscheinlich eine Mistgabel oder ein Speer.",
+    "Unter dem Arm ist der Unterkörper hell, mit zwei kurzen dunklen Beinen und einem breiten dunklen Fuß am unteren Rand links."
+  ],
+  "Imp 3": [
+    "Ein kleines, sehr dunkles gehörntes Wesen, das aufrecht steht und rechts eine hohe dunkle Stange umfasst.",
+    "Drei hohe helle Spitzen ragen oben auf.",
+    "Die ersten beiden sind Hörner, eines an der linken Seite des quadratischen Kopfes und eines oben rechts, und die dritte sitzt auf der Stange.",
+    "Ein dunkler Arm läuft unter dem Kopf gerade zur Stange, die nahe ihrem oberen Ende einen kurzen Haken hat, wahrscheinlich eine Mistgabel oder ein Speer.",
+    "Unter dem Arm ist der Unterkörper hell, mit einem breiten dunklen Fuß am unteren Rand links."
+  ],
+  "Lab Rat 1": [
+    "Ein kleines, langes, niedriges, hellfarbiges Tier, das seitlich steht und nach rechts blickt.",
+    "Sein Rücken wölbt sich in der Mitte sanft nach oben und fällt zu beiden Enden hin ab.",
+    "Am rechten Ende hat der Kopf ein sehr dunkles Auge, darüber ein helles aufgestelltes Ohr und an der Nase eine dunkle Spitze.",
+    "Ganz links steht eine kurze dunkle Schwanzspitze ab.",
+    "Zwei kurze dunkle Beine stehen unter dem Körper, eines nahe der Mitte und eines nahe dem Vorderende."
+  ],
+  "Leech 1": [
+    "Ein dickes, beinloses Wesen mit niedrigem, rundem Körper und einem runden Maul, das nach rechts zeigt.",
+    "Der Körper ist oben hell und unten mittelfarbig.",
+    "Ein sehr dunkler Rand krümmt sich links um sein Hinterende, und ein dunkler Streifen läuft an der Unterseite entlang.",
+    "Am rechten Ende ist das Maul ein sehr dunkles Kreuz mit einem blassen Zahn in jeder seiner vier Ecken."
+  ],
+  "Leech 2": [
+    "Ein dickes, beinloses Wesen mit langem, niedrigem, rundem Körper und einem runden Maul, das nach rechts zeigt.",
+    "Der Körper ist oben hell und unten mittelfarbig.",
+    "Ein sehr dunkler Rand krümmt sich links um sein Hinterende, und ein dunkler Streifen läuft an der Unterseite entlang.",
+    "Am rechten Ende ist das Maul ein sehr dunkles Kreuz, umringt von acht blassen Zähnen.",
+    "Ein Zahn sitzt in jeder Ecke des Kreuzes und einer an der Spitze jedes Arms."
+  ],
+  "Leech 3": [
+    "Ein großes, dickes, beinloses Wesen mit langem, niedrigem, rundem Körper und einem breiten runden Maul, das nach rechts zeigt.",
+    "Der Körper ist oben hell und unten mittelfarbig.",
+    "Ein sehr dunkler Rand krümmt sich links um sein Hinterende, und ein dunkler Streifen läuft an der Unterseite entlang.",
+    "Am rechten Ende ist das Maul eine breite, sehr dunkle Scheibe.",
+    "Blasse Zähne säumen ihren Rand, und vier weitere sitzen als Quadrat darin um die Mitte."
+  ],
+  "MeatTroll 1": [
+    "Ein stämmiges Wesen aus rohem rotem Fleisch, das nach vorn blickt, ohne Hals und ohne klares Gesicht.",
+    "Sein Kopf ist eine gerundete Kuppel, die direkt in breite, abfallende Schultern übergeht.",
+    "Die Vorderseite ist gesprenkelt mit rosaroten Flecken und dunkelroten Streifen.",
+    "Von jeder Schulter hängt ein dünner Arm herab, vom Körper abgehalten und in einer dunkleren Spitze endend.",
+    "Unter den Schultern verengt sich der Körper zu einem kurzen, dicken Rumpf auf zwei kurzen Beinen.",
+    "Ein hellerer roter Streifen läuft an der Außenseite jedes Beins herab."
+  ],
+  "Mercenary 1": [
+    "Ein kleiner Soldat, der nach vorn blickt, mit einem quadratischen Schild links und einer hohen, sehr dunklen Stange, die rechts aufrecht steht, wahrscheinlich ein Speer.",
+    "Der Kopf hat eine dunkle Oberseite, ein mittelfarbiges Gesicht und ein sehr dunkles Kinn.",
+    "Die Brust ist hell, mit einem dunklen Schulterschutz links.",
+    "Der rechte Arm greift nach dem Speer.",
+    "Der Schild ist mittelfarbig mit dunkler Mitte und bedeckt links den Unterkörper.",
+    "Zwei dunkle Beine enden in hellen Füßen."
+  ],
+  "Mercenary 2": [
+    "Ein kleiner Soldat, der nach vorn blickt, mit einem quadratischen Schild links und einer hohen, sehr dunklen Stange rechts, wahrscheinlich ein Speer.",
+    "Der Kopf hat ein mittelfarbiges Gesicht, einen dunklen Helm, der Oberseite und rechte Seite bedeckt, und ein sehr dunkles Kinn.",
+    "Ein großer dunkler Schulterschutz bedeckt die linke Schulter, und die Brust ist hell.",
+    "Der rechte Arm hält den Speer, der über die ganze Höhe des Soldaten aufragt.",
+    "Der Schild hat eine dunkle Mitte und eine helle untere Ecke und bedeckt den Unterkörper.",
+    "Zwei dunkle Beine enden in dunklen Füßen."
+  ],
+  "Mercenary 3": [
+    "Ein kleiner, breiter Soldat, der nach vorn blickt, mit einem quadratischen Schild links und einer hohen, sehr dunklen Stange rechts, wahrscheinlich ein Speer.",
+    "Ein sehr dunkler Helm bedeckt Oberseite und rechte Seite des Kopfes und lässt links ein kleines mittelfarbiges Gesicht frei.",
+    "Breite dunkle Schulterschützer breiten sich nach links aus, und die Brust ist hell.",
+    "Der rechte Arm hält den Speer, der über die ganze Höhe des Soldaten aufragt.",
+    "Der Schild hat eine dunkle Mitte mit hellen Flecken darum.",
+    "Zwei dunkle Beine enden in sehr dunklen Füßen."
+  ],
+  "Mob 1": [
+    "Eine kleine, hellfarbige Person, die frontal steht und beide Arme ausgestreckt hält.",
+    "Vom Scheitel bis zur Brust ist die linke Hälfte mittelfarbig und die rechte hell.",
+    "Die linke Hand hält einen kurzen dunklen Stock aufrecht.",
+    "Die rechte Hand hält ein hohes dunkles Werkzeug, dessen Kopf ein mittelfarbiges Stück mit dunkler Spitze ist, die schräg nach links oben zeigt.",
+    "Ein blasser Gürtel kreuzt den Unterkörper schräg, und darunter stehen zwei Beine auseinander."
+  ],
+  "Mob 2": [
+    "Eine kleine, hellfarbige Person, die frontal steht und beide Arme ausgestreckt hält.",
+    "Dunkles Haar oder eine dunkle Kappe bedeckt den Kopf oben.",
+    "Darunter ist bis zur Brust die linke Hälfte mittelfarbig und die rechte hell.",
+    "Die linke Hand hält einen kurzen dunklen Stock aufrecht.",
+    "Die rechte Hand hält eine hohe dunkle Mistgabel aufrecht, mit zwei Zinken oben.",
+    "Ein blasser Gürtel kreuzt den Unterkörper schräg, und darunter stehen zwei Beine auseinander."
+  ],
+  "Mob 3": [
+    "Eine kleine, hellfarbige Person, die frontal steht und in jeder Hand ein hohes Werkzeug aufrecht hält.",
+    "Dunkles Haar oder eine dunkle Kappe bedeckt den Kopf oben, und darunter ist die linke Hälfte mittelfarbig und die rechte hell.",
+    "Die linke Hand hält einen dunklen Stock, auf dem ein mittelfarbiges Stück und eine dunkle Spitze sitzen, die schräg nach links oben zeigt, wahrscheinlich eine Hacke oder eine Axt.",
+    "Die rechte Hand hält eine hohe dunkle Mistgabel mit zwei Zinken.",
+    "Ein blasser Gürtel kreuzt den Unterkörper schräg, und darunter stehen zwei Beine auseinander."
+  ],
+  "Ogre 1": [
+    "Ein großer, schwerer Kerl mit breitem, sehr dunklem Körper und kleinem mittelfarbigem Kopf, der nach vorn blickt.",
+    "Der Kopf hat zwei dunkle Augen, dazwischen eine helle Nase, darunter einen dunklen Mund und oben einen dunklen Fleck.",
+    "An jeder Seite steht ein kleines spitzes Ohr ab.",
+    "Dunkle Schultern sind weit ausgebreitet, und kurze, dicke Arme stehen in Brusthöhe gerade ab, oben sehr dunkel und unten dunkel.",
+    "Der Körper steht auf zwei dünnen dunklen Beinen an seinen äußeren Rändern."
+  ],
+  "Ogre 2": [
+    "Ein großer, hoher Kerl mit breitem, sehr dunklem Körper und kleinem mittelfarbigem Kopf, der nach vorn blickt.",
+    "Der Kopf hat zwei dunkle Augen, dazwischen eine lange helle Nase, darunter einen dunklen Mund und oben einen dunklen Fleck.",
+    "An jeder Seite steht ein kleines spitzes Ohr ab.",
+    "Dunkle Schultern sind weit ausgebreitet, und dicke Arme stehen seitlich ab.",
+    "Jeder Arm ist oben sehr dunkel und unten dunkel, mit einer mittelfarbigen Faust, die an seinem Ende hängt.",
+    "Der Körper steht auf zwei dünnen dunklen Beinen an seinen äußeren Rändern."
+  ],
+  "Ogre 3": [
+    "Ein großer, breiter Kerl mit breitem, sehr dunklem Körper und mittelfarbigem Kopf, der nach vorn blickt.",
+    "Der Kopf hat zwei dunkle Augen, dazwischen eine breite helle Nase, darunter einen dunklen Mund und einen breiten Kiefer.",
+    "An jeder Seite steht ein kleines spitzes Ohr ab.",
+    "Dunkle Schultern sind weit ausgebreitet und enden jeweils in einer helleren Spitze.",
+    "Dicke Arme stehen seitlich ab, oben sehr dunkel und unten dunkel, jeder mit einer großen mittelfarbigen Faust.",
+    "Der Körper steht auf zwei dünnen dunklen Beinen an seinen äußeren Rändern."
+  ],
+  "Orbiter 1": [
+    "Eine winzige aufrechte Gestalt mit beiden erhobenen Händen und einem kurzen Balken, der an jeder Seite schwebt.",
+    "Ihr Kopf ist ein kleines helles Quadrat mit einem dunklen Streifen in der Mitte.",
+    "Unter dem Kopf zeigt an jeder Seite eine sehr dunkle Hand nach oben, mit einer Lücke dazwischen.",
+    "Der Körper unter den Händen ist sehr dunkel, mit einem hellen Ende an jeder Seite und einer hellen Unterkante.",
+    "Zwei quadratische dunkle Füße stehen darunter auseinander, nicht mit dem Körper verbunden.",
+    "Die beiden schmalen dunklen Balken schweben auf Höhe des Unterkörpers, ohne ihn zu berühren."
+  ],
+  "Orbiter 2": [
+    "Eine winzige aufrechte Gestalt mit beiden erhobenen Händen und einem dunklen Balken, der an jeder Seite schwebt.",
+    "Ihr Kopf ist ein kleines helles Quadrat mit einem sehr dunklen Streifen in der Mitte.",
+    "Unter dem Kopf zeigt an jeder Seite eine sehr dunkle Hand nach oben, mit einer Lücke dazwischen.",
+    "Der Körper unter den Händen ist sehr dunkel, mit einem dunklen Ende an jeder Seite und einer dunklen Unterkante.",
+    "Zwei quadratische dunkle Füße stehen darunter auseinander.",
+    "Der linke Balken ist kurz, und der rechte reicht bis zur Oberkante des Körpers."
+  ],
+  "Orbiter 3": [
+    "Eine winzige aufrechte Gestalt in dunklen Tönen mit beiden erhobenen Händen und einem Balken, der an jeder Seite schwebt.",
+    "Ihr Kopf ist ein sehr dunkles Quadrat mit einer kleinen mittelfarbigen Kerbe oben in der Mitte.",
+    "Unter dem Kopf zeigt an jeder Seite eine sehr dunkle Hand nach oben, mit einer Lücke dazwischen.",
+    "Der Körper unter den Händen ist sehr dunkel, mit dunklen Enden und einer dunklen Unterkante.",
+    "Zwei quadratische Füße stehen darunter auseinander, oben dunkel und unten sehr dunkel.",
+    "Der linke Balken ist kurz, und der höhere rechte hat eine sehr dunkle Oberseite."
+  ],
+  "Paladin 1": [
+    "Ein kleiner gepanzerter Ritter, der nach rechts blickt, hinter einem hohen Schild.",
+    "Sein Kopf ist schlicht und hell, ohne Gesicht.",
+    "Ein dunkler Schulterschutz bedeckt die linke Schulter und fällt nach hinten ab.",
+    "Der Körper ist hell, mit einem mittelfarbigen Rand links.",
+    "Der Schild bedeckt die rechte Seite, mit einem mittelfarbigen Rand, einer hellen Fläche und einer Stufe oben links.",
+    "Ein langes dunkles Schwert, waagerecht gehalten, kreuzt den Unterkörper vom linken Rand bis zum Schild.",
+    "Darunter stehen ein kleiner Fuß und ein breiterer."
+  ],
+  "Paladin 2": [
+    "Ein kleiner gepanzerter Ritter, der nach rechts blickt, hinter einem hohen Schild.",
+    "Der Kopf ist ein dunkler Helm mit einer hellen Öffnung vorn unten.",
+    "Ein dunkler Streifen läuft vom Helm an der linken Seite hinab bis zur Taille.",
+    "Der Körper ist hell, mit mittelfarbiger linker Seite.",
+    "Der Schild bedeckt die rechte Seite, mit einem mittelfarbigen Rand, einer hellen Fläche und einer Stufe oben links.",
+    "Ein langes dunkles Schwert, waagerecht gehalten, kreuzt den Unterkörper bis zum Schild.",
+    "Darunter stehen ein kleiner Fuß und ein breiterer."
+  ],
+  "Paladin 3": [
+    "Ein kleiner gepanzerter Ritter, der nach rechts blickt, hinter einem hohen Schild.",
+    "Der Kopf ist ein hoher dunkler Helm mit einem sehr dunklen quadratischen Schlitz nahe seiner Vorderseite.",
+    "Ein dunkler Streifen läuft an der linken Seite des Körpers hinab.",
+    "Der Körper ist hell, mit mittelfarbiger linker Seite.",
+    "Der Schild bedeckt die rechte Seite, mit einem mittelfarbigen Rand, einer hellen Fläche und einer Stufe oben links.",
+    "Ein langes dunkles Schwert, waagerecht gehalten, kreuzt den Unterkörper und ragt hinten heraus.",
+    "Darunter stehen ein kleiner Fuß und ein breiterer."
+  ],
+  "Raptor 1": [
+    "Ein kleines zweibeiniges Reptil, das nach rechts rennt, dessen Körper vom Schwanz zum Kopf schräg ansteigt.",
+    "Der Kopf oben rechts ist lang und flach, mit einem dunklen Auge nahe seiner Vorderseite.",
+    "Ein dunkler Streifen läuft oben am Hals und am oberen Rücken entlang.",
+    "Der Körper ist mittelfarbig, mit einem kleinen hellen Arm, der unter dem Hals nach vorn reicht.",
+    "Ein langer Schwanz läuft nach links spitz zu, an der Spitze blass.",
+    "Zwei dünne dunkle Beine stehen unten ab, eines nach hinten gebeugt und eines nach vorn schreitend."
+  ],
+  "Raptor 2": [
+    "Ein kleines zweibeiniges Reptil, das nach rechts rennt, dessen Körper vom Schwanz zum Kopf schräg ansteigt.",
+    "Ein dunkler Kamm aus zwei Blöcken sitzt oben auf dem Kopf, der nahe seiner Vorderseite ein dunkles Auge hat.",
+    "Ein breiter dunkler Streifen läuft oben am Hals und am Rücken entlang.",
+    "Der mittelfarbige Körper hat einen kleinen hellen Arm unter dem Hals und einen dunklen Fleck an der Brust.",
+    "Ein langer Schwanz läuft nach links spitz zu, an der Spitze blass.",
+    "Zwei lange, dünne dunkle Beine reichen nach hinten und schreiten nach vorn."
+  ],
+  "Raptor 3": [
+    "Ein kleines zweibeiniges Reptil, das nach rechts rennt, dessen Körper vom Schwanz zum Kopf schräg ansteigt.",
+    "Ein dunkler Kamm aus zwei Blöcken sitzt oben auf dem Kopf.",
+    "Die Schnauze hat eine dunkle Spitze und ein dunkles Auge, und der dunkle Unterkiefer trägt einen blassen Block.",
+    "Dunkle Streifen kreuzen Hals und Rücken schräg.",
+    "Ein heller Arm reicht unter dem Hals nach vorn.",
+    "Ein langer Schwanz läuft nach links spitz zu, an der Spitze blass.",
+    "Zwei dicke Beine, vorn hell und hinten dunkel, reichen nach hinten und schreiten nach vorn."
+  ],
+  "Replicator 1": [
+    "Eine kleine, kantig gebaute Gestalt, die aufrecht steht und die Arme seitlich ausgestreckt hält.",
+    "Ihr quadratischer Kopf ist kariert, mit hellen Ecken, einem dunklen Quadrat in der Mitte jeder Seite und einer hellen Mitte.",
+    "Der Körper hat dunkle und sehr dunkle aufrechte Streifen, und seine beiden äußeren Streifen laufen unten als Beine weiter.",
+    "Ein kurzer, sehr dunkler Arm steht nach links ab.",
+    "Rechts reicht ein sehr dunkler Arm zu einer dunklen Hand an seinem Ende.",
+    "Die beiden dunklen Beine stehen auseinander."
+  ],
+  "Replicator 2": [
+    "Eine kleine, kantig gebaute Gestalt, die aufrecht steht und die Arme seitlich ausgestreckt hält.",
+    "Ihr quadratischer Kopf ist kariert, mit hellen Ecken, einem dunklen Quadrat in der Mitte jeder Seite und einer hellen Mitte.",
+    "Der breite Körper hat dunkle und sehr dunkle aufrechte Streifen, und seine beiden äußeren Streifen laufen unten als Beine weiter.",
+    "Ein sehr dunkler Arm, zwei Quadrate hoch, steht nach links ab.",
+    "Rechts zeigt ein kurzer dunkler Arm nach außen, mit einer dunklen Hand, die unterhalb der Stelle hängt, wo er am Körper ansetzt."
+  ],
+  "Replicator 3": [
+    "Eine kleine, kantig gebaute Gestalt, die aufrecht steht.",
+    "Ihr quadratischer Kopf hat helle Ecken und eine helle Mitte, durchkreuzt von einem dunklen Pluszeichen.",
+    "Die Arme des Pluszeichens ragen über den Kopf hinaus, je ein Quadrat nach oben und ein Quadrat nach außen auf jeder Seite.",
+    "Der breite, hohe Körper hat dunkle und sehr dunkle aufrechte Streifen, und seine beiden äußeren Streifen laufen unten als Beine weiter.",
+    "Rechts zeigt ein kurzer dunkler Arm nach außen, mit einer dunklen Hand, die unterhalb der Stelle hängt, wo er am Körper ansetzt."
+  ],
+  "Scapegoat 1": [
+    "Ein kleines vierbeiniges Tier mit langem, niedrigem Körper, das nach rechts geht.",
+    "Der Kopf sitzt am rechten Ende auf einem kurzen Hals, mit einem dunklen Auge und einem blassen Fleck unten vorn im Gesicht.",
+    "Ein flaches Horn läuft vom Scheitel gerade nach hinten.",
+    "Der Rücken ist mittelfarbig und der Bauch blass.",
+    "Das hintere Bein ragt schräg nach hinten, und ein mittleres Bein reicht nach unten, beide mit dunklen Hufen, und die anderen beiden sind dunkle Stummel."
+  ],
+  "Scapegoat 2": [
+    "Ein kleines vierbeiniges Tier mit langem, niedrigem Körper, das nach rechts geht.",
+    "Der Kopf sitzt am rechten Ende auf einem kurzen Hals, mit einem dunklen Auge und einem blassen Fleck unten vorn.",
+    "Ein Horn läuft vom Kopf nach hinten und endet in einer kleinen, nach oben gebogenen Spitze.",
+    "Der Rücken erhebt sich in einem flachen Buckel, mittelfarbig mit helleren Flecken, und der Bauch ist blass.",
+    "Das hintere Bein ragt schräg nach hinten, und ein mittleres Bein reicht nach unten, beide mit dunklen Hufen, und die anderen beiden sind dunkle Stummel."
+  ],
+  "Scapegoat 3": [
+    "Ein kleines vierbeiniges Tier mit langem, flachem Körper, das nach rechts geht.",
+    "Der Kopf am rechten Ende hat ein dunkles Auge und darunter einen blassen Fleck.",
+    "Ein langes helles Horn läuft vom Kopf nach hinten und biegt sich an der Spitze nach oben.",
+    "Ein kleiner blasser Block sitzt knapp vor und unter dem Kinn.",
+    "Der Rücken ist mittelfarbig mit helleren Flecken, und der Bauch ist blass.",
+    "Das hintere Bein ragt schräg nach hinten, und ein mittleres Bein reicht nach unten, beide mit dunklen Hufen, und die anderen beiden sind dunkle Stummel."
+  ],
+  "Shaman 1": [
+    "Eine kleine Gestalt im Gewand mit hoher spitzer Kapuze, ein Arm nach rechts erhoben.",
+    "Die Kapuze ist blass, mit einer schmalen dunklen Öffnung vorn und darunter einem mittelfarbigen Fleck auf der Brust.",
+    "Das Gewand ist rechts hell und links blass, wo es sich in Stufen zu einem weiten Saum verbreitert.",
+    "Ein dunkles Band kreuzt das untere Gewand.",
+    "Ein dunkler Arm reicht von der rechten Seite hinaus und biegt sich nach oben."
+  ],
+  "Shaman 2": [
+    "Eine kleine Gestalt im Gewand mit hoher spitzer Kapuze, ein Arm nach rechts erhoben.",
+    "Zwei kleine dunkle Quadrate schweben darüber, je eines an jeder Seite der Kapuzenspitze.",
+    "Die Kapuze ist blass, mit einer schmalen dunklen Öffnung vorn und einem mittelfarbigen Fleck auf der Brust.",
+    "Das Gewand ist rechts hell und links blass, wo es sich in Stufen zu einem langen Saum verbreitert.",
+    "Ein dunkles Band kreuzt das untere Gewand.",
+    "Ein dunkler Arm reicht von der rechten Seite hinaus und biegt sich nach oben."
+  ],
+  "Shaman 3": [
+    "Eine kleine Gestalt im Gewand mit hoher spitzer Kapuze, ein Arm nach rechts erhoben.",
+    "An jeder Seite der Kapuzenspitze steht, ohne sie zu berühren, ein kleines dunkles L-förmiges Teil, dessen Fuß nach außen zeigt.",
+    "Die Kapuze ist blass, mit einer schmalen dunklen Öffnung vorn und einem mittelfarbigen Fleck auf der Brust.",
+    "Das Gewand ist rechts hell und links blass, wo es in Stufen zu einem langen Saum ausläuft.",
+    "Ein dunkler Gürtel kreuzt das untere Gewand.",
+    "Ein dunkler Arm reicht von der rechten Seite hinaus und biegt sich nach oben."
+  ],
+  "Skeleton 1": [
+    "Was wie ein winziges Skelett aussieht, das frontal steht, aus einzelnen hellen und blassen Knochen mit Lücken dazwischen.",
+    "Der Schädel ist ein breiter heller Balken oben, mit einem blassen Quadrat unter seiner Mitte, wahrscheinlich der Kiefer.",
+    "Darunter sitzen zwei helle Quadrate nebeneinander als Schultern, mit einem einzelnen Quadrat unter der Lücke für die Wirbelsäule.",
+    "Ein breiter blasser Balken kreuzt die Mitte, wahrscheinlich die Hüfte.",
+    "Darunter hängt in der Mitte ein helles Quadrat, mit einer hellen Hand an jeder Seite.",
+    "Zwei blasse Füße stehen unten auseinander."
+  ],
+  "Slime 1": [
+    "Ein flacher, schlichter Schleim mit gerundeter Oberseite und flacher Unterseite, breiter als hoch.",
+    "Er hat kein Gesicht und keine Gliedmaßen.",
+    "Der Körper hat einen einzigen mittleren Farbton und steigt in Stufen von einer breiten Mitte zu einer schmalen Spitze an.",
+    "Ein heller Rand läuft an seiner oberen rechten Seite hinab.",
+    "Die unteren Ecken sind abgeschnitten, sodass der Boden etwas schmaler ist als die Mitte."
+  ],
+  "SmallSlime 1": [
+    "Ein kleiner, schlichter Schleim mit gewölbter Oberseite und flacher Unterseite, breiter als hoch.",
+    "Er hat kein Gesicht und keine Gliedmaßen.",
+    "Der Körper hat einen einzigen mittleren Farbton und verjüngt sich in Stufen zu einer kurzen, schmalen Spitze.",
+    "Ein heller Rand läuft an seiner oberen rechten Seite hinab.",
+    "Die unteren Ecken sind abgeschnitten, sodass der Boden etwas schmaler ist als die Mitte."
+  ],
+  "Soldier 1": [
+    "Ein winziger Soldat, der aufrecht steht, mit einer langen Waffe rechts neben sich, wahrscheinlich ein Speer.",
+    "Sein Kopf ist schlicht und mittelfarbig, ohne Gesicht, auf einem breiteren Körper.",
+    "Zwei dunkle Beine stehen auf blassen Füßen.",
+    "Der Speer berührt den Soldaten nicht.",
+    "Er steht an seinem unteren Ende aufrecht und neigt sich dann schräg nach rechts oben, seine Spitze auf Höhe der Kopfoberseite."
+  ],
+  "Soldier 2": [
+    "Ein winziger Soldat, der aufrecht steht und nach rechts blickt, mit einer langen Waffe rechts neben sich, wahrscheinlich ein Speer.",
+    "Ein blasser Kamm liegt hinten quer über dem Kopf.",
+    "Der Kopf ist mittelfarbig, mit einem dunklen Punkt unten vorn.",
+    "Ein heller Streifen kreuzt den Oberkörper, wahrscheinlich ein Arm.",
+    "Zwei dunkle Beine stehen auf blassen Füßen.",
+    "Der Speer steht an seinem unteren Ende aufrecht und neigt sich dann schräg nach rechts oben, seine Spitze auf Höhe des Kopfes."
+  ],
+  "Soldier 3": [
+    "Ein winziger Soldat, der aufrecht steht und nach rechts blickt, mit einer langen Waffe rechts neben sich, wahrscheinlich ein Speer.",
+    "Ein blasser Federbusch ragt oben aus dem Kopf und läuft im Zickzack nach links oben zurück.",
+    "Der Kopf ist mittelfarbig, mit einem dunklen Punkt unten vorn.",
+    "Ein heller Streifen kreuzt den Oberkörper, wahrscheinlich ein Arm.",
+    "Zwei dunkle Beine stehen auf blassen Füßen.",
+    "Der Speer steht an seinem unteren Ende aufrecht und neigt sich dann schräg nach rechts oben, mit einem blassen Rand entlang des schrägen Teils."
+  ],
+  "Thief 1": [
+    "Eine kleine, geduckte Gestalt mit gespreizten Beinen, mit zwei blassen Dolchen, wie es aussieht, einem in jeder Hand.",
+    "Ihr Kopf ist schlicht und hell, oben rechts, ohne Gesicht.",
+    "Ein dunkler Körper ist hinter und unter dem Kopf gekrümmt.",
+    "Der linke Arm reicht nach links hinaus, und sein Dolch zeigt direkt über und hinter der Hand gerade nach oben.",
+    "Der rechte Arm ist waagerecht ausgestreckt, und sein Dolch hängt von der Hand gerade nach unten.",
+    "Darunter stehen zwei dünne Beine auseinander, mit blassen Füßen."
+  ],
+  "Thief 2": [
+    "Eine kleine, geduckte Gestalt mit gespreizten Beinen, mit zwei blassen Dolchen, wie es aussieht, einem in jeder Hand.",
+    "Der Kopf sitzt oben rechts, oben hell, mit einer dunklen Maske, die unten vorn das Gesicht bedeckt.",
+    "Ein dunkler Körper ist hinter und unter dem Kopf gekrümmt.",
+    "Der linke Arm reicht nach links hinaus, und sein Dolch zeigt direkt über und hinter der Hand gerade nach oben.",
+    "Der rechte Arm ist waagerecht ausgestreckt, und sein Dolch hängt von der Hand gerade nach unten.",
+    "Darunter stehen zwei dünne dunkle Beine auseinander, mit blassen Füßen."
+  ],
+  "Thief 3": [
+    "Eine kleine Gestalt, die aufrecht mit gespreizten Beinen steht, mit zwei blassen Dolchen, wie es aussieht, einem in jeder Hand.",
+    "Der Kopf hat oben eine dunkle Kappe, darunter ein helles Gesicht und unten im Gesicht eine dunkle Maske.",
+    "Ein blasser Riemen kreuzt die dunkle Brust schräg.",
+    "Der linke Arm reicht hinaus, und sein Dolch zeigt direkt über und hinter der Hand gerade nach oben.",
+    "Der rechte Arm ist waagerecht ausgestreckt, und sein Dolch hängt von der Hand gerade nach unten.",
+    "Darunter stehen zwei lange dunkle Beine auseinander."
+  ],
+  "Trapper 1": [
+    "Eine kleine stehende Gestalt von vorn gesehen, die die Hände tief ausgestreckt hält und die Beine weit auseinander gestellt hat.",
+    "Ein dunkler spitzer Hut sitzt auf dem Kopf, seine Spitze ragt links auf.",
+    "Unter dem Hut ist ein helles Gesicht, auf der rechten Hälfte etwas stärker schattiert.",
+    "Ein breites dunkles Band läuft über die Schultern.",
+    "Darunter hat der helle Körper an jeder Seite eine helle Hand, mit einer Lücke dazwischen.",
+    "Zwei mittelfarbige Beine stehen auseinander und reichen bis nach unten."
+  ],
+  "Trapper 2": [
+    "Eine kleine stehende Gestalt von vorn gesehen, die die Hände tief ausgestreckt hält und die Beine weit auseinander gestellt hat.",
+    "Ein dunkler spitzer Hut sitzt auf dem Kopf, seine Spitze ragt links auf.",
+    "Der Hut reicht über die linke Hälfte des Gesichts herab, und nur die mittelfarbige rechte Hälfte ist zu sehen.",
+    "Ein breites dunkles Band läuft über die Schultern.",
+    "Darunter hat der helle Körper an jeder Seite eine dunkle Hand, mit einer Lücke dazwischen.",
+    "Zwei mittelfarbige Beine enden in dunklen Stiefeln."
+  ],
+  "Trapper 3": [
+    "Eine kleine stehende Gestalt in tiefen, dunklen Tönen von vorn gesehen, die die Hände tief ausgestreckt hält und die Beine weit auseinander gestellt hat.",
+    "Ein sehr dunkler spitzer Hut sitzt auf dem Kopf, seine Spitze ragt links auf.",
+    "Unter dem Hut ist das Gesicht links dunkel und rechts mittelfarbig.",
+    "Ein breites, sehr dunkles Band läuft über die Schultern.",
+    "Darunter hat der dunkle Körper an jeder Seite eine dunkle Hand, mit einer Lücke dazwischen.",
+    "Zwei mittelfarbige Beine enden in dunklen Stiefeln."
+  ],
+  "Walls 1": [
+    "Ein aufrechter, sehr dunkler kastanienbrauner Gegenstand, eiförmig mit spitzer Oberseite.",
+    "Nahe der Spitze sitzt ein gerundeter warmgrauer Fleck mit dunkleren grauen Rändern.",
+    "Vom unteren Ende dieses Flecks läuft ein dünner dunkelgrauer Streifen fast bis zum unteren Rand hinab.",
+    "Links neben dem Streifen breitet sich ein breiterer dunkelgrauer Fleck aus, mit zwei kleinen helleren grauen Punkten an seiner linken Seite.",
+    "Die rechte Hälfte des Gegenstands ist schlicht dunkel kastanienbraun."
+  ],
+  "Walls 2": [
+    "Ein aufrechter, sehr dunkler kastanienbrauner Gegenstand, hoch mit geraden Seiten und gerundetem oberem und unterem Ende.",
+    "Nahe der Spitze sitzt ein warmgraues Kreuz, dessen Arme dunkelgrau eingefasst sind.",
+    "Die linke Hälfte hinab läuft eine Reihe von drei dunkelgrauen Stufen, eine unter der anderen.",
+    "Jede Stufe fällt von ihrem oberen linken Teil zu ihrem unteren rechten Teil ab.",
+    "Die rechte Hälfte des Gegenstands ist schlicht dunkel kastanienbraun."
+  ],
+  "Walls 3": [
+    "Ein aufrechter, sehr dunkler kastanienbrauner Gegenstand, hoch und schmal mit geraden Seiten und gerundetem oberem und unterem Ende.",
+    "Oben quer sitzt ein breiter warmgrauer Fleck, mit dunkelgrauen oberen Ecken und blass rosagrauen unteren Ecken.",
+    "Zwei blass rosagraue Quadrate hängen an seinem unteren Rand.",
+    "Die linke Hälfte hinab läuft eine Reihe von drei versetzten Quadratpaaren, je ein blass rosagraues und ein dunkelgraues, die nach rechts stufenweise absteigen.",
+    "Die rechte Hälfte des Gegenstands ist schlicht dunkel kastanienbraun."
+  ],
+  "Warlock 1": [
+    "Eine kleine stehende Gestalt von vorn gesehen, die rechts einen hohen mittelfarbigen Stab hält.",
+    "Eine kleine mittelfarbige Kappe sitzt auf dem Kopf, mit einem dunklen Band darunter.",
+    "Das Gesicht hat links einen dunklen Fleck und ein dunkles Kinn.",
+    "Ein Arm des mittelfarbigen Körpers reicht links nach unten.",
+    "Der andere streckt sich gerade zum Stab hinaus, der von Kopfhöhe fast bis zum Boden reicht.",
+    "Dunkle Beine gehen innerhalb eines hellen Saums auseinander, der sich unten verbreitert."
+  ],
+  "Warlock 2": [
+    "Eine kleine stehende Gestalt von vorn gesehen, die rechts einen hohen mittelfarbigen Stab hält.",
+    "Der Hut hat oben eine breite flache Fläche über einem schmaleren Hutkopf.",
+    "Darunter ist das Gesicht dunkel.",
+    "Ein Arm des mittelfarbigen Körpers reicht links nach unten, und an seiner Hand leuchtet ein kleines helles Quadrat.",
+    "Der andere streckt sich gerade zum Stab hinaus, der eine helle Spitze hat und fast bis zum Boden reicht.",
+    "Dunkle Beine gehen innerhalb eines hellen Saums auseinander, der sich unten verbreitert."
+  ],
+  "Warlock 3": [
+    "Eine kleine stehende Gestalt von vorn gesehen, die rechts einen hohen Stab hält.",
+    "Ein heller blasser Bogen wölbt sich über den mittelfarbigen Kopf, seine beiden Seiten kommen daneben herab.",
+    "Das Gesicht und das Kinn darunter sind dunkel.",
+    "Ein Arm des Körpers reicht links nach unten und hält einen kleinen hellen Funken aus drei blassen Quadraten im Zickzack.",
+    "Der andere streckt sich gerade zum Stab hinaus, der an seinem oberen Ende hell und darunter mittelfarbig ist.",
+    "Dunkle Beine gehen innerhalb eines hellen Saums unten auseinander."
+  ],
+  "Warlord 1": [
+    "Ein Reiter auf einem galoppierenden vierbeinigen Tier, der nach rechts blickt.",
+    "Der Reiter, weiter hinten, hat eine flache, sehr dunkle Kappe auf einem mittelfarbigen Kopf.",
+    "Ein Arm ragt nach links oben, und ein dunkles Bein hängt herab.",
+    "Der mittelfarbige Körper des Tieres ist lang und waagerecht.",
+    "Sein Kopf ragt oben rechts auf, mit dunklen Rändern vorn und hinten und einem hellen Ohr oben.",
+    "Ein blasser Schwanz neigt sich nach links unten.",
+    "Vier dunkle Beine sind unten gespreizt."
+  ],
+  "Warlord 2": [
+    "Ein Reiter auf einem galoppierenden vierbeinigen Tier, der nach rechts blickt.",
+    "Der Reiter, weiter hinten, hat eine sehr dunkle spitze Kappe auf einem mittelfarbigen Kopf.",
+    "Ein sehr dunkler Streifen läuft vom Gesicht quer über die Brust hinab.",
+    "Ein Arm ragt nach links oben, und ein dunkles Bein hängt herab.",
+    "Der Körper des Tieres ist lang und waagerecht.",
+    "Sein Kopf oben rechts ist dunkel, mit einem hellen Ohr und einer mittelfarbigen Nase.",
+    "Ein blasser Schwanz neigt sich nach links unten.",
+    "Vier dunkle Beine sind unten gespreizt."
+  ],
+  "Warlord 3": [
+    "Ein Reiter auf einem galoppierenden vierbeinigen Tier, der nach rechts blickt.",
+    "Der Reiter, weiter hinten, trägt eine sehr dunkle spitze Kappe, die die linke Seite des Kopfes bedeckt und ein helles Gesicht freilässt.",
+    "Ein sehr dunkler Arm reicht nach links oben, und ein dunkles Bein hängt herab.",
+    "Der Körper des Tieres ist lang und waagerecht.",
+    "Sein Kopf oben rechts ist dunkel, mit einem hellen Ohr und einer mittelfarbigen Nase.",
+    "Ein blasser Schwanz neigt sich nach links unten.",
+    "Vier dunkle Beine sind unten gespreizt."
+  ],
+  "Warlord 4": [
+    "Ein Reiter auf einem galoppierenden vierbeinigen Tier, der nach rechts blickt.",
+    "Der Reiter, weiter hinten, trägt einen sehr dunklen Helm mit einem kurzen Kamm, dessen Seiten ein kleines helles Gesicht einrahmen.",
+    "Ein sehr dunkler Arm ist abgewinkelt, der Unterarm gerade nach oben erhoben, und ein dunkles Bein hängt herab.",
+    "Der Körper des Tieres ist lang und waagerecht.",
+    "Sein Kopf oben rechts ist dunkel, mit einem hellen Ton an Oberseite und Vorderseite.",
+    "Ein blasser Schwanz neigt sich nach links unten.",
+    "Vier dunkle Beine sind unten gespreizt."
+  ],
+  "Warper 1": [
+    "Eine dünne stehende Gestalt von vorn gesehen, mit dunklem Hut, breiten dunklen Schultern und langem Körper.",
+    "Der Hut hat einen kurzen quadratischen Hutkopf und eine breite Krempe.",
+    "Darunter ist ein helles Gesicht, mit einem dunklen Band am Kinn.",
+    "Breite dunkle Schultern breiten sich zu beiden Seiten einer mittelfarbigen Brust aus.",
+    "Unter jeder Schulter hängt ein kurzer dunkler Arm, und weiter außen sitzt an jedem Rand eine kleine dunkle Hand.",
+    "Eine schlichte mittelfarbige Säule läuft von der Brust nach unten, ohne einzelne Beine."
+  ],
+  "Warper 2": [
+    "Eine dünne stehende Gestalt von vorn gesehen, mit hohem dunklem Hut, breiten dunklen Schultern und langem Körper.",
+    "Der Hut hat einen hohen quadratischen Hutkopf und eine breite Krempe.",
+    "Darunter ist ein helles Gesicht, mit einem dunklen Band am Kinn.",
+    "Breite dunkle Schultern breiten sich zu beiden Seiten einer mittelfarbigen Brust aus.",
+    "Unter jeder Schulter hängt ein kurzer dunkler Arm, und weiter außen hängt an jedem Rand eine lange dunkle Hand.",
+    "Eine schlichte mittelfarbige Säule läuft von der Brust nach unten, ohne einzelne Beine."
+  ],
+  "Warper 3": [
+    "Eine dünne stehende Gestalt von vorn gesehen, mit sehr hohem dunklem Hut, breiten dunklen Schultern und langem Körper.",
+    "Der Hut hat einen sehr hohen quadratischen Hutkopf und eine breite Krempe.",
+    "Darunter ist ein helles Gesicht, mit einem dunklen Band am Kinn.",
+    "Die Schultern breiten sich um eine kleine mittelfarbige Brust aus, und ein dunkles Band kreuzt die Taille.",
+    "Unter jeder Schulter hängt ein kurzer dunkler Arm, und weiter außen hängt an jedem Rand eine lange dunkle Hand.",
+    "Eine schlichte mittelfarbige Säule läuft von der Taille nach unten."
+  ],
+  "WarperMinnion 1": [
+    "Ein kleines, breites, dunkles Wesen von vorn gesehen, mit dünnen Armen und zwei kurzen Beinen.",
+    "Sein Körper steigt auf beiden Seiten in Stufen zu einer flachen Oberseite an.",
+    "In der Mitte des Körpers sitzt ein kleines Quadrat, kariert in hellen und mittleren Tönen.",
+    "Dünne Arme neigen sich von den Seiten des Körpers nach unten zu einer kleinen dunklen Hand an jedem äußeren Rand.",
+    "Ein dunkler Streifen läuft unter dem karierten Quadrat, und darunter stehen zwei kurze dunkle Beine auseinander."
+  ],
+  "WarperMinnion 2": [
+    "Ein kleines dunkles Wesen mit hohem, quadratischem Körper und kurzen Beinen, von vorn gesehen.",
+    "Ein schmaler dunkler Streifen läuft über die Oberseite des Körpers.",
+    "Die Vorderseite des Körpers ist ein großes, schlichtes helles Quadrat mit dunklen Seiten.",
+    "Ein sehr dunkler Arm steht an jeder Seite nahe dem unteren Ende des Körpers ab, mit einer kleinen dunklen Hand darunter und weiter außen.",
+    "Ein dunkler Streifen läuft unter dem hellen Quadrat, und darunter stehen zwei dunkle Beine auseinander."
+  ],
+  "WarperMinnion 3": [
+    "Ein kleines, breites Wesen von vorn gesehen, mit Armen und zwei kurzen Beinen.",
+    "Sein dunkler Körper steigt auf beiden Seiten in Stufen zu einer schmalen flachen Oberseite an.",
+    "Die Mitte des Körpers ist hell, durchzogen von einer sehr dunklen geknickten Linie, die von oben herabläuft und dann nach rechts abbiegt.",
+    "Dunkle Arme fallen auf jeder Seite schräg ab zu einer kleinen dunklen Hand an jedem äußeren Rand.",
+    "Unter dem Körper stehen zwei kurze dunkle Beine auseinander."
+  ],
+  "Wizard 1": [
+    "Eine kleine Gestalt im Gewand unter einem großen, schiefen Hut, mit einem kurzen Stab rechts.",
+    "Der mittelfarbige Hut knickt um, seine Spitze zeigt nach links oben, und eine zweite kurze Spitze steht an seiner rechten Seite.",
+    "Seine Krempe reicht nach links hinaus.",
+    "Unter der Krempe sitzt ein dunkles Gesicht, darunter ein mittelfarbiger Bart.",
+    "Das dunkle Gewand hat dunkle Arme, die an beiden Seiten herabhängen, und einen blassen Saum, der von dunklen Falten geteilt wird.",
+    "Über der rechten Hand ragt ein kurzer Stab mit heller Spitze auf."
+  ],
+  "Wizard 2": [
+    "Eine kleine Gestalt im Gewand unter einem großen, schiefen Hut, mit einem langen Stab rechts.",
+    "Der mittelfarbige Hut knickt um, seine Spitze zeigt nach links oben, und eine zweite kurze Spitze steht an seiner rechten Seite.",
+    "Unter der Krempe ist ein breites dunkles Gesicht, darunter ein mittelfarbiger Bart.",
+    "Das dunkle Gewand hat hellere Schultern, dunkle Arme, die an beiden Seiten herabhängen, und einen blassen Saum, der von dunklen Falten geteilt wird.",
+    "Neben der rechten Hand steht ein langer Stab mit heller Spitze, der bis zum Boden reicht."
+  ],
+  "Wizard 3": [
+    "Eine kleine Gestalt im Gewand unter einem hohen, schiefen Hut, mit einem langen Stab rechts.",
+    "Der mittelfarbige Hut knickt in Stufen um, seine Spitze reicht bis in die obere linke Ecke, und eine zweite Spitze steht an seiner rechten Seite.",
+    "Unter der Krempe ist ein breites dunkles Gesicht, darunter ein mittelfarbiger Bart.",
+    "Das dunkle Gewand hat blasse Schultern, dunkle Arme an beiden Seiten und einen blassen Saum, der von dunklen Falten geteilt wird.",
+    "Ein langer Stab steht neben der rechten Hand, oben mit einem blassen vierzackigen Stern mit heller Mitte."
+  ]
+}
