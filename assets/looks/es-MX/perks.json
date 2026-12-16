@@ -1,0 +1,572 @@
+{
+  "Admiral": [
+    "Un sombrero ancho beige, de ala larga y plana y copa en punta.",
+    "Una línea delgada y curva forma un arco sobre la copa.",
+    "Está sobre una insignia octagonal de color café oscuro con borde cobre."
+  ],
+  "Aggressive": [
+    "Dos armas azul claro cruzadas en X.",
+    "La que llega a la esquina superior derecha tiene la cabeza ancha.",
+    "Están sobre una insignia octagonal de color azul acero con borde azul claro."
+  ],
+  "Agile": [
+    "Dos chevrones magenta brillante que apuntan a la derecha, uno detrás del otro.",
+    "Tres cuadrados pequeños y huecos los rodean.",
+    "La insignia es octagonal, de color morado oscuro, con borde magenta."
+  ],
+  "Agricultural": [
+    "Una flecha cian que apunta directo hacia arriba y sale de tres filas de bloques planos sobre una línea larga que hace de base.",
+    "La insignia es octagonal, de color verde azulado muy oscuro."
+  ],
+  "Ambitious": [
+    "Un montículo verde grisáceo claro, ancho en la base, con un pequeño bloque elevado en la cima.",
+    "Pequeños rombos de puntos rodean el espacio a su alrededor.",
+    "La insignia es de color verde grisáceo oscuro, con cuatro lóbulos redondeados."
+  ],
+  "Arcane": [
+    "Una figura azul brillante con túnica larga, cabeza redonda y los brazos abiertos de par en par.",
+    "Rayos delgados salen de su cuerpo en todas direcciones.",
+    "La insignia es octagonal, de color azul marino oscuro."
+  ],
+  "Armored": [
+    "Un casco redondeado color cobre con una rejilla de barras verticales al frente.",
+    "Un brillo beige baja por su lado izquierdo.",
+    "Está sobre una insignia octagonal de color café oscuro con borde cobre."
+  ],
+  "Authoritarian": [
+    "Un rombo rosa rodeado de puntos pequeños, arriba a la izquierda.",
+    "Abajo y a la derecha, dos líneas delgadas rosas se cruzan en ángulo recto.",
+    "La insignia es octagonal, de color ciruela oscuro."
+  ],
+  "Ballisteer": [
+    "Un poste vertical gris opaco, con la parte de arriba redondeada y el pie ensanchado.",
+    "Está sobre dos barras planas.",
+    "La insignia es octagonal, de color gris carbón, con el símbolo tenue."
+  ],
+  "Banisher": [
+    "Una X rosa grande.",
+    "Pequeños rombos rosas están esparcidos a su alrededor.",
+    "La insignia es octagonal, de color ciruela oscuro."
+  ],
+  "Benevolent": [
+    "Dos aves cian se miran de frente con las alas levantadas, cada una parada sobre una percha corta.",
+    "Un corazón pequeño y una barra plana están arriba de ellas.",
+    "La insignia es octagonal, de color verde azulado muy oscuro."
+  ],
+  "Blighted": [
+    "Cinco cuadrados huecos de color rojo brillante y de distintos tamaños, esparcidos desde la esquina superior izquierda hasta la inferior derecha.",
+    "La insignia es octagonal, de color café rojizo oscuro."
+  ],
+  "Brewer": [
+    "Una olla ancha gris opaco con una pala larga puesta en diagonal sobre la boca.",
+    "Dos cruces pequeñas flotan encima.",
+    "La insignia es octagonal, de color gris carbón, con el símbolo tenue."
+  ],
+  "Brutal": [
+    "Lo que parece un puño cerrado magenta brillante, con los dedos doblados abajo a la izquierda.",
+    "Dos puntas afiladas salen de él hacia arriba a la izquierda y arriba a la derecha.",
+    "La insignia es octagonal, de color morado oscuro, con borde magenta."
+  ],
+  "Butcher": [
+    "Una runa angulosa rojo brillante.",
+    "Tres barras salen hacia la derecha de un trazo vertical alto, y las dos de arriba se doblan hacia abajo en las puntas.",
+    "La insignia es octagonal, de color café rojizo oscuro."
+  ],
+  "Castellan": [
+    "Un castillo azul claro con una torre puntiaguda al centro y muros anchos a cada lado.",
+    "Una puerta en arco se abre en la base.",
+    "La insignia es octagonal, de color gris pizarra oscuro."
+  ],
+  "Cold": [
+    "Vetas arremolinadas azul claro, rotas y desiguales, que cruzan la cara en diagonal.",
+    "La insignia es octagonal, de color azul acero, con borde azul claro."
+  ],
+  "Cultist": [
+    "Una runa rojo brillante de trazos angulosos apilados, con una cajita abierta arriba y una barra ancha abajo.",
+    "La insignia es octagonal, de color café rojizo oscuro."
+  ],
+  "Defensive": [
+    "Lo que parece un escudo redondo azul claro con un anillo oscuro en el centro.",
+    "Picos dentados se alzan a lo largo del borde superior.",
+    "La insignia es octagonal, de color azul acero, con borde azul claro."
+  ],
+  "Destructive": [
+    "Lo que parece un rayo rosa brillante de bordes dentados, en zigzag con forma de Z.",
+    "Dos cuadrados pequeños y huecos están a su lado.",
+    "La insignia es octagonal, de color morado oscuro, con borde magenta."
+  ],
+  "Diabolical": [
+    "Un anillo cuadrado rojo brillante con un cuadrado pequeño en el centro.",
+    "Dos trazos verticales salen de su parte superior, unidos en la base.",
+    "La insignia es octagonal, de color café rojizo oscuro."
+  ],
+  "Draculian": [
+    "Una runa rojo brillante: una caja abierta por arriba con un zigzag adentro.",
+    "Tres trazos se alzan sobre ella y dos rayitas cortas cuelgan debajo.",
+    "La insignia es octagonal, de color café rojizo oscuro."
+  ],
+  "Ecofriendly": [
+    "Una espiral verde claro sobre un arco ancho y curvo.",
+    "Filas de trazos verticales cortos de color verde llenan el espacio de abajo.",
+    "La insignia es octagonal, de color verde oliva."
+  ],
+  "Eldritch": [
+    "Manchas irregulares azul brillante esparcidas desde la esquina superior izquierda hasta la inferior derecha.",
+    "Sus bordes son desiguales.",
+    "La insignia es octagonal, de color azul marino oscuro."
+  ],
+  "Electric": [
+    "Una veta azul brillante, dentada y bifurcada, que va de arriba abajo.",
+    "Pequeñas chispas están esparcidas a su alrededor.",
+    "La insignia es octagonal, de color azul marino oscuro."
+  ],
+  "Elevated": [
+    "Una forma azul claro que sube desde una base plana y curva hasta dos puntas altas y enroscadas.",
+    "Rayitas planas y cortas sobresalen a cada lado.",
+    "La insignia es octagonal, de color gris pizarra oscuro."
+  ],
+  "Elven": [
+    "Un arco apuntado verde claro sobre dos patas altas.",
+    "Pequeños nudos de hojas están en las esquinas de arriba.",
+    "La insignia es octagonal, de color verde oliva."
+  ],
+  "EmptyPerk": [
+    "Un signo de interrogación gris azulado tenue.",
+    "Está sobre una insignia octagonal casi negra con borde gris."
+  ],
+  "Entrepreneur": [
+    "Una moneda octagonal azul claro con el borde grueso.",
+    "Una cruz diagonal marca su cara.",
+    "La insignia es octagonal, de color gris pizarra oscuro."
+  ],
+  "Exiler": [
+    "Cuadrados rosa brillante colocados en X, con un pequeño anillo hueco en el centro.",
+    "La insignia es octagonal, de color morado oscuro, con borde magenta."
+  ],
+  "Expander": [
+    "Una forma redondeada rosa con un ojo de cerradura oscuro en el centro, dentro de un marco octagonal.",
+    "Pequeñas flechas apuntan a la izquierda y a la derecha, y diminutos rombos lo rodean.",
+    "La insignia es octagonal, de color ciruela oscuro."
+  ],
+  "Expansionism": [
+    "Una bandera azul claro en un asta delgada, con la bandera hacia la derecha.",
+    "El asta está sobre una base plana y corta.",
+    "La insignia es octagonal, de color gris pizarra oscuro."
+  ],
+  "Explosive": [
+    "Una olla redondeada rojo brillante con un cuadrado hueco en el centro y una tapa encima.",
+    "Tres cuadrados pequeños y huecos forman un arco sobre la parte de arriba.",
+    "La insignia es octagonal, de color café rojizo oscuro."
+  ],
+  "Farsighted": [
+    "Una forma cian en gancho a la izquierda y un arco curvo cruzado por líneas cortas a la derecha.",
+    "Ambos están sobre dos líneas planas.",
+    "La insignia es octagonal, de color verde azulado muy oscuro."
+  ],
+  "Fixer": [
+    "Una forma naranja y amarilla hecha de costillas inclinadas.",
+    "Arriba se divide en dos puntas redondeadas y abajo en dos pies cortos.",
+    "La insignia es octagonal, de color dorado oscuro."
+  ],
+  "Fortifier": [
+    "Una torre de castillo azul claro con la parte de arriba almenada.",
+    "Dos ventanas pequeñas y oscuras están en su frente, y una puerta en arco se abre en la base.",
+    "La insignia es octagonal, de color gris pizarra oscuro."
+  ],
+  "Gardener": [
+    "Muchos brotes pequeños verde claro esparcidos por toda la cara, más juntos hacia abajo.",
+    "La insignia es octagonal, de color verde oliva."
+  ],
+  "Goon": [
+    "Una cara naranja y amarilla que sonríe con furia, con cejas inclinadas y enojadas.",
+    "Una boca ancha llena de dientes ocupa toda la mitad de abajo.",
+    "La insignia es octagonal, de color dorado oscuro."
+  ],
+  "Healer": [
+    "Un árbol verde claro con la copa cuadrada y redondeada.",
+    "Su tronco corto se divide abajo en raíces que se abren.",
+    "La insignia es octagonal, de color verde oliva."
+  ],
+  "Heir": [
+    "Una corona naranja y amarilla con una punta alta en el centro.",
+    "Un cuadrado pequeño y una marca en forma de ojo están debajo.",
+    "La insignia es octagonal, de color dorado oscuro."
+  ],
+  "Holy": [
+    "Una figura pequeña azul claro con la cabeza redonda y los brazos abiertos.",
+    "Un aro con rayos cortos sube detrás de la cabeza.",
+    "La insignia es octagonal, de color gris pizarra oscuro."
+  ],
+  "Horologist": [
+    "Una marca de verificación rosa brillante en el centro.",
+    "Pequeñas marcas rosas forman un anillo a su alrededor.",
+    "La insignia es octagonal, de color morado oscuro, con borde magenta."
+  ],
+  "Hunter": [
+    "Una fila de cinco barras verticales cortas grises sobre tres líneas planas y largas.",
+    "La insignia es octagonal, de color gris carbón, con el símbolo tenue."
+  ],
+  "Hurler": [
+    "Tres piedras redondeadas grises de distintos tamaños.",
+    "Una pequeña está arriba, un óvalo grande a la derecha y una mediana abajo a la izquierda.",
+    "La insignia es octagonal, de color gris carbón."
+  ],
+  "Immigrant": [
+    "Un hacha azul claro con la hoja ancha y curva arriba a la izquierda.",
+    "El mango baja hasta la esquina inferior derecha.",
+    "La insignia es octagonal, de color azul acero, con borde azul claro."
+  ],
+  "Impervious": [
+    "Tres losas verticales grises, la más alta a la izquierda y la más baja a la derecha.",
+    "Están en una esquina en forma de L.",
+    "La insignia es octagonal, de color gris carbón."
+  ],
+  "Incendiary": [
+    "Una llama gris con algunas puntas afiladas que sube desde una base redondeada.",
+    "La insignia es octagonal, de color gris carbón, con el símbolo tenue."
+  ],
+  "Ingenious": [
+    "Cuatro paneles con contorno azul claro, en una cuadrícula de dos por dos.",
+    "El panel de arriba a la izquierda tiene una marca de verificación, y el de arriba a la derecha tiene una esquina cortada.",
+    "La insignia es octagonal, de color gris pizarra oscuro."
+  ],
+  "Innovator": [
+    "Un foco beige y cobre con un filamento oscuro adentro.",
+    "Una base corta con surcos está debajo, y líneas curvas enmarcan sus lados.",
+    "Está sobre una insignia octagonal de color café oscuro con borde cobre."
+  ],
+  "Invoker": [
+    "Una forma dentada magenta brillante, rota en bloques, más ancha abajo que arriba.",
+    "La insignia es octagonal, de color morado oscuro, con borde magenta."
+  ],
+  "Jurassic": [
+    "Una forma desigual azul claro hecha de franjas horizontales rotas, más ancha que alta.",
+    "La insignia es octagonal, de color azul acero, con borde azul claro."
+  ],
+  "Khan": [
+    "Lo que parece una cabeza de caballo azul claro que mira a la izquierda.",
+    "Las orejas apuntan hacia arriba, y el cuello baja en curva hacia la esquina inferior derecha.",
+    "La insignia es octagonal, de color azul acero, con borde azul claro."
+  ],
+  "Leader": [
+    "Un estandarte azul claro que cuelga de un asta alta.",
+    "Una forma redondeada más pequeña está abajo a la derecha del asta.",
+    "La insignia es octagonal, de color azul acero, con borde azul claro."
+  ],
+  "Leftist": [
+    "Un cono rosa que se ensancha de izquierda a derecha y termina en una barra vertical alta.",
+    "Pequeños puntos rosas lo rodean.",
+    "La insignia es octagonal, de color ciruela oscuro."
+  ],
+  "Lucky": [
+    "Una caja con contorno azul claro y un pequeño pestillo al frente.",
+    "Un bloque más ancho está encima, y sobre él descansa un triángulo que apunta hacia abajo.",
+    "La insignia es octagonal, de color gris pizarra oscuro."
+  ],
+  "Lunatic": [
+    "Un rombo rosa solo de contorno, con una forma redondeada en el centro marcada por una curva oscura.",
+    "Diminutos rombos están cerca de sus esquinas.",
+    "La insignia es octagonal, de color ciruela oscuro."
+  ],
+  "Mad": [
+    "Una criatura beige y cobre sentada derecha sobre una base plana, con la cabeza echada hacia atrás.",
+    "Líneas cortas salen de su cabeza hacia la derecha.",
+    "Está sobre una insignia octagonal de color café oscuro con borde cobre."
+  ],
+  "Manipulative": [
+    "Una forma en arco magenta brillante con largos goterones que cuelgan de su borde inferior.",
+    "Dos agujeros oscuros están cerca de su lado izquierdo.",
+    "La insignia es octagonal, de color morado oscuro, con borde magenta."
+  ],
+  "Martyr": [
+    "Una figura rojo brillante con forma de T, con una cabeza cuadrada arriba y una base plana abajo.",
+    "Pequeños puntos rojos están junto a sus brazos.",
+    "La insignia es octagonal, de color café rojizo oscuro."
+  ],
+  "Mauler": [
+    "Un rombo cian hecho de franjas horizontales, con una banda verde brillante atravesada por el centro.",
+    "La insignia es octagonal, de color verde azulado muy oscuro."
+  ],
+  "Moderate": [
+    "Lo que parece una balanza rosa, inclinada.",
+    "Su poste está sobre un montículo bajo, y el travesaño sube inclinado hacia la derecha.",
+    "Un platillo plano cuelga debajo de cada extremo, el de la izquierda más abajo.",
+    "La insignia es octagonal, de color ciruela oscuro."
+  ],
+  "MultiplayerAuthoritarian": [
+    "Un rombo verde grisáceo claro, arriba a la izquierda.",
+    "Abajo y a la derecha, dos líneas se cruzan en ángulo recto.",
+    "La insignia es de color verde grisáceo oscuro, con cuatro lóbulos redondeados."
+  ],
+  "MultiplayerExpander": [
+    "Una forma redondeada verde grisáceo claro con un ojo de cerradura oscuro en el centro, dentro de un marco octagonal.",
+    "La insignia es de color verde grisáceo oscuro, con cuatro lóbulos redondeados."
+  ],
+  "MultiplayerHardy": [
+    "Una caja verde grisáceo claro con una banda oscura atravesada por el centro y un bloque elevado encima.",
+    "La insignia es de color verde grisáceo oscuro, con cuatro lóbulos redondeados."
+  ],
+  "MultiplayerLeftist": [
+    "Un cono verde grisáceo claro que se ensancha de izquierda a derecha y termina en una barra vertical alta.",
+    "La insignia es de color verde grisáceo oscuro, con cuatro lóbulos redondeados."
+  ],
+  "MultiplayerModerate": [
+    "Lo que parece una balanza verde grisáceo claro, inclinada.",
+    "Su poste está sobre un montículo bajo, y el travesaño sube inclinado hacia la derecha.",
+    "Un platillo cuelga debajo de cada extremo.",
+    "La insignia es de color verde grisáceo oscuro, con cuatro lóbulos redondeados."
+  ],
+  "MultiplayerVerticalist": [
+    "Un rombo verde grisáceo claro partido por la mitad con un espacio.",
+    "La mitad de arriba apunta hacia arriba y la de abajo apunta hacia abajo.",
+    "La insignia es de color verde grisáceo oscuro, con cuatro lóbulos redondeados."
+  ],
+  "Mystic": [
+    "Un pico azul brillante inclinado desde la esquina inferior izquierda hasta la superior derecha.",
+    "Garabatos ondulados se enroscan alrededor de la cabeza.",
+    "La insignia es octagonal, de color azul marino oscuro."
+  ],
+  "Nationalist": [
+    "Un rectángulo rosa con el contorno de un rombo oscuro en el centro y un punto brillante adentro.",
+    "Pequeñas cruces rosas lo rodean.",
+    "La insignia es octagonal, de color ciruela oscuro."
+  ],
+  "Nurturer": [
+    "Una forma redondeada azul claro con un anillo de puntos en el centro.",
+    "Goterones cuelgan de su borde inferior izquierdo.",
+    "La insignia es octagonal, de color gris pizarra oscuro."
+  ],
+  "Oligarch": [
+    "Una figura grande naranja con los brazos levantados.",
+    "Seis figuras pequeñas de palitos están en dos filas debajo de ella.",
+    "La insignia es octagonal, de color dorado oscuro."
+  ],
+  "Opportunist": [
+    "Una cara beige y cobre enmarcada por cabello largo y lacio.",
+    "Tiene los ojos oscuros y entrecerrados y la boca recta.",
+    "Está sobre una insignia octagonal de color café oscuro con borde cobre."
+  ],
+  "Pagan": [
+    "Una mano levantada rojo brillante con cuatro dedos abiertos.",
+    "Una ranura oscura cruza la palma, y un punto pequeño está a su derecha.",
+    "La insignia es octagonal, de color café rojizo oscuro."
+  ],
+  "Patron": [
+    "Dos manos naranjas en forma de copa alrededor de una moneda redonda marcada con una S.",
+    "La insignia es octagonal, de color dorado oscuro."
+  ],
+  "Peddler": [
+    "Un globo redondo naranja y amarillo con marcas oscuras que lo cruzan.",
+    "Está sobre un soporte corto con el pie plano.",
+    "La insignia es octagonal, de color dorado oscuro."
+  ],
+  "Persistent": [
+    "Un lazo cuadrado azul claro dibujado con una sola línea.",
+    "Termina en una punta de flecha que apunta a la derecha, en la esquina inferior derecha.",
+    "La insignia es octagonal, de color gris pizarra oscuro."
+  ],
+  "Physicist": [
+    "Un par de gafas protectoras magenta brillante con dos lentes cuadrados.",
+    "Una correa forma un arco por arriba.",
+    "La insignia es octagonal, de color morado oscuro, con borde magenta."
+  ],
+  "Planner": [
+    "Una moneda naranja de solo contorno, marcada con una S.",
+    "Descansa sobre dos óvalos planos.",
+    "La insignia es octagonal, de color dorado oscuro."
+  ],
+  "Politician": [
+    "Una figura pequeña azul claro con la cabeza redonda, parada detrás de un podio.",
+    "El podio descansa sobre una base ancha y plana.",
+    "La insignia es octagonal, de color gris pizarra oscuro."
+  ],
+  "Pollinator": [
+    "Tres figuras pequeñas verde claro con la cabeza redonda y las piernas cortas.",
+    "La de abajo a la izquierda es la más grande.",
+    "La insignia es octagonal, de color verde oliva."
+  ],
+  "Prodigious": [
+    "Un tazón poco hondo azul claro sobre una base plana.",
+    "Vetas delgadas y verticales suben desde él.",
+    "La insignia es octagonal, de color gris pizarra oscuro."
+  ],
+  "Progressive": [
+    "Tres triángulos beige y cobre apilados uno sobre otro, todos apuntando hacia arriba.",
+    "Está sobre una insignia octagonal de color café oscuro con borde cobre."
+  ],
+  "Protector": [
+    "Un escudo cian con dos puntas a lo largo del borde superior.",
+    "Franjas cruzan la parte de abajo.",
+    "La insignia es octagonal, de color verde azulado muy oscuro."
+  ],
+  "Quick": [
+    "Dos formas redondeadas azul claro inclinadas hacia arriba a la derecha.",
+    "Cada una deja a su izquierda unas vetas cortas.",
+    "La insignia es octagonal, de color gris pizarra oscuro."
+  ],
+  "Ranger": [
+    "Una figura pequeña beige y cobre con capucha en punta, parada con las piernas separadas.",
+    "Estira los brazos para sostener una barra larga atravesada frente al cuerpo.",
+    "Está sobre una insignia octagonal de color café oscuro con borde cobre."
+  ],
+  "Rebellious": [
+    "Dos hojas curvas azul claro cruzadas en X, con los mangos abajo.",
+    "La insignia es octagonal, de color azul acero, con borde azul claro."
+  ],
+  "Recruiter": [
+    "Una forma cian en gancho y una hoja corta se juntan en una V.",
+    "Debajo hay una pequeña base de barras.",
+    "La insignia es octagonal, de color verde azulado muy oscuro."
+  ],
+  "Reptilian": [
+    "Una cabeza azul claro que mira a la izquierda, con la parte de arriba en punta y marcas oscuras en los ojos.",
+    "Pequeñas motas bajan por su lado derecho.",
+    "La insignia es octagonal, de color azul acero, con borde azul claro."
+  ],
+  "Resilient": [
+    "Una copa azul claro con el borde dentado.",
+    "Está sobre un tallo corto y un pie ancho.",
+    "La insignia es octagonal, de color gris pizarra oscuro."
+  ],
+  "Ruthless": [
+    "Fragmentos dentados azul brillante que se extienden de arriba abajo, cortados por huecos oscuros.",
+    "La insignia es octagonal, de color azul marino oscuro."
+  ],
+  "Scavenger": [
+    "Dos bloques de ladrillo azul claro, el de la izquierda más alto.",
+    "Picos verticales desiguales se alzan a lo largo de la parte de arriba.",
+    "La insignia es octagonal, de color gris pizarra oscuro."
+  ],
+  "Scholar": [
+    "Una forma azul brillante, ancha y desigual arriba, que se angosta hasta terminar en una punta larga abajo.",
+    "La insignia es octagonal, de color azul marino oscuro."
+  ],
+  "Scientific": [
+    "Lo que parece un ratón beige y cobre que mira a la derecha, con dos orejas redondeadas.",
+    "Su cuerpo se estira hacia la izquierda y termina en una cola delgada.",
+    "Está sobre una insignia octagonal de color café oscuro con borde cobre."
+  ],
+  "Scrollmaster": [
+    "Un pergamino desenrollado azul brillante con los bordes enroscados.",
+    "Líneas oscuras de escritura cubren su cara.",
+    "La insignia es octagonal, de color azul marino oscuro."
+  ],
+  "Seasoned": [
+    "Dos triángulos rosas apilados uno sobre otro, cada uno apuntando hacia arriba y apoyado en una barra plana.",
+    "Pequeños rombos los rodean.",
+    "La insignia es octagonal, de color ciruela oscuro."
+  ],
+  "Seer": [
+    "Una mancha azul brillante inclinada desde la esquina superior izquierda hasta la inferior derecha.",
+    "Vetas delgadas cuelgan de su borde de abajo.",
+    "La insignia es octagonal, de color azul marino oscuro."
+  ],
+  "Sentinel": [
+    "Un óvalo cian rodeado de líneas delgadas.",
+    "Una flecha que apunta a la derecha está dentro.",
+    "La insignia es octagonal, de color verde azulado muy oscuro."
+  ],
+  "Smuggler": [
+    "Una figura naranja y amarilla con sombrero de ala ancha y abrigo largo.",
+    "Está parada detrás de un escudo pequeño marcado con dos formas de T.",
+    "La insignia es octagonal, de color dorado oscuro."
+  ],
+  "Sorcerous": [
+    "Trazos curvos azul brillante que giran en un anillo.",
+    "Una forma con picos está arriba, al centro.",
+    "La insignia es octagonal, de color azul marino oscuro."
+  ],
+  "Spreader": [
+    "Vetas verticales y manchas irregulares verde claro.",
+    "Una fila de puntos pequeños corre a lo largo de la parte de abajo.",
+    "La insignia es octagonal, de color verde oliva."
+  ],
+  "Stubborn": [
+    "Tres puntos cian en triángulo, a la izquierda.",
+    "Un número 3 cuadrado está a su derecha.",
+    "La insignia es octagonal, de color verde azulado muy oscuro."
+  ],
+  "Sturdy": [
+    "Un muro de ladrillos grises en filas escalonadas.",
+    "La insignia es octagonal, de color gris carbón, con el símbolo tenue."
+  ],
+  "Summoner": [
+    "Un marco cuadrado rojo brillante con dos cuadrados pequeños y huecos adentro.",
+    "Goterones bajan desde su borde de abajo.",
+    "La insignia es octagonal, de color café rojizo oscuro."
+  ],
+  "Swift": [
+    "Una forma redonda azul claro al centro con un gancho oscuro adentro.",
+    "Arcos curvos y cortados dan vueltas a su alrededor.",
+    "La insignia es octagonal, de color gris pizarra oscuro."
+  ],
+  "Tactician": [
+    "Anillos grises alrededor de una pequeña espiral al centro.",
+    "Los anillos de afuera están cortados en arcos.",
+    "La insignia es octagonal, de color gris carbón, con el símbolo tenue."
+  ],
+  "Tamer": [
+    "Manchas verde claro se extienden alrededor de un pequeño anillo al centro.",
+    "Sus bordes son desiguales.",
+    "La insignia es octagonal, de color verde oliva."
+  ],
+  "Tenacious": [
+    "Formas de bloques verde claro en dos filas.",
+    "Una pequeña marca en forma de copa está arriba a la izquierda.",
+    "La insignia es octagonal, de color verde oliva."
+  ],
+  "Thorough": [
+    "Lo que parece un martillo azul claro, inclinado.",
+    "La cabeza cruza la parte de arriba desde la esquina superior izquierda hasta la derecha, y el mango baja inclinado hacia la esquina inferior izquierda.",
+    "La insignia es octagonal, de color gris pizarra oscuro."
+  ],
+  "Toxic": [
+    "Una rana verde claro vista de frente, con el cuerpo redondo cubierto de manchas oscuras.",
+    "Dos ojos grandes en forma de anillo sobresalen de lo alto de la cabeza.",
+    "La insignia es octagonal, de color verde oliva."
+  ],
+  "Trashy": [
+    "Un montón irregular beige y cobre con algunas manchas oscuras.",
+    "Pequeñas motas están esparcidas a su alrededor.",
+    "Está sobre una insignia octagonal de color café oscuro con borde cobre."
+  ],
+  "Tycoon": [
+    "Lo que parece la cara de un hombre rico: un sombrero amarillo inclinado sobre un ala ancha, un monóculo cuadrado debajo y un bigote naranja enroscado.",
+    "Un bastón delgado está a su derecha.",
+    "La insignia es dorado oscuro y octagonal."
+  ],
+  "Vain": [
+    "Un marco ovalado verde grisáceo claro que encierra una cara de ojos oscuros y boca abierta.",
+    "Pequeños rombos de puntos la rodean.",
+    "La insignia es de color verde grisáceo oscuro, con cuatro lóbulos redondeados."
+  ],
+  "Valiant": [
+    "Lo que parece una bota cian parada derecha, con la punta hacia la izquierda.",
+    "Líneas horizontales cortas salen hacia su derecha y debajo de ella.",
+    "La insignia es octagonal, de color verde azulado muy oscuro."
+  ],
+  "Verticalist": [
+    "Un rombo rosa partido por la mitad con un espacio.",
+    "La mitad de arriba apunta hacia arriba y la de abajo apunta hacia abajo, y pequeños puntos lo rodean.",
+    "La insignia es octagonal, de color ciruela oscuro."
+  ],
+  "Vigilant": [
+    "Un escudo grande redondeado verde grisáceo claro, con el contorno de puntos más oscuros.",
+    "Pequeños rombos de puntos están a su alrededor.",
+    "La insignia es de color verde grisáceo oscuro, con cuatro lóbulos redondeados."
+  ],
+  "Warden": [
+    "Una torre gris con la parte de arriba almenada, sobre una base ancha y plana.",
+    "La insignia es octagonal, de color gris carbón, con el símbolo tenue."
+  ],
+  "Wise": [
+    "Una forma redondeada magenta brillante con la parte de arriba en arco.",
+    "Tiene huecos cuadrados pequeños, dos cerca de arriba y dos debajo.",
+    "La insignia es octagonal, de color morado oscuro, con borde magenta."
+  ],
+  "Wrathful": [
+    "Un ave azul claro con las dos alas levantadas.",
+    "Está parada sobre una base plana y corta.",
+    "La insignia es octagonal, de color gris pizarra oscuro."
+  ]
+}

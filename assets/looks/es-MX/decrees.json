@@ -1,0 +1,629 @@
+{
+  "Abrakadabra": [
+    "Una insignia redonda morado oscuro con un símbolo de contorno morado pálido en el centro.",
+    "El símbolo es un marco redondeado con una pequeña argolla arriba, puntas cortas a cada lado y el centro hueco."
+  ],
+  "Agronomy": [
+    "Una insignia redonda verde azulado muy oscuro con un brote aguamarina brillante en el centro.",
+    "Dos hojas se abren en lo alto de un tallo corto, que está sobre dos líneas horizontales."
+  ],
+  "ArcanePinnacle": [
+    "Una insignia redonda morado oscuro con una estrella de cuatro puntas, de contorno morado pálido, en el centro.",
+    "Su sección superior izquierda está rellena de un morado más claro."
+  ],
+  "Archaeology": [
+    "Una insignia redonda azul pizarra oscuro con un contorno ovalado, ancho y puntiagudo, azul pálido, que cruza el centro.",
+    "Hay formas oscuras dentro del óvalo, y tres pequeños destellos de cuatro puntas flotan encima."
+  ],
+  "Armory": [
+    "Una insignia redonda verde azulado muy oscuro con un yelmo de caballero aguamarina, de frente hacia la izquierda.",
+    "El yelmo tiene una visera con barras y un penacho enroscado atrás, y dos líneas horizontales corren debajo."
+  ],
+  "Athenaeum": [
+    "Una insignia redonda morado oscuro con un símbolo de contorno morado más claro.",
+    "Una banda ancha y curva se inclina a lo largo de abajo, y unas formas delgadas y verticales se alzan sobre ella."
+  ],
+  "Augur": [
+    "Una insignia redonda azul pizarra oscuro con una flecha azul pálido que apunta derecho hacia arriba.",
+    "Una línea horizontal corta está bajo el tallo de la flecha."
+  ],
+  "BabyBoom": [
+    "Una insignia redonda verde oscuro con dos formas verticales verde brillante, una junto a la otra.",
+    "Tres formas pequeñas y puntiagudas están encima de ellas, una sobre cada una y una en medio."
+  ],
+  "Bargain": [
+    "Una insignia redonda azul pizarra oscuro con un rectángulo de contorno azul pálido en el centro.",
+    "En su mitad de arriba hay una forma en zigzag, y dos barras horizontales largas llenan su mitad de abajo."
+  ],
+  "Barricade": [
+    "Una insignia redonda gris carbón con un símbolo gris pálido.",
+    "Cinco bloques en forma de rombo están en dos filas escalonadas a lo ancho del centro, tres abajo y dos arriba."
+  ],
+  "BigBang": [
+    "Una insignia redonda morado oscuro con el borde magenta brillante y una explosión magenta en el centro.",
+    "Un pequeño anillo cuadrado está en el centro, con ocho rayos que salen de él, cada uno con la punta corta y bifurcada."
+  ],
+  "BlackMarket": [
+    "Una insignia negra de bordes rasgados y deshilachados, con lo que parece una cara enmascarada.",
+    "Un anillo blanco rodea la cabeza.",
+    "Una máscara oscura con dos ranuras blancas para los ojos cubre su mitad de arriba, y la parte baja de la cara es blanca y gris."
+  ],
+  "Blight": [
+    "Una insignia redonda verde oscuro con una planta caída verde brillante, probablemente un árbol marchito.",
+    "Tallos cortos salen de un travesaño en la parte superior del centro, y muchas hebras delgadas cuelgan de él hacia abajo."
+  ],
+  "Blitzhaste": [
+    "Una insignia redonda azul pizarra oscuro con una bota azul pálido, con la punta hacia la izquierda.",
+    "Dos formas cuadradas pequeñas van detrás del talón, a la derecha."
+  ],
+  "Bloodbath": [
+    "Una insignia redonda rojo oscuro con una salpicadura irregular roja y rosa en el centro.",
+    "Pequeños trozos puntiagudos sobresalen por sus bordes."
+  ],
+  "Bootcamp": [
+    "Una insignia redonda color ciruela oscuro con lo que parece un brazo rosa flexionado.",
+    "El músculo abultado ocupa el lado izquierdo, el puño sube arriba, y una línea rosa corta corre debajo del brazo."
+  ],
+  "Bounty": [
+    "Una insignia redonda dorado oscuro con una balanza dorado pálido.",
+    "Dos platillos cuelgan de los extremos de un travesaño, que se apoya en un poste vertical con una base ancha."
+  ],
+  "Brickmaster": [
+    "Una insignia redonda gris carbón con dos ladrillos gris pálido, uno al lado del otro, en el centro.",
+    "Pequeños puntos grises están esparcidos alrededor de los ladrillos."
+  ],
+  "BrokenEnrage": [
+    "Una insignia rota, morado oscuro, con los lados astillados, el borde de arriba magenta brillante y el borde de abajo dentado.",
+    "Una espada rosa apunta hacia la parte superior derecha, con su empuñadura y su guarda corta en la parte inferior izquierda."
+  ],
+  "BrokenFastforward": [
+    "Una insignia rota, morado oscuro, con los lados astillados, el borde de arriba magenta brillante y el borde de abajo dentado.",
+    "Dos flechas rosas en forma de V, una junto a la otra, están en el centro, ambas apuntando a la derecha."
+  ],
+  "BrokenInterest": [
+    "Una insignia rota, morado oscuro, con los lados astillados, el borde de arriba magenta brillante y el borde de abajo dentado.",
+    "Un signo de dólar rosa está en el centro."
+  ],
+  "BrokenLoot": [
+    "Una insignia rota, morado oscuro, con los lados astillados, el borde de arriba magenta brillante y el borde de abajo dentado.",
+    "Tres trozos rosas forman un grupo en diagonal a lo ancho del centro."
+  ],
+  "BrokenNullify": [
+    "Una insignia rota, morado oscuro, con los lados astillados, el borde de arriba magenta brillante y el borde de abajo dentado.",
+    "Un anillo ovalado y delgado, rosa, está en el centro, con una raya recta que lo cruza desde abajo a la izquierda hasta arriba a la derecha."
+  ],
+  "BrokenProvisions": [
+    "Una insignia rota, morado oscuro, con los lados astillados, el borde de arriba magenta brillante y el borde de abajo dentado.",
+    "Una forma rosa ancha y plana, en dos capas, está en el centro, con unas pocas líneas delgadas que suben sobre ella."
+  ],
+  "BrokenPunctuality": [
+    "Una insignia rota, morado oscuro, con los lados astillados, el borde de arriba magenta brillante y el borde de abajo dentado.",
+    "Un anillo rosa delgado llena el centro, con una palomita gruesa adentro."
+  ],
+  "BrokenRecovery": [
+    "Una insignia rota, morado oscuro, con los lados astillados, el borde de arriba magenta brillante y el borde de abajo dentado.",
+    "Un signo de más rosa y grueso está en el centro, dentro de un anillo rosa delgado."
+  ],
+  "BrokenRedo": [
+    "Una insignia rota, morado oscuro, con los lados astillados, el borde de arriba magenta brillante y el borde de abajo dentado.",
+    "Una flecha rosa, gruesa y curva, da vuelta alrededor del centro, abierta en la parte superior izquierda, con la punta a la derecha."
+  ],
+  "Bulldozers": [
+    "Una insignia redonda gris carbón con lo que parece un tornado gris pálido.",
+    "Está hecho de bandas horizontales apiladas, ancho arriba y angosto hacia abajo hasta terminar en punta."
+  ],
+  "Burglary": [
+    "Una insignia redonda dorado oscuro con líneas delgadas dorado pálido que forman una figura vertical de contorno.",
+    "Una barra horizontal corta cruza su parte baja central, y una línea alta baja por su lado derecho."
+  ],
+  "CatchUp": [
+    "Una insignia negra de bordes rasgados y deshilachados, con lo que parece un ave o un murciélago blanco y gris con las alas abiertas.",
+    "Las dos alas anchas suben y se abren hacia afuera, y un cuerpo angosto apunta hacia abajo entre ellas."
+  ],
+  "Catharsis": [
+    "Una insignia redonda azul pizarra oscuro con lo que parece una araña o un escarabajo azul pálido visto desde arriba.",
+    "Una cabeza pequeña y redonda está sobre un cuerpo más ancho, y patas delgadas y curvas se arquean hacia afuera y hacia abajo a ambos lados."
+  ],
+  "Conscription": [
+    "Una insignia redonda azul pizarra oscuro con un símbolo azul pálido.",
+    "Una barra horizontal larga cruza el centro.",
+    "Encima hay un bloque con una varilla delgada que sube inclinada hacia la derecha, y debajo cuelgan formas redondeadas."
+  ],
+  "Covenant": [
+    "Una insignia redonda rojo oscuro con un símbolo en forma de V, rojo y rosa.",
+    "Dos brazos anchos se abren hacia afuera arriba, y la forma se angosta hasta una punta abajo."
+  ],
+  "Darkness": [
+    "Una insignia negra de bordes rasgados y deshilachados, con lo que parece una cara blanca y asustada en el centro.",
+    "Dos ojos altos están uno junto al otro arriba, y una boca muy abierta se abre debajo de ellos."
+  ],
+  "DeathPool": [
+    "Una insignia redonda rojo oscuro con un contorno ovalado, ancho, rojo y rosa, en el centro.",
+    "Muchas gotas cuelgan de su borde de abajo."
+  ],
+  "Debris": [
+    "Una insignia redonda morado oscuro con el borde magenta brillante.",
+    "Cinco cuadrados de contorno rosa brillante, de distintos tamaños, están agrupados en el centro, algunos con un punto o con el centro relleno."
+  ],
+  "DemolitionCrew": [
+    "Una insignia redonda azul pizarra oscuro con una forma grande de jarra, de contorno azul pálido, con un borde ancho arriba.",
+    "A su derecha hay otra forma más pequeña y angosta con un patrón de líneas cruzadas."
+  ],
+  "Development": [
+    "Una insignia redonda verde azulado muy oscuro con una flecha aguamarina brillante que apunta hacia la parte superior derecha.",
+    "Rayitas cortas de color aguamarina están esparcidas a su alrededor."
+  ],
+  "Devolve": [
+    "Una insignia redonda morado oscuro con el borde magenta brillante y una forma vertical redondeada, rosa brillante.",
+    "Una pequeña cruz está cortada en su parte de arriba, marcas oscuras están cerca de abajo, y una barra delgada está a su lado derecho."
+  ],
+  "Dismantling": [
+    "Una insignia redonda azul medio con el borde azul pálido.",
+    "Fragmentos azul pálido están esparcidos por el centro, con un pequeño rectángulo de contorno cerca de abajo."
+  ],
+  "Distillery": [
+    "Una insignia redonda gris carbón con una forma áspera y redondeada, gris pálido, en el centro.",
+    "Piezas angulares gris pálido están alrededor, en las esquinas."
+  ],
+  "Diversification": [
+    "Una insignia redonda color ciruela oscuro con dos hojas cuadradas rosas que se traslapan, la de atrás más alta.",
+    "Barras cortas corren a lo largo de abajo, y un pequeño destello en forma de rombo está arriba a la derecha y abajo a la izquierda."
+  ],
+  "Dragonborn": [
+    "Una insignia redonda azul medio con el borde pálido y una criatura espinosa azul pálido, probablemente un dragón.",
+    "Su cuerpo ancho llena el centro, con pequeñas púas a lo largo del lomo y una cabeza puntiaguda a la derecha."
+  ],
+  "Dynamites": [
+    "Una insignia redonda gris carbón con una forma cuadrada gris pálido dividida en secciones.",
+    "Pequeños trozos sobresalen de su borde de arriba."
+  ],
+  "Embalming": [
+    "Una insignia redonda rojo oscuro con una forma curva, gruesa, roja y rosa.",
+    "Se inclina desde la parte superior derecha hasta la parte baja del centro, con un agujero redondo cerca de arriba."
+  ],
+  "Empower": [
+    "Una insignia redonda azul pizarra oscuro con una espada azul pálido que apunta derecho hacia arriba.",
+    "Una guarda corta está cerca de la parte de abajo de la hoja."
+  ],
+  "Engineering": [
+    "Una insignia redonda gris carbón con lo que parece una grúa gris pálido.",
+    "Una torre vertical de celosía se apoya en una base ancha, y una viga sale hacia la derecha cerca de su punta."
+  ],
+  "Enrichment": [
+    "Una insignia redonda morado oscuro con un rectángulo inclinado, morado más claro.",
+    "Corre en diagonal desde arriba a la izquierda hasta abajo a la derecha y está dividido en dos secciones cuadradas."
+  ],
+  "Exploration": [
+    "Una insignia redonda azul pizarra oscuro con una brújula azul pálido.",
+    "Marcas cortas están arriba, abajo y a los lados de su aro, y una aguja delgada y puntiaguda la cruza desde abajo a la izquierda hasta arriba a la derecha."
+  ],
+  "Eyeglass": [
+    "Una insignia redonda azul pizarra oscuro con un aro grande azul pálido.",
+    "Dentro del aro hay lo que parece un ojo: un óvalo puntiagudo alrededor de un punto oscuro."
+  ],
+  "Fireball": [
+    "Una insignia redonda verde azulado muy oscuro con una forma redonda aguamarina en su mitad de abajo.",
+    "Hileras de rayitas cortas de color aguamarina están apiladas sobre la forma."
+  ],
+  "Fireworks": [
+    "Una insignia redonda rojo oscuro.",
+    "Líneas delgadas rosas y rojas se cruzan formando varias estrellitas esparcidas sobre ella."
+  ],
+  "Foreclosure": [
+    "Una insignia redonda dorado oscuro con una forma dorado pálido que corre en diagonal desde arriba a la izquierda hasta abajo a la derecha.",
+    "Es angosta arriba y más ancha y abultada abajo."
+  ],
+  "Fracture": [
+    "Una insignia redonda morado oscuro con el borde magenta brillante.",
+    "Un marco en forma de rombo, rosa brillante, llena el centro, con un rombo más pequeño y de rosa más claro adentro."
+  ],
+  "Freshmen": [
+    "Una insignia redonda verde azulado muy oscuro con seis formas pequeñas aguamarina esparcidas en el centro.",
+    "Cada una tiene una parte de arriba ancha y con muescas sobre un tallo angosto."
+  ],
+  "Frostbite": [
+    "Una insignia redonda azul medio con el borde pálido.",
+    "Manchas azul pálido y blancas están esparcidas en rayas inclinadas."
+  ],
+  "Futurism": [
+    "Una insignia redonda café oscuro con el borde naranja oxidado.",
+    "Una banda beige y naranja se inclina desde la parte de arriba del centro hasta la parte inferior derecha, con dos barras verticales cortas a su izquierda."
+  ],
+  "Gambling": [
+    "Una insignia redonda color ciruela oscuro con tres dados rosas.",
+    "Un dado grande con puntos oscuros está en la parte inferior derecha, y dos dados más pequeños con puntos están encima, hacia la izquierda."
+  ],
+  "Gigafunghi": [
+    "Una insignia redonda verde oscuro con lo que parece un hongo grande verde brillante.",
+    "Su sombrero ancho y abultado, con manchas oscuras, está arriba, y un tallo grueso se curva hacia abajo a la derecha."
+  ],
+  "Gigasaur": [
+    "Una insignia redonda azul medio con el borde pálido.",
+    "Una forma grande azul pálido y blanca llena casi todo el centro, cortada por manchas azul oscuro."
+  ],
+  "GoldenHour": [
+    "Una insignia redonda dorado oscuro.",
+    "Muchas barras verticales cortas y motas dorado pálido están esparcidas sobre ella."
+  ],
+  "Grace": [
+    "Una insignia redonda azul pizarra oscuro.",
+    "Dos rayas onduladas azul pálido bajan por el centro, con pequeños puntos y manchas esparcidos a su alrededor."
+  ],
+  "Gunpowder": [
+    "Una insignia redonda azul pizarra oscuro con un frasco redondo azul pálido en el centro.",
+    "Una banda ancha de tapa cruza su parte de arriba, y pequeños puntos y una diminuta V están encima."
+  ],
+  "Havoc": [
+    "Una insignia redonda color ciruela oscuro con una salpicadura rosa irregular en el centro.",
+    "Trozos rosas esparcidos la rodean."
+  ],
+  "Heartvine": [
+    "Una insignia redonda verde oscuro.",
+    "Lo que parece una maraña de enredaderas verde brillante, que se cruzan, llena casi toda su cara."
+  ],
+  "Homeschooling": [
+    "Una insignia redonda café oscuro con el borde naranja oxidado y un grupo de edificios beige y naranjas.",
+    "Hileras de ventanas oscuras cubren sus frentes.",
+    "El edificio de la izquierda tiene la parte de arriba redondeada, y el más alto está a la derecha."
+  ],
+  "Horticulture": [
+    "Una insignia redonda verde oscuro con el contorno de una flor verde brillante.",
+    "Cuatro pétalos redondeados rodean un centro sólido."
+  ],
+  "Imperialism": [
+    "Una insignia negra de bordes rasgados y deshilachados.",
+    "Una forma blanca y gris llena el centro, con tres puntas arriba, una base redondeada y un hueco oscuro adentro."
+  ],
+  "Implication": [
+    "Una insignia redonda rojo oscuro con un tenedor de tres puntas, rojo y rosa.",
+    "Las puntas apuntan hacia arriba, las dos de afuera se curvan hacia los lados, y un mango largo baja."
+  ],
+  "Imports": [
+    "Una insignia redonda azul pizarra oscuro con un contorno azul pálido, redondeado arriba y en punta abajo.",
+    "Una solapa doblada cruza su parte de arriba."
+  ],
+  "Invisibility": [
+    "Una insignia redonda color ciruela oscuro.",
+    "Pequeños puntos y cuadros rosas están esparcidos sobre el centro, acomodados sin orden en forma de cruz."
+  ],
+  "IronFist": [
+    "Una insignia redonda azul pizarra oscuro con lo que parece un puño cerrado, dibujado con contorno azul pálido.",
+    "Nudillos abultados corren por su parte de arriba, y un pulgar grueso cruza el frente en diagonal desde arriba a la izquierda hasta abajo a la derecha."
+  ],
+  "Jumpstart": [
+    "Una insignia redonda café oscuro con el borde naranja oxidado.",
+    "Formas dentadas beige y naranjas se juntan en el centro, con pequeñas motas esparcidas encima."
+  ],
+  "Junkyard": [
+    "Una insignia redonda café oscuro con el borde color cobre.",
+    "En el centro, cuatro piezas dentadas, naranjas y amarillo pálido, forman un cuadrado irregular, separadas por grietas oscuras."
+  ],
+  "Khanate": [
+    "Una insignia redonda azul turquesa claro con el borde pálido.",
+    "Lo que parecen tres caballos blancos pequeños están en triángulo sobre su cara, cada uno con la cabeza levantada."
+  ],
+  "Kintsugi": [
+    "Una insignia redonda morado oscuro con el borde morado brillante.",
+    "Un bulto redondeado, magenta brillante, está en el centro, partido en diagonal por una grieta oscura y delgada.",
+    "Un rastro corto de puntos magenta sale hacia su parte superior izquierda."
+  ],
+  "Loan": [
+    "Una insignia redonda gris pizarra oscuro.",
+    "En el centro hay una moneda grande azul pálido con un anillo oscuro y delgado dentro de su borde.",
+    "Un signo de dólar oscuro está marcado en su cara."
+  ],
+  "Longtermism": [
+    "Una insignia redonda granate oscuro con el borde rosa grisáceo.",
+    "En el centro hay un calendario rosa: un rectángulo ancho con pequeñas pestañas a lo largo de su borde de arriba y hileras de cuadritos rosas sobre su cara oscura."
+  ],
+  "Loophole": [
+    "Una insignia redonda morado oscuro con el borde morado brillante.",
+    "Un moño magenta brillante llena el centro, con dos lazos que se abren a izquierda y derecha desde un nudo a cuadros y una cola corta que cuelga abajo."
+  ],
+  "MagicBricks": [
+    "Una insignia redonda granate oscuro con el borde rosa grisáceo.",
+    "Un bloque rosa a cuadros está sobre dos barras rosas planas en la mitad de abajo.",
+    "Cuatro líneas rosas, delgadas y onduladas, suben sobre él."
+  ],
+  "Mecenate": [
+    "Una insignia redonda dorado oscuro.",
+    "Hileras de piezas doradas en forma de rombo redondeado, de dorado pálido y dorado intenso, están amontonadas en un triángulo irregular a lo ancho del centro."
+  ],
+  "Megaminion": [
+    "Una insignia redonda morado oscuro con el borde morado brillante.",
+    "Una forma grande y abultada, magenta brillante, llena el centro.",
+    "Es angosta y redondeada arriba y se abre en dos lóbulos anchos abajo."
+  ],
+  "MenAtArms": [
+    "Una insignia redonda verde azulado oscuro.",
+    "Dos formas curvas, cian y verde menta, se cruzan en el centro.",
+    "Cada una se curva en un gancho abajo y termina en una punta bifurcada arriba."
+  ],
+  "MinimumWage": [
+    "Una insignia redonda gris pizarra oscuro.",
+    "Dos pilas desiguales de barras planas azul pálido están una junto a la otra en el centro, la de la izquierda con una raya cian pálido por el medio."
+  ],
+  "Monopoly": [
+    "Una insignia redonda gris carbón.",
+    "Una forma cuadrada gris pálido llena el centro, con una punta alzada arriba a la izquierda y otra arriba a la derecha.",
+    "Se apoya en una base plana y corta."
+  ],
+  "Multiculturalism": [
+    "Una insignia redonda granate oscuro con el borde rosa grisáceo.",
+    "Cuatro flechas rosas apuntan hacia las cuatro esquinas desde un pequeño cuadrado rosa en el centro."
+  ],
+  "Nativism": [
+    "Una insignia redonda verde azulado oscuro.",
+    "Una flecha ancha, cian y verde menta, apunta derecho hacia abajo.",
+    "Encima de ella hay un cuadrado hueco de contorno, con dos muescas pequeñas en su borde de arriba."
+  ],
+  "Necromancy": [
+    "Una insignia redonda rojo oscuro.",
+    "Una mano rojo pálido, con los dedos abiertos, sale de un montículo ancho e inclinado que llena la mitad de abajo."
+  ],
+  "Oddity": [
+    "Una insignia redonda granate oscuro con el borde rosa grisáceo.",
+    "Una cabeza rosa llena el centro, con dos grandes gafas cuadradas sobre los ojos.",
+    "Debajo de ellas la cara se angosta hasta una barbilla abajo a la izquierda."
+  ],
+  "Outsourcing": [
+    "Una insignia redonda gris pizarra oscuro.",
+    "Un bloque rectangular inclinado, azul pálido, está arriba a la izquierda.",
+    "Abajo a la derecha hay un grupo a cuadros de cuadritos azul pálido."
+  ],
+  "Overgrowth": [
+    "Una insignia redonda verde oscuro con el borde verde brillante.",
+    "Hebras enroscadas verde brillante dan vueltas unas alrededor de otras en el centro, formando una espiral suelta."
+  ],
+  "Payroll": [
+    "Una insignia redonda granate oscuro con el borde rosa grisáceo.",
+    "Dos pilas desiguales de barras horizontales cortas y rosas están una junto a la otra en el centro."
+  ],
+  "Perforation": [
+    "Una insignia redonda gris carbón con pequeños destellos blancos en el borde.",
+    "Un cono puntiagudo gris pálido está en el centro, con una púa delgada en la punta y unas pocas líneas planas y delgadas en la base."
+  ],
+  "Pillage": [
+    "Una insignia redonda azul turquesa claro con el borde pálido.",
+    "Una maraña de lazos con contorno blanco llena la mitad de arriba de su cara.",
+    "Debajo hay una masa sólida azul pálido."
+  ],
+  "Polemology": [
+    "Una insignia redonda violeta intenso.",
+    "Un rectángulo inclinado, lavanda, con rayas diagonales, está en el centro.",
+    "Una púa alta y delgada sube desde su parte de arriba, y una cuña puntiaguda sobresale a su derecha."
+  ],
+  "Populate": [
+    "Una insignia redonda verde oscuro con el borde verde brillante.",
+    "Una multitud de figuras pequeñas y erguidas, verde brillante, llena su cara, las más grandes al frente, abajo, y las más pequeñas detrás."
+  ],
+  "PowerGrid": [
+    "Una insignia redonda morado oscuro con el borde morado brillante.",
+    "Un marco magenta brillante en forma de A está en el centro, con un anillo pequeño arriba y dos patas que se abren hacia abajo."
+  ],
+  "PrimeMeat": [
+    "Una insignia redonda rojo oscuro.",
+    "Dos bultos redondeados de rojo pálido están en el centro, uno arriba a la izquierda y otro abajo a la derecha.",
+    "Pequeñas motas están esparcidas encima de ellos."
+  ],
+  "Proliferation": [
+    "Una insignia redonda café oscuro con el borde color cobre.",
+    "Una forma amarillo pálido y naranja llena el centro, angosta en medio y ancha tanto arriba como en la base.",
+    "Un pequeño gancho sobresale a su derecha."
+  ],
+  "Purification": [
+    "Una insignia redonda violeta intenso.",
+    "Cruces lavanda y líneas cortas ramificadas están esparcidas por el centro de su cara."
+  ],
+  "Rambo": [
+    "Una insignia redonda café oscuro con el borde color cobre.",
+    "Una pequeña figura amarilla y naranja está de pie en el centro, con las piernas separadas y los brazos bien abiertos.",
+    "Una banda plana cruza lo alto de su cabeza cuadrada."
+  ],
+  "Rapine": [
+    "Una insignia redonda gris pizarra oscuro.",
+    "Una hoja curva azul pálido se arquea por el lado derecho de la cara.",
+    "Unos pocos anillos pequeños azul pálido están esparcidos a su izquierda."
+  ],
+  "RareGoods": [
+    "Una insignia redonda granate oscuro con el borde rosa grisáceo.",
+    "Bandas diagonales rosas suben hacia la parte superior derecha sobre un bloque rosa plano.",
+    "Pequeños rombos rosas están salpicados alrededor."
+  ],
+  "Rebirth": [
+    "Una insignia redonda gris pizarra oscuro.",
+    "Un ave azul pálido abre de par en par sus alas punteadas por el centro.",
+    "Líneas rectas azul pálido se abren en abanico hacia abajo bajo su cuerpo."
+  ],
+  "Rebound": [
+    "Una insignia redonda granate oscuro con el borde rosa grisáceo.",
+    "Una barra rosa se inclina hacia arriba y a la izquierda desde una base rosa plana.",
+    "Un grupo a cuadros, rosa, está arriba a la derecha, con pequeños cuadros rosas esparcidos alrededor."
+  ],
+  "Refraction": [
+    "Una insignia redonda granate oscuro con el borde rosa grisáceo.",
+    "Líneas rosas delgadas se ramifican desde un punto cerca de abajo a la izquierda.",
+    "Se abren en varios rayos hacia la parte superior derecha, con una cuña rosa ancha en su base."
+  ],
+  "Reinforce": [
+    "Una escena rectangular pequeña y oscura, no una insignia redonda.",
+    "Dos pilares cafés rematados con puntas naranjas están a los lados, con un poste delgado entre ellos.",
+    "Líneas verde pálido van desde sus puntas hasta una pequeña figura naranja abajo."
+  ],
+  "Relics": [
+    "Una insignia redonda granate oscuro con el borde rosa grisáceo.",
+    "Un cofre rosa con tapa y un pequeño pestillo está en el centro.",
+    "Pequeños rombos rosas flotan encima de él, a su izquierda y debajo."
+  ],
+  "Repurpose": [
+    "Una insignia redonda café oscuro con el borde color cobre.",
+    "Piezas curvas, naranjas y amarillo pálido, dan vuelta alrededor de un rombo amarillo a cuadros en el centro."
+  ],
+  "Resilience": [
+    "Una insignia redonda gris pizarra oscuro.",
+    "Una cruz azul pálido llena el centro, con sus cuatro brazos más anchos hacia las puntas.",
+    "Su centro es un pequeño cuadrado oscuro a cuadros."
+  ],
+  "Revitalize": [
+    "Una insignia redonda verde oscuro con el borde verde brillante.",
+    "Un signo de más grande, verde brillante, está en el centro.",
+    "Signos de más verdes más pequeños están esparcidos a su alrededor."
+  ],
+  "Ritual": [
+    "Una insignia redonda negra con muescas rasgadas cortadas en el borde.",
+    "Astillas dentadas blancas y grises forman columnas sueltas por el centro de su cara."
+  ],
+  "Sabotage": [
+    "Una insignia redonda negra con muescas rasgadas cortadas en el borde y lo que parece un martillo blanco y gris.",
+    "Su cabeza corta cruza la parte superior izquierda, y su mango más largo baja hasta la parte inferior derecha."
+  ],
+  "Salvage": [
+    "Una insignia redonda dorado oscuro.",
+    "Un marco alto en arco, dorado pálido, con una ranura por el medio, está en el centro.",
+    "Un anillo pequeño y una barra corta están a su izquierda, y un poste corto con muescas a su derecha."
+  ],
+  "Scimitar": [
+    "Una insignia redonda dorado oscuro.",
+    "Una forma grande y curva, dorado pálido, llena el centro.",
+    "Es ancha arriba a la derecha y se afina hasta una punta abajo a la izquierda, con una pequeña curva en gancho dentro de su borde izquierdo."
+  ],
+  "Sectarism": [
+    "Una insignia redonda granate oscuro con el borde rosa grisáceo.",
+    "Una forma rosa redondeada está en el centro: una cúpula de contorno, una banda ancha que la cruza por la mitad y una copa sólida abajo.",
+    "Pequeños rombos rosas la rodean."
+  ],
+  "Servitude": [
+    "Una insignia redonda dorado oscuro.",
+    "Una pequeña figura dorado pálido está agachada en el centro, inclinada hacia adelante con una rodilla levantada.",
+    "Un arco dorado y delgado se curva encima, arriba a la derecha."
+  ],
+  "Settlement": [
+    "Una insignia redonda azul turquesa claro con el borde pálido.",
+    "Dos formas cuadradas azul pálido están sobre su cara, una arriba a la izquierda y otra abajo a la derecha.",
+    "Cada una tiene esquinas puntiagudas que sobresalen hacia arriba."
+  ],
+  "Shuffle": [
+    "Una insignia redonda negra con muescas rasgadas cortadas en el borde.",
+    "Líneas delgadas blancas y grises se enroscan y dan vueltas unas alrededor de otras en el centro."
+  ],
+  "SmithTower": [
+    "Una insignia redonda verde azulado oscuro.",
+    "Un bloque alto cian, partido por el medio con un hueco angosto, está sobre tres líneas apiladas cian y verde menta.",
+    "Pequeños puntos cian están a cada lado."
+  ],
+  "Smithy": [
+    "Una insignia redonda azul turquesa claro con el borde pálido.",
+    "Un martillo azul pálido cruza el centro, con su cabeza ancha arriba a la izquierda y su mango que baja hasta abajo a la derecha."
+  ],
+  "Speculation": [
+    "Una insignia redonda dorado oscuro.",
+    "Una línea dorado pálido sube desde abajo a la izquierda hasta una punta arriba a la derecha.",
+    "Hileras de barras horizontales cortas y doradas están debajo."
+  ],
+  "Spikes": [
+    "Una insignia redonda gris pizarra oscuro.",
+    "Líneas delgadas, dentadas y azul pálido forman una fila de picos altos y afilados a lo ancho del centro.",
+    "Una punta más larga cuelga hacia abajo en el centro."
+  ],
+  "Spiremania": [
+    "Una insignia redonda violeta intenso.",
+    "Tres anillos lavanda están uno dentro de otro en el centro, con un pequeño óvalo oscuro justo en medio."
+  ],
+  "Splicing": [
+    "Una insignia redonda café oscuro con el borde color cobre.",
+    "Una jeringa naranja y amarillo pálido cruza el centro en diagonal, con la aguja apuntando hacia abajo a la izquierda.",
+    "Una línea delgada con un gancho se enrosca desde su extremo de arriba."
+  ],
+  "Splurge": [
+    "Una insignia redonda granate oscuro con el borde rosa grisáceo.",
+    "Tres losetas cuadradas rosas están arriba, cada una con una pequeña marca oscura en una esquina.",
+    "Debajo hay tres barras rosas planas."
+  ],
+  "Supplies": [
+    "Una insignia redonda gris pizarra oscuro.",
+    "Una forma azul pálido de arriba plana está en el centro, con el contorno de una pequeña caja cuadrada encima.",
+    "Un marco abierto cuelga a su izquierda y una pieza redondeada está abajo a la derecha."
+  ],
+  "Swiftfire": [
+    "Una insignia redonda gris pizarra oscuro.",
+    "Un escudo azul pálido, de arriba plana y punta abajo, llena el centro, con el borde cian pálido."
+  ],
+  "Tempest": [
+    "Una insignia redonda violeta intenso.",
+    "Un rayo lavanda baja en zigzag por el centro desde arriba a la derecha hasta abajo a la izquierda."
+  ],
+  "Towerdome": [
+    "Una insignia redonda gris carbón con pequeños destellos blancos en el borde.",
+    "Dos bloques gris pálido están uno junto al otro en el centro, el de la derecha más alto.",
+    "Los dos están cubiertos de pequeños huecos cuadrados y oscuros."
+  ],
+  "Transcendence": [
+    "Una insignia redonda negra con muescas rasgadas cortadas en el borde.",
+    "Un anillo roto, blanco y gris, de bordes rasgados, está en el centro alrededor de un centro oscuro."
+  ],
+  "Transmutation": [
+    "Una insignia redonda rojo oscuro.",
+    "Un contorno rojo pálido sube desde una base redonda hasta una punta alta y angosta en el centro.",
+    "Una pequeña espiral se enrosca dentro de su parte baja y redonda."
+  ],
+  "TravelBoots": [
+    "Una insignia redonda azul turquesa claro con el borde pálido.",
+    "Tres bultos redondeados azul pálido están sobre su cara, uno arriba a la derecha y dos, uno junto al otro, debajo de él."
+  ],
+  "Twinshot": [
+    "Una insignia redonda verde azulado oscuro.",
+    "Dos astas altas, cian y verde menta, están una junto a la otra en el centro.",
+    "Cada una tiene una pequeña muesca cerca de arriba y un pie ensanchado abajo."
+  ],
+  "Ultragravity": [
+    "Una insignia redonda café oscuro con el borde color cobre.",
+    "Varias rayas curvas apiladas, naranjas y amarillo pálido, cruzan la mitad de arriba.",
+    "Cada una se arquea hacia arriba en el medio y baja en pendiente a los lados."
+  ],
+  "Upcycling": [
+    "Una insignia redonda gris pizarra oscuro.",
+    "Tres cristales altos azul pálido, con las puntas afiladas, están en el centro.",
+    "El del medio es más bajo que los dos que están a sus lados."
+  ],
+  "Venom": [
+    "Una insignia redonda gris pizarra oscuro.",
+    "Un frasco azul pálido de cuerpo redondo está en el centro, con un cuello corto y angosto y un tapón arriba.",
+    "Rayas verticales oscuras y cortas marcan su cuerpo."
+  ],
+  "WarHorns": [
+    "Una insignia redonda gris pizarra oscuro.",
+    "Un cuerno curvo azul pálido llena el centro, con su extremo ancho y abierto arriba a la derecha.",
+    "Se enrosca hasta una punta angosta abajo a la izquierda, con un pequeño anillo en su centro."
+  ],
+  "Weakspot": [
+    "Una insignia redonda gris pizarra oscuro.",
+    "Una mira cian pálido está en el centro: un anillo con cuatro marcas cortas que salen de su borde y una cruz delgada adentro."
+  ],
+  "Wilderness": [
+    "Una insignia redonda verde oscuro con el borde verde brillante y lo que parecen pinos delgados.",
+    "Sus ramas se abren por toda su cara, y un árbol puntiagudo y más brillante se alza en la parte baja del centro."
+  ],
+  "WishingWell": [
+    "Una insignia redonda granate oscuro con el borde rosa grisáceo.",
+    "Una caja rosa y ancha, con una ranura oscura que la cruza, está sobre una barra rosa plana.",
+    "Tres rayos rosas y delgados se abren hacia arriba desde su parte superior."
+  ],
+  "Witchcraft": [
+    "Una insignia redonda negra con muescas rasgadas cortadas en el borde.",
+    "Un triángulo blanco y gris está en el centro, con un ojo oscuro en medio."
+  ],
+  "Witchdoctor": [
+    "Una insignia redonda violeta intenso.",
+    "Una figura lavanda está de pie en el centro, con dos extremidades levantadas y dos abiertas abajo.",
+    "Pequeñas cruces lavanda están a cada lado."
+  ],
+  "Wormhole": [
+    "Una insignia redonda morado oscuro con el borde morado brillante.",
+    "Una espiral magenta brillante se enrosca hacia adentro en el centro, con sus vueltas exteriores formando un cuadrado redondeado."
+  ],
+  "Yield": [
+    "Una insignia redonda granate oscuro con el borde rosa grisáceo.",
+    "Una flecha rosa y gruesa apunta hacia la parte superior derecha.",
+    "Su cola se deshace en pequeños cuadros rosas abajo a la izquierda."
+  ]
+}
