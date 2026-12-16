@@ -1,0 +1,789 @@
+{
+  "Archer 1": [
+    "Isang maliit na mamamana na nakatayo sa kaliwa, nakaharap sa kanan, at may maliit na pana sa harap niya.",
+    "Payak at katamtaman ang kulay ng ulo, walang mukha, at nasa itaas ito ng mas malapad na katawan.",
+    "May maliit na umbok sa itaas na kaliwa, sa tabi ng ulo, na malamang ay siko ng humihila ng pana o lalagyan ng mga palaso.",
+    "Dalawang maitim na binti ang nakatayo sa maputlang mga paa.",
+    "Ang pana ay maikling kurba na umuumbok pakanan, at nakabaluktot pabalik sa mamamana ang mga dulo nito.",
+    "May palaso sa gitna nito, nakaturo sa kanan."
+  ],
+  "Archer 2": [
+    "Isang maliit na mamamana na nakatayo sa kaliwa, nakaharap sa kanan, at may pana sa harap niya.",
+    "Isang napakaputlang dulo ang nasa ibabaw ng ulo, malamang ay takip sa ulo.",
+    "May maitim na tuldok sa harap ng mukha, at may maliit na umbok sa kaliwa ng ulo, malamang ay siko ng humihila ng pana o lalagyan ng mga palaso.",
+    "Sa ibaba, nakatayo ang mas malapad na katawan sa dalawang maitim na binti na may maputlang mga paa.",
+    "Ang pana ay kurbang umuumbok pakanan, na may maliwanag na mga dulo sa itaas at ibaba.",
+    "May palaso sa gitna nito, nakaturo sa kanan."
+  ],
+  "Archer 3": [
+    "Isang maliit na mamamana na nakatayo sa kaliwa, nakaharap sa kanan, at may mataas na pana sa harap niya.",
+    "Tatlong napakaputlang parisukat ang bumubuo ng matulis na tuktok sa ibabaw ng ulo, malamang ay talukbong o takip sa ulo.",
+    "May maitim na tuldok sa harap ng mukha, at may maliit na umbok sa kaliwa ng ulo.",
+    "Sa ibaba, nakatayo ang mas malapad na katawan sa dalawang maitim na binti na may maputlang mga paa.",
+    "Mas mataas sa mamamana ang pana at umuumbok ito pakanan.",
+    "May palaso sa gitna nito, at nasa pana ang napakaputlang dulo nito."
+  ],
+  "Ballista 1": [
+    "Isang maliit na makinang pandigma sa isang patungan, kita mula sa gilid, malamang ay malaking crossbow na nakakabit.",
+    "Ang pangunahing bahagi nito ay mahabang maputlang poste na pababang dumudulas mula sa itaas na kaliwa hanggang sa kanang gilid, at maitim ang ilalim nito.",
+    "May maitim na takip sa itaas na kaliwang dulo ng poste, at may maikling maputlang piraso na lumalabas sa ilalim nito.",
+    "May makapal na maitim na haligi na nakatayo malapit sa kanang dulo.",
+    "Sa ilalim ng gitna, may maputlang paa na bumababa sa maitim na patungan."
+  ],
+  "Ballista 2": [
+    "Isang maliit na makinang pandigma sa isang patungan, kita mula sa gilid, malamang ay malaking crossbow na nakakabit.",
+    "Ang pangunahing bahagi nito ay mahabang maputlang poste na pababang dumudulas mula sa itaas na kaliwa hanggang sa kanang gilid, at maitim ang ilalim nito.",
+    "May maitim na takip sa itaas na kaliwang dulo, at may maikling maputlang piraso na lumalabas sa ilalim nito.",
+    "Isang mataas na maitim na haligi ang tumataas sa buong taas ng makina sa kanang dulo.",
+    "Sa ilalim ng gitna, may maputlang paa na bumababa sa napakaitim na patungan."
+  ],
+  "Ballista 3": [
+    "Isang mabigat na makinang pandigma sa isang patungan, kita mula sa gilid, malamang ay malaking crossbow na nakakabit.",
+    "Ang pangunahing bahagi nito ay mahabang maputlang poste na pababang dumudulas mula sa itaas na kaliwa hanggang sa kanang gilid.",
+    "May maiitim na gilid sa itaas at ilalim nito kaya makapal ang tingin dito.",
+    "May maikling maputlang piraso na lumalabas sa ibabang kaliwa.",
+    "Isang mataas na maitim na haligi ang tumataas sa buong taas ng makina sa kanang dulo.",
+    "Sa ilalim ng gitna, may maputlang paa na bumababa sa mahaba, malapad, at napakaitim na patungan."
+  ],
+  "Boar Enemy 1": [
+    "Isang matipunong baboy-ramo na katamtaman ang kulay, may apat na maikling paa, kita mula sa gilid at nakaharap sa kanan.",
+    "Pahakbang na tumataas ang likod nito mula sa mababang puwitan hanggang sa mataas na balikat at ulo.",
+    "May maitim na mata ang ulo, at may maputlang pangil sa harap ng nguso sa ibaba nito.",
+    "Isang maikling buntot ang nakatayo mula sa puwitan sa itaas na kaliwa.",
+    "Ang tiyan ay maputlang hanay sa ibabang bahagi ng katawan.",
+    "Maputla ang itaas ng apat na paa at may lilim ang mga paa sa dulo, magkahiwalay sa paghakbang."
+  ],
+  "Boar Enemy 2": [
+    "Isang mahaba at mababang baboy-ramo na katamtaman ang kulay, may apat na maikling paa, kita mula sa gilid at nakaharap sa kanan.",
+    "Pahakbang na tumataas ang likod nito mula sa puwitan hanggang sa mataas na ulo, at may mas maliwanag na gilid sa ibabaw.",
+    "May maitim na mata ang ulo at maputlang guhit sa harap ng mukha.",
+    "Dalawang maikling maputlang pangil ang lumalabas sa nguso, isa sa itaas at isa sa ibaba.",
+    "Isang manipis na buntot ang nakahilig pataas mula sa puwitan sa itaas na kaliwa.",
+    "Maputlang hanay ang tiyan, at maputla ang itaas ng mga paa at may lilim ang mga dulo, magkahiwalay sa paghakbang."
+  ],
+  "Boar Enemy 3": [
+    "Isang mahaba at mababang baboy-ramo na katamtaman ang kulay, may apat na maikling paa, kita mula sa gilid at nakaharap sa kanan.",
+    "Dalawang maputlang tinik ang nakatayo sa ibabaw ng ulo nito, at may ikatlong maputlang tinik na tumataas sa itaas ng gitna ng likod.",
+    "Pahakbang na tumataas ang likod nito mula sa puwitan hanggang sa ulo.",
+    "May maitim na mata ang ulo at maputlang guhit sa harap ng mukha.",
+    "Dalawang mahabang maputlang pangil ang nakaturo pasulong mula sa nguso, isa sa itaas at isa sa ibaba.",
+    "Isang manipis na buntot ang nakahilig pataas mula sa puwitan, at maputla ang apat na paa na may lilim ang mga dulo."
+  ],
+  "Bomber 1": [
+    "Isang payat at napakaitim na pigura na nakatayo nang tuwid at nakaunat nang diretso sa magkabilang gilid ang mga braso.",
+    "Tumataas ang ulo nito sa matulis na talukbong, at may baitang palabas sa kanan sa ibaba ng dulo.",
+    "Ang katawan ay mataas na maitim na haligi.",
+    "Mula sa kanang kamay, may maputlang kulot na tumataas pataas at palabas sa kanan, malamang ay usok.",
+    "Dalawang maikling maitim na binti ang nakatayo sa maputlang mga paa."
+  ],
+  "Bomber 2": [
+    "Isang payat at napakaitim na pigura na nakatayo nang tuwid at nakaunat nang diretso sa magkabilang gilid ang mga braso.",
+    "Tumataas ang ulo nito sa matulis na talukbong, at may baitang palabas sa kanan sa ibaba ng dulo, at may maliit na maitim na parisukat na nakalutang sa hangin sa itaas na kanan nito.",
+    "Ang katawan ay mataas na maitim na haligi.",
+    "Sa bawat kamay, may maputlang kulot na may kawit na tumataas palayo sa katawan, malamang ay usok.",
+    "Dalawang maikling maitim na binti ang nakatayo sa maputlang mga paa."
+  ],
+  "Bomber 3": [
+    "Isang payat at napakaitim na pigura na nakatayo nang tuwid at nakaunat nang diretso sa magkabilang gilid ang mga braso.",
+    "May maliit na dulo sa ibabaw ng ulo, at kumakalat sa ibaba nito ang malalapad na maitim na balikat.",
+    "Ang katawan ay mataas na maitim na haligi.",
+    "Sa bawat kamay, may maputlang kulot na may kawit na tumataas palayo sa katawan, malamang ay usok.",
+    "May maliit na maputlang parisukat na nakalutang sa hangin sa itaas ng bawat kulot.",
+    "Dalawang maikling maitim na binti ang nakatayo sa maputlang mga paa."
+  ],
+  "Defender 1": [
+    "Isang maikli at malapad na kabalyero, kita mula sa harap, at may hawak na mataas na maitim na kalasag sa bawat gilid.",
+    "Maitim ang helmet, may mukha sa loob na salit-salit ang maliwanag at katamtamang kulay, at may maitim na panangga sa baba sa ibaba.",
+    "Ang maliliwanag na braso ay umaabot palabas mula sa mga balikat sa ibabaw ng mga kalasag.",
+    "Maliwanag ang katawan, at may lilim ang dibdib.",
+    "Dalawang maikling maitim na binti ang nakatayo sa ibaba.",
+    "Ang kalasag sa kaliwa ay nakasandal sa katawan, at ang nasa kanan ay nakatayo nang bahagyang hiwalay."
+  ],
+  "Defender 2": [
+    "Isang maikli at malapad na kabalyero, kita mula sa harap, at may hawak na maitim na kalasag sa bawat gilid.",
+    "Maitim ang magkabilang gilid ng helmet, salit-salit na maliwanag at katamtaman ang kulay ng mukha, at may maitim na panangga sa baba sa ibaba ng mukha.",
+    "Ang maliliwanag na braso ay umaabot palabas mula sa mga balikat sa ibabaw ng mga kalasag.",
+    "Maliwanag ang katawan, may lilim ang dibdib, at may napakaitim na sinturon sa baywang.",
+    "Dalawang maikling maitim na binti ang nakatayo sa ibaba.",
+    "Mas malapad ang kalasag sa kanan kaysa sa nasa kaliwa."
+  ],
+  "Defender 3": [
+    "Isang maikli at malapad na kabalyero, kita mula sa harap, at may hawak na mataas at napakaitim na kalasag sa bawat gilid.",
+    "Napakaitim ang magkabilang gilid ng helmet, salit-salit na kulay ang mukha, at may napakaitim na panangga sa baba sa ibaba ng mukha.",
+    "Ang maliliwanag na braso ay umaabot palabas mula sa mga balikat sa ibabaw ng mga kalasag.",
+    "Maliwanag ang katawan, at may lilim ang dibdib.",
+    "Isang malapad at napakaitim na sinturon ang tumatawid sa baywang at kumakabit sa kalasag sa kaliwa.",
+    "Dalawang maikling maitim na binti ang nakatayo sa ibaba, at umaabot sa lupa ang dalawang kalasag."
+  ],
+  "Demon 1": [
+    "Isang napakaitim na demonyo, kita mula sa harap, nakatayo nang tuwid at nakabuka ang malalapad na pakpak sa magkabilang gilid.",
+    "Dalawang tuwid na maitim na sungay ang tumataas mula sa tuktok ng ulo nito, at may maliwanag na guhit sa pagitan ng mga ito.",
+    "Ang katawan ay makitid na maitim na haligi sa gitna.",
+    "Ang bawat pakpak ay pahakbang na tumataas sa nakaangat na dulo sa itaas at may napakaitim na gilid, at may mga panel sa loob na may lilim at maliwanag.",
+    "Dalawang manipis na maitim na binti ang nakatayo sa ibaba, at may ilang maliliit na maputlang tuldok sa tabi ng nasa kaliwa."
+  ],
+  "Dragon 1": [
+    "Isang dragon na lumilipad, at ang katawan nito ay nakahilig pababa mula sa itaas na kaliwa hanggang sa ibabang kanan.",
+    "Isang mahabang leeg ang umaabot sa maliit na ulo sa ibabang kanan, na may maitim na mata at manipis na maliwanag na tinik na tumataas sa likod nito.",
+    "Dalawang malalaking pakpak na katamtaman ang kulay ang nakabuka, isa ay tumataas sa itaas na kanan at isa ay umaabot sa kaliwa.",
+    "May napakaitim na kawit sa harap ng itaas na pakpak.",
+    "Isang manipis na binti ang nakabitin sa ilalim ng katawan.",
+    "Ang maitim na buntot ay umaabot palayo sa itaas na kaliwa, at may hanay ng maiikling tinik sa ibabaw nito."
+  ],
+  "Dwarf 1": [
+    "Isang maikli at malapad na duwende, kita mula sa harap, nakatayo at nakaunat ang mga braso sa magkabilang gilid.",
+    "Ang helmet ay may sungay na kumukurba pataas sa bawat gilid at may maliwanag na panangga sa gitna, sa pagitan ng dalawang maitim na mata.",
+    "Isang maikling balbas na katamtaman ang kulay ang nagtatapos sa dulo sa dibdib.",
+    "Napakaitim ang katawan, na may mga tali na may lilim sa mga balikat at maiitim na pad sa ibabaw ng mga ito.",
+    "Ang mga braso na may lilim ay nagtatapos sa maliliwanag na kamay.",
+    "Hawak ng kanang kamay ang napakaitim na martilyo, pahalang ang hawakan nito at nakatayo ang ulo.",
+    "Dalawang binti na may lilim ang nakatayo sa ibaba."
+  ],
+  "Dwarf 2": [
+    "Isang maikli at malapad na duwende, kita mula sa harap, nakatayo at nakaunat ang mga braso sa magkabilang gilid.",
+    "Ang helmet ay may sungay na kumukurba pataas sa bawat gilid at may maliwanag na panangga sa gitna, sa pagitan ng dalawang maitim na mata.",
+    "Isang malapad na balbas na katamtaman ang kulay ang tumatakip sa halos buong dibdib at nagtatapos sa dulo malapit sa baywang.",
+    "Napakaitim ang katawan, na may mga tali na may lilim at malalaking maitim na pad sa balikat.",
+    "Ang mga braso na may lilim ay nagtatapos sa maliliwanag na kamay.",
+    "Hawak ng kanang kamay ang napakaitim na martilyo, pahalang ang hawakan nito at nakatayo ang ulo.",
+    "Dalawang binti na may lilim ang nakatayo sa ibaba."
+  ],
+  "Dwarf 3": [
+    "Isang maikli at malapad na duwende, kita mula sa harap, nakatayo at nakaunat ang mga braso sa magkabilang gilid.",
+    "Ang helmet ay may mataas na sungay na tumataas sa bawat gilid at may maliwanag na taluktok sa ibabaw.",
+    "Isang maliwanag na panangga ang tumatakbo sa gitna, sa pagitan ng dalawang maitim na mata.",
+    "Isang malaking balbas na katamtaman ang kulay ang tumatakip sa buong dibdib at umaabot hanggang baywang.",
+    "Napakaitim ang katawan, na may mga tali na may lilim at malalaking maitim na pad sa balikat na may maliliit at mas maliwanag na dulo.",
+    "Ang mga braso na may lilim ay nagtatapos sa maliliwanag na kamay, at hawak ng kanang kamay ang mataas at napakaitim na martilyo.",
+    "Dalawang binti na may lilim ang nakatayo sa ibaba."
+  ],
+  "Elf 1": [
+    "Isang matangkad at payat na mamamana na katamtaman at maliwanag ang kulay, nakatayo nang tuwid, at may mataas na maitim na pana sa kanan.",
+    "Mahaba at makitid ang ulo at nagtatapos sa isang dulo sa ibabaw, malamang ay talukbong.",
+    "Isang maikling maitim na piraso ang nakabitin sa kaliwang gilid ng katawan, malamang ay lalagyan ng mga palaso.",
+    "Dalawang manipis na binti ang nakatayo nang magkahiwalay sa ibaba ng katawan.",
+    "Isang palaso ang umaabot mula sa dibdib hanggang sa pana.",
+    "Kasing-taas ng mamamana ang pana, at kumukurba pabalik sa kanya ang maiitim na dulo nito sa itaas at ibaba."
+  ],
+  "Elf 2": [
+    "Isang matangkad at payat na mamamana na katamtaman at maliwanag ang kulay, nakatayo nang tuwid, at may mataas na maitim na pana sa kanan.",
+    "Mahaba at makitid ang ulo at nagtatapos sa isang dulo sa ibabaw, malamang ay talukbong.",
+    "Nakabuka ang mga balikat sa magkabilang gilid sa ibaba ng ulo, at may maikling maitim na piraso na nakabitin sa kaliwang gilid ng katawan, malamang ay lalagyan ng mga palaso.",
+    "Dalawang manipis na binti ang nakatayo nang magkahiwalay sa ibaba ng katawan.",
+    "Isang palaso ang umaabot mula sa dibdib hanggang sa pana.",
+    "Maitim ang pana, at kumukurba pabalik sa mamamana ang mas maliwanag na mga dulo nito."
+  ],
+  "Elf 3": [
+    "Isang matangkad at payat na mamamana na maliwanag at maitim ang kulay, nakatayo nang tuwid, at may mataas na pana sa kanan na may mga guhit.",
+    "Mahaba, makitid, at napakaputla ang ulo at nagtatapos sa isang dulo sa ibabaw, malamang ay talukbong.",
+    "Isang maitim na piraso ang pumapaikot sa ibabang kaliwa ng katawan, malamang ay lalagyan ng mga palaso, at may maiitim na linya sa dibdib.",
+    "Dalawang maitim na binti ang nakatayo nang magkahiwalay sa ibaba ng katawan.",
+    "Isang palaso ang umaabot mula sa dibdib hanggang sa pana.",
+    "May maiitim at mas maliwanag na guhit sa buong haba ng pana, at kumukurba pabalik sa mamamana ang mas maliwanag na mga dulo nito."
+  ],
+  "Executioner 1": [
+    "Isang pigurang may talukbong, kita mula sa harap, at may hawak na mahaba at napakaitim na sandata na pahalang sa baywang niya.",
+    "Mataas at maliwanag ang talukbong, at may napakaputlang guhit sa ibabang bahagi nito kung saan makikita ang mukha.",
+    "Sa ibaba nito, maitim ang dibdib, at ang maliliwanag na braso ay umaabot palabas mula sa mga balikat.",
+    "Nakababa ang kaliwang braso sa gilid.",
+    "Ang sandata ay mahaba at mabigat na bar na umaabot pakanan, malamang ay talim, at may maikling hawakan sa ibaba ng kaliwang dulo nito.",
+    "Dalawang maitim na binti ang nagtatapos sa maliliwanag na paa, at mas maikli ang nasa kanan."
+  ],
+  "Executioner 2": [
+    "Isang pigurang may talukbong, kita mula sa harap, at may hawak na mahaba at napakaitim na sandata na pahalang sa baywang niya.",
+    "Mataas at maliwanag ang talukbong, at may napakaputlang guhit sa ibabang bahagi nito kung saan makikita ang mukha.",
+    "Sa ibaba nito, maitim ang dibdib, na may maliliwanag na braso at maiitim na panangga sa balikat sa magkabilang dulo.",
+    "Nakababa sa gilid ang kaliwang braso, at maitim ito.",
+    "Ang sandata ay napakahaba at mabigat na bar na umaabot nang malayo pakanan, malamang ay talim, at may maikling hawakan sa ibaba ng kaliwang dulo nito.",
+    "Dalawang mahabang maitim na binti ang nakatayo nang magkahiwalay sa ibaba."
+  ],
+  "Executioner 3": [
+    "Isang pigurang may talukbong, kita mula sa harap, at may hawak na mahaba at napakaitim na sandata na pahalang sa dibdib niya.",
+    "Ang mataas at maliwanag na talukbong ay lumalapad sa ibaba, at may napakaputlang guhit dito kung saan makikita ang mukha.",
+    "Sa ibaba nito, maitim ang dibdib, at may maiitim na panangga sa balikat na lumalabas sa magkabilang gilid.",
+    "Ang sandata ay mahabang bar na umaabot nang malayo pakanan, kung saan tuwid na pataas ang dulo nito, malamang ay ulo ng palakol.",
+    "Isang maikling hawakan ang nakabitin sa ibaba ng kaliwang dulo nito, sa tabi ng maliwanag na kamay.",
+    "Dalawang maitim na binti ang nakatayo nang magkahiwalay sa ibaba, at mas mahaba ang nasa kaliwa."
+  ],
+  "Frog 1": [
+    "Isang napakaliit at mababang palaka, kita mula sa harap, mas malapad kaysa mataas.",
+    "Ang katawan nito ay malapad at maitim na parisukat sa gitna.",
+    "Dalawang maliliit at maputlang mata ang nakatayo sa ibabaw ng katawan, isa malapit sa bawat sulok, na may puwang sa pagitan.",
+    "Isang binting katamtaman ang kulay ang bumababa sa bawat gilid, nagsisimula sa kalahati ng taas ng katawan at umaabot sa ibaba nito.",
+    "Bukas ang espasyo sa ilalim ng katawan, sa pagitan ng mga binti."
+  ],
+  "Garrison 1": [
+    "Isang maliit at matipunong pigura na nakaharap sa unahan sa ilalim ng malapad at bilog na helmet.",
+    "Tinatakpan ng maliwanag na helmet ang itaas na kalahati ng pigura at pinakamalapad ito sa gilid.",
+    "Dalawang maputlang parisukat ang nasa gilid ng helmet na may mas maitim na parisukat sa pagitan, at may makitid na mukha sa ibaba.",
+    "Isang maputlang tungkod ang tumatawid sa katawan nang pahilis, mula sa ibabang kaliwa ng dibdib hanggang sa kanang balikat, kung saan lumalabas ito pakanan.",
+    "Katamtaman ang kulay ng katawan, may maliit na kamay sa bawat gilid at dalawang maputlang paa sa ibaba."
+  ],
+  "Ghost 1": [
+    "Isang maliit at napakaputlang multo, mas mataas kaysa malapad, na may bilugang tuktok.",
+    "Dalawang mas maitim na parisukat na mata ang magkatabi malapit sa tuktok ng ulo nito.",
+    "Sa ibaba ng mga ito, diretsong bumababa ang katawan, saka lumalapad malapit sa ibaba.",
+    "Gula-gulanit ang ibabang gilid, na hinahati ng mga puwang sa hindi pantay na mga piraso na nakabitin.",
+    "Bahagyang may lilim ang kanang bahagi ng katawan.",
+    "Walang nakikitang braso o binti."
+  ],
+  "Gigafunghi 1": [
+    "Isang matangkad at maitim na nilalang na kabute, may mga baitang na lumalapad papunta sa ibaba.",
+    "Sa ibabaw ay may matulis na takip na may dalawang malalaking maliwanag na batik, at kumukulot ang dulo nito sa ispiral sa itaas na kanan.",
+    "Sa ibaba ng malapad na gilid ng takip ay may mas bilog na baitang na may maliwanag na batik sa bawat gilid.",
+    "Sumisikip ang gitna sa palibot ng mataas at napakaitim na butas na may gilid na mga manipis na maliwanag na linya.",
+    "Sa ibaba, lumalapad ang katawan sa malapad na tungtungan na may maliliwanag na bahagi.",
+    "Ang manipis na maiitim na ugat ay kumukulot sa ispiral sa magkabilang gilid sa ibaba, at may maiikling nakabitin."
+  ],
+  "Golem 1": [
+    "Isang malapad at mabigat na pigura, halos parisukat, nakaharap sa unahan sa dalawang maikling maitim na binti.",
+    "Isang maliit na parisukat na ulo na katamtaman ang kulay ang nasa ibabaw, may maitim na guhit sa noo at dalawang maliwanag na mata sa ibaba nito.",
+    "Malalapad na balikat na katamtaman ang kulay ang nakabuka sa magkabilang gilid ng ulo, at nagtatapos ang bawat isa sa maitim na sulok.",
+    "Napakaitim ang dibdib at tiyan.",
+    "Makakapal na maitim na braso ang nakabitin sa tabi ng katawan hanggang sa malalaki at parisukat na kamao na katamtaman ang kulay sa taas ng balakang."
+  ],
+  "Golem 2": [
+    "Isang malapad at mabigat na pigura, mas malapad kaysa mataas, nakaharap sa unahan sa dalawang maikling maitim na binti.",
+    "Isang maliit na parisukat na ulo na katamtaman ang kulay ang nasa ibabaw, may maitim na guhit sa noo at dalawang maliwanag na mata sa ibaba nito.",
+    "Malalapad na balikat ang nakabuka sa magkabilang gilid ng ulo, at may maliwanag na dulo na nakausli pataas at palabas sa dulo ng bawat isa.",
+    "Napakaitim ang dibdib at tiyan.",
+    "Makakapal na maitim na braso ang nakabitin sa tabi ng katawan hanggang sa malalaki at parisukat na kamao na katamtaman ang kulay sa taas ng balakang."
+  ],
+  "Golem 3": [
+    "Isang malapad, mabigat, at halos parisukat na pigura, nakaharap sa unahan sa dalawang manipis na maitim na binti na magkalayo.",
+    "Isang maliit na parisukat na ulo na katamtaman ang kulay ang nasa ibabaw, may maitim na guhit sa noo at dalawang maliwanag na mata sa ibaba nito.",
+    "Malalapad na balikat ang nakabuka sa magkabilang gilid ng ulo, at may malaki at may baitang na maliwanag na bahagi sa panlabas na dulo ng bawat isa.",
+    "Napakaitim ang dibdib at tiyan.",
+    "Makakapal na maitim na braso ang nakabitin hanggang sa malalaki at parisukat na kamao, na may maliwanag na guhit sa panlabas na gilid ng bawat isa."
+  ],
+  "Hound 1": [
+    "Isang maliit at maitim na aso na nakatayo nang patagilid, nakaharap sa kanan, at nakataas ang ulo.",
+    "Isang matulis na tainga ang nakatayo sa ibabaw ng ulo, at may napakaitim na mata sa ibaba nito.",
+    "Lumalabas ang nguso pakanan, at may maliwanag na bahagi sa ilalim nito.",
+    "Maikli at pantay ang katawan, at isang maikling buntot ang nakatayo sa likod, sa kaliwa.",
+    "Tatlong binti ang kita, katamtaman ang kulay na may maiitim na paa: dalawa sa ilalim ng likurang kalahati at isa sa ilalim ng dibdib."
+  ],
+  "Hound 2": [
+    "Isang mahaba, mababa, at maitim na aso na nakatayo nang patagilid at nakaharap sa kanan.",
+    "Isang mataas na matulis na tainga ang nakatayo sa likod ng ulo, at may napakaitim na mata sa harap nito.",
+    "Isang maliwanag na guhit ang pahilis na bumababa sa harap ng ulo hanggang sa nguso, at may maliwanag na bahagi sa ibaba ng mata.",
+    "Mahaba at pantay ang katawan, at may maikling buntot na nakatayo sa likod, sa kaliwa.",
+    "Apat na manipis na binting katamtaman ang kulay ang nakatayo sa ilalim nito, at tatlo sa mga ito ay may maiitim na paa."
+  ],
+  "Hound 3": [
+    "Isang mahaba, mababa, at maitim na aso na nakatayo nang patagilid at nakaharap sa kanan, at may guhit na katamtaman ang kulay sa likod nito mula buntot hanggang leeg.",
+    "Halos maliwanag ang ulo, may napakaitim na mata sa gitna at maitim na tainga na nakatayo sa likod nito.",
+    "Isang gilid na katamtaman ang kulay ang bumababa sa likod ng tainga papunta sa leeg, at may maliwanag na guhit sa tabi nito.",
+    "Isang maikling buntot na katamtaman ang kulay ang nakatayo sa likod, sa kaliwa.",
+    "Apat na manipis na binti ang nakatayo sa ilalim ng katawan, at tatlo sa mga ito ay may maiitim na paa."
+  ],
+  "Imp 1": [
+    "Isang maliit, napakaitim, at may sungay na nilalang na nakatayo nang tuwid, hawak ang mataas at maitim na poste sa kanan niya.",
+    "Ang parisukat na ulo ay nasa itaas na kaliwa, at may maikling sungay na tumataas mula sa tuktok nito.",
+    "Isang maitim na braso ang diretsong tumatawid sa ibaba ng ulo papunta sa poste.",
+    "Tumataas ang poste hanggang sa itaas, at may maikling kawit na lumalabas pakanan malapit sa itaas na dulo nito, malamang ay pitchfork o sibat.",
+    "Sa ibaba ng braso, maliwanag ang ibabang katawan, may dalawang maikling maitim na binti at malapad na maitim na paa sa ilalim, sa kaliwa."
+  ],
+  "Imp 2": [
+    "Isang maliit, napakaitim, at may sungay na nilalang na nakatayo nang tuwid, hawak ang mataas at maitim na poste sa kanan niya.",
+    "Ang parisukat na ulo ay nasa itaas na kaliwa, na may mataas at maliwanag na sungay sa kaliwang gilid nito at maikli at maliwanag na sungay sa itaas na kanan.",
+    "Isang maitim na braso ang diretsong tumatawid sa ibaba ng ulo papunta sa poste, na may maikling kawit malapit sa itaas, malamang ay pitchfork o sibat.",
+    "Sa ibaba ng braso, maliwanag ang ibabang katawan, may dalawang maikling maitim na binti at malapad na maitim na paa sa ilalim, sa kaliwa."
+  ],
+  "Imp 3": [
+    "Isang maliit, napakaitim, at may sungay na nilalang na nakatayo nang tuwid, hawak ang mataas at maitim na poste sa kanan niya.",
+    "Tatlong mataas na maliwanag na dulo ang tumataas sa itaas.",
+    "Ang unang dalawa ay mga sungay, isa sa kaliwang gilid ng parisukat na ulo at isa sa itaas na kanan nito, at ang ikatlo ay nasa tuktok ng poste.",
+    "Isang maitim na braso ang diretsong tumatawid sa ibaba ng ulo papunta sa poste, na may maikling kawit malapit sa itaas, malamang ay pitchfork o sibat.",
+    "Sa ibaba ng braso, maliwanag ang ibabang katawan, may malapad na maitim na paa sa ilalim, sa kaliwa."
+  ],
+  "Lab Rat 1": [
+    "Isang maliit, mahaba, mababa, at maliwanag na hayop na nakatayo nang patagilid at nakaharap sa kanan.",
+    "Bahagyang umuumbok ang likod nito sa gitna at dumudulas pababa papunta sa magkabilang dulo.",
+    "Sa kanang dulo, ang ulo ay may napakaitim na mata, maliwanag na tainga na nakatayo sa itaas nito, at maitim na dulo sa ilong.",
+    "Isang maikling maitim na dulo ng buntot ang lumalabas sa pinakakaliwa.",
+    "Dalawang maikling maitim na binti ang nakatayo sa ilalim ng katawan, isa malapit sa gitna at isa malapit sa harap."
+  ],
+  "Leech 1": [
+    "Isang matabang nilalang na walang binti, may mababa at bilugang katawan at bilog na bibig na nakaharap sa kanan.",
+    "Maliwanag ang itaas ng katawan at katamtaman ang kulay sa ibaba.",
+    "Isang napakaitim na gilid ang kumukurba sa likurang dulo nito sa kaliwa, at may maitim na guhit sa ilalim.",
+    "Sa kanang dulo, ang bibig ay napakaitim na hugis krus na may maputlang ngipin sa bawat isa sa apat na sulok nito."
+  ],
+  "Leech 2": [
+    "Isang matabang nilalang na walang binti, may mahaba, mababa, at bilugang katawan at bilog na bibig na nakaharap sa kanan.",
+    "Maliwanag ang itaas ng katawan at katamtaman ang kulay sa ibaba.",
+    "Isang napakaitim na gilid ang kumukurba sa likurang dulo nito sa kaliwa, at may maitim na guhit sa ilalim.",
+    "Sa kanang dulo, ang bibig ay napakaitim na hugis krus na may walong maputlang ngipin sa paligid.",
+    "May isang ngipin sa bawat sulok ng krus at isa sa dulo ng bawat braso."
+  ],
+  "Leech 3": [
+    "Isang malaki at matabang nilalang na walang binti, may mahaba, mababa, at bilugang katawan at malapad na bilog na bibig na nakaharap sa kanan.",
+    "Maliwanag ang itaas ng katawan at katamtaman ang kulay sa ibaba.",
+    "Isang napakaitim na gilid ang kumukurba sa likurang dulo nito sa kaliwa, at may maitim na guhit sa ilalim.",
+    "Sa kanang dulo, ang bibig ay malapad at napakaitim na bilog.",
+    "Pumapalibot sa gilid nito ang mga maputlang ngipin, at apat pa ang nasa loob nito na hugis parisukat, sa paligid ng gitna."
+  ],
+  "MeatTroll 1": [
+    "Isang matipunong nilalang na gawa sa hilaw na pulang laman, nakaharap sa unahan, na walang leeg at walang malinaw na mukha.",
+    "Ang ulo nito ay bilugang simboryo na diretsong bumababa sa malalapad at pahilis na balikat.",
+    "May batik-batik ang harap, may mga bahagi na maputlang pula at mga guhit na madilim na pula.",
+    "Isang manipis na braso ang nakabitin mula sa bawat balikat, nakalayo sa katawan at nagtatapos sa mas maitim na dulo.",
+    "Sa ibaba ng mga balikat, sumisikip ang katawan sa maikli at makapal na puno sa dalawang maiikling binti.",
+    "Isang mas maliwanag na pulang guhit ang bumababa sa panlabas na gilid ng bawat binti."
+  ],
+  "Mercenary 1": [
+    "Isang maliit na sundalo na nakaharap sa unahan, may parisukat na kalasag sa kaliwa at mataas at napakaitim na poste na nakatayo sa kanan, malamang ay sibat.",
+    "Ang ulo ay may maitim na tuktok, mukhang katamtaman ang kulay, at napakaitim na baba.",
+    "Maliwanag ang dibdib, at may maitim na panangga sa balikat sa kaliwa.",
+    "Umaabot ang kanang braso para hawakan ang sibat.",
+    "Katamtaman ang kulay ng kalasag, may maitim na gitna, at tinatakpan nito ang ibabang katawan sa kaliwa.",
+    "Dalawang maitim na binti ang nagtatapos sa maliliwanag na paa."
+  ],
+  "Mercenary 2": [
+    "Isang maliit na sundalo na nakaharap sa unahan, may parisukat na kalasag sa kaliwa at mataas at napakaitim na poste sa kanan, malamang ay sibat.",
+    "Ang ulo ay may mukhang katamtaman ang kulay, may maitim na helmet na tumatakip sa tuktok at kanang gilid nito, at napakaitim na baba.",
+    "Isang malaking maitim na panangga sa balikat ang tumatakip sa kaliwang balikat, at maliwanag ang dibdib.",
+    "Hawak ng kanang braso ang sibat, na tumataas sa buong taas ng sundalo.",
+    "Ang kalasag ay may maitim na gitna at maliwanag na ibabang sulok at tinatakpan nito ang ibabang katawan.",
+    "Dalawang maitim na binti ang nagtatapos sa maiitim na paa."
+  ],
+  "Mercenary 3": [
+    "Isang maliit at malapad na sundalo na nakaharap sa unahan, may parisukat na kalasag sa kaliwa at mataas at napakaitim na poste sa kanan, malamang ay sibat.",
+    "Isang napakaitim na helmet ang tumatakip sa tuktok at kanang gilid ng ulo, at nag-iiwan ng maliit na mukhang katamtaman ang kulay sa kaliwa.",
+    "Ang malalapad na maitim na panangga sa balikat ay nakabuka pakaliwa, at maliwanag ang dibdib.",
+    "Hawak ng kanang braso ang sibat, na tumataas sa buong taas ng sundalo.",
+    "Ang kalasag ay may maitim na gitna na napapalibutan ng maliliwanag na batik.",
+    "Dalawang maitim na binti ang nagtatapos sa napakaitim na paa."
+  ],
+  "Mob 1": [
+    "Isang maliit na taong maliwanag ang kulay na nakatayo nang nakaharap, at nakaunat ang magkabilang braso.",
+    "Mula sa tuktok ng ulo hanggang dibdib, katamtaman ang kulay ng kaliwang kalahati at maliwanag ang kanang kalahati.",
+    "Hawak ng kaliwang kamay nang patayo ang maikling maitim na patpat.",
+    "Hawak ng kanang kamay ang mataas na maitim na kasangkapan, na ang ulo ay piraso na katamtaman ang kulay na may maitim na dulo na nakahilig sa itaas na kaliwa.",
+    "Isang maputlang sinturon ang pahilis na tumatawid sa ibabang katawan, at dalawang binti ang nakatayo nang magkahiwalay sa ibaba."
+  ],
+  "Mob 2": [
+    "Isang maliit na taong maliwanag ang kulay na nakatayo nang nakaharap, at nakaunat ang magkabilang braso.",
+    "Maitim na buhok o maitim na takip ang tumatakip sa tuktok ng ulo.",
+    "Sa ibaba nito, hanggang dibdib, katamtaman ang kulay ng kaliwang kalahati at maliwanag ang kanang kalahati.",
+    "Hawak ng kaliwang kamay nang patayo ang maikling maitim na patpat.",
+    "Hawak ng kanang kamay ang mataas at maitim na pitchfork na nakatayo, na may dalawang tinik sa itaas.",
+    "Isang maputlang sinturon ang pahilis na tumatawid sa ibabang katawan, at dalawang binti ang nakatayo nang magkahiwalay sa ibaba."
+  ],
+  "Mob 3": [
+    "Isang maliit na taong maliwanag ang kulay na nakatayo nang nakaharap, at may hawak na mataas na kasangkapan nang patayo sa bawat kamay.",
+    "Maitim na buhok o maitim na takip ang tumatakip sa tuktok ng ulo, at sa ibaba nito, katamtaman ang kulay ng kaliwang kalahati at maliwanag ang kanang kalahati.",
+    "Hawak ng kaliwang kamay ang maitim na patpat na may piraso sa itaas na katamtaman ang kulay at maitim na dulo na nakahilig sa itaas na kaliwa, malamang ay asarol o palakol.",
+    "Hawak ng kanang kamay ang mataas at maitim na pitchfork na may dalawang tinik.",
+    "Isang maputlang sinturon ang pahilis na tumatawid sa ibabang katawan, at dalawang binti ang nakatayo nang magkahiwalay sa ibaba."
+  ],
+  "Ogre 1": [
+    "Isang malaki at mabigat na halimaw na may malapad at napakaitim na katawan at maliit na ulong katamtaman ang kulay, nakaharap sa unahan.",
+    "Ang ulo ay may dalawang maitim na mata, maliwanag na ilong sa pagitan ng mga ito, maitim na bibig sa ibaba, at maitim na batik sa tuktok.",
+    "May maliit na matulis na tainga sa bawat gilid.",
+    "Malapad na nakabuka ang maiitim na balikat, at ang maiikli at makakapal na braso ay diretsong lumalabas sa taas ng dibdib, napakaitim sa ibabaw at maitim sa ilalim.",
+    "Nakatayo ang katawan sa dalawang manipis na maitim na binti sa magkabilang panlabas na gilid."
+  ],
+  "Ogre 2": [
+    "Isang malaki at matangkad na halimaw na may malapad at napakaitim na katawan at maliit na ulong katamtaman ang kulay, nakaharap sa unahan.",
+    "Ang ulo ay may dalawang maitim na mata, mahabang maliwanag na ilong sa pagitan ng mga ito, maitim na bibig sa ibaba, at maitim na batik sa tuktok.",
+    "May maliit na matulis na tainga sa bawat gilid.",
+    "Malapad na nakabuka ang maiitim na balikat, at ang makakapal na braso ay lumalabas sa magkabilang gilid.",
+    "Napakaitim ang bawat braso sa itaas at maitim sa ibaba, at may kamaong katamtaman ang kulay na nakabitin sa dulo nito.",
+    "Nakatayo ang katawan sa dalawang manipis na maitim na binti sa magkabilang panlabas na gilid."
+  ],
+  "Ogre 3": [
+    "Isang malaki at malapad na halimaw na may malapad at napakaitim na katawan at ulong katamtaman ang kulay, nakaharap sa unahan.",
+    "Ang ulo ay may dalawang maitim na mata, malapad na maliwanag na ilong sa pagitan ng mga ito, maitim na bibig sa ibaba, at malapad na panga.",
+    "May maliit na matulis na tainga sa bawat gilid.",
+    "Malapad na nakabuka ang maiitim na balikat, at nagtatapos ang bawat isa sa mas maliwanag na dulo.",
+    "Ang makakapal na braso ay lumalabas sa magkabilang gilid, napakaitim sa itaas at maitim sa ibaba, bawat isa ay may malaking kamaong katamtaman ang kulay.",
+    "Nakatayo ang katawan sa dalawang manipis na maitim na binti sa magkabilang panlabas na gilid."
+  ],
+  "Orbiter 1": [
+    "Isang napakaliit na pigurang nakatayo nang tuwid, nakataas ang magkabilang kamay, at may maikling bar na nakalutang sa bawat gilid.",
+    "Ang ulo nito ay maliit at maliwanag na parisukat na may maitim na guhit sa gitna.",
+    "Sa ibaba ng ulo, isang napakaitim na kamay ang nakaturo pataas sa bawat gilid, na may puwang sa pagitan.",
+    "Napakaitim ang katawan sa ilalim ng mga kamay, na may maliwanag na dulo sa bawat gilid at maliwanag na ibabang gilid.",
+    "Dalawang parisukat na maitim na paa ang nakatayo nang magkahiwalay sa ibaba, hindi nakakabit sa katawan.",
+    "Ang dalawang makitid na maitim na bar ay nakalutang sa taas ng ibabang katawan, hindi dumadampi dito."
+  ],
+  "Orbiter 2": [
+    "Isang napakaliit na pigurang nakatayo nang tuwid, nakataas ang magkabilang kamay, at may maitim na bar na nakalutang sa bawat gilid.",
+    "Ang ulo nito ay maliit at maliwanag na parisukat na may napakaitim na guhit sa gitna.",
+    "Sa ibaba ng ulo, isang napakaitim na kamay ang nakaturo pataas sa bawat gilid, na may puwang sa pagitan.",
+    "Napakaitim ang katawan sa ilalim ng mga kamay, na may maitim na dulo sa bawat gilid at maitim na ibabang gilid.",
+    "Dalawang parisukat na maitim na paa ang nakatayo nang magkahiwalay sa ibaba.",
+    "Maikli ang bar sa kaliwa, at ang nasa kanan ay umaabot sa itaas ng katawan."
+  ],
+  "Orbiter 3": [
+    "Isang napakaliit na pigurang nakatayo nang tuwid, maitim ang mga kulay, nakataas ang magkabilang kamay, at may bar na nakalutang sa bawat gilid.",
+    "Ang ulo nito ay napakaitim na parisukat na may maliit na bingaw na katamtaman ang kulay sa gitna ng itaas.",
+    "Sa ibaba ng ulo, isang napakaitim na kamay ang nakaturo pataas sa bawat gilid, na may puwang sa pagitan.",
+    "Napakaitim ang katawan sa ilalim ng mga kamay, na may maiitim na dulo at maitim na ibabang gilid.",
+    "Dalawang parisukat na paa ang nakatayo nang magkahiwalay sa ibaba, maitim sa itaas at napakaitim sa ilalim.",
+    "Maikli ang bar sa kaliwa, at ang mas mataas na bar sa kanan ay may napakaitim na tuktok."
+  ],
+  "Paladin 1": [
+    "Isang maliit na kabalyerong may baluti, nakaharap sa kanan sa likod ng mataas na kalasag.",
+    "Payak at maliwanag ang ulo nito, walang mukha.",
+    "Isang maitim na panangga sa balikat ang tumatakip sa kaliwang balikat at pahakbang na bumababa papunta sa likod.",
+    "Maliwanag ang katawan, na may gilid na katamtaman ang kulay sa kaliwa.",
+    "Tinatakpan ng kalasag ang kanang bahagi, na may gilid na katamtaman ang kulay, maliwanag na harap, at baitang sa itaas na kaliwa nito.",
+    "Isang mahaba at maitim na espada, hawak nang pahalang, ang tumatawid sa ibabang katawan mula sa kaliwang gilid hanggang sa kalasag.",
+    "Sa ibaba ay may maliit na paa at mas malapad na paa."
+  ],
+  "Paladin 2": [
+    "Isang maliit na kabalyerong may baluti, nakaharap sa kanan sa likod ng mataas na kalasag.",
+    "Ang ulo ay maitim na helmet na may maliwanag na butas sa ibabang harap nito.",
+    "Isang maitim na guhit ang bumababa mula sa helmet sa kaliwang gilid hanggang sa baywang.",
+    "Maliwanag ang katawan, na may kaliwang gilid na katamtaman ang kulay.",
+    "Tinatakpan ng kalasag ang kanang bahagi, na may gilid na katamtaman ang kulay, maliwanag na harap, at baitang sa itaas na kaliwa nito.",
+    "Isang mahaba at maitim na espada, hawak nang pahalang, ang tumatawid sa ibabang katawan hanggang sa kalasag.",
+    "Sa ibaba ay may maliit na paa at mas malapad na paa."
+  ],
+  "Paladin 3": [
+    "Isang maliit na kabalyerong may baluti, nakaharap sa kanan sa likod ng mataas na kalasag.",
+    "Ang ulo ay mataas na maitim na helmet na may napakaitim na parisukat na siwang malapit sa harap nito.",
+    "Isang maitim na guhit ang bumababa sa kaliwang gilid ng katawan.",
+    "Maliwanag ang katawan, na may kaliwang gilid na katamtaman ang kulay.",
+    "Tinatakpan ng kalasag ang kanang bahagi, na may gilid na katamtaman ang kulay, maliwanag na harap, at baitang sa itaas na kaliwa nito.",
+    "Isang mahaba at maitim na espada, hawak nang pahalang, ang tumatawid sa ibabang katawan at lumalabas sa likod.",
+    "Sa ibaba ay may maliit na paa at mas malapad na paa."
+  ],
+  "Raptor 1": [
+    "Isang maliit na reptilyang may dalawang paa na tumatakbo pakanan, at nakahilig pataas ang katawan nito mula buntot hanggang ulo.",
+    "Ang ulo, sa itaas na kanan, ay mahaba at mababa, na may maitim na mata malapit sa harap.",
+    "Isang maitim na guhit ang tumatakbo sa itaas ng leeg at itaas na likod.",
+    "Katamtaman ang kulay ng katawan, na may maliit na maliwanag na braso na umaabot pasulong sa ilalim ng leeg.",
+    "Isang mahabang buntot ang lumiliit pababa sa kaliwa, maputla sa dulo.",
+    "Dalawang manipis na maitim na binti ang lumalabas sa ibaba, isa ay nakabaluktot pabalik at isa ay humahakbang pasulong."
+  ],
+  "Raptor 2": [
+    "Isang maliit na reptilyang may dalawang paa na tumatakbo pakanan, at nakahilig pataas ang katawan nito mula buntot hanggang ulo.",
+    "Isang maitim na taluktok na may dalawang bloke ang nasa ibabaw ng ulo, na may maitim na mata malapit sa harap.",
+    "Isang malapad na maitim na guhit ang tumatakbo sa itaas ng leeg at likod.",
+    "Ang katawang katamtaman ang kulay ay may maliit na maliwanag na braso sa ilalim ng leeg at maitim na bahagi sa dibdib.",
+    "Isang mahabang buntot ang lumiliit pababa sa kaliwa, maputla sa dulo.",
+    "Dalawang mahaba at manipis na maitim na binti ang umaabot pabalik at humahakbang pasulong."
+  ],
+  "Raptor 3": [
+    "Isang maliit na reptilyang may dalawang paa na tumatakbo pakanan, at nakahilig pataas ang katawan nito mula buntot hanggang ulo.",
+    "Isang maitim na taluktok na may dalawang bloke ang nasa ibabaw ng ulo.",
+    "Ang nguso ay may maitim na dulo at maitim na mata, at ang maitim na ibabang panga ay may isang maputlang bloke.",
+    "Ang mga maitim na guhit ay pahilis na tumatawid sa leeg at likod.",
+    "Isang maliwanag na braso ang umaabot pasulong sa ilalim ng leeg.",
+    "Isang mahabang buntot ang lumiliit pababa sa kaliwa, maputla sa dulo.",
+    "Dalawang makapal na binti, maliwanag sa harap at maitim sa likod, ang umaabot pabalik at humahakbang pasulong."
+  ],
+  "Replicator 1": [
+    "Isang maliit at parisukat ang hubog na pigura na nakatayo nang tuwid at nakaunat ang mga braso sa magkabilang gilid.",
+    "Salit-salit ang kulay ng parisukat nitong ulo, na may maliliwanag na sulok, maitim na parisukat sa gitna ng bawat gilid, at maliwanag na gitna.",
+    "Ang katawan ay may mga patayong guhit na maitim at napakaitim, at ang dalawang panlabas na guhit ay patuloy na bumababa bilang mga binti.",
+    "Isang maikli at napakaitim na braso ang lumalabas sa kaliwa.",
+    "Sa kanan, isang napakaitim na braso ang umaabot sa maitim na kamay sa dulo nito.",
+    "Ang dalawang maitim na binti ay nakatayo nang magkahiwalay."
+  ],
+  "Replicator 2": [
+    "Isang maliit at parisukat ang hubog na pigura na nakatayo nang tuwid at nakaunat ang mga braso sa magkabilang gilid.",
+    "Salit-salit ang kulay ng parisukat nitong ulo, na may maliliwanag na sulok, maitim na parisukat sa gitna ng bawat gilid, at maliwanag na gitna.",
+    "Ang malapad na katawan ay may mga patayong guhit na maitim at napakaitim, at ang dalawang panlabas na guhit ay patuloy na bumababa bilang mga binti.",
+    "Isang napakaitim na braso, dalawang parisukat ang taas, ang lumalabas sa kaliwa.",
+    "Sa kanan, isang maikling maitim na braso ang nakaturo palabas, at may maitim na kamay na nakabitin sa ibaba kung saan ito dumudugtong sa katawan."
+  ],
+  "Replicator 3": [
+    "Isang maliit at parisukat ang hubog na pigura na nakatayo nang tuwid.",
+    "Ang parisukat nitong ulo ay may maliliwanag na sulok at maliwanag na gitna, at tinatawid ng maitim na tanda ng plus.",
+    "Ang mga braso ng plus ay lumalabas sa labas ng ulo, isang parisukat pataas at isang parisukat palabas sa bawat gilid.",
+    "Ang malapad at mataas na katawan ay may mga patayong guhit na maitim at napakaitim, at ang dalawang panlabas na guhit ay patuloy na bumababa bilang mga binti.",
+    "Sa kanan, isang maikling maitim na braso ang nakaturo palabas, at may maitim na kamay na nakabitin sa ibaba kung saan ito dumudugtong sa katawan."
+  ],
+  "Scapegoat 1": [
+    "Isang maliit na hayop na may apat na paa at mahaba at mababang katawan, naglalakad pakanan.",
+    "Ang ulo ay tumataas sa maikling leeg sa kanang dulo, na may maitim na mata at maputlang bahagi sa ibabang harap ng mukha.",
+    "Isang patag na sungay ang diretsong umaabot pabalik mula sa tuktok ng ulo.",
+    "Katamtaman ang kulay ng likod at maputla ang tiyan.",
+    "Ang likurang binti ay nakahilig palabas sa likod at ang isang gitnang binti ay bumababa, parehong may maitim na kuko, at ang dalawa pa ay maiitim na maiikling piraso."
+  ],
+  "Scapegoat 2": [
+    "Isang maliit na hayop na may apat na paa at mahaba at mababang katawan, naglalakad pakanan.",
+    "Ang ulo ay tumataas sa maikling leeg sa kanang dulo, na may maitim na mata at maputlang bahagi sa ibabang harap nito.",
+    "Isang sungay ang umaabot pabalik mula sa ulo at nagtatapos sa maliit na dulong nakataas.",
+    "Ang likod ay tumataas sa mababang umbok, katamtaman ang kulay at may mas maliwanag na mga bahagi, at maputla ang tiyan.",
+    "Ang likurang binti ay nakahilig palabas sa likod at ang isang gitnang binti ay bumababa, parehong may maitim na kuko, at ang dalawa pa ay maiitim na maiikling piraso."
+  ],
+  "Scapegoat 3": [
+    "Isang maliit na hayop na may apat na paa at mahaba at patag na katawan, naglalakad pakanan.",
+    "Ang ulo sa kanang dulo ay may maitim na mata at maputlang bahagi sa ibaba nito.",
+    "Isang mahabang maliwanag na sungay ang umaabot pabalik mula sa ulo at pataas ang liko ng dulo.",
+    "Isang maliit na maputlang bloke ang nasa unahan at ibaba lang ng baba.",
+    "Katamtaman ang kulay ng likod na may mas maliwanag na mga bahagi, at maputla ang tiyan.",
+    "Ang likurang binti ay nakahilig palabas sa likod at ang isang gitnang binti ay bumababa, parehong may maitim na kuko, at ang dalawa pa ay maiitim na maiikling piraso."
+  ],
+  "Shaman 1": [
+    "Isang maliit na pigurang may balabal at mataas na matulis na talukbong, nakataas ang isang braso sa kanan.",
+    "Maputla ang talukbong, may makitid na maitim na butas sa harap nito at bahaging katamtaman ang kulay sa dibdib sa ibaba.",
+    "Maliwanag ang balabal sa kanan at maputla sa kaliwa, kung saan lumalapad ito nang pahakbang hanggang sa malapad na laylayan.",
+    "Isang maitim na guhit ang tumatawid sa ibabang balabal.",
+    "Isang maitim na braso ang lumalabas mula sa kanang gilid at bumabaluktot paitaas."
+  ],
+  "Shaman 2": [
+    "Isang maliit na pigurang may balabal at mataas na matulis na talukbong, nakataas ang isang braso sa kanan.",
+    "Dalawang maliliit na maitim na parisukat ang nakalutang sa itaas, isa sa bawat gilid ng dulo ng talukbong.",
+    "Maputla ang talukbong, may makitid na maitim na butas sa harap nito at bahaging katamtaman ang kulay sa dibdib.",
+    "Maliwanag ang balabal sa kanan at maputla sa kaliwa, kung saan lumalapad ito nang pahakbang hanggang sa mahabang laylayan.",
+    "Isang maitim na guhit ang tumatawid sa ibabang balabal.",
+    "Isang maitim na braso ang lumalabas mula sa kanang gilid at bumabaluktot paitaas."
+  ],
+  "Shaman 3": [
+    "Isang maliit na pigurang may balabal at mataas na matulis na talukbong, nakataas ang isang braso sa kanan.",
+    "Isang maliit na maitim na piraso na hugis L ang nasa bawat gilid ng dulo ng talukbong, hindi dumadampi rito, at nakaharap palabas ang paa nito.",
+    "Maputla ang talukbong, may makitid na maitim na butas sa harap nito at bahaging katamtaman ang kulay sa dibdib.",
+    "Maliwanag ang balabal sa kanan at maputla sa kaliwa, at humahaba nang pahakbang hanggang sa mahabang laylayan.",
+    "Isang maitim na sinturon ang tumatawid sa ibabang balabal.",
+    "Isang maitim na braso ang lumalabas mula sa kanang gilid at bumabaluktot paitaas."
+  ],
+  "Skeleton 1": [
+    "Mukhang isang napakaliit na kalansay na nakatayo nang nakaharap, gawa sa magkakahiwalay na maliliwanag at maputlang buto na may mga puwang sa pagitan.",
+    "Ang bungo ay malapad na maliwanag na bar sa itaas, na may maputlang parisukat sa ilalim ng gitna nito, malamang ay panga.",
+    "Sa ibaba, dalawang maliwanag na parisukat ang magkatabi bilang mga balikat, at may isang parisukat sa ilalim ng puwang para sa gulugod.",
+    "Isang malapad na maputlang bar ang tumatawid sa gitna, malamang ay balakang.",
+    "Sa ilalim nito, may maliwanag na parisukat na nakabitin sa gitna, at maliwanag na kamay sa bawat gilid.",
+    "Dalawang maputlang paa ang nakatayo nang magkahiwalay sa ibaba."
+  ],
+  "Slime 1": [
+    "Isang mababa at payak na slime na may bilugang tuktok at patag na ilalim, mas malapad kaysa mataas.",
+    "Wala itong mukha o mga paa.",
+    "Ang katawan ay iisang katamtamang kulay, tumataas nang pahakbang mula sa malapad na gitna hanggang sa makitid na tuktok.",
+    "Isang maliwanag na gilid ang bumababa sa itaas na kanang bahagi nito.",
+    "Putol ang mga ibabang sulok, kaya mas makitid nang kaunti ang ilalim kaysa sa gitna."
+  ],
+  "SmallSlime 1": [
+    "Isang maliit at payak na slime na may simboryong tuktok at patag na ilalim, mas malapad kaysa mataas.",
+    "Wala itong mukha o mga paa.",
+    "Ang katawan ay iisang katamtamang kulay, sumisikip nang pahakbang hanggang sa maikli at makitid na tuktok.",
+    "Isang maliwanag na gilid ang bumababa sa itaas na kanang bahagi nito.",
+    "Putol ang mga ibabang sulok, kaya mas makitid nang kaunti ang ilalim kaysa sa gitna."
+  ],
+  "Soldier 1": [
+    "Isang napakaliit na sundalong nakatayo nang tuwid, at may mahabang sandata sa tabi niya sa kanan, malamang ay sibat.",
+    "Payak at katamtaman ang kulay ng ulo, walang mukha, sa ibabaw ng mas malapad na katawan.",
+    "Dalawang maitim na binti ang nakatayo sa maputlang mga paa.",
+    "Hindi dumadampi sa sundalo ang sibat.",
+    "Nakatayo ito nang tuwid sa ibabang dulo, saka nakahilig pataas pakanan, at kapantay ng tuktok ng ulo ang dulo nito."
+  ],
+  "Soldier 2": [
+    "Isang napakaliit na sundalong nakatayo nang tuwid at nakaharap sa kanan, at may mahabang sandata sa tabi niya sa kanan, malamang ay sibat.",
+    "Isang maputlang taluktok ang nakahiga sa ibabaw ng ulo, papunta sa likod.",
+    "Katamtaman ang kulay ng ulo, na may maitim na tuldok sa ibabang harap.",
+    "Isang maliwanag na guhit ang tumatawid sa itaas na katawan, malamang ay braso.",
+    "Dalawang maitim na binti ang nakatayo sa maputlang mga paa.",
+    "Nakatayo nang tuwid ang sibat sa ibabang dulo, saka nakahilig pataas pakanan, at kapantay ng ulo ang dulo nito."
+  ],
+  "Soldier 3": [
+    "Isang napakaliit na sundalong nakatayo nang tuwid at nakaharap sa kanan, at may mahabang sandata sa tabi niya sa kanan, malamang ay sibat.",
+    "Isang maputlang pluma ang tumataas mula sa tuktok ng ulo at umaabot pabalik sa itaas na kaliwa nang paliko-liko.",
+    "Katamtaman ang kulay ng ulo, na may maitim na tuldok sa ibabang harap.",
+    "Isang maliwanag na guhit ang tumatawid sa itaas na katawan, malamang ay braso.",
+    "Dalawang maitim na binti ang nakatayo sa maputlang mga paa.",
+    "Nakatayo nang tuwid ang sibat sa ibabang dulo, saka nakahilig pataas pakanan, at may maputlang gilid sa nakahilig na bahagi."
+  ],
+  "Thief 1": [
+    "Isang maliit na pigurang nakayuko, magkahiwalay ang mga binti, na mukhang may dalawang maputlang punyal, isa sa bawat kamay.",
+    "Payak at maliwanag ang ulo nito, sa itaas na kanan, walang mukha.",
+    "Isang maitim na katawan ang nakakuba sa likod at ibaba ng ulo.",
+    "Ang kaliwang braso ay umaabot sa kaliwa, at ang punyal nito ay diretsong nakaturo pataas sa itaas lang at lampas ng kamay.",
+    "Ang kanang braso ay nakaunat nang pahalang, at ang punyal nito ay diretsong nakabitin pababa mula sa kamay.",
+    "Dalawang manipis na binti ang nakatayo nang magkahiwalay sa ibaba, na may maputlang mga paa."
+  ],
+  "Thief 2": [
+    "Isang maliit na pigurang nakayuko, magkahiwalay ang mga binti, na mukhang may dalawang maputlang punyal, isa sa bawat kamay.",
+    "Ang ulo ay nasa itaas na kanan, maliwanag sa ibabaw, na may maitim na maskara na tumatakip sa ibabang harap.",
+    "Isang maitim na katawan ang nakakuba sa likod at ibaba ng ulo.",
+    "Ang kaliwang braso ay umaabot sa kaliwa, at ang punyal nito ay diretsong nakaturo pataas sa itaas lang at lampas ng kamay.",
+    "Ang kanang braso ay nakaunat nang pahalang, at ang punyal nito ay diretsong nakabitin pababa mula sa kamay.",
+    "Dalawang manipis na maitim na binti ang nakatayo nang magkahiwalay sa ibaba, na may maputlang mga paa."
+  ],
+  "Thief 3": [
+    "Isang maliit na pigurang nakatayo nang tuwid, magkahiwalay ang mga binti, na mukhang may dalawang maputlang punyal, isa sa bawat kamay.",
+    "Ang ulo ay may maitim na takip sa ibabaw, maliwanag na mukha sa ibaba nito, at maitim na maskara sa ibabang bahagi ng mukha.",
+    "Isang maputlang tali ang pahilis na tumatawid sa maitim na dibdib.",
+    "Ang kaliwang braso ay umaabot palabas, at ang punyal nito ay diretsong nakaturo pataas sa itaas lang at lampas ng kamay.",
+    "Ang kanang braso ay nakaunat nang pahalang, at ang punyal nito ay diretsong nakabitin pababa mula sa kamay.",
+    "Dalawang mahabang maitim na binti ang nakatayo nang magkahiwalay sa ibaba."
+  ],
+  "Trapper 1": [
+    "Isang maliit na pigurang nakatayo, kita mula sa harap, nakababa ang mga nakaunat na kamay at magkalayo ang mga binti.",
+    "Isang maitim na matulis na sumbrero ang nasa ulo, at tumataas ang dulo nito sa kaliwa.",
+    "Sa ibaba ng sumbrero ay maliwanag na mukha, bahagyang mas may lilim ang kanang kalahati.",
+    "Isang malapad na maitim na guhit ang tumatawid sa mga balikat.",
+    "Sa ilalim nito, ang maliwanag na katawan ay may maliwanag na kamay sa bawat gilid, na may puwang sa pagitan.",
+    "Dalawang binting katamtaman ang kulay ang nakatayo nang magkahiwalay at umaabot sa ibaba."
+  ],
+  "Trapper 2": [
+    "Isang maliit na pigurang nakatayo, kita mula sa harap, nakababa ang mga nakaunat na kamay at magkalayo ang mga binti.",
+    "Isang maitim na matulis na sumbrero ang nasa ulo, at tumataas ang dulo nito sa kaliwa.",
+    "Bumababa ang sumbrero sa kaliwang kalahati ng mukha, at ang kanang kalahati lang na katamtaman ang kulay ang kita.",
+    "Isang malapad na maitim na guhit ang tumatawid sa mga balikat.",
+    "Sa ilalim nito, ang maliwanag na katawan ay may maitim na kamay sa bawat gilid, na may puwang sa pagitan.",
+    "Dalawang binting katamtaman ang kulay ang nagtatapos sa maiitim na bota."
+  ],
+  "Trapper 3": [
+    "Isang maliit na pigurang nakatayo sa malalim at maitim na mga kulay, kita mula sa harap, nakababa ang mga nakaunat na kamay at magkalayo ang mga binti.",
+    "Isang napakaitim na matulis na sumbrero ang nasa ulo, at tumataas ang dulo nito sa kaliwa.",
+    "Sa ibaba ng sumbrero, maitim ang kaliwang kalahati ng mukha at katamtaman ang kulay ng kanan.",
+    "Isang malapad at napakaitim na guhit ang tumatawid sa mga balikat.",
+    "Sa ilalim nito, ang maitim na katawan ay may maitim na kamay sa bawat gilid, na may puwang sa pagitan.",
+    "Dalawang binting katamtaman ang kulay ang nagtatapos sa maiitim na bota."
+  ],
+  "Walls 1": [
+    "Isang patayo at napakaitim na bagay na kulay maroon, hugis itlog na may matulis na tuktok.",
+    "Malapit sa tuktok ay may bilugang bahaging mainit na kulay-abo na may mas maitim na kulay-abong mga gilid.",
+    "Mula sa ilalim ng bahaging iyon, isang manipis na maitim na kulay-abong guhit ang bumababa halos hanggang sa ibabang gilid.",
+    "Isang mas malapad na maitim na kulay-abong bahagi ang kumakalat sa kaliwa ng guhit, na may dalawang maliliit at mas maliwanag na kulay-abong tuldok sa kaliwang gilid nito.",
+    "Ang kanang kalahati ng bagay ay payak na madilim na maroon."
+  ],
+  "Walls 2": [
+    "Isang patayo at napakaitim na bagay na kulay maroon, matangkad, may tuwid na mga gilid at bilugang tuktok at ilalim.",
+    "Malapit sa tuktok ay may krus na mainit na kulay-abo, na may mas maitim na kulay-abong gilid ang mga braso nito.",
+    "Sa kaliwang kalahati, may hanay ng tatlong maitim na kulay-abong baitang, isa sa ilalim ng isa.",
+    "Bumababa ang bawat baitang mula sa itaas na kaliwang bahagi nito hanggang sa ibabang kanang bahagi.",
+    "Ang kanang kalahati ng bagay ay payak na madilim na maroon."
+  ],
+  "Walls 3": [
+    "Isang patayo at napakaitim na bagay na kulay maroon, matangkad at makitid, may tuwid na mga gilid at bilugang tuktok at ilalim.",
+    "Sa buong itaas ay may malapad na bahaging mainit na kulay-abo, na may maitim na kulay-abong itaas na mga sulok at maputlang kulay-abong may bahid ng rosas sa ibabang mga sulok.",
+    "Dalawang parisukat na maputlang kulay-abong may bahid ng rosas ang nakabitin sa ibabang gilid nito.",
+    "Sa kaliwang kalahati, may hanay ng tatlong magkakaibang pares ng parisukat, ang isa ay maputlang kulay-abong may bahid ng rosas at ang isa ay madilim na kulay-abo, pahakbang na bumababa pakanan.",
+    "Ang kanang kalahati ng bagay ay payak na madilim na maroon."
+  ],
+  "Warlock 1": [
+    "Isang maliit na pigurang nakatayo, kita mula sa harap, at may hawak na mataas na tungkod na katamtaman ang kulay sa kanan.",
+    "Isang maliit na takip na katamtaman ang kulay ang nasa ulo, na may maitim na guhit sa ilalim nito.",
+    "Ang mukha ay may maitim na bahagi sa kaliwang gilid at maitim na baba.",
+    "Isang braso ng katawan na katamtaman ang kulay ang bumababa sa kaliwa.",
+    "Ang isa ay nakaunat nang diretso papunta sa tungkod, na nakatayo mula sa taas ng ulo halos hanggang sa lupa.",
+    "Ang mga maitim na binti ay magkahiwalay sa loob ng maliwanag na laylayan na lumalapad sa ibaba."
+  ],
+  "Warlock 2": [
+    "Isang maliit na pigurang nakatayo, kita mula sa harap, at may hawak na mataas na tungkod na katamtaman ang kulay sa kanan.",
+    "Ang sumbrero ay may malapad at patag na tuktok sa ibabaw ng mas makitid na korona.",
+    "Sa ilalim nito, maitim ang mukha.",
+    "Isang braso ng katawan na katamtaman ang kulay ang bumababa sa kaliwa, at may maliit na maliwanag na parisukat na kumikinang sa kamay nito.",
+    "Ang isa ay nakaunat nang diretso papunta sa tungkod, na may maliwanag na dulo at umaabot halos hanggang sa lupa.",
+    "Ang mga maitim na binti ay magkahiwalay sa loob ng maliwanag na laylayan na lumalapad sa ibaba."
+  ],
+  "Warlock 3": [
+    "Isang maliit na pigurang nakatayo, kita mula sa harap, at may hawak na mataas na tungkod sa kanan.",
+    "Isang maliwanag at maputlang arko ang kumukurba sa ibabaw ng ulong katamtaman ang kulay, at bumababa ang dalawang gilid nito sa tabi ng ulo.",
+    "Maitim ang mukha at baba sa ibaba.",
+    "Isang braso ng katawan ang bumababa sa kaliwa at may hawak na maliit at maliwanag na kislap, tatlong maputlang parisukat na paliko-liko ang ayos.",
+    "Ang isa ay nakaunat nang diretso papunta sa tungkod, na maliwanag sa itaas na dulo at katamtaman ang kulay sa ibaba.",
+    "Ang mga maitim na binti ay magkahiwalay sa loob ng maliwanag na laylayan sa ibaba."
+  ],
+  "Warlord 1": [
+    "Isang sakay sa isang hayop na may apat na paa na tumatakbo nang mabilis, nakaharap sa kanan.",
+    "Ang sakay, sa likod, ay may patag at napakaitim na takip sa ulong katamtaman ang kulay.",
+    "Isang braso ang tumataas sa itaas na kaliwa, at isang maitim na binti ang nakabitin.",
+    "Mahaba at pantay ang katawan ng hayop na katamtaman ang kulay.",
+    "Ang ulo nito ay tumataas sa itaas na kanan, na may maiitim na gilid sa harap at likod at maliwanag na tainga sa ibabaw.",
+    "Isang maputlang buntot ang nakahilig pababa sa ibabang kaliwa.",
+    "Apat na maitim na binti ang nakabuka sa ibaba."
+  ],
+  "Warlord 2": [
+    "Isang sakay sa isang hayop na may apat na paa na tumatakbo nang mabilis, nakaharap sa kanan.",
+    "Ang sakay, sa likod, ay may napakaitim na matulis na takip sa ulong katamtaman ang kulay.",
+    "Isang napakaitim na guhit ang tumatakbo mula sa mukha pababa sa dibdib.",
+    "Isang braso ang tumataas sa itaas na kaliwa, at isang maitim na binti ang nakabitin.",
+    "Mahaba at pantay ang katawan ng hayop.",
+    "Maitim ang ulo nito sa itaas na kanan, na may maliwanag na tainga at ilong na katamtaman ang kulay.",
+    "Isang maputlang buntot ang nakahilig pababa sa ibabang kaliwa.",
+    "Apat na maitim na binti ang nakabuka sa ibaba."
+  ],
+  "Warlord 3": [
+    "Isang sakay sa isang hayop na may apat na paa na tumatakbo nang mabilis, nakaharap sa kanan.",
+    "Ang sakay, sa likod, ay nakasuot ng napakaitim na matulis na takip na tumatakip sa kaliwang bahagi ng ulo at nag-iiwan ng maliwanag na mukha.",
+    "Isang napakaitim na braso ang umaabot sa itaas na kaliwa, at isang maitim na binti ang nakabitin.",
+    "Mahaba at pantay ang katawan ng hayop.",
+    "Maitim ang ulo nito sa itaas na kanan, na may maliwanag na tainga at ilong na katamtaman ang kulay.",
+    "Isang maputlang buntot ang nakahilig pababa sa ibabang kaliwa.",
+    "Apat na maitim na binti ang nakabuka sa ibaba."
+  ],
+  "Warlord 4": [
+    "Isang sakay sa isang hayop na may apat na paa na tumatakbo nang mabilis, nakaharap sa kanan.",
+    "Ang sakay, sa likod, ay nakasuot ng napakaitim na helmet na may maikling taluktok, at ang mga gilid nito ay nakapalibot sa maliit na maliwanag na mukha.",
+    "Isang napakaitim na braso ang nakabaluktot na nakataas nang tuwid ang bisig, at isang maitim na binti ang nakabitin.",
+    "Mahaba at pantay ang katawan ng hayop.",
+    "Maitim ang ulo nito sa itaas na kanan, na may maliwanag na gilid sa itaas at harap.",
+    "Isang maputlang buntot ang nakahilig pababa sa ibabang kaliwa.",
+    "Apat na maitim na binti ang nakabuka sa ibaba."
+  ],
+  "Warper 1": [
+    "Isang payat na pigurang nakatayo, kita mula sa harap, na may maitim na sumbrero, malalapad na maitim na balikat, at mahabang katawan.",
+    "Ang sumbrero ay may maikli at parisukat na korona at malapad na labi.",
+    "Sa ibaba nito ay maliwanag na mukha, na may maitim na guhit sa baba.",
+    "Ang malalapad na maitim na balikat ay nakabuka sa magkabilang gilid ng dibdib na katamtaman ang kulay.",
+    "Isang maikling maitim na braso ang nakabitin sa ilalim ng bawat balikat, at isang maliit na maitim na kamay ang nasa mas malayo sa bawat gilid.",
+    "Isang payak na haliging katamtaman ang kulay ang tumatakbo mula sa dibdib hanggang sa ibaba, walang magkahiwalay na binti."
+  ],
+  "Warper 2": [
+    "Isang payat na pigurang nakatayo, kita mula sa harap, na may mataas na maitim na sumbrero, malalapad na maitim na balikat, at mahabang katawan.",
+    "Ang sumbrero ay may mataas at parisukat na korona at malapad na labi.",
+    "Sa ibaba nito ay maliwanag na mukha, na may maitim na guhit sa baba.",
+    "Ang malalapad na maitim na balikat ay nakabuka sa magkabilang gilid ng dibdib na katamtaman ang kulay.",
+    "Isang maikling maitim na braso ang nakabitin sa ilalim ng bawat balikat, at isang mahabang maitim na kamay ang nakabitin sa mas malayo sa bawat gilid.",
+    "Isang payak na haliging katamtaman ang kulay ang tumatakbo mula sa dibdib hanggang sa ibaba, walang magkahiwalay na binti."
+  ],
+  "Warper 3": [
+    "Isang payat na pigurang nakatayo, kita mula sa harap, na may napakataas na maitim na sumbrero, malalapad na maitim na balikat, at mahabang katawan.",
+    "Ang sumbrero ay may napakataas at parisukat na korona at malapad na labi.",
+    "Sa ibaba nito ay maliwanag na mukha, na may maitim na guhit sa baba.",
+    "Ang mga balikat ay nakabuka sa palibot ng maliit na dibdib na katamtaman ang kulay, at isang maitim na guhit ang tumatawid sa baywang.",
+    "Isang maikling maitim na braso ang nakabitin sa ilalim ng bawat balikat, at isang mahabang maitim na kamay ang nakabitin sa mas malayo sa bawat gilid.",
+    "Isang payak na haliging katamtaman ang kulay ang tumatakbo mula sa baywang hanggang sa ibaba."
+  ],
+  "WarperMinnion 1": [
+    "Isang maikli, malapad, at maitim na nilalang, kita mula sa harap, na may manipis na mga braso at dalawang maikling binti.",
+    "Pahakbang na tumataas ang katawan nito sa magkabilang gilid hanggang sa patag na tuktok.",
+    "Sa gitna ng katawan ay may maliit na parisukat na salit-salit ang maliwanag at katamtamang kulay.",
+    "Ang manipis na mga braso ay nakahilig pababa mula sa mga gilid ng katawan hanggang sa maliit na maitim na kamay sa bawat dulong gilid.",
+    "Isang maitim na guhit ang nasa ilalim ng parisukat na iyon, at dalawang maikling maitim na binti ang nakatayo nang magkahiwalay sa ibaba."
+  ],
+  "WarperMinnion 2": [
+    "Isang maliit at maitim na nilalang na may mataas at parisukat na katawan at maiikling binti, kita mula sa harap.",
+    "Isang makitid na maitim na guhit ang tumatawid sa itaas ng katawan.",
+    "Ang harap ng katawan ay malaki, payak, at maliwanag na parisukat, na may maiitim na gilid.",
+    "Isang napakaitim na braso ang lumalabas sa bawat gilid malapit sa ibaba ng katawan, na may maliit na maitim na kamay sa ibaba at lampas nito.",
+    "Isang maitim na guhit ang nasa ilalim ng maliwanag na parisukat, at dalawang maitim na binti ang nakatayo nang magkahiwalay sa ibaba."
+  ],
+  "WarperMinnion 3": [
+    "Isang maikli at malapad na nilalang, kita mula sa harap, na may mga braso at dalawang maikling binti.",
+    "Ang maitim na katawan nito ay pahakbang na tumataas sa magkabilang gilid hanggang sa makitid at patag na tuktok.",
+    "Maliwanag ang gitna ng katawan, at tinatawid ito ng napakaitim na baluktot na linya na bumababa mula sa itaas at saka lumiliko pakanan.",
+    "Ang maiitim na braso ay nakahilig pababa sa bawat gilid hanggang sa maliit na maitim na kamay sa bawat dulong gilid.",
+    "Sa ilalim ng katawan, dalawang maikling maitim na binti ang nakatayo nang magkahiwalay."
+  ],
+  "Wizard 1": [
+    "Isang maliit na pigurang may balabal sa ilalim ng malaking sumbrerong nakabaluktot, at may maikling tungkod sa kanan.",
+    "Ang sumbrerong katamtaman ang kulay ay nakabaluktot, nakaturo ang dulo sa itaas na kaliwa, at may pangalawang maikling dulo na nakatayo sa kanan nito.",
+    "Ang labi nito ay umaabot palabas sa kaliwa.",
+    "Sa ilalim ng labi ay may maitim na mukha, at may balbas na katamtaman ang kulay sa ibaba.",
+    "Ang maitim na balabal ay may maiitim na braso na nakabitin sa magkabilang gilid at maputlang laylayan na hinahati ng maiitim na lukot.",
+    "Sa itaas ng kanang kamay ay may maikling baras na may maliwanag na dulo."
+  ],
+  "Wizard 2": [
+    "Isang maliit na pigurang may balabal sa ilalim ng malaking sumbrerong nakabaluktot, at may mahabang tungkod sa kanan.",
+    "Ang sumbrerong katamtaman ang kulay ay nakabaluktot, nakaturo ang dulo sa itaas na kaliwa, at may pangalawang maikling dulo na nakatayo sa kanan nito.",
+    "Sa ilalim ng labi ay may malapad at maitim na mukha, at may balbas na katamtaman ang kulay sa ibaba.",
+    "Ang maitim na balabal ay may mas maliwanag na mga balikat, maiitim na braso na nakabitin sa magkabilang gilid, at maputlang laylayan na hinahati ng maiitim na lukot.",
+    "Sa tabi ng kanang kamay ay may mahabang tungkod na may maliwanag na dulo, na umaabot sa lupa."
+  ],
+  "Wizard 3": [
+    "Isang maliit na pigurang may balabal sa ilalim ng mataas na sumbrerong nakabaluktot, at may mahabang tungkod sa kanan.",
+    "Ang sumbrerong katamtaman ang kulay ay nakabaluktot nang pahakbang, ang dulo nito ay umaabot sa itaas na kaliwang sulok, at may pangalawang dulo na nakatayo sa kanan nito.",
+    "Sa ilalim ng labi ay may malapad at maitim na mukha, at may balbas na katamtaman ang kulay sa ibaba.",
+    "Ang maitim na balabal ay may maputlang mga balikat, maiitim na braso sa magkabilang gilid, at maputlang laylayan na hinahati ng maiitim na lukot.",
+    "Isang mahabang tungkod ang nakatayo sa tabi ng kanang kamay, at may maputlang bituin na may apat na dulo at maliwanag na gitna sa ibabaw nito."
+  ]
+}

@@ -1,0 +1,629 @@
+{
+  "Abrakadabra": [
+    "Isang madilim na lilang bilog na sagisag na may simbolong may mapusyaw na lilang balangkas sa gitna.",
+    "Ang simbolo ay bilugang balangkas na may maliit na lupi sa itaas, maiikling tulis sa magkabilang tabi at butas sa gitna."
+  ],
+  "Agronomy": [
+    "Isang napakadilim na teal na bilog na sagisag na may matingkad na aquang usbong sa gitna.",
+    "Dalawang dahon ang kumakalat mula sa itaas ng maikling tangkay, na nakatayo sa ibabaw ng dalawang pahalang na linya."
+  ],
+  "ArcanePinnacle": [
+    "Isang madilim na lilang bilog na sagisag na may balangkas ng mapusyaw na lilang bituin na may apat na punto sa gitna.",
+    "Puno ng mas mapusyaw na lila ang itaas na kaliwang bahagi nito."
+  ],
+  "Archaeology": [
+    "Isang madilim na asul-abong bilog na sagisag na may malapad at matulis na hugis-itlog na balangkas na mapusyaw na asul sa gitna.",
+    "May madilim na hugis sa loob ng hugis-itlog, at tatlong maliit na kislap na may apat na punto ang lumulutang sa itaas nito."
+  ],
+  "Armory": [
+    "Isang napakadilim na teal na bilog na sagisag na may aquang helmet ng kabalyero na nakaharap sa kaliwa.",
+    "May rehas na visor ang helmet at kulot na pananda sa likod, at dalawang pahalang na linya ang nasa ilalim nito."
+  ],
+  "Athenaeum": [
+    "Isang madilim na lilang bilog na sagisag na may mas mapusyaw na lilang simbolo na may balangkas.",
+    "Isang malapad na kurbadang banda ang nakahilig sa ibaba, at may manipis na patayong hugis na nakatayo sa ibabaw nito."
+  ],
+  "Augur": [
+    "Isang madilim na asul-abong bilog na sagisag na may mapusyaw na asul na palaso na nakaturo nang tuwid pataas.",
+    "Isang maikling pahalang na linya ang nasa ilalim ng tangkay ng palaso."
+  ],
+  "BabyBoom": [
+    "Isang madilim na berdeng bilog na sagisag na may dalawang matingkad na berdeng patayong hugis na magkatabi.",
+    "Tatlong maliit na matulis na hugis ang nasa itaas nila, isa sa ibabaw ng bawat isa at isa sa pagitan."
+  ],
+  "Bargain": [
+    "Isang madilim na asul-abong bilog na sagisag na may mapusyaw na asul na parihabang balangkas sa gitna.",
+    "Ang itaas na kalahati nito ay may sigsag na hugis, at dalawang mahabang pahalang na gatlang pumupuno sa ibabang kalahati."
+  ],
+  "Barricade": [
+    "Isang napakadilim na kulay-abong bilog na sagisag na may mapusyaw na kulay-abong simbolo.",
+    "Limang bloke na hugis-diyamante ang nasa dalawang pasuray na hanay sa gitna, tatlo sa ibaba at dalawa sa itaas."
+  ],
+  "BigBang": [
+    "Isang madilim na lilang bilog na sagisag na may matingkad na magentang gilid at magentang pagsabog sa gitna.",
+    "Isang maliit na parisukat na singsing ang nasa gitna, na may walong sinag na kumakalat mula rito, bawat isa ay nagtatapos sa maiikling sanga-sangang dulo."
+  ],
+  "BlackMarket": [
+    "Isang itim na sagisag na may gula-gulanit na gilid at parang mukhang may maskara.",
+    "Isang puting singsing ang nagbabalangkas sa ulo.",
+    "Isang madilim na maskara na may dalawang puting hiwa para sa mata ang tumatakip sa itaas na kalahati, at puti at kulay-abo ang ibabang mukha."
+  ],
+  "Blight": [
+    "Isang madilim na berdeng bilog na sagisag na may matingkad na berdeng halamang nakalaylay, malamang ay lantang puno.",
+    "Maiikling tangkay ang tumataas mula sa pahalang na tabla sa itaas na gitna, at maraming manipis na hibla ang nakalaylay mula rito papunta sa ibaba."
+  ],
+  "Blitzhaste": [
+    "Isang madilim na asul-abong bilog na sagisag na may mapusyaw na asul na bota, ang dulo ay nakaturo sa kaliwa.",
+    "Dalawang maliit na parisukat na hugis ang sumusunod sa likod ng sakong sa kanan."
+  ],
+  "Bloodbath": [
+    "Isang madilim na pulang bilog na sagisag na may hindi pantay na pula at rosas na talsik sa gitna.",
+    "Maliliit na matulis na piraso ang nakausli sa paligid ng mga gilid nito."
+  ],
+  "Bootcamp": [
+    "Isang madilim na plum na bilog na sagisag na may parang rosas na nakabaluktot na braso.",
+    "Ang nakaumbok na kalamnan ay pumupuno sa kaliwang tabi, ang kamao ay tumataas sa itaas, at isang maikling rosas na linya ang nasa ilalim ng braso."
+  ],
+  "Bounty": [
+    "Isang madilim na gintong bilog na sagisag na may mapusyaw na gintong timbangan.",
+    "Dalawang pinggan ang nakabitin mula sa mga dulo ng pahalang na hilang nakapatong sa patayong poste na may malapad na base."
+  ],
+  "Brickmaster": [
+    "Isang napakadilim na kulay-abong bilog na sagisag na may dalawang mapusyaw na kulay-abong ladrilyo na magkatabi sa gitna.",
+    "Maliliit na kulay-abong tuldok ang nakakalat sa paligid ng mga ladrilyo."
+  ],
+  "BrokenEnrage": [
+    "Isang basag na madilim na lilang sagisag na may natapyas na mga tabi, matingkad na magentang gilid sa itaas at lagas na ibabang gilid.",
+    "Isang rosas na espada ang nakaturo sa itaas na kanan, na may hawakan at maikling krusguard sa ibabang kaliwa."
+  ],
+  "BrokenFastforward": [
+    "Isang basag na madilim na lilang sagisag na may natapyas na mga tabi, matingkad na magentang gilid sa itaas at lagas na ibabang gilid.",
+    "Dalawang rosas na chevron ang magkatabi sa gitna, parehong nakaturo sa kanan."
+  ],
+  "BrokenInterest": [
+    "Isang basag na madilim na lilang sagisag na may natapyas na mga tabi, matingkad na magentang gilid sa itaas at lagas na ibabang gilid.",
+    "Isang rosas na tanda ng dolyar ang nasa gitna."
+  ],
+  "BrokenLoot": [
+    "Isang basag na madilim na lilang sagisag na may natapyas na mga tabi, matingkad na magentang gilid sa itaas at lagas na ibabang gilid.",
+    "Tatlong rosas na tipak ang nasa pahilis na kumpol sa gitna."
+  ],
+  "BrokenNullify": [
+    "Isang basag na madilim na lilang sagisag na may natapyas na mga tabi, matingkad na magentang gilid sa itaas at lagas na ibabang gilid.",
+    "Isang manipis na rosas na hugis-itlog na singsing ang nasa gitna, na may tuwid na guhit na tumatawid mula ibabang kaliwa hanggang itaas na kanan."
+  ],
+  "BrokenProvisions": [
+    "Isang basag na madilim na lilang sagisag na may natapyas na mga tabi, matingkad na magentang gilid sa itaas at lagas na ibabang gilid.",
+    "Isang malapad at patag na rosas na hugis na may dalawang patong ang nasa gitna, na may ilang manipis na linya na tumataas sa ibabaw nito."
+  ],
+  "BrokenPunctuality": [
+    "Isang basag na madilim na lilang sagisag na may natapyas na mga tabi, matingkad na magentang gilid sa itaas at lagas na ibabang gilid.",
+    "Isang manipis na rosas na singsing ang pumupuno sa gitna, na may makapal na tsek sa loob nito."
+  ],
+  "BrokenRecovery": [
+    "Isang basag na madilim na lilang sagisag na may natapyas na mga tabi, matingkad na magentang gilid sa itaas at lagas na ibabang gilid.",
+    "Isang makapal na rosas na hugis plus ang nasa gitna, sa loob ng manipis na rosas na singsing."
+  ],
+  "BrokenRedo": [
+    "Isang basag na madilim na lilang sagisag na may natapyas na mga tabi, matingkad na magentang gilid sa itaas at lagas na ibabang gilid.",
+    "Isang makapal na kurbadang rosas na palaso ang umiikot sa gitna, bukas sa itaas na kaliwa, at ang dulo nito ay nasa kanan."
+  ],
+  "Bulldozers": [
+    "Isang napakadilim na kulay-abong bilog na sagisag na may parang mapusyaw na kulay-abong buhawi.",
+    "Gawa ito sa patung-patong na pahalang na banda, malapad sa itaas at lumiliit hanggang sa dulo sa ibaba."
+  ],
+  "Burglary": [
+    "Isang madilim na gintong bilog na sagisag na may manipis na mapusyaw na gintong linya na bumubuo ng patayong hugis na may balangkas.",
+    "Isang maikling pahalang na gatlang ang tumatawid sa ibabang gitna nito, at isang mataas na linya ang bumababa sa kanang tabi."
+  ],
+  "CatchUp": [
+    "Isang itim na sagisag na may gula-gulanit na gilid at parang puti at kulay-abong ibon o paniki na nakabuka ang pakpak.",
+    "Ang dalawang malapad na pakpak ay umaabot pataas at palabas, at isang makitid na katawan ang nakaturo pababa sa pagitan nila."
+  ],
+  "Catharsis": [
+    "Isang madilim na asul-abong bilog na sagisag na may parang mapusyaw na asul na gagamba o salagubang, tanaw mula sa itaas.",
+    "Isang maliit na bilog na ulo ang nasa mas malapad na katawan, at manipis na kurbadang mga paa ang umaarko palabas at pababa sa magkabilang tabi."
+  ],
+  "Conscription": [
+    "Isang madilim na asul-abong bilog na sagisag na may mapusyaw na asul na simbolo.",
+    "Isang mahabang pahalang na gatlang ang tumatawid sa gitna.",
+    "Sa itaas nito ay may bloke na may manipis na baras na nakahilig pataas sa kanan, at may bilugang hugis na nakabitin sa ibaba nito."
+  ],
+  "Covenant": [
+    "Isang madilim na pulang bilog na sagisag na may pula at rosas na simbolong hugis V.",
+    "Dalawang malapad na bisig ang kumakalat palabas sa itaas, at lumiliit ang hugis hanggang sa dulo sa ibaba."
+  ],
+  "Darkness": [
+    "Isang itim na sagisag na may gula-gulanit na gilid at parang takot na puting mukha sa gitna.",
+    "Dalawang matangkad na mata ang magkatabi sa itaas, at isang malapad na nakabukang bibig ang nasa ilalim nila."
+  ],
+  "DeathPool": [
+    "Isang madilim na pulang bilog na sagisag na may malapad na pula at rosas na hugis-itlog na balangkas sa gitna.",
+    "Maraming patak ang nakabitin mula sa ibabang gilid nito."
+  ],
+  "Debris": [
+    "Isang madilim na lilang bilog na sagisag na may matingkad na magentang gilid.",
+    "Limang matingkad na rosas na parisukat na balangkas na magkakaiba ang laki ang nakakumpol sa gitna, ang ilan ay may tuldok o puno ang gitna."
+  ],
+  "DemolitionCrew": [
+    "Isang madilim na asul-abong bilog na sagisag na may malaking mapusyaw na asul na balangkas na hugis banga, na may malapad na labi sa itaas.",
+    "Sa kanan nito ay nakatayo ang mas maliit at makitid na hugis na may disenyong magkakrus-krus na guhit."
+  ],
+  "Development": [
+    "Isang napakadilim na teal na bilog na sagisag na may matingkad na aquang palaso na nakaturo sa itaas na kanan.",
+    "Maiikling aquang gatlang ang nakakalat sa paligid nito."
+  ],
+  "Devolve": [
+    "Isang madilim na lilang bilog na sagisag na may matingkad na magentang gilid at matingkad na rosas na bilugang patayong hugis.",
+    "Isang maliit na krus ang nakaukit sa itaas nito, madilim na marka ang nasa malapit sa ibaba, at isang manipis na gatlang ang nakatayo sa kanang tabi."
+  ],
+  "Dismantling": [
+    "Isang katamtamang asul na bilog na sagisag na may mapusyaw na gilid.",
+    "Mapusyaw na asul na mga piraso ang nakakalat sa gitna, na may maliit na parihabang balangkas malapit sa ibaba."
+  ],
+  "Distillery": [
+    "Isang napakadilim na kulay-abong bilog na sagisag na may magaspang at bilugang mapusyaw na kulay-abong hugis sa gitna.",
+    "Mga anggulong mapusyaw na kulay-abong piraso ang nasa paligid nito sa mga sulok."
+  ],
+  "Diversification": [
+    "Isang madilim na plum na bilog na sagisag na may dalawang magkapatong na rosas na parisukat na papel, mas mataas ang nasa likod.",
+    "Maiikling gatlang ang tumatakbo sa ibaba, at may maliit na kislap na hugis-diyamante sa itaas na kanan at ibabang kaliwa."
+  ],
+  "Dragonborn": [
+    "Isang katamtamang asul na bilog na sagisag na may mapusyaw na gilid at mapusyaw na asul na nilalang na may tinik, malamang ay dragon.",
+    "Ang malapad nitong katawan ay pumupuno sa gitna, na may maliliit na tinik sa likod at matulis na ulo sa kanan."
+  ],
+  "Dynamites": [
+    "Isang napakadilim na kulay-abong bilog na sagisag na may mapusyaw na kulay-abong hugis kahon na hinati sa mga bahagi.",
+    "Maliliit na piraso ang nakausli mula sa itaas na gilid nito."
+  ],
+  "Embalming": [
+    "Isang madilim na pulang bilog na sagisag na may makapal na pula at rosas na kurbadang hugis.",
+    "Nakahilig ito mula itaas na kanan pababa sa ibabang gitna, na may bilog na butas malapit sa itaas."
+  ],
+  "Empower": [
+    "Isang madilim na asul-abong bilog na sagisag na may mapusyaw na asul na espada na nakaturo nang tuwid pataas.",
+    "Isang maikling krusguard ang nasa malapit sa ibaba ng talim."
+  ],
+  "Engineering": [
+    "Isang napakadilim na kulay-abong bilog na sagisag na may parang mapusyaw na kulay-abong kreyn.",
+    "Isang patayong toreng may sala-salang bakal ang nakatayo sa malapad na paanan, at isang hila ang umaabot pakanan mula malapit sa itaas nito."
+  ],
+  "Enrichment": [
+    "Isang madilim na lilang bilog na sagisag na may mas mapusyaw na lilang nakahilig na parihaba.",
+    "Pahilis itong tumatakbo mula itaas na kaliwa hanggang ibabang kanan at nahahati sa dalawang parisukat na bahagi."
+  ],
+  "Exploration": [
+    "Isang madilim na asul-abong bilog na sagisag na may mapusyaw na asul na kompas.",
+    "Maiikling marka ang nasa itaas, ibaba at mga tabi ng singsing nito, at isang manipis at matulis na karayom ang tumatawid dito mula ibabang kaliwa hanggang itaas na kanan."
+  ],
+  "Eyeglass": [
+    "Isang madilim na asul-abong bilog na sagisag na may malaking mapusyaw na asul na singsing.",
+    "Sa loob ng singsing ay parang mata: isang matulis na lupi sa paligid ng madilim na tuldok."
+  ],
+  "Fireball": [
+    "Isang napakadilim na teal na bilog na sagisag na may bilog na aquang hugis sa ibabang kalahati.",
+    "Mga hanay ng maiikling aquang gatlang ang nakapatong sa ibabaw ng hugis."
+  ],
+  "Fireworks": [
+    "Isang madilim na pulang bilog na sagisag.",
+    "Manipis na rosas at pulang linya ang nagkakrus sa ilang maliit na hugis-bituin na kalat sa buong sagisag."
+  ],
+  "Foreclosure": [
+    "Isang madilim na gintong bilog na sagisag na may mapusyaw na gintong hugis na pahilis na tumatakbo mula itaas na kaliwa hanggang ibabang kanan.",
+    "Makitid ito sa itaas at mas malapad at bukul-bukol sa ibaba."
+  ],
+  "Fracture": [
+    "Isang madilim na lilang bilog na sagisag na may matingkad na magentang gilid.",
+    "Isang matingkad na rosas na balangkas na hugis-diyamante ang pumupuno sa gitna, na may mas maliit at mas mapusyaw na rosas na diyamante sa loob nito."
+  ],
+  "Freshmen": [
+    "Isang napakadilim na teal na bilog na sagisag na may anim na maliit na aquang hugis na nakakalat sa gitna.",
+    "Bawat isa ay may malapad at may lamat na tuktok sa makitid na tangkay."
+  ],
+  "Frostbite": [
+    "Isang katamtamang asul na bilog na sagisag na may mapusyaw na gilid.",
+    "Mapusyaw na asul at puting mga bahagi ang nakakalat dito sa mga nakahilig na guhit."
+  ],
+  "Futurism": [
+    "Isang madilim na kayumangging bilog na sagisag na may kahel na kulay-kalawang na gilid.",
+    "Isang tan at kahel na banda ang nakahilig mula itaas na gitna pababa sa ibabang kanan, na may dalawang maikling patayong gatlang sa kaliwa nito."
+  ],
+  "Gambling": [
+    "Isang madilim na plum na bilog na sagisag na may tatlong rosas na dais.",
+    "Isang malaking dais na may madilim na tuldok ang nasa ibabang kanan, at dalawang mas maliit na dais na may tuldok ang nasa itaas nito sa kaliwa."
+  ],
+  "Gigafunghi": [
+    "Isang madilim na berdeng bilog na sagisag na may parang malaking matingkad na berdeng kabute.",
+    "Ang malapad at bukul-bukol nitong takip na may madilim na batik ay nasa itaas, at isang makapal na tangkay ang kumukurba pababa sa ibabang kanan."
+  ],
+  "Gigasaur": [
+    "Isang katamtamang asul na bilog na sagisag na may mapusyaw na gilid.",
+    "Isang malaking mapusyaw na asul at puting hugis ang pumupuno sa halos buong sagisag, na hinahati ng madilim na asul na bahagi."
+  ],
+  "GoldenHour": [
+    "Isang madilim na gintong bilog na sagisag.",
+    "Maraming maikling mapusyaw na gintong patayong gatlang at butil ang nakakalat dito."
+  ],
+  "Grace": [
+    "Isang madilim na asul-abong bilog na sagisag.",
+    "Dalawang mapusyaw na asul na paalon-alon na guhit ang bumababa sa gitna, na may maliliit na tuldok at bahagi na nakakalat sa paligid nila."
+  ],
+  "Gunpowder": [
+    "Isang madilim na asul-abong bilog na sagisag na may mapusyaw na asul na bilog na garapon sa gitna.",
+    "Isang malapad na banda ng takip ang tumatawid sa itaas nito, at maliliit na tuldok at isang maliit na hugis V ang nasa ibabaw nito."
+  ],
+  "Havoc": [
+    "Isang madilim na plum na bilog na sagisag na may gula-gulanit na rosas na talsik sa gitna.",
+    "Nakakalat na rosas na piraso ang pumapalibot dito."
+  ],
+  "Heartvine": [
+    "Isang madilim na berdeng bilog na sagisag.",
+    "Isang parang matingkad na berdeng gusot ng nagkakrus na baging ang pumupuno sa halos buong mukha nito."
+  ],
+  "Homeschooling": [
+    "Isang madilim na kayumangging bilog na sagisag na may kahel na kulay-kalawang na gilid at grupo ng tan at kahel na gusali.",
+    "Mga hanay ng madilim na bintana ang tumatakip sa harap nila.",
+    "Ang gusali sa kaliwa ay may bilugang tuktok, at ang pinakamataas ay nakatayo sa kanan."
+  ],
+  "Horticulture": [
+    "Isang madilim na berdeng bilog na sagisag na may balangkas ng matingkad na berdeng bulaklak.",
+    "Apat na bilugang talulot ang pumapalibot sa solidong gitna."
+  ],
+  "Imperialism": [
+    "Isang itim na sagisag na may gula-gulanit na gilid.",
+    "Isang puti at kulay-abong hugis ang pumupuno sa gitna, na may tatlong tulis sa itaas, bilugang base at madilim na guwang sa loob."
+  ],
+  "Implication": [
+    "Isang madilim na pulang bilog na sagisag na may pula at rosas na tinidor na may tatlong ngipin.",
+    "Nakaturo pataas ang mga ngipin, at ang dalawa sa labas ay kumukurba palabas, at isang mahabang hawakan ang bumababa."
+  ],
+  "Imports": [
+    "Isang madilim na asul-abong bilog na sagisag na may mapusyaw na asul na balangkas, bilog sa itaas at matulis sa ibaba.",
+    "Isang nakatuping tupi ang tumatawid sa itaas na bahagi nito."
+  ],
+  "Invisibility": [
+    "Isang madilim na plum na bilog na sagisag.",
+    "Maliliit na rosas na tuldok at parisukat ang nakakalat sa gitna, maluwag na nakaayos na hugis krus."
+  ],
+  "IronFist": [
+    "Isang madilim na asul-abong bilog na sagisag na may parang nakakuyom na kamao, iginuhit sa mapusyaw na asul na balangkas.",
+    "Mga bukul-bukol na buko ng daliri ang tumatakbo sa itaas nito, at isang makapal na hinlalaki ang nakahilig sa harap mula itaas na kaliwa hanggang ibabang kanan."
+  ],
+  "Jumpstart": [
+    "Isang madilim na kayumangging bilog na sagisag na may kahel na kulay-kalawang na gilid.",
+    "Mga lagas na tan at kahel na hugis ang nakakumpol sa gitna, na may maliliit na butil na nakakalat sa ibabaw nila."
+  ],
+  "Junkyard": [
+    "Isang madilim na kayumangging bilog na sagisag na may gilid na kulay-tanso.",
+    "Sa gitna, apat na lagas na kahel at mapusyaw na dilaw na piraso ang bumubuo ng magaspang na parisukat, na pinaghihiwalay ng madilim na lamat."
+  ],
+  "Khanate": [
+    "Isang mapusyaw na asul-teal na bilog na sagisag na may mapusyaw na gilid.",
+    "Tatlong parang maliit na puting kabayo ang nakatayo sa hugis tatsulok sa mukha nito, bawat isa ay nakataas ang ulo."
+  ],
+  "Kintsugi": [
+    "Isang madilim na lilang bilog na sagisag na may matingkad na lilang gilid.",
+    "Isang bilugang matingkad na magentang bukol ang nasa gitna, na hinahati pahilis ng manipis na madilim na lamat.",
+    "Isang maikling tuldok-tuldok na magentang bakas ang tumatakbo papunta sa itaas na kaliwa nito."
+  ],
+  "Loan": [
+    "Isang madilim na kulay-abong bilog na sagisag.",
+    "Sa gitna ay may malaking mapusyaw na asul na barya na may manipis na madilim na singsing sa loob ng gilid nito.",
+    "Isang madilim na tanda ng dolyar ang nakamarka sa mukha nito."
+  ],
+  "Longtermism": [
+    "Isang madilim na maroon na bilog na sagisag na may malabong rosas na gilid.",
+    "Sa gitna ay isang rosas na kalendaryo: isang malapad na parihaba na may maliliit na tab sa itaas na gilid at mga hanay ng maliliit na rosas na parisukat sa madilim nitong mukha."
+  ],
+  "Loophole": [
+    "Isang madilim na lilang bilog na sagisag na may matingkad na lilang gilid.",
+    "Isang matingkad na magentang laso ang pumupuno sa gitna, na may dalawang lupi na kumakalat pakaliwa at pakanan mula sa may dama-damang buhol at isang maikling buntot na nakabitin sa ibaba."
+  ],
+  "MagicBricks": [
+    "Isang madilim na maroon na bilog na sagisag na may malabong rosas na gilid.",
+    "Isang rosas na bloke na may dama-damang disenyo ang nakapatong sa dalawang patag na rosas na gatlang sa ibabang kalahati.",
+    "Apat na manipis na paalon-alon na rosas na linya ang tumataas sa ibabaw nito."
+  ],
+  "Mecenate": [
+    "Isang madilim na gintong bilog na sagisag.",
+    "Mga hanay ng bilugan at hugis-diyamanteng gintong piraso na mapusyaw at malalim na ginto ang nakatambak sa magaspang na tatsulok sa gitna."
+  ],
+  "Megaminion": [
+    "Isang madilim na lilang bilog na sagisag na may matingkad na lilang gilid.",
+    "Isang malaking bukul-bukol na matingkad na magentang hugis ang pumupuno sa gitna.",
+    "Makitid at bilugan ito sa itaas at kumakalat sa dalawang malapad na umbok sa ibaba."
+  ],
+  "MenAtArms": [
+    "Isang madilim na teal na bilog na sagisag.",
+    "Dalawang kurbadang cyan at mint na berdeng hugis ang nagkakrus sa gitna.",
+    "Bawat isa ay kumukurba sa kawit sa ibaba at nagtatapos sa sanga-sangang dulo sa itaas."
+  ],
+  "MinimumWage": [
+    "Isang madilim na kulay-abong bilog na sagisag.",
+    "Dalawang hindi pantay na salansan ng mapusyaw na asul na patag na gatlang ang magkatabi sa gitna, at ang salansan sa kaliwa ay may mapusyaw na cyan na guhit sa gitna."
+  ],
+  "Monopoly": [
+    "Isang napakadilim na kulay-abong bilog na sagisag.",
+    "Isang mapusyaw na kulay-abong hugis na parang bloke ang pumupuno sa gitna, na may nakataas na dulo sa itaas na kaliwa at isa pa sa itaas na kanan.",
+    "Nakatayo ito sa maikli at patag na base."
+  ],
+  "Multiculturalism": [
+    "Isang madilim na maroon na bilog na sagisag na may malabong rosas na gilid.",
+    "Apat na rosas na palaso ang nakaturo palabas sa apat na sulok mula sa maliit na rosas na parisukat sa gitna."
+  ],
+  "Nativism": [
+    "Isang madilim na teal na bilog na sagisag.",
+    "Isang malapad na cyan at mint na berdeng palaso ang nakaturo nang tuwid pababa.",
+    "Sa ibabaw nito ay may guwang na parisukat na balangkas na may dalawang maliit na lamat sa itaas na gilid."
+  ],
+  "Necromancy": [
+    "Isang madilim na pulang bilog na sagisag.",
+    "Isang mapusyaw na pulang kamay na nakabuka ang daliri ang tumataas mula sa malapad at nakahilig na bunton na pumupuno sa ibabang kalahati."
+  ],
+  "Oddity": [
+    "Isang madilim na maroon na bilog na sagisag na may malabong rosas na gilid.",
+    "Isang rosas na ulo ang pumupuno sa gitna, na may dalawang malaking parisukat na salaming pangmata sa ibabaw ng mga mata nito.",
+    "Sa ilalim ng mga ito, lumiliit ang mukha hanggang sa baba sa ibabang kaliwa."
+  ],
+  "Outsourcing": [
+    "Isang madilim na kulay-abong bilog na sagisag.",
+    "Isang nakahilig na mapusyaw na asul na parihabang bloke ang nasa itaas na kaliwa.",
+    "Sa ibabang kanan nito ay may dama-damang kumpol ng maliliit na mapusyaw na asul na parisukat."
+  ],
+  "Overgrowth": [
+    "Isang madilim na berdeng bilog na sagisag na may matingkad na berdeng gilid.",
+    "Matingkad na berdeng kulot na hibla ang umiikot sa isa't isa sa gitna, na pumipilipit sa maluwag na ikid."
+  ],
+  "Payroll": [
+    "Isang madilim na maroon na bilog na sagisag na may malabong rosas na gilid.",
+    "Dalawang hindi pantay na salansan ng maiikling rosas na pahalang na gatlang ang magkatabi sa gitna."
+  ],
+  "Perforation": [
+    "Isang napakadilim na kulay-abong bilog na sagisag na may maliliit na puting kislap sa gilid.",
+    "Isang mapusyaw na kulay-abong matulis na kono ang nakatayo sa gitna, na may manipis na tinik sa dulo at ilang manipis na patag na linya sa base."
+  ],
+  "Pillage": [
+    "Isang mapusyaw na asul-teal na bilog na sagisag na may mapusyaw na gilid.",
+    "Isang gusot ng puting lupi na may balangkas ang pumupuno sa itaas na kalahati ng mukha.",
+    "Sa ilalim nila ay may solidong mapusyaw na asul na bahagi."
+  ],
+  "Polemology": [
+    "Isang malalim na biyoletang bilog na sagisag.",
+    "Isang nakahilig na lavender na parihaba na may pahilis na guhit ang nasa gitna.",
+    "Isang matangkad at manipis na tinik ang tumataas mula sa itaas nito, at isang matulis na tatsulok ang nakausli sa kanan."
+  ],
+  "Populate": [
+    "Isang madilim na berdeng bilog na sagisag na may matingkad na berdeng gilid.",
+    "Isang pulutong ng maliliit na matingkad na berdeng nakatayong pigura ang pumupuno sa mukha, ang mas malalaki ay nasa harap sa ibaba at ang mas maliliit ay nasa likod."
+  ],
+  "PowerGrid": [
+    "Isang madilim na lilang bilog na sagisag na may matingkad na lilang gilid.",
+    "Isang matingkad na magentang balangkas na hugis A ang nakatayo sa gitna, na may maliit na singsing sa itaas at dalawang paa na kumakalat pababa."
+  ],
+  "PrimeMeat": [
+    "Isang madilim na pulang bilog na sagisag.",
+    "Dalawang bilugang mapusyaw na pulang bukol ang nasa gitna, isa sa itaas na kaliwa at isa sa ibabang kanan.",
+    "Maliliit na batik ang nakakalat sa ibabaw nila."
+  ],
+  "Proliferation": [
+    "Isang madilim na kayumangging bilog na sagisag na may gilid na kulay-tanso.",
+    "Isang mapusyaw na dilaw at kahel na hugis ang pumupuno sa gitna, makitid sa gitna at malapad sa itaas at sa base.",
+    "Isang maliit na kawit ang nakausli sa kanan nito."
+  ],
+  "Purification": [
+    "Isang malalim na biyoletang bilog na sagisag.",
+    "Mga nakakalat na hugis krus na lavender at maiikling sanga-sangang linya ang kalat sa gitna ng mukha nito."
+  ],
+  "Rambo": [
+    "Isang madilim na kayumangging bilog na sagisag na may gilid na kulay-tanso.",
+    "Isang maliit na dilaw at kahel na pigura ang nakatayo sa gitna nang magkahiwalay ang mga binti at nakabuka nang malapad ang mga braso.",
+    "Isang patag na banda ang tumatawid sa itaas ng parisukat nitong ulo."
+  ],
+  "Rapine": [
+    "Isang madilim na kulay-abong bilog na sagisag.",
+    "Isang mapusyaw na asul na kurbadang talim ang umaarko pababa sa kanang tabi ng mukha.",
+    "Ilang maliliit na mapusyaw na asul na singsing ang nakakalat sa kaliwa nito."
+  ],
+  "RareGoods": [
+    "Isang madilim na maroon na bilog na sagisag na may malabong rosas na gilid.",
+    "Mga pahilis na rosas na banda ang tumataas pakanan pataas sa ibabaw ng patag na rosas na bloke.",
+    "Maliliit na rosas na diyamante ang nakatuldok sa paligid nila."
+  ],
+  "Rebirth": [
+    "Isang madilim na kulay-abong bilog na sagisag.",
+    "Isang mapusyaw na asul na ibon ang nakabuka nang malapad ang tuldok-tuldok nitong pakpak sa gitna.",
+    "Mga tuwid na mapusyaw na asul na linya ang kumakalat pababa sa ilalim ng katawan nito."
+  ],
+  "Rebound": [
+    "Isang madilim na maroon na bilog na sagisag na may malabong rosas na gilid.",
+    "Isang rosas na gatlang ang nakahilig pakaliwa pataas mula sa patag na rosas na base.",
+    "Isang rosas na kumpol na may dama-damang disenyo ang nasa itaas na kanan, na may maliliit na rosas na parisukat na nakakalat sa paligid."
+  ],
+  "Refraction": [
+    "Isang madilim na maroon na bilog na sagisag na may malabong rosas na gilid.",
+    "Manipis na rosas na linya ang sumasanga mula sa isang punto malapit sa ibabang kaliwa.",
+    "Kumakalat sila bilang ilang sinag papunta sa itaas na kanan, na may malapad na rosas na tatsulok sa base nila."
+  ],
+  "Reinforce": [
+    "Isang maliit na madilim na parihabang tanawin, hindi bilog na sagisag.",
+    "Dalawang kayumangging haligi na may kahel na tulis sa itaas ang nakatayo sa mga tabi, na may manipis na poste sa pagitan nila.",
+    "Mapusyaw na berdeng linya ang tumatakbo mula sa mga tuktok nila papunta sa maliit na kahel na pigura sa ibaba."
+  ],
+  "Relics": [
+    "Isang madilim na maroon na bilog na sagisag na may malabong rosas na gilid.",
+    "Isang rosas na baul na may takip at maliit na kandado ang nasa gitna.",
+    "Maliliit na rosas na diyamante ang lumulutang sa itaas, sa kaliwa at sa ibaba nito."
+  ],
+  "Repurpose": [
+    "Isang madilim na kayumangging bilog na sagisag na may gilid na kulay-tanso.",
+    "Mga kurbadang piraso na kahel at mapusyaw na dilaw ang umiikot sa paligid ng dilaw na diyamanteng may dama-damang disenyo sa gitna."
+  ],
+  "Resilience": [
+    "Isang madilim na kulay-abong bilog na sagisag.",
+    "Isang mapusyaw na asul na krus ang pumupuno sa gitna, na lumalapad ang apat na bisig papunta sa mga dulo.",
+    "Ang gitna nito ay maliit na madilim na parisukat na may dama-damang disenyo."
+  ],
+  "Revitalize": [
+    "Isang madilim na berdeng bilog na sagisag na may matingkad na berdeng gilid.",
+    "Isang malaking matingkad na berdeng tanda ng plus ang nasa gitna.",
+    "Mas maliliit na berdeng tanda ng plus ang nakakalat sa paligid nito."
+  ],
+  "Ritual": [
+    "Isang itim na bilog na sagisag na may gula-gulanit na lamat na nakaukit sa gilid.",
+    "Mga lagas na puti at kulay-abong tipak ang nakatayo sa maluwag na hanay sa gitna ng mukha nito."
+  ],
+  "Sabotage": [
+    "Isang itim na bilog na sagisag na may gula-gulanit na lamat na nakaukit sa gilid at parang puti at kulay-abong martilyo.",
+    "Ang maikling ulo nito ay nakahiga sa itaas na kaliwa, at ang mas mahabang hawakan ay bumababa sa ibabang kanan."
+  ],
+  "Salvage": [
+    "Isang madilim na gintong bilog na sagisag.",
+    "Isang matangkad na mapusyaw na gintong balangkas na may arko at hiwa sa gitna ang nakatayo sa sentro.",
+    "Isang maliit na singsing at maikling gatlang ang nasa kaliwa nito, at isang maikling poste na may lamat ang nasa kanan."
+  ],
+  "Scimitar": [
+    "Isang madilim na gintong bilog na sagisag.",
+    "Isang malaking kurbadang mapusyaw na gintong hugis ang pumupuno sa gitna.",
+    "Malapad ito sa itaas na kanan at lumiliit hanggang dulo sa ibabang kaliwa, na may maliit na kurbadang kawit sa loob ng kaliwang gilid nito."
+  ],
+  "Sectarism": [
+    "Isang madilim na maroon na bilog na sagisag na may malabong rosas na gilid.",
+    "Isang rosas na bilugang hugis ang nasa gitna: isang simboryong may balangkas, isang malapad na banda sa gitna nito at solidong mangkok sa ibaba.",
+    "Maliliit na rosas na diyamante ang pumapalibot dito."
+  ],
+  "Servitude": [
+    "Isang madilim na gintong bilog na sagisag.",
+    "Isang maliit na mapusyaw na gintong pigura ang nakayuko sa gitna, nakayuko pasulong na nakataas ang isang tuhod.",
+    "Isang manipis na gintong arko ang kumukurba sa itaas nito sa kanan."
+  ],
+  "Settlement": [
+    "Isang mapusyaw na asul-teal na bilog na sagisag na may mapusyaw na gilid.",
+    "Dalawang mapusyaw na asul na hugis na parang bloke ang nasa mukha nito, isa sa itaas na kaliwa at isa sa ibabang kanan.",
+    "Bawat isa ay may matulis na sulok na nakausli pataas."
+  ],
+  "Shuffle": [
+    "Isang itim na bilog na sagisag na may gula-gulanit na lamat na nakaukit sa gilid.",
+    "Manipis na puti at kulay-abong linya ang kumukulot at umiikot sa isa't isa sa gitna."
+  ],
+  "SmithTower": [
+    "Isang madilim na teal na bilog na sagisag.",
+    "Isang matangkad na cyan na bloke, hinati sa gitna ng makitid na puwang, ang nakatayo sa tatlong salansan na cyan at mint na berdeng linya.",
+    "Maliliit na cyan na tuldok ang nasa magkabilang tabi."
+  ],
+  "Smithy": [
+    "Isang mapusyaw na asul-teal na bilog na sagisag na may mapusyaw na gilid.",
+    "Isang mapusyaw na asul na martilyo ang nakahiga sa gitna, na ang malapad nitong ulo ay nasa itaas na kaliwa at ang hawakan ay bumababa sa ibabang kanan."
+  ],
+  "Speculation": [
+    "Isang madilim na gintong bilog na sagisag.",
+    "Isang mapusyaw na gintong linya ang umaakyat mula sa ibabang kaliwa hanggang sa dulo sa itaas na kanan.",
+    "Mga hanay ng maiikling gintong pahalang na gatlang ang nasa ilalim nito."
+  ],
+  "Spikes": [
+    "Isang madilim na kulay-abong bilog na sagisag.",
+    "Manipis na lagas na mapusyaw na asul na linya ang bumubuo ng hanay ng matatangkad at matutulis na tuktok sa gitna.",
+    "Isang mas mahabang dulo ang nakabitin sa gitna."
+  ],
+  "Spiremania": [
+    "Isang malalim na biyoletang bilog na sagisag.",
+    "Tatlong lavender na singsing ang nasa loob ng isa't isa sa gitna, na may maliit na madilim na hugis-itlog sa mismong gitna."
+  ],
+  "Splicing": [
+    "Isang madilim na kayumangging bilog na sagisag na may gilid na kulay-tanso.",
+    "Isang kahel at mapusyaw na dilaw na hiringgilya ang nakahiga nang pahilis sa gitna, na ang karayom nito ay nakaturo sa ibabang kaliwa.",
+    "Isang manipis na kurbadang linyang may kawit ang kumukulot mula sa itaas na dulo nito."
+  ],
+  "Splurge": [
+    "Isang madilim na maroon na bilog na sagisag na may malabong rosas na gilid.",
+    "Tatlong rosas na parisukat na tile ang nasa itaas, bawat isa ay may maliit na madilim na marka sa isang sulok.",
+    "Sa ilalim nila ay may tatlong patag na rosas na gatlang."
+  ],
+  "Supplies": [
+    "Isang madilim na kulay-abong bilog na sagisag.",
+    "Isang mapusyaw na asul na hugis na patag ang tuktok ang nasa gitna, na may maliit na parisukat na balangkas ng kahon sa ibabaw.",
+    "Isang bukas na balangkas ang nakabitin sa kaliwa nito at isang bilugang piraso ang nasa ibabang kanan."
+  ],
+  "Swiftfire": [
+    "Isang madilim na kulay-abong bilog na sagisag.",
+    "Isang mapusyaw na asul na kalasag na patag ang itaas at matulis ang ibaba ang pumupuno sa gitna, na may mapusyaw na cyan sa gilid."
+  ],
+  "Tempest": [
+    "Isang malalim na biyoletang bilog na sagisag.",
+    "Isang lavender na kidlat ang sigsag na bumababa sa gitna mula itaas na kanan hanggang ibabang kaliwa."
+  ],
+  "Towerdome": [
+    "Isang napakadilim na kulay-abong bilog na sagisag na may maliliit na puting kislap sa gilid.",
+    "Dalawang mapusyaw na kulay-abong bloke ang magkatabi sa gitna, mas mataas ang nasa kanan.",
+    "Parehong natatakpan ng maliliit na madilim na parisukat na butas."
+  ],
+  "Transcendence": [
+    "Isang itim na bilog na sagisag na may gula-gulanit na lamat na nakaukit sa gilid.",
+    "Isang basag na puti at kulay-abong singsing na may gula-gulanit na gilid ang nasa gitna sa paligid ng madilim na sentro."
+  ],
+  "Transmutation": [
+    "Isang madilim na pulang bilog na sagisag.",
+    "Isang mapusyaw na pulang balangkas ang tumataas mula sa bilog na base hanggang sa matangkad at makitid na dulo sa gitna.",
+    "Isang maliit na ikid ang kumukulot sa loob ng bilog nitong ibabang bahagi."
+  ],
+  "TravelBoots": [
+    "Isang mapusyaw na asul-teal na bilog na sagisag na may mapusyaw na gilid.",
+    "Tatlong mapusyaw na asul na bilugang bukol ang nasa mukha nito, isa sa itaas na kanan at dalawang magkatabi sa ilalim niyon."
+  ],
+  "Twinshot": [
+    "Isang madilim na teal na bilog na sagisag.",
+    "Dalawang matangkad na cyan at mint na berdeng baras ang magkatabi sa gitna.",
+    "Bawat isa ay may maliit na lamat malapit sa itaas at lumalapad na paanan sa ibaba."
+  ],
+  "Ultragravity": [
+    "Isang madilim na kayumangging bilog na sagisag na may gilid na kulay-tanso.",
+    "Ilang magkakapatong na kahel at mapusyaw na dilaw na kurbadang guhit ang tumatawid sa itaas na kalahati.",
+    "Bawat isa ay umaarko pataas sa gitna at dumudulas pababa sa mga tabi."
+  ],
+  "Upcycling": [
+    "Isang madilim na kulay-abong bilog na sagisag.",
+    "Tatlong matangkad na mapusyaw na asul na kristal na may matutulis na dulo ang nakatayo sa gitna.",
+    "Ang nasa gitna ay mas mababa kaysa sa dalawang nasa tabi nito."
+  ],
+  "Venom": [
+    "Isang madilim na kulay-abong bilog na sagisag.",
+    "Isang mapusyaw na asul na prasko na may bilog na katawan ang nasa gitna, na may maikli at makitid na leeg at takip sa itaas.",
+    "Maiikling madilim na patayong guhit ang nakamarka sa katawan nito."
+  ],
+  "WarHorns": [
+    "Isang madilim na kulay-abong bilog na sagisag.",
+    "Isang mapusyaw na asul na kurbadang tambuli ang pumupuno sa gitna, na ang malapad nitong bukas na dulo ay nasa itaas na kanan.",
+    "Kumukulot ito hanggang sa makitid na dulo sa ibabang kaliwa, na may maliit na singsing sa gitna nito."
+  ],
+  "Weakspot": [
+    "Isang madilim na kulay-abong bilog na sagisag.",
+    "Isang mapusyaw na cyan na crosshair ang nasa gitna: isang singsing na may apat na maikling marka na nakausli mula sa gilid nito at manipis na krus sa loob."
+  ],
+  "Wilderness": [
+    "Isang madilim na berdeng bilog na sagisag na may matingkad na berdeng gilid at parang manipis na puno ng pino.",
+    "Ang sanga-sanga nilang mga sanga ay kumakalat sa mukha nito, at isang mas matingkad at matulis na puno ang tumataas sa ibabang gitna."
+  ],
+  "WishingWell": [
+    "Isang madilim na maroon na bilog na sagisag na may malabong rosas na gilid.",
+    "Isang malapad na rosas na kahon na may madilim na hiwa sa kabuuan nito ang nakapatong sa patag na rosas na gatlang.",
+    "Tatlong manipis na rosas na sinag ang kumakalat pataas mula sa itaas nito."
+  ],
+  "Witchcraft": [
+    "Isang itim na bilog na sagisag na may gula-gulanit na lamat na nakaukit sa gilid.",
+    "Isang puti at kulay-abong tatsulok ang nasa gitna, na may madilim na mata sa gitna nito."
+  ],
+  "Witchdoctor": [
+    "Isang malalim na biyoletang bilog na sagisag.",
+    "Isang lavender na pigura ang nakatayo sa gitna na nakataas ang dalawang bisig at nakabuka ang dalawa sa ibaba.",
+    "Maliliit na lavender na krus ang nasa magkabilang tabi nito."
+  ],
+  "Wormhole": [
+    "Isang madilim na lilang bilog na sagisag na may matingkad na lilang gilid.",
+    "Isang matingkad na magentang ikid ang pumipilipit papasok sa gitna, na ang mga panlabas na ikot nito ay hugis bilugang parisukat."
+  ],
+  "Yield": [
+    "Isang madilim na maroon na bilog na sagisag na may malabong rosas na gilid.",
+    "Isang makapal na rosas na palaso ang nakaturo sa itaas na kanan.",
+    "Ang buntot nito ay nahahati sa maliliit na rosas na parisukat sa ibabang kaliwa."
+  ]
+}

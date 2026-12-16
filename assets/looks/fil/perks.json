@@ -1,0 +1,572 @@
+{
+  "Admiral": [
+    "Isang malapad na sombrerong murang kayumanggi na may mahaba at patag na labi at tulis na tuktok.",
+    "Isang manipis at kurbadong guhit ang nakaarko sa ibabaw nito.",
+    "Nakapatong ito sa walong-gilid na sagisag na madilim na kayumanggi, na may gilid na tanso."
+  ],
+  "Aggressive": [
+    "Dalawang sandatang maputlang asul na nakakrus na parang X.",
+    "Ang papunta sa itaas na kanan ay may malapad na ulo.",
+    "Nakapatong ang mga ito sa walong-gilid na sagisag na asul na bakal, na may gilid na maputlang asul."
+  ],
+  "Agile": [
+    "Dalawang matingkad na magenta na chevron na nakaturo sa kanan, ang isa ay nasa likod ng isa.",
+    "Tatlong maliliit na parisukat na guwang ang nasa paligid nila.",
+    "Ang sagisag ay walong-gilid at madilim na lila, at magenta ang gilid."
+  ],
+  "Agricultural": [
+    "Isang cyan na palaso na nakaturo pataas, na umaangat mula sa tatlong hanay ng patag na bloke sa mahabang linya ng base.",
+    "Ang sagisag ay walong-gilid at napakadilim na teal."
+  ],
+  "Ambitious": [
+    "Isang punso na maputlang abuhing-berde, malapad sa base, na may maliit na nakaangat na bloke sa tuktok.",
+    "Maliliit na tuldok-tuldok na diyamante ang nasa paligid nito.",
+    "Ang sagisag ay madilim na abuhing-berde at may apat na bilugang umbok."
+  ],
+  "Arcane": [
+    "Isang matingkad na asul na pigura na nakabalabal ng mahabang damit, may bilog na ulo at nakabuka ang mga braso.",
+    "Manipis na sinag ang sumasabog palabas mula sa katawan nito sa bawat direksyon.",
+    "Ang sagisag ay walong-gilid at madilim na navy."
+  ],
+  "Armored": [
+    "Isang bilugang helmet na kulay tanso na may rehas na patayong mga barra sa harap.",
+    "Isang mapusyaw na kayumangging guhit ang bumababa sa kaliwang gilid nito.",
+    "Nakapatong ito sa walong-gilid na sagisag na madilim na kayumanggi, na may gilid na tanso."
+  ],
+  "Authoritarian": [
+    "Isang rosas na diyamante na napapalibutan ng maliliit na tuldok sa itaas na kaliwa.",
+    "Sa ibaba at sa kanan, dalawang manipis na rosas na linya ang nagkrus sa tamang anggulo.",
+    "Ang sagisag ay walong-gilid at madilim na plum."
+  ],
+  "Ballisteer": [
+    "Isang malamlam na kulay-abong patayong poste na may bilog na tuktok at luwang paa.",
+    "Nakatayo ito sa dalawang patag na barra.",
+    "Ang sagisag ay walong-gilid at madilim na kulay-abo, at malabo ang simbolo."
+  ],
+  "Banisher": [
+    "Isang malaking rosas na X.",
+    "May nagkalat na maliliit na rosas na diyamante sa paligid nito.",
+    "Ang sagisag ay walong-gilid at madilim na plum."
+  ],
+  "Benevolent": [
+    "Dalawang cyan na ibon na magkaharap, nakataas ang mga pakpak, bawat isa ay nakatayo sa maikling dapuan.",
+    "Isang maliit na puso at isang patag na barra ang nasa itaas nila.",
+    "Ang sagisag ay walong-gilid at napakadilim na teal."
+  ],
+  "Blighted": [
+    "Limang matingkad na pulang parisukat na guwang na magkakaiba ang laki, nagkalat mula sa itaas na kaliwa hanggang sa ibabang kanan.",
+    "Ang sagisag ay walong-gilid at madilim na pulang-kayumanggi."
+  ],
+  "Brewer": [
+    "Isang malapad na palayok na malamlam na kulay-abo na may mahabang sagwan na nakahiga nang pahilis sa ibabaw nito.",
+    "Dalawang maliit na krus ang nasa itaas nito.",
+    "Ang sagisag ay walong-gilid at madilim na kulay-abo, at malabo ang simbolo."
+  ],
+  "Brutal": [
+    "Mukhang matingkad na magenta na nakakuyom na kamao, na nasa ibabang kaliwa ang nakakurbang mga daliri.",
+    "Dalawang matulis na tinik ang umaangat mula rito papunta sa itaas na kaliwa at itaas na kanan.",
+    "Ang sagisag ay walong-gilid at madilim na lila, at magenta ang gilid."
+  ],
+  "Butcher": [
+    "Isang matingkad na pulang rune na may mga anggulo.",
+    "Tatlong barra ang tumatakbo pakanan mula sa mataas na patayong guhit, at ang itaas na dalawa ay yumuyuko pababa sa dulo.",
+    "Ang sagisag ay walong-gilid at madilim na pulang-kayumanggi."
+  ],
+  "Castellan": [
+    "Isang maputlang asul na kastilyo na may matulis na tore sa gitna at malalapad na pader sa magkabilang gilid.",
+    "May arkong pintuan sa base nito.",
+    "Ang sagisag ay walong-gilid at madilim na asul-abo."
+  ],
+  "Cold": [
+    "Maputlang asul na umiikot na mga guhit, putol-putol at gula-gulanit, na tumatawid nang pahilis sa mukha.",
+    "Ang sagisag ay walong-gilid at asul na bakal, at maputlang asul ang gilid."
+  ],
+  "Cultist": [
+    "Isang matingkad na pulang rune na gawa sa magkakapatong na matatalim na guhit, na may maliit na bukas na kahon sa itaas at malapad na barra sa ibaba.",
+    "Ang sagisag ay walong-gilid at madilim na pulang-kayumanggi."
+  ],
+  "Defensive": [
+    "Mukhang maputlang asul na bilog na kalasag na may madilim na singsing sa gitna.",
+    "Matutulis na tinik ang nakatayo sa itaas na gilid nito.",
+    "Ang sagisag ay walong-gilid at asul na bakal, at maputlang asul ang gilid."
+  ],
+  "Destructive": [
+    "Mukhang matingkad na rosas na kidlat na may mga gilid na pakurba-kurba, nakazigzag na hugis Z.",
+    "Dalawang maliit na parisukat na guwang ang nasa tabi nito.",
+    "Ang sagisag ay walong-gilid at madilim na lila, at magenta ang gilid."
+  ],
+  "Diabolical": [
+    "Isang matingkad na pulang parisukat na singsing na may maliit na parisukat sa gitna.",
+    "Dalawang patayong guhit ang umaangat mula sa itaas nito, magkadugtong sa base.",
+    "Ang sagisag ay walong-gilid at madilim na pulang-kayumanggi."
+  ],
+  "Draculian": [
+    "Isang matingkad na pulang rune: kahon na bukas ang itaas na may zigzag sa loob.",
+    "Tatlong guhit ang umaangat sa itaas nito at dalawang maikling gitling ang nakabitin sa ibaba.",
+    "Ang sagisag ay walong-gilid at madilim na pulang-kayumanggi."
+  ],
+  "Ecofriendly": [
+    "Isang mapusyaw na berdeng ispiral sa itaas ng malapad na kurbadong arko.",
+    "Mga hanay ng maiikling patayong berdeng guhit ang pumupuno sa espasyo sa ibaba.",
+    "Ang sagisag ay walong-gilid at berdeng olibo."
+  ],
+  "Eldritch": [
+    "Hindi pantay na matingkad na asul na mga batik na nagkalat mula sa itaas na kaliwa hanggang sa ibabang kanan.",
+    "Gula-gulanit ang mga gilid nila.",
+    "Ang sagisag ay walong-gilid at madilim na navy."
+  ],
+  "Electric": [
+    "Isang matingkad na asul na guhit na pakurba-kurba at sumasanga, mula itaas hanggang ibaba.",
+    "Maliliit na kislap ang nagkalat sa paligid nito.",
+    "Ang sagisag ay walong-gilid at madilim na navy."
+  ],
+  "Elevated": [
+    "Isang maputlang asul na hugis na umaangat mula sa patag at kurbadong base papunta sa dalawang matataas at pakulot na dulo.",
+    "Maiikling patag na gitling ang sumusulpot sa magkabilang gilid.",
+    "Ang sagisag ay walong-gilid at madilim na asul-abo."
+  ],
+  "Elven": [
+    "Isang mapusyaw na berdeng matulis na arko na nakatayo sa dalawang mahabang paa.",
+    "Maliliit na buhol na may dahon ang nasa itaas na mga sulok nito.",
+    "Ang sagisag ay walong-gilid at berdeng olibo."
+  ],
+  "EmptyPerk": [
+    "Isang malamlam na asul-abong tandang pananong.",
+    "Nakapatong ito sa walong-gilid na sagisag na halos itim, na may kulay-abong gilid."
+  ],
+  "Entrepreneur": [
+    "Isang maputlang asul na walong-gilid na barya na may makapal na gilid.",
+    "May pahilis na krus sa mukha nito.",
+    "Ang sagisag ay walong-gilid at madilim na asul-abo."
+  ],
+  "Exiler": [
+    "Matingkad na rosas na mga parisukat na nakaayos na parang X, na may maliit na guwang na singsing sa gitna.",
+    "Ang sagisag ay walong-gilid at madilim na lila, at magenta ang gilid."
+  ],
+  "Expander": [
+    "Isang rosas na bilugang hugis na may madilim na butas ng susi sa gitna, sa loob ng walong-gilid na balangkas.",
+    "Maliliit na palaso ang nakaturo sa kaliwa at kanan, at maliliit na diyamante ang nakapalibot.",
+    "Ang sagisag ay walong-gilid at madilim na plum."
+  ],
+  "Expansionism": [
+    "Isang maputlang asul na bandila sa manipis na poste, nakaturo sa kanan ang bandila.",
+    "Nakatayo ang poste sa maikling patag na base.",
+    "Ang sagisag ay walong-gilid at madilim na asul-abo."
+  ],
+  "Explosive": [
+    "Isang matingkad na pulang bilugang palayok na may guwang na parisukat sa gitna at takip sa ibabaw.",
+    "Tatlong maliit na parisukat na guwang ang nakaarko sa tuktok.",
+    "Ang sagisag ay walong-gilid at madilim na pulang-kayumanggi."
+  ],
+  "Farsighted": [
+    "Isang cyan na hugis-kawit sa kaliwa at kurbadong arko na tinatawid ng maiikling linya sa kanan.",
+    "Parehong nakatayo sa dalawang patag na linya.",
+    "Ang sagisag ay walong-gilid at napakadilim na teal."
+  ],
+  "Fixer": [
+    "Isang kahel at dilaw na hugis na gawa sa pahilis na mga tadyang.",
+    "Nahahati ito sa dalawang bilugang dulo sa itaas at dalawang maikling paa sa ibaba.",
+    "Ang sagisag ay walong-gilid at madilim na ginto."
+  ],
+  "Fortifier": [
+    "Isang maputlang asul na tore ng kastilyo na may bingkong tuktok.",
+    "Dalawang maliit na madilim na bintana ang nasa harap nito, at may arkong pintuan sa base.",
+    "Ang sagisag ay walong-gilid at madilim na asul-abo."
+  ],
+  "Gardener": [
+    "Maraming maliliit na mapusyaw na berdeng usbong na nagkalat sa buong mukha, mas siksik papunta sa ibaba.",
+    "Ang sagisag ay walong-gilid at berdeng olibo."
+  ],
+  "Goon": [
+    "Isang kahel at dilaw na nakangising mukha na may galit at pahilis na kilay.",
+    "Isang malapad na bibig na punong-puno ng ngipin ang umaabot sa buong ibabang kalahati.",
+    "Ang sagisag ay walong-gilid at madilim na ginto."
+  ],
+  "Healer": [
+    "Isang mapusyaw na berdeng puno na may parisukat at bilugang korona.",
+    "Ang maikli nitong katawan ay humahati sa nakabukang mga ugat sa ibaba.",
+    "Ang sagisag ay walong-gilid at berdeng olibo."
+  ],
+  "Heir": [
+    "Isang kahel at dilaw na korona na may mataas na tulis sa gitna.",
+    "Isang maliit na parisukat at isang markang hugis-mata ang nasa ibaba nito.",
+    "Ang sagisag ay walong-gilid at madilim na ginto."
+  ],
+  "Holy": [
+    "Isang maliit na maputlang asul na pigura na may bilog na ulo at nakabukang mga braso.",
+    "Isang singsing na may maiikling sinag ang umaangat sa likod ng ulo.",
+    "Ang sagisag ay walong-gilid at madilim na asul-abo."
+  ],
+  "Horologist": [
+    "Isang matingkad na rosas na tsek sa gitna.",
+    "Maliliit na rosas na marka ang bumubuo ng singsing sa paligid nito.",
+    "Ang sagisag ay walong-gilid at madilim na lila, at magenta ang gilid."
+  ],
+  "Hunter": [
+    "Isang hanay ng limang maikling patayong kulay-abong barra sa itaas ng tatlong mahabang patag na linya.",
+    "Ang sagisag ay walong-gilid at madilim na kulay-abo, at malabo ang simbolo."
+  ],
+  "Hurler": [
+    "Tatlong bilugang kulay-abong bato na magkakaiba ang laki.",
+    "Isang maliit ang nasa itaas, isang malaking biluhaba sa kanan, at isang katamtaman sa ibabang kaliwa.",
+    "Ang sagisag ay walong-gilid at madilim na kulay-abo."
+  ],
+  "Immigrant": [
+    "Isang maputlang asul na palakol na may malapad at kurbadong ulo sa itaas na kaliwa.",
+    "Ang hawakan nito ay bumababa papunta sa ibabang kanan.",
+    "Ang sagisag ay walong-gilid at asul na bakal, at maputlang asul ang gilid."
+  ],
+  "Impervious": [
+    "Tatlong patayong kulay-abong tipak, pinakamataas sa kaliwa at pinakamababa sa kanan.",
+    "Nakatayo sila sa sulok na hugis L.",
+    "Ang sagisag ay walong-gilid at madilim na kulay-abo."
+  ],
+  "Incendiary": [
+    "Isang kulay-abong apoy na may ilang matutulis na dulo na umaangat mula sa bilugang base.",
+    "Ang sagisag ay walong-gilid at madilim na kulay-abo, at malabo ang simbolo."
+  ],
+  "Ingenious": [
+    "Apat na maputlang asul na panel na may balangkas, nakaayos na dalawa sa dalawa.",
+    "May tsek ang panel sa itaas na kaliwa, at may putol na sulok ang nasa itaas na kanan.",
+    "Ang sagisag ay walong-gilid at madilim na asul-abo."
+  ],
+  "Innovator": [
+    "Isang bumbilya na kayumanggi at tanso ang kulay, na may madilim na filament sa loob.",
+    "Isang maikling may-uka na base ang nasa ibaba nito, at kurbadong mga linya ang nakapalibot sa mga gilid.",
+    "Ang sagisag ay walong-gilid at madilim na kayumanggi, at tanso ang gilid."
+  ],
+  "Invoker": [
+    "Isang gula-gulanit na matingkad na magenta na hugis na nahati sa mga bloke, mas malapad sa ibaba kaysa sa itaas.",
+    "Ang sagisag ay walong-gilid at madilim na lila, at magenta ang gilid."
+  ],
+  "Jurassic": [
+    "Isang gula-gulanit na maputlang asul na hugis na gawa sa putol-putol na pahalang na mga banda, mas malapad kaysa sa taas.",
+    "Ang sagisag ay walong-gilid at asul na bakal, at maputlang asul ang gilid."
+  ],
+  "Khan": [
+    "Mukhang maputlang asul na ulo ng kabayo na nakaharap sa kaliwa.",
+    "Nakatayo ang mga tainga nito sa itaas, at ang leeg ay kumukurba pababa papunta sa ibabang kanan.",
+    "Ang sagisag ay walong-gilid at asul na bakal, at maputlang asul ang gilid."
+  ],
+  "Leader": [
+    "Isang maputlang asul na bandera na nakabitin sa mataas na poste.",
+    "Isang mas maliit na bilugang hugis ang nasa ibabang kanan ng poste.",
+    "Ang sagisag ay walong-gilid at asul na bakal, at maputlang asul ang gilid."
+  ],
+  "Leftist": [
+    "Isang rosas na kono na lumalapad mula kaliwa pakanan at nagtatapos sa mataas na patayong barra.",
+    "Maliliit na rosas na tuldok ang nakapalibot dito.",
+    "Ang sagisag ay walong-gilid at madilim na plum."
+  ],
+  "Lucky": [
+    "Isang maputlang asul na kahon na may balangkas at maliit na trangka sa harap.",
+    "Isang mas malapad na bloke ang nasa ibabaw nito, at isang tatsulok na nakaturo pababa ang nakapatong sa itaas niyon.",
+    "Ang sagisag ay walong-gilid at madilim na asul-abo."
+  ],
+  "Lunatic": [
+    "Isang rosas na balangkas ng diyamante na may bilugang hugis sa gitna, na may markang madilim na kurba.",
+    "Maliliit na diyamante ang malapit sa mga sulok nito.",
+    "Ang sagisag ay walong-gilid at madilim na plum."
+  ],
+  "Mad": [
+    "Isang nilalang na kayumanggi at tanso ang kulay, nakaupo nang tuwid sa patag na base, nakatingala ang ulo.",
+    "Maiikling linya ang dumadaloy mula sa ulo nito papunta sa kanan.",
+    "Ang sagisag ay walong-gilid at madilim na kayumanggi, at tanso ang gilid."
+  ],
+  "Manipulative": [
+    "Isang matingkad na magenta na hugis-arko na may mahahabang patak na nakabitin mula sa ibabang gilid.",
+    "Dalawang madilim na butas ang malapit sa kaliwang gilid nito.",
+    "Ang sagisag ay walong-gilid at madilim na lila, at magenta ang gilid."
+  ],
+  "Martyr": [
+    "Isang matingkad na pulang pigura na hugis T, na may parisukat na ulo sa itaas at patag na base sa ibaba.",
+    "Maliliit na pulang tuldok ang nasa tabi ng mga braso nito.",
+    "Ang sagisag ay walong-gilid at madilim na pulang-kayumanggi."
+  ],
+  "Mauler": [
+    "Isang cyan na diyamante na gawa sa pahalang na mga guhit, na may matingkad na berdeng banda sa gitna.",
+    "Ang sagisag ay walong-gilid at napakadilim na teal."
+  ],
+  "Moderate": [
+    "Mukhang rosas na timbangan, nakatagilid.",
+    "Nakatayo ang poste nito sa mababang punso, at ang beam ay nakahilig pataas sa kanan.",
+    "Isang patag na pinggan ang nakabitin sa ilalim ng bawat dulo, mas mababa ang nasa kaliwa.",
+    "Ang sagisag ay walong-gilid at madilim na plum."
+  ],
+  "MultiplayerAuthoritarian": [
+    "Isang maputlang abuhing-berdeng diyamante sa itaas na kaliwa.",
+    "Sa ibaba at sa kanan, dalawang linya ang nagkrus sa tamang anggulo.",
+    "Ang sagisag ay madilim na abuhing-berde at may apat na bilugang umbok."
+  ],
+  "MultiplayerExpander": [
+    "Isang maputlang abuhing-berdeng bilugang hugis na may madilim na butas ng susi sa gitna, sa loob ng walong-gilid na balangkas.",
+    "Ang sagisag ay madilim na abuhing-berde at may apat na bilugang umbok."
+  ],
+  "MultiplayerHardy": [
+    "Isang maputlang abuhing-berdeng kahon na may madilim na banda sa gitna at nakaangat na bloke sa tuktok.",
+    "Ang sagisag ay madilim na abuhing-berde at may apat na bilugang umbok."
+  ],
+  "MultiplayerLeftist": [
+    "Isang maputlang abuhing-berdeng kono na lumalapad mula kaliwa pakanan at nagtatapos sa mataas na patayong barra.",
+    "Ang sagisag ay madilim na abuhing-berde at may apat na bilugang umbok."
+  ],
+  "MultiplayerModerate": [
+    "Mukhang maputlang abuhing-berdeng timbangan, nakatagilid.",
+    "Nakatayo ang poste nito sa mababang punso, at ang beam ay nakahilig pataas sa kanan.",
+    "Isang pinggan ang nakabitin sa ilalim ng bawat dulo.",
+    "Ang sagisag ay madilim na abuhing-berde at may apat na bilugang umbok."
+  ],
+  "MultiplayerVerticalist": [
+    "Isang maputlang abuhing-berdeng diyamante na hinati sa gitna ng puwang.",
+    "Nakaturo pataas ang itaas na kalahati at nakaturo pababa ang ibabang kalahati.",
+    "Ang sagisag ay madilim na abuhing-berde at may apat na bilugang umbok."
+  ],
+  "Mystic": [
+    "Isang matingkad na asul na piko na nakahilig mula sa ibabang kaliwa papunta sa itaas na kanan.",
+    "Kulot-kulot na mga guhit ang pumapalibot sa ulo nito.",
+    "Ang sagisag ay walong-gilid at madilim na navy."
+  ],
+  "Nationalist": [
+    "Isang rosas na parihaba na may madilim na balangkas ng diyamante sa gitna at maliwanag na tuldok sa loob.",
+    "Maliliit na rosas na krus ang nakapalibot.",
+    "Ang sagisag ay walong-gilid at madilim na plum."
+  ],
+  "Nurturer": [
+    "Isang maputlang asul na bilugang hugis na may singsing na tuldok-tuldok sa gitna.",
+    "Mga patak ang nakabitin mula sa ibabang kaliwang gilid nito.",
+    "Ang sagisag ay walong-gilid at madilim na asul-abo."
+  ],
+  "Oligarch": [
+    "Isang malaking kahel na pigura na nakataas nang mataas ang mga braso.",
+    "Anim na maliliit na pigurang payat ang nakatayo sa dalawang hanay sa ibaba nito.",
+    "Ang sagisag ay walong-gilid at madilim na ginto."
+  ],
+  "Opportunist": [
+    "Isang mukha na kayumanggi at tanso ang kulay, napapalibutan ng mahabang tuwid na buhok.",
+    "May madilim at nakapikit-pikit na mga mata at patag na bibig ito.",
+    "Ang sagisag ay walong-gilid at madilim na kayumanggi, at tanso ang gilid."
+  ],
+  "Pagan": [
+    "Isang matingkad na pulang nakataas na kamay na may apat na daliring nakabuka.",
+    "Isang madilim na uka ang tumatawid sa palad nito, at isang maliit na tuldok ang nasa kanan nito.",
+    "Ang sagisag ay walong-gilid at madilim na pulang-kayumanggi."
+  ],
+  "Patron": [
+    "Dalawang kahel na kamay na nakahugis-tasa sa palibot ng bilog na baryang may markang S.",
+    "Ang sagisag ay walong-gilid at madilim na ginto."
+  ],
+  "Peddler": [
+    "Isang bilog na globo na kahel at dilaw ang kulay, na may madilim na mga marka sa kabuuan.",
+    "Nakatayo ito sa maikling patungan na may patag na paa.",
+    "Ang sagisag ay walong-gilid at madilim na ginto."
+  ],
+  "Persistent": [
+    "Isang maputlang asul na parisukat na loop na iginuhit sa iisang linya.",
+    "Nagtatapos ito sa ulo ng palaso na nakaturo sa kanan sa ibabang kanang sulok.",
+    "Ang sagisag ay walong-gilid at madilim na asul-abo."
+  ],
+  "Physicist": [
+    "Isang pares ng matingkad na magenta na goggles na may dalawang parisukat na lente.",
+    "Isang tali ang nakaarko sa itaas.",
+    "Ang sagisag ay walong-gilid at madilim na lila, at magenta ang gilid."
+  ],
+  "Planner": [
+    "Isang kahel na barya na may balangkas at markang S.",
+    "Nakapatong ito sa dalawang patag na biluhaba.",
+    "Ang sagisag ay walong-gilid at madilim na ginto."
+  ],
+  "Politician": [
+    "Isang maliit na maputlang asul na pigura na may bilog na ulo, nakatayo sa likod ng entablado.",
+    "Ang entablado ay nakapatong sa malapad na patag na base.",
+    "Ang sagisag ay walong-gilid at madilim na asul-abo."
+  ],
+  "Pollinator": [
+    "Tatlong maliliit na mapusyaw na berdeng pigura na may bilog na ulo at maiikling paa.",
+    "Ang nasa ibabang kaliwa ang pinakamalaki.",
+    "Ang sagisag ay walong-gilid at berdeng olibo."
+  ],
+  "Prodigious": [
+    "Isang maputlang asul na mababaw na mangkok sa patag na base.",
+    "Manipis na patayong mga guhit ang umaangat mula rito.",
+    "Ang sagisag ay walong-gilid at madilim na asul-abo."
+  ],
+  "Progressive": [
+    "Tatlong tatsulok na kayumanggi at tanso ang kulay, magkakapatong, lahat ay nakaturo pataas.",
+    "Ang sagisag ay walong-gilid at madilim na kayumanggi, at tanso ang gilid."
+  ],
+  "Protector": [
+    "Isang cyan na kalasag na may dalawang tulis sa itaas na gilid.",
+    "Mga guhit ang tumatawid sa ibabang bahagi nito.",
+    "Ang sagisag ay walong-gilid at napakadilim na teal."
+  ],
+  "Quick": [
+    "Dalawang maputlang asul na bilugang hugis na nakahilig pataas sa kanan.",
+    "Bawat isa ay may maiikling guhit na nasa kaliwa nito.",
+    "Ang sagisag ay walong-gilid at madilim na asul-abo."
+  ],
+  "Ranger": [
+    "Isang maliit na pigura na kayumanggi at tanso ang kulay, may matulis na talukbong, nakatayo na magkabuka ang mga binti.",
+    "Nakaunat ang mga braso nito para hawakan ang mahabang barra sa harap ng katawan.",
+    "Ang sagisag ay walong-gilid at madilim na kayumanggi, at tanso ang gilid."
+  ],
+  "Rebellious": [
+    "Dalawang maputlang asul na kurbadong talim na nakakrus na parang X, nasa ibaba ang mga hawakan.",
+    "Ang sagisag ay walong-gilid at asul na bakal, at maputlang asul ang gilid."
+  ],
+  "Recruiter": [
+    "Isang cyan na hugis-kawit at isang maikling talim ang nagtatagpo na hugis V.",
+    "Sa ilalim nila ay may maliit na base na gawa sa mga barra.",
+    "Ang sagisag ay walong-gilid at napakadilim na teal."
+  ],
+  "Reptilian": [
+    "Isang maputlang asul na ulo na nakaharap sa kaliwa, may matulis na tuktok at madilim na marka ng mata.",
+    "Maliliit na batik ang bumababa sa kanang gilid nito.",
+    "Ang sagisag ay walong-gilid at asul na bakal, at maputlang asul ang gilid."
+  ],
+  "Resilient": [
+    "Isang maputlang asul na kopa na may gula-gulanit na labi.",
+    "Nakatayo ito sa maikling tangkay at malapad na paa.",
+    "Ang sagisag ay walong-gilid at madilim na asul-abo."
+  ],
+  "Ruthless": [
+    "Gula-gulanit na matingkad na asul na mga piraso na kumakalat mula itaas hanggang ibaba, na pinaghihiwalay ng madilim na mga puwang.",
+    "Ang sagisag ay walong-gilid at madilim na navy."
+  ],
+  "Scavenger": [
+    "Dalawang maputlang asul na bloke ng laryo, mas mataas ang nasa kaliwa.",
+    "Hindi pantay na patayong mga tinik ang umaangat sa mga tuktok nila.",
+    "Ang sagisag ay walong-gilid at madilim na asul-abo."
+  ],
+  "Scholar": [
+    "Isang matingkad na asul na hugis, malapad at gula-gulanit sa itaas, na lumiliit hanggang sa mahabang dulo sa ibaba.",
+    "Ang sagisag ay walong-gilid at madilim na navy."
+  ],
+  "Scientific": [
+    "Mukhang daga na kayumanggi at tanso ang kulay, nakaharap sa kanan, na may dalawang bilugang tainga.",
+    "Ang katawan nito ay umaabot pakaliwa at nagtatapos sa manipis na buntot.",
+    "Ang sagisag ay walong-gilid at madilim na kayumanggi, at tanso ang gilid."
+  ],
+  "Scrollmaster": [
+    "Isang matingkad na asul na nakabukang balumbon na may mga kulot na gilid.",
+    "Madilim na mga linya ng sulat ang tumatakip sa mukha nito.",
+    "Ang sagisag ay walong-gilid at madilim na navy."
+  ],
+  "Seasoned": [
+    "Dalawang rosas na tatsulok na magkapatong, bawat isa ay nakaturo pataas at nakapatong sa patag na barra.",
+    "Maliliit na diyamante ang nakapalibot sa kanila.",
+    "Ang sagisag ay walong-gilid at madilim na plum."
+  ],
+  "Seer": [
+    "Isang matingkad na asul na mantsa na nakahilig mula sa itaas na kaliwa papunta sa ibabang kanan.",
+    "Manipis na mga guhit ang sumusunod mula sa ibabang gilid nito.",
+    "Ang sagisag ay walong-gilid at madilim na navy."
+  ],
+  "Sentinel": [
+    "Isang cyan na biluhaba na napapalibutan ng manipis na mga linya.",
+    "Isang palasong nakaturo sa kanan ang nasa loob nito.",
+    "Ang sagisag ay walong-gilid at napakadilim na teal."
+  ],
+  "Smuggler": [
+    "Isang kahel at dilaw na pigura na may malapad na labing sombrero at mahabang amerikana.",
+    "Nakatayo ito sa likod ng maliit na kalasag na may markang dalawang hugis T.",
+    "Ang sagisag ay walong-gilid at madilim na ginto."
+  ],
+  "Sorcerous": [
+    "Matingkad na asul na kurbadong mga guhit na umiikot na bumubuo ng singsing.",
+    "Isang matulis na hugis ang nasa gitna ng itaas.",
+    "Ang sagisag ay walong-gilid at madilim na navy."
+  ],
+  "Spreader": [
+    "Hindi pantay na mapusyaw na berdeng patayong mga guhit at mantsa.",
+    "Isang hanay ng maliliit na tuldok ang tumatakbo sa ibaba.",
+    "Ang sagisag ay walong-gilid at berdeng olibo."
+  ],
+  "Stubborn": [
+    "Tatlong cyan na tuldok na bumubuo ng tatsulok sa kaliwa.",
+    "Isang parisukat na numerong 3 ang nasa kanan nila.",
+    "Ang sagisag ay walong-gilid at napakadilim na teal."
+  ],
+  "Sturdy": [
+    "Isang pader ng kulay-abong laryo sa mga hanay na pasalit-salit ang ayos.",
+    "Ang sagisag ay walong-gilid at madilim na kulay-abo, at malabo ang simbolo."
+  ],
+  "Summoner": [
+    "Isang matingkad na pulang parisukat na balangkas na may dalawang maliit na parisukat na guwang sa loob.",
+    "Mga patak ang bumababa mula sa ibabang gilid nito.",
+    "Ang sagisag ay walong-gilid at madilim na pulang-kayumanggi."
+  ],
+  "Swift": [
+    "Isang maputlang asul na bilugang hugis sa gitna na may madilim na kawit sa loob.",
+    "Putol-putol na kurbadong mga arko ang pumapalibot dito.",
+    "Ang sagisag ay walong-gilid at madilim na asul-abo."
+  ],
+  "Tactician": [
+    "Mga kulay-abong singsing sa palibot ng maliit na ispiral sa gitna.",
+    "Putol-putol na mga arko ang panlabas na mga singsing.",
+    "Ang sagisag ay walong-gilid at madilim na kulay-abo, at malabo ang simbolo."
+  ],
+  "Tamer": [
+    "Mapusyaw na berdeng mga mantsa na kumakalat sa palibot ng maliit na singsing sa gitna.",
+    "Gula-gulanit ang mga gilid nila.",
+    "Ang sagisag ay walong-gilid at berdeng olibo."
+  ],
+  "Tenacious": [
+    "Mapusyaw na berdeng matitigas na hugis-bloke sa dalawang hanay.",
+    "Isang maliit na markang hugis-tasa ang nasa itaas na kaliwa.",
+    "Ang sagisag ay walong-gilid at berdeng olibo."
+  ],
+  "Thorough": [
+    "Mukhang maputlang asul na martilyo, nakatagilid.",
+    "Ang ulo nito ay tumatawid sa itaas mula sa itaas na kaliwa papunta sa kanan, at ang hawakan ay nakahilig pababa sa ibabang kaliwa.",
+    "Ang sagisag ay walong-gilid at madilim na asul-abo."
+  ],
+  "Toxic": [
+    "Isang mapusyaw na berdeng palaka na nakaharap sa harap, ang bilog na katawan ay puno ng madilim na batik.",
+    "Dalawang malaking mata na hugis-singsing ang umbok sa tuktok ng ulo nito.",
+    "Ang sagisag ay walong-gilid at berdeng olibo."
+  ],
+  "Trashy": [
+    "Isang lukot-lukot na tambak na kayumanggi at tanso ang kulay, may ilang madilim na batik.",
+    "Maliliit na tuldok ang nagkalat sa paligid nito.",
+    "Ang sagisag ay walong-gilid at madilim na kayumanggi, at tanso ang gilid."
+  ],
+  "Tycoon": [
+    "Mukhang mukha ng mayamang lalaki: sombrerong dilaw na nakatagilid sa malapad na labi, parisukat na salamin sa mata sa ilalim nito, at kulot na kahel na bigote.",
+    "Isang manipis na tungkod ang nakatayo sa kanan nito.",
+    "Ang sagisag ay madilim na ginto at walong-gilid."
+  ],
+  "Vain": [
+    "Isang maputlang abuhing-berdeng biluhabang balangkas na may mukhang may madilim na mga mata at bukas na bibig.",
+    "Maliliit na tuldok-tuldok na diyamante ang nakapalibot dito.",
+    "Ang sagisag ay madilim na abuhing-berde at may apat na bilugang umbok."
+  ],
+  "Valiant": [
+    "Mukhang cyan na bota na nakatayo nang tuwid, nakaturo sa kaliwa ang daliri ng paa.",
+    "Maiikling pahalang na linya ang umaabot sa kanan at sa ilalim nito.",
+    "Ang sagisag ay walong-gilid at napakadilim na teal."
+  ],
+  "Verticalist": [
+    "Isang rosas na diyamante na hinati sa gitna ng puwang.",
+    "Nakaturo pataas ang itaas na kalahati at nakaturo pababa ang ibabang kalahati, at maliliit na tuldok ang nakapalibot.",
+    "Ang sagisag ay walong-gilid at madilim na plum."
+  ],
+  "Vigilant": [
+    "Isang malaking maputlang abuhing-berdeng bilugang kalasag na may balangkas ng mas madilim na mga tuldok.",
+    "Maliliit na tuldok-tuldok na diyamante ang nasa paligid nito.",
+    "Ang sagisag ay madilim na abuhing-berde at may apat na bilugang umbok."
+  ],
+  "Warden": [
+    "Isang kulay-abong tore na may bingkong tuktok, nakatayo sa malapad na patag na base.",
+    "Ang sagisag ay walong-gilid at madilim na kulay-abo, at malabo ang simbolo."
+  ],
+  "Wise": [
+    "Isang bilugang matingkad na magenta na hugis na may arkong tuktok.",
+    "Maliliit na parisukat na butas ang hiwa rito, dalawa malapit sa itaas at dalawa sa ibaba.",
+    "Ang sagisag ay walong-gilid at madilim na lila, at magenta ang gilid."
+  ],
+  "Wrathful": [
+    "Isang maputlang asul na ibon na nakataas nang mataas ang magkabilang pakpak.",
+    "Nakatayo ito sa maikling patag na base.",
+    "Ang sagisag ay walong-gilid at madilim na asul-abo."
+  ]
+}
