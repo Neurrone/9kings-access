@@ -1,0 +1,671 @@
+{
+  "Challenge_AgainstTheVoid": [
+    "Kaksi armeijaa vastakkain avoimella oranssilla hiekalla, nähtynä vinosti ylhäältä.",
+    "Vasemmalla ylhäällä on tummanruskea palatsi, jonka katto on porrastettu ja pyramidin muotoinen, keskivaiheilla on valkoinen kaide ja jokaisessa kulmassa pyöreä torni.",
+    "Sen ympärillä seisoo noin seitsemänkymmentä pientä kellanruskeaa sotilasta löyhissä riveissä, monella on musta kilpi.",
+    "Oikealla alhaalla tungeksii yli sata pientä sinivihreää otusta vinoissa riveissä.",
+    "Vaaleanpunainen raidallinen laatoitus kulkee vasemman yläkulman poikki, ja kasa lyhyitä pyöreitä ruskeita putkia on oikealla ylhäällä.",
+    "Valo on lämmin ja oranssi."
+  ],
+  "Challenge_Arboretum": [
+    "Suuri ruudukko salmiakinmuotoisia tontteja sinertävänharmaalla mukulakivillä, nähtynä vinosti ylhäältä ja ohuiden valkoisten viivojen rajaamana.",
+    "Lähes jokaisella tontilla, yhteensä noin kahdeksallatoista, kasvaa lehditön puu, jonka runko on kiemurainen ja tummanvihreä.",
+    "Joidenkin vieressä hehkuu valkoisenvihreitä juovia.",
+    "Keskimmäisellä tontilla on tummanvihreä otus, jolla on pyöreä pää, jossa on hehkuvia vihreitä liuskoja, ja sotkuiset juuret alhaalla.",
+    "Ylhäällä tumma sinivihreä ruoho nousee paksuihin sinertävänharmaisiin puunrunkoihin, joista yksi on täynnä pieniä valkoisia pääkalloja.",
+    "Lehtiset vihreät pensaat täyttävät alakulmat.",
+    "Valo on himmeä ja viileä."
+  ],
+  "Challenge_Battlecamp": [
+    "Sotaleiri vaaleansinisellä jäällä, nähtynä vinosti ylhäältä, salmiakinmuotoisten tonttien ruudukossa, jonka viivat ovat valkoiset ja tummanvihreät.",
+    "Kuusitoista sinistä telttaa, joissa on suippo nelisivuinen katto, seisoo pareittain, kahdeksan ruudukon vasemmalla puolella ja kahdeksan oikealla.",
+    "Niiden katot ovat tummansiniset ja reunat vaaleansiniset.",
+    "Avoimessa keskiosassa seisoo löyhässä ryhmässä noin seitsemän pientä sinistä ratsastajaa hevosen selässä.",
+    "Valkoisia lumihiutaleita on hajallaan jäällä.",
+    "Yläreunassa työntyy sisään tumma sinivihreä kallio, jonka pinnalla on käpristyviä kuvioita.",
+    "Valo on kylmä ja vaalea."
+  ],
+  "Challenge_BeaconValley": [
+    "Ristinmuotoinen ryhmä salmiakinmuotoisia tontteja kultaisella hiekalla, nähtynä vinosti ylhäältä ja tumman sinivihreiden viivojen rajaamana.",
+    "Keskellä on matala tummanruskea rakennus, jossa on kultaiset koristeet ja kultainen kaariovi.",
+    "Kuusi tummanruskeaa tornia ympäröi sitä: kaksi yläpuolella, kaksi alapuolella, yksi aivan vasemmalla ja yksi aivan oikealla.",
+    "Jokaisella on lohkomainen jalusta ja kaksi korkeaa suippoa huippua, joiden välissä hehkuu keltainen valo.",
+    "Matalat kivimuurit, joissa on kaaria ja päällä vihreää sammalta, kulkevat yläkulmissa.",
+    "Sammaleinen kallio on vasemmalla ylhäällä, ja sammaleinen kumpu on puoliksi hautautuneena alhaalla.",
+    "Valo on lämmin ja kultainen."
+  ],
+  "Challenge_Blitz": [
+    "Hyvin tumma violetti ruutu, alaosastaan lähes musta, ja sen takana häämöttää valtakunnan haalea ääriviiva.",
+    "Oikealla ylhäällä valkoiset digitaaliset numerot lukevat 00:09:00.",
+    "Pimeyden takana valtakunta näkyy vain himmeinä tummanpunaisina ääriviivoina.",
+    "Korkea puinen torni, jossa on tikkaiden puolat, seisoo kummallakin sivulla.",
+    "Keskellä seisoo suuri U:n muotoinen kehys tasaisen laatan päällä, ja kaksi pientä nuolta sen vieressä osoittaa ylös ja oikealle.",
+    "Tonttiruudukon ohuet vinot viivat kulkevat alapuoliskon poikki.",
+    "Tummanpunainen kaista kulkee yläreunaa pitkin.",
+    "Tunnelma on tumma ja hiljainen."
+  ],
+  "Challenge_BloodMoney": [
+    "Kaksi suurta armeijaa avoimella kultaisella hiekalla, nähtynä vinosti ylhäältä, eikä tontteja näy.",
+    "Vasemmalla ylhäällä noin kaksisataa pientä kellanruskeaa sotilasta seisoo tiiviisti salmiakinmuotoisena lohkona.",
+    "Suurempi ja tiheämpi lohko tummanpunaisia hahmoja, joilla on pienet sarvet, täyttää oikean puolen, ja sen edessä kulkee ohut rivi mustia hahmoja.",
+    "Sammaleinen vihreä kallio on kahden armeijan välissä.",
+    "Kaksi pinoista ruskeista kivistä tehtyä pylvästä nousee vasemmalla alhaalla.",
+    "Kaarellinen kivimuuri, jonka päällä on vihreää sammalta, kulkee oikean yläkulman poikki.",
+    "Valo on lämmin ja kultainen."
+  ],
+  "Challenge_BloodRevolt": [
+    "Armeija vastassaan suuri tumma joukko punaruskealla maalla, nähtynä vinosti ylhäältä.",
+    "Vasemmalla ylhäällä noin sata pientä mustaa hahmoa, joiden reunat ovat punaiset, seisoo vinoissa riveissä, ja niiden joukossa on kuusi suurempaa tummanpunaista siivekästä otusta.",
+    "Tiheä satojen mustien ja tummanharmaiden hahmojen joukko täyttää oikean puolen.",
+    "Sen etuosassa seisoo suuri harmaa hahmo, joka pitää sivullaan mustaa asetta, jonka reunat ovat kullanvärisiä.",
+    "Kierteisiä lehdettömiä puita, joiden tummissa rungoissa on kirkkaanpunaisia juovia, seisoo vasemmalla ylhäällä ja alhaalla.",
+    "Rikkoutunut tummanpunainen laatta on oikealla ylhäällä.",
+    "Valo on lämmin ja punainen."
+  ],
+  "Challenge_BloodTotalWar": [
+    "Kaksi armeijaa punaruskealla maalla, nähtynä vinosti ylhäältä.",
+    "Vasemmalla ylhäällä noin sata pientä mustaa hahmoa, joiden reunat ovat punaiset, seisoo vinoissa riveissä, ja niiden joukossa on kuusi suurempaa tummanpunaista siivekästä otusta.",
+    "Oikealla ja alhaalla levittäytyy valtava armeija pitkinä vinoina värikaistoina.",
+    "Oikeasta yläkulmasta vasempaan alakulmaan kaistat ovat harmaa, tummanpunainen, kulta, vihreä, sinivihreä, sininen, tummansininen ja violetti, ja jokaisessa on satoja pieniä hahmoja.",
+    "Kierteisiä lehdettömiä puita, joiden tummissa rungoissa on kirkkaanpunaisia juovia, seisoo vasemmalla ylhäällä ja alhaalla.",
+    "Valo on lämmin ja punainen."
+  ],
+  "Challenge_Boarnanza": [
+    "Pieni ruudukko salmiakinmuotoisia tontteja sinertävänharmaalla mukulakivillä, nähtynä vinosti ylhäältä ja ohuiden valkoisten viivojen rajaamana.",
+    "Aivan vasemmalla olevalla tontilla on tummanvihreä otus, jolla on pyöreä pää, jossa on hehkuvia vihreitä liuskoja, ja sotkuiset juuret alhaalla.",
+    "Sen vieressä oleva tontti on täynnä tiiviitä rivejä tummanvihreitä lehtikasveja.",
+    "Kolme tonttia on koholla olevia ruohotilkkuja, joita ympäröi sammaleisia kivenjärkäleitä, ja yhdessä on pieniä keltaisia kukkia.",
+    "Muut tontit ovat tyhjiä.",
+    "Ylhäällä tumma sinivihreä ruoho nousee paksuihin sinertävänharmaisiin puunrunkoihin, jotka ovat täynnä pieniä valkoisia pääkalloja, ja lehtiset pensaat ovat alakulmissa.",
+    "Valo on himmeä ja viileä."
+  ],
+  "Challenge_Bombermen": [
+    "Pieni ruudukko salmiakinmuotoisia tontteja lohenpunaisella mukulakivillä, nähtynä vinosti ylhäältä ja valkoisten ja tummanvihreiden viivojen rajaamana.",
+    "Vasemmalla tontilla seisoo tummanpunainen pagodi, jossa on kolme päällekkäistä kulmistaan ylöspäin käpristyvää kattoa ja kirkkaanpunaisia juovia.",
+    "Kolme muuta tonttia sen oikealla puolella ja alapuolella on täynnä tiiviitä rivejä korkeita ohuita mustia seipäitä, joissa on lyhyet sivupiikit ja tummanpunaiset tyvet.",
+    "Muu ruudukko on tyhjää.",
+    "Ruudukon ylä- ja alapuolella seisoo kierteisiä lehdettömiä puita, joiden tummissa rungoissa on kirkkaanpunaisia juovia.",
+    "Valo on lämmin ja punainen."
+  ],
+  "Challenge_BreakEven": [
+    "Ruudukko salmiakinmuotoisia tontteja kultaisella hiekalla, nähtynä vinosti ylhäältä ja tumman sinivihreiden viivojen rajaamana.",
+    "Vasemmalla lähellä seisoo tummanruskea rakennus, jossa on kultaiset koristeet ja kultainen kaariovi.",
+    "Seitsemän matalaa rakennusta, jotka on tehty vihreistä ja sinisistä laatikoista keltaisin kansin, seisoo muilla tonteilla, ja jokaisen päällä on mikä näyttää valkoiselta suppilolta, jonka reuna on tumma.",
+    "Noin kuusi muuta tonttia on täynnä tiheitä pieniä kellanruskeita sotilasjoukkoja, noin viisikymmentä tonttia kohti.",
+    "Kivimuurit, joissa on kaaria ja päällä vihreää sammalta, kulkevat yläkulmissa.",
+    "Sammaleinen kumpu on puoliksi hautautuneena alhaalla.",
+    "Valo on lämmin ja kultainen."
+  ],
+  "Challenge_BrokeAsHell": [
+    "Pieni valtakunta tummanvihreässä kuusimetsässä, nähtynä vinosti ylhäältä, salmiakinmuotoisten tonttien ruudukossa, jonka viivat ovat ohuita ja valkoisia.",
+    "Ruudukon vasemmassa kulmassa seisoo harmaa kivilinna, jonka katot ovat tumman sinertävänharmaat ja jossa on pieni lippu ja punainen ovi.",
+    "Kaksi pientä oranssia linnaketta, joissa on ampumaaukkoja ja keltaisia liekkejä kulmissa, seisoo sen oikealla puolella olevilla tonteilla.",
+    "Muu ruudukko on tyhjää ruohoa.",
+    "Tummanvihreät kuuset tungeksivat joka puolella, tiheimmin alhaalla.",
+    "Harmaa kivimuuri kulkee vasenta yläreunaa pitkin kahden pienen hehkuvan sinivihreän kristallin vieressä.",
+    "Valo on viileä ja vihreä."
+  ],
+  "Challenge_Caravan": [
+    "Sinisiä joukkoja seitsemän salmiakinmuotoisen tontin ruudukossa vaaleansinisellä jäällä, nähtynä vinosti ylhäältä ja valkoisten ja tummanvihreiden viivojen rajaamana.",
+    "Ylimmällä ja alimmalla tontilla on kummallakin kolme vinoa riviä sinisiä nelijalkaisia eläimiä.",
+    "Vasemmalla ja vasemmalla alhaalla olevilla tonteilla on kummallakin noin kaksikymmentä pientä sinistä hahmoa.",
+    "Oikealla ja oikealla alhaalla olevilla tonteilla on rivejä korkeita ohuita sinisiä hahmoja, joilla on pitkät keihäät.",
+    "Keskimmäisellä tontilla seisoo löyhässä ryhmässä noin seitsemän sinistä ratsastajaa hevosen selässä.",
+    "Tummia harmaanvihreitä kallioita työntyy sisään vasemmalla, ja lumihiutaleita leijuu kuvan poikki.",
+    "Valo on kylmä ja vaalea."
+  ],
+  "Challenge_Chasm": [
+    "Ruudukko salmiakinmuotoisia tontteja vaaleanharmaalla kivisellä maalla, nähtynä vinosti ylhäältä, ja useimmat niistä ovat vajonneet syviin kuoppiin.",
+    "Seitsemän tonttia on neliönmuotoisia reikiä, joiden tummanruskeat seinät kapenevat alaspäin kärkeen.",
+    "Oikealla kaksi tonttia on jäljellä kiinteällä maalla, valkoisten ja tummanvihreiden viivojen rajaamina.",
+    "Ensimmäisellä seisoo pieni tummanpunainen kivirakennus, jossa on valkoiset ampumaaukot ja jonka vieressä on vaaleankeltaisia höyrypilviä.",
+    "Toisella, jonka reuna leikkaa osan pois, on mikä näyttää puiselta katapultilta vaalean pyöreän kiven yllä.",
+    "Tummia pyöreitä kiviä on ruskeissa rakoilleissa kraattereissa ylhäällä ja alhaalla.",
+    "Valo on tasainen ja harmaa."
+  ],
+  "Challenge_CoinAge": [
+    "Kaksi armeijaa laventelinvärisellä laatoitetulla lattialla, jossa on hieno salmiakkikuvio, nähtynä vinosti ylhäältä.",
+    "Vasemmalla ylhäällä noin sata pientä violettia hahmoa seisoo salmiakinmuotoisena lohkona, joukossa on sekä korkeita magentan värisiä hahmoja, joilla on suippo hattu, että lyhyitä pyöreitä tummia.",
+    "Oikealla alhaalla noin sataviisikymmentä pientä kullanruskeaa hahmoa seisoo tiiviisti toisena lohkona.",
+    "Suuret hehkuvat magentan väriset kuutiot, joiden reunat ovat valkoiset ja joissa on ohuita syaaneja viivoja, leijuvat aivan lattian yläpuolella oikealla ylhäällä ja vasemmalla alhaalla.",
+    "Oikea yläkulma häviää pimeyteen.",
+    "Valo on viileä ja violetti."
+  ],
+  "Challenge_Colorfoe": [
+    "Tasainen, täplikäs tummanvihreä tausta, jonka alapuoliskolla on pieni pyöreä muotokuva.",
+    "Muotokuva on violetti ympyrä, jonka sisällä on kruunatun otuksen pää, luultavasti sammakon, oranssilla, vihreällä, tummansinisellä ja tummanpunaisella.",
+    "Vaaleankeltainen kolmikärkinen kruunu on sen päässä.",
+    "Kruunun alla pullistuu kaksi suurta pyöreää silmää tai suojalasia, kumpikin oranssi rengas, jonka keskus on vihreä.",
+    "Niiden alla kaareva oranssi suu virnistää vaaleanvihreän posken vieressä, ja yläpuolella on vaaleanvihreistä ja sinivihreistä lehdistä tehty kaulus.",
+    "Pieni vaaleankeltainen kimallus loistaa ympyrän vasemmassa yläkulmassa, ja vaalea sinivihreä kolmio on sen oikean alakulman ulkopuolella."
+  ],
+  "Challenge_Crossroads": [
+    "Suuri ruudukko salmiakinmuotoisia tontteja lohenpunaisella mukulakivillä, nähtynä vinosti ylhäältä, ja useimmat niistä ovat vajonneet syviin mustiin kuoppiin.",
+    "Kaksi kiinteiden tonttien riviä leikkaa toisensa X:n muotoon keskellä, toinen vasemmasta yläkulmasta oikeaan alakulmaan ja toinen oikeasta yläkulmasta vasempaan alakulmaan.",
+    "Siinä, missä ne kohtaavat, seisoo pieni tummanpunainen pagodi, jossa on päällekkäiset kulmistaan ylöspäin käpristyvät katot, tontilla, jonka viivat ovat valkoiset ja tummanvihreät.",
+    "Jokainen muu tontti on neliönmuotoinen reikä, jonka seinät ovat tummat ja viettävät alas.",
+    "Kierteisiä lehdettömiä puita, joissa on kirkkaanpunaisia juovia, seisoo ruudukon alapuolella ja kulmissa.",
+    "Valo on lämmin ja punainen."
+  ],
+  "Challenge_Deforestation": [
+    "Suuri salmiakinmuotoinen tonttialue, jota peittää tiheä vihreä metsä, kultaisella hiekalla, nähtynä vinosti ylhäältä.",
+    "Keskellä pienellä paljaan hiekan laikulla on tummanruskea rakennus, jossa on kultaiset koristeet ja kultainen kaariovi, ja jokaisessa etukulmassa on lyhyt raidallinen kultainen pylväs.",
+    "Sen ympärillä tiheät puunlatvat ympäröivät pieniä ruohoisia aukioita, joissa on pieniä keltaisia kimalluksia.",
+    "Neljällä rakennuksen lähellä olevalla aukiolla on pieniä kasoja hehkuvia kirkkaan syaaneja kristalleja.",
+    "Kivimuurit, joissa on kaaria ja päällä vihreää sammalta, kulkevat yläkulmissa, ja sammaleinen kallio on vasemmalla ylhäällä.",
+    "Valo on lämmin ja kultainen."
+  ],
+  "Challenge_Elftopia": [
+    "Ruudukko salmiakinmuotoisia tontteja sinertävänharmaalla mukulakivillä, nähtynä vinosti ylhäältä ja ohuiden valkoisten viivojen rajaamana.",
+    "Kolmella alaosan keskellä olevalla tontilla on pieniä vihreitä jousiampujia, jotka pitävät jousta sivullaan.",
+    "Vasemmalla alhaalla olevalla tontilla seisoo noin seitsemän, keskimmäisellä noin kaksitoista ja oikealla noin kahdeksan.",
+    "Niiden yläpuolella olevat tontit ovat tyhjiä.",
+    "Yläreunalla kasvaa rivejä pehmeitä sinivihreitä lehtikasveja, ja oikeassa yläkulmassa on reunan katkaisema tummempien sinivihreiden lehtien tuppo.",
+    "Muu maa on avointa sinistä ja sinivihreää mukulakiveä.",
+    "Valo on viileä ja rauhallinen."
+  ],
+  "Challenge_Farmlands": [
+    "Maanviljelysvaltakunta kuusimetsässä, nähtynä vinosti ylhäältä, salmiakinmuotoisten tonttien ruudukossa, jonka viivat ovat valkoisia.",
+    "Vasemmassa kulmassa seisoo pieni harmaa kivilinna, jossa on lippu ja tornien huiput ovat vaaleansiniset.",
+    "Viisi tonttia on maatiloja, jotka on asetettu ristiin: yksi ylhäällä, kolme keskellä rivissä ja yksi alhaalla.",
+    "Jokainen on tumma harmaansininen pelto, jossa on rivejä vihreää viljaa, kulmissa lyhyet tummat tornit, joiden katot ovat vaaleansiniset, ja takana tumma vaja.",
+    "Tummanvihreitä kuusia seisoo joka puolella.",
+    "Valo on viileä ja vihreä."
+  ],
+  "Challenge_FeebleArmy": [
+    "Ruudukko salmiakinmuotoisia tontteja vaalean lilalla kivilaatoituksella, nähtynä vinosti ylhäältä, ja ympärillä on violettia ruohoa.",
+    "Keskellä seisoo pieni tumma violetti linna, jossa on kolme tornia, joiden päällä on tummat sipulinmuotoiset kupolit.",
+    "Sen kulmissa olevilla neljällä tontilla seisoo pieniä tummansinisiä hahmoja, noin kaksikymmentäviisi kullakin.",
+    "Muut tontit ovat tyhjiä, ja laatoitus on rikkoutunut ja haljennut reunoiltaan.",
+    "Kaksi sinisten lehtien tupsua, joissa on vaaleanpunaisia kukkia, kasvaa yläkulmissa, ja pieniä käpristyviä versoja sinivihreinä ja punaisina on ruohossa.",
+    "Valo on pehmeä ja violetti."
+  ],
+  "Challenge_Fugitive": [
+    "Lähikuva kultaisesta hiekasta, jossa on pitkä kivimuuri, ja vasemmassa yläkulmassa kaksi pelilaskuria.",
+    "Vasemmalla ylhäällä pieni oranssi salmiakinmuotoinen jalokivi on valkoisen numeron 930 vieressä.",
+    "Sen alapuolella on pyöreä sinivihreä kolikko, jossa on dollarin merkki, ja pieni musta lappu, jossa lukee 9x.",
+    "Alaosan poikki kulkee kivimuuri, jossa on tummia kaariaukkoja ja päällä sammaleinen kävelytie, vasemmasta alakulmasta oikeaan reunaan.",
+    "Muurin alapuolella oikealla alhaalla ruskea käsi, jossa on vihreitä juovia, työntyy ylös hiekasta.",
+    "Valo on lämmin ja hämärä."
+  ],
+  "Challenge_Furnaces": [
+    "Ahdas valtakunta kuusimetsässä, nähtynä vinosti ylhäältä, salmiakinmuotoisen tummanpunaisista puuseipäistä tehdyn aidan sisällä.",
+    "Pieni harmaa kivilinna, jossa on lippu, seisoo yhdeksän tontin keskivaiheilla.",
+    "Sen ympärillä seisoo kaksi matalaa ja leveää tumman sinivihreää rakennusta, joiden etuseinässä on valkoinen pääkallo, korkea tummansininen torni, jonka ikkunat hehkuvat sinisinä, kaksi tummansinistä suippokattoista majaa ja tumma kaarirakennus.",
+    "Oikealla ja alhaalla seisoo kaksi pientä tummanpunaista majaa, kummankin vieressä on pino puunrunkoja ja vaaleita puupiikkejä.",
+    "Kuusia seisoo aidan sisä- ja ulkopuolella.",
+    "Valo on viileä ja vihreä."
+  ],
+  "Challenge_Futurists": [
+    "Pieni valtakunta leveällä vaaleanpunaisten raidallisten lankkujen alustalla oranssissa autiomaassa, nähtynä vinosti ylhäältä.",
+    "Yhdeksän salmiakinmuotoisen tontin ruudukko, jonka viivat ovat tumman sinivihreät, peittää alustan.",
+    "Keskimmäisellä tontilla on pyöreä tummanruskea rakennus, jonka huippu on suippo, jokaisella sivulla lyhyt pyöreä torni ja etuseinässä hehkuvia kermanvärisiä viivoja.",
+    "Ylimmällä, alimmalla, vasemmalla ja oikealla tontilla on kummallakin kaksi vihreää laatikkoa keltaisin kansin sekä mikä näyttää valkoiselta suppilolta, jonka reuna on tumma.",
+    "Kulmatontit ovat tyhjiä.",
+    "Ruskeita kiviä on hajallaan hiekalla.",
+    "Valo on lämmin ja oranssi."
+  ],
+  "Challenge_Gigantafield": [
+    "Yhdeksän salmiakinmuotoisen tontin ruudukko vaalean lilalla kivilaatoituksella, nähtynä vinosti ylhäältä, ja ympärillä on violettia ruohoa.",
+    "Vasemmalla seisoo pieni tumma violetti linna, jossa on ohuet tornit, joiden päällä on tummat sipulinmuotoiset kupolit.",
+    "Sen vieressä tungeksii noin viisikymmentä pientä tummansinistä hahmoa.",
+    "Keskimmäisellä tontilla on leveä punainen kumpu, jossa on kirkkaanpunaista ja tummanpunaista ruutukuviota, ja se ulottuu tontin reunojen yli, ja sen tyvellä on mustia aukkoja ja tummanpunaisia kylkiluita.",
+    "Sen oikealla puolella tumma violetti jalusta kannattelee pyöreää tummansinistä palloa.",
+    "Sinisten lehtien tupsuja, joissa on vaaleanpunaisia kukkia, kasvaa yläpuolella olevassa ruohossa.",
+    "Valo on pehmeä ja violetti."
+  ],
+  "Challenge_Goats": [
+    "Yhdeksän salmiakinmuotoisen tontin ruudukko kultaisella hiekalla, nähtynä vinosti ylhäältä ja ohuiden tumman sinivihreiden viivojen rajaamana.",
+    "Vasemmalla tontilla seisoo tummanruskea rakennus, jossa on kultaiset koristeet ja kultainen kaariovi.",
+    "Kolmella muulla tontilla, oikealla ylhäällä, vasemmalla alhaalla ja oikealla alhaalla, seisoo riveissä kullakin noin kaksitoista pientä punaista nelijalkaista eläintä.",
+    "Muu ruudukko on tyhjää hiekkaa.",
+    "Hiekassa on aaltoilevia oransseja viivoja joka puolella.",
+    "Sammaleinen ruskea kallio on vasemmalla ylhäällä, ja tummanruskean rakennelman kulma näkyy vasemmassa yläreunassa.",
+    "Valo on lämmin ja kultainen."
+  ],
+  "Challenge_GreatLibrary": [
+    "Yhdeksän salmiakinmuotoisen tontin ruudukko vaalean lilalla kivilaatoituksella, nähtynä vinosti ylhäältä, ja ympärillä on violettia ruohoa.",
+    "Vasemmalla tontilla seisoo pieni tumma violetti linna, jossa on kolme tornia, joiden päällä on tummat sipulinmuotoiset kupolit.",
+    "Kolmella muulla tontilla on korkeita tummanpunaisia puisia kirjahyllyjä vaaleanpunaisilla lattioilla.",
+    "Oikealla ylhäällä kaksi hyllyseinää kohtaa kulmassa kuvioidun vaaleanpunaisen maton ympärillä.",
+    "Vasemmalla alhaalla kaksi hyllyä muodostaa L:n, ja oikealla alhaalla neljä matalaa hyllyä seisoo renkaana.",
+    "Käpristyviä sinivihreitä ja punaisia versoja sekä suuria sinivihreitä kristalleja on ylhäällä ruohossa.",
+    "Valo on pehmeä ja violetti."
+  ],
+  "Challenge_GreedRevolt": [
+    "Kaksi armeijaa vastakkain kultaisella hiekalla, nähtynä vinosti ylhäältä.",
+    "Vasemmalla seisoo muutaman sadan pienen ruskean sotilaan lohko tiiviissä riveissä.",
+    "Oikealla suuri harmaa jättiläinen, jolla on kalju pää ja paljas rinta, nousee mustasta lammikosta kädet levällään.",
+    "Noin kaksisataa pientä tummanharmaata sotilasta tungeksii riveissä sen alapuolella.",
+    "Sammaleinen ruskea kallio on armeijoiden välissä.",
+    "Aaltoilevat oranssit viivat merkitsevät hiekkaa, osa kellanruskeasta muurista, jossa on kaariaukko, seisoo oikealla ylhäällä, ja ruskea käsi työntyy ylös vasemmalla alhaalla.",
+    "Valo on lämmin ja kultainen."
+  ],
+  "Challenge_GreedTotalWar": [
+    "Kaksi armeijaa vastakkain kultaisella hiekalla, nähtynä vinosti ylhäältä.",
+    "Vasemmalla ylhäällä seisoo muutaman sadan pienen ruskean sotilaan lohko tiiviissä riveissä.",
+    "Alhaalla oikealla on paljon suurempi armeija pitkinä vinoina kaistoina sotilaita, ratsastajia ja petoja, kukin kaista yhtä väriä.",
+    "Oikeasta yläkulmasta vasempaan alakulmaan ne ovat harmaa, tummanpunainen, ruskea, keltainen, vihreä, sinivihreä, sininen, tummansininen, violetti ja magenta.",
+    "Sammaleinen ruskea kallio on armeijoiden välissä.",
+    "Aaltoilevat oranssit viivat merkitsevät hiekkaa, ja osa kellanruskeasta muurista on oikealla ylhäällä.",
+    "Valo on lämmin ja kultainen."
+  ],
+  "Challenge_HuntingGame": [
+    "Pieni valtakunta vihreässä metsäaukiossa, nähtynä vinosti ylhäältä, salmiakinmuotoisten tonttien ruudukossa, jonka viivat ovat ohuita ja valkoisia.",
+    "Vasemmalla lähellä yhdellä tontilla on pieni harmaansininen kivilinna, jonka ikkunat hehkuvat sinisinä ja jonka päällä on ohut tanko.",
+    "Noin kahdeksan tonttia on peitetty vihreiden pensaiden korotetuilla pedeillä.",
+    "Kahdella oikealla on keltaisia kukkia, ja yhdellä vasemmalla alhaalla on syaani hehku keskellä.",
+    "Loput ovat paljasta ruohoa.",
+    "Tummanvihreitä kuusia seisoo ruudukon ympärillä, ja harmaa kivimuuri kulkee ylhäällä.",
+    "Valo on viileä ja vihreä."
+  ],
+  "Challenge_Imperium": [
+    "Suuri valtakunta punaruskealla maalla, nähtynä vinosti ylhäältä, salmiakinmuotoisen noin kahden tusinan tontin ruudukossa, joka jatkuu molemmille sivuille.",
+    "Jokainen tontti on täynnä pieniä mustia sotilaita, joissa on punaisia merkintöjä, tiiviissä riveissä.",
+    "Ylimmällä ja alimmalla tontilla on korkeampia tummanpunaisia hahmoja, joiden yläosa on piikikäs.",
+    "Keskimmäisellä tontilla seisoo tummanpunainen torni, jossa on kaksi kerrosta kaarevia kattoja.",
+    "Kierteisiä tummia puita, joissa on kirkkaanpunaisia juovia, seisoo ylhäällä ja alakulmissa.",
+    "Kaarevia punaisia piikkejä nousee maasta oikealla ylhäällä.",
+    "Valo on himmeä ja punainen."
+  ],
+  "Challenge_Incantation": [
+    "Pieni valtakunta salmiakinmuotoisella tonttiruudukolla, joka on laatoitettu vaalean lilalla kivellä, nähtynä vinosti ylhäältä, ja ympärillä on violetinsinistä ruohoa.",
+    "Vasemmalla ylhäällä seisoo tumma violetti linna, jossa on suippoja torneja, kahden punaruskean puisen kulmaseinän välissä.",
+    "Sen oikealla puolella yhdellä tontilla on noin neljäkymmentä sinistä keihäsmiestä, ja etummaisella tontilla noin kaksikymmentä lisää.",
+    "Alareunassa kulkee rivi neljää reunoilta katkaistua korttia.",
+    "Sinisessä kortissa lukee Fros, ja siinä on vaalea kuunsirppi. Punaisessa lukee Carna, ja siinä on punaiset kasvot.",
+    "Ruskeassa kortissa lukee Precis, ja siinä on renkaan ympäröimä silmä. Violetissa näkyy osa valkoista hahmoa."
+  ],
+  "Challenge_Infertility": [
+    "Pieni valtakunta oranssilla autiomaalla, nähtynä vinosti ylhäältä, ja salmiakinmuotoinen tonttiruudukko on raidallisella vaaleanpunaisenruskealla alueella.",
+    "Keskimmäisellä tontilla seisoo pyöreä tummanruskea rakennus, jonka kermanvärinen yläosa hehkuu ja jonka kummallakin sivulla on pieniä säiliöitä.",
+    "Noin kymmenellä ruudukon reunan tontilla on kullakin pyöreä oranssi kotelo kolmen ohuen mustan jalan päällä.",
+    "Niiden väliset tontit ovat paljaita.",
+    "Ruskeita kiviä on hajallaan hiekalla, ja kivenjärkäleiden kasa on oikealla ylhäällä.",
+    "Valo on lämmin ja utuinen."
+  ],
+  "Challenge_Landfill": [
+    "Pieni valtakunta oranssilla autiomaalla, nähtynä vinosti ylhäältä, ja salmiakinmuotoinen tonttiruudukko on raidallisella vaaleanpunaisenruskealla alueella.",
+    "Keskikohdan vasemmalla puolella seisoo korkea tummanruskea kaksikerroksinen rakennus, jossa on kermanväriset koristeet.",
+    "Sen päällä on lasipurkki, jossa on tumma kansi ja ruskeita möykkyjä.",
+    "Seitsemän samanlaista purkkia seisoo sen ympärillä olevilla tonteilla, kolme niistä vasemman reunan katkaisemina, jokainen tumman jalustan päällä, jossa on käpristyneet kahvat.",
+    "Ruskeita kiviä on hajallaan hiekalla, ja kivenjärkäleiden kasa on oikealla ylhäällä.",
+    "Valo on lämmin ja utuinen."
+  ],
+  "Challenge_LastStand": [
+    "Violetti lattia, jossa on salmiakkikuvio, nähtynä vinosti ylhäältä, ja vasemmalla sivulla on pystyrivi pyöreitä värillisiä merkkejä.",
+    "Jokaisessa merkissä on musta lappu, jossa lukee 2x.",
+    "Ylhäältä alas ne ovat violetti, kultainen ja siinä kiemura, punainen ja siinä vaalea pääkallo, vihreä ja siinä rivejä pieniä hahmoja, tummanharmaa ja siinä vaalea torni, vaaleansininen ja oranssi.",
+    "Niiden takana seisoo tumma violetti laatikko, jota reunustavat hehkuvat pinkit ja sinivihreät viivat.",
+    "Kaksi kapeaa tummaa violettia kiveä seisoo lattialla, kummankin pinnassa on vaaleanpunareunainen kolo.",
+    "Tumma seinä putoaa pois vasemmalla alhaalla, ja valo on himmeä ja violetti."
+  ],
+  "Challenge_Minefield": [
+    "Pieni valtakunta tasaisella harmaalla maalla, nähtynä vinosti ylhäältä, ja osa salmiakinmuotoisesta tonttiruudukosta näkyy vasemmassa yläkulmassa.",
+    "Kahdella tontilla on kummallakin noin kaksikymmentä pientä mustaa sotilasta kädet sivulle ojennettuina.",
+    "Muut tontit ovat paljaita.",
+    "Leveä jono noin seitsemääkymmentä pientä valkoista kiekkoa, joiden keskus on tumma, luultavasti miinoja, kulkee vasemmasta alakulmasta kohti oikeaa reunaa, tiheänä keskellä ja hajallaan päissä.",
+    "Kärventynyt kraatteri, jossa on tumma kivenjärkäle, on vasemmalla alhaalla, ja muutama tumma kivi on oikealla ylhäällä ja alhaalla.",
+    "Valo on tasainen ja harmaa."
+  ],
+  "Challenge_Mycotocracy": [
+    "Pieni valtakunta vaalealla sinivihreällä sammaleisella maalla, nähtynä vinosti ylhäältä, salmiakinmuotoisten tonttien ruudukossa, jonka viivat ovat ohuita ja valkoisia.",
+    "Keskimmäisellä tontilla seisoo tummanvihreä otus, jolla on kirkkaanvihreä liuskainen pää ja tummat käpristyvät juuret.",
+    "Ylimmällä ja alimmalla tontilla on kummallakin kolme suurta vihreää sientä.",
+    "Keskustan ympärillä olevilla neljällä tontilla on kullakin yksi keskikokoinen sieni ja kolme pientä.",
+    "Suuria vihreitä sieniä seisoo aivan vasemmalla ja oikealla, reunojen katkaisemina.",
+    "Tummanvihreä ruoho ja puunrunko, jossa on vaaleat kasvot, reunustavat yläosaa, ja valo on viileä ja sinivihreä."
+  ],
+  "Challenge_NatureRevolt": [
+    "Kaksi armeijaa vastakkain vaalealla sinivihreällä sammaleisella maalla, nähtynä vinosti ylhäältä.",
+    "Vasemmalla ylhäällä seisoo vihreä muutaman sadan hengen armeija vinoissa riveissä, takana korkeita ohuita hahmoja ja edessä nelijalkaisia petoja.",
+    "Oikealla seisoo tummanharmaa petojen ja sotilaiden armeija pitkissä vinoissa riveissä.",
+    "Sen edessä kävelee suuri tummanharmaa jättiläinen, jonka yläosa on leveä ja kyhmyinen ja jalat paksut.",
+    "Puita, joiden rungoissa on vaaleat kasvot, seisoo ylhäällä noin kahdenkymmenen pienen vaalean sienen yläpuolella, ja vihreälatvaisia puita seisoo alhaalla.",
+    "Valo on viileä ja sinivihreä."
+  ],
+  "Challenge_NatureTotalWar": [
+    "Kaksi armeijaa vastakkain vaalealla sinivihreällä sammaleisella maalla, nähtynä vinosti ylhäältä.",
+    "Vasemmalla ylhäällä seisoo vihreä muutaman sadan hengen armeija vinoissa riveissä, takana korkeita ohuita hahmoja ja edessä nelijalkaisia petoja.",
+    "Alhaalla oikealla on paljon suurempi armeija pitkinä vinoina kaistoina, kukin kaista yhtä väriä.",
+    "Oikeasta yläkulmasta vasempaan alakulmaan ne ovat harmaa, tummanpunainen, ruskea, keltainen, vihreä, sinivihreä, sininen, tummansininen, violetti ja magenta.",
+    "Puita, joiden rungoissa on vaaleat kasvot, seisoo ylhäällä noin kahdenkymmenen pienen vaalean sienen yläpuolella.",
+    "Valo on viileä ja sinivihreä."
+  ],
+  "Challenge_Necropolis": [
+    "Hautausmaavaltakunta punaruskealla maalla, nähtynä vinosti ylhäältä, salmiakinmuotoisen noin tusinan tontin ruudukon ympärillä ohuet tummat puuaidat.",
+    "Vasemmassa kulmassa seisoo tummanpunainen torni, jossa on kaksi kerrosta kaarevia kattoja ja päällä lippu.",
+    "Neljällä tontilla on kullakin noin kuusi pyöreää punaista hautakiveä riveissä.",
+    "Niiden välisillä tonteilla on tummia puuristejä, joiden ympärille on kiedottu punaista kangasta, ja pieniä punaisia versoja.",
+    "Kierteisiä tummia puita, joissa on punaisia juovia, seisoo ylhäällä ja alhaalla, ja kaarevia punaisia piikkejä nousee lähellä yläreunaa.",
+    "Valo on himmeä ja punainen."
+  ],
+  "Challenge_NomadsRevolt": [
+    "Kaksi armeijaa vastakkain vaalealla huurteisella tasangolla, nähtynä vinosti ylhäältä.",
+    "Vasemmalla ylhäällä seisoo sininen armeija, noin kaksisataa pientä sotilasta vinoissa riveissä.",
+    "Sen yläpuolella lentää suuri sininen lohikäärme, jolla on pitkät leveät siivet ja rosoinen häntä.",
+    "Oikealla seisoo tumma armeija pitkissä vinoissa riveissä.",
+    "Sen edessä seisoo suuri harmaamusta peto kahdella jalalla, jonka selässä on piikkejä ja jolla on painava häntä.",
+    "Tumma kivenjärkäle on lähellä yläreunaa.",
+    "Pieniä valkoisia hiutaleita leijuu ilmassa, ja valo on kylmä ja vaaleansininen."
+  ],
+  "Challenge_NomadsTotalWar": [
+    "Kaksi armeijaa vastakkain vaalealla huurteisella tasangolla, nähtynä vinosti ylhäältä.",
+    "Vasemmalla ylhäällä seisoo sininen armeija, noin kaksisataa pientä sotilasta vinoissa riveissä.",
+    "Sen yläpuolella lentää suuri sininen lohikäärme, jolla on pitkät leveät siivet ja rosoinen häntä.",
+    "Alhaalla oikealla on paljon suurempi armeija pitkinä vinoina kaistoina, kukin kaista yhtä väriä.",
+    "Oikeasta yläkulmasta vasempaan alakulmaan ne ovat harmaa, tummanpunainen, ruskea, keltainen, vihreä, sinivihreä, sininen, tummansininen, violetti ja magenta.",
+    "Pieniä valkoisia hiutaleita leijuu ilmassa, ja valo on kylmä ja vaaleansininen."
+  ],
+  "Challenge_Northlands": [
+    "Kaksi armeijaa vastakkain tummalla violetinsinisellä kentällä, nähtynä vinosti ylhäältä.",
+    "Vasemmalla ylhäällä seisoo pienten tumman laivastonsinisten sotilaiden armeija noin kahdessatoista vinossa rivissä.",
+    "Oikealla alhaalla seisoo suurempi armeija kirkkaansinisiä sotilaita ja nelijalkaisia petoja pitkissä riveissä, tiheimmin edessä.",
+    "Vaaleanlila laatoitus on vasemmassa yläkulmassa.",
+    "Korkea ryhmä kirkkaansinisiä kristalleja seisoo oikealla ylhäällä, ja sinivihreitä käpristyviä kasveja on ruohossa.",
+    "Valo on himmeä ja viileä, syvän sinistä ja violettia."
+  ],
+  "Challenge_NothingRevolt": [
+    "Kaksi armeijaa vastakkain vihreällä niityllä, nähtynä vinosti ylhäältä.",
+    "Vasemmalla ylhäällä seisoo sinertävänharmaa armeija vinoissa riveissä, takana pieniä jousiampujia ja edessä suuria lohkomaisia kilvenkantajia.",
+    "Oikealla tiheä tummanharmaiden sotilaiden joukko täyttää reunan.",
+    "Sen edessä seisoo suuri musta ritari, jolla on sarvikypärä, jossa on kaksi valkoista silmärakoa, ja joka kohottaa leveää miekkaa.",
+    "Tummanvihreitä kuusia seisoo ylhäällä ja alhaalla.",
+    "Valo on pehmeä ja vihreä."
+  ],
+  "Challenge_NothingTotalWar": [
+    "Kaksi armeijaa vastakkain vihreällä niityllä, nähtynä vinosti ylhäältä.",
+    "Vasemmalla ylhäällä seisoo sinertävänharmaa armeija vinoissa riveissä, takana pieniä jousiampujia ja edessä suuria lohkomaisia kilvenkantajia.",
+    "Alhaalla oikealla on paljon suurempi armeija pitkinä vinoina kaistoina, kukin kaista yhtä väriä.",
+    "Oikeasta yläkulmasta vasempaan alakulmaan ne ovat harmaa, tummanpunainen, ruskea, keltainen, vihreä, sinivihreä, sininen, tummansininen, violetti ja magenta.",
+    "Tummanvihreitä kuusia seisoo ylhäällä ja alhaalla.",
+    "Valo on pehmeä ja vihreä."
+  ],
+  "Challenge_Nowhereland": [
+    "Kaksi armeijaa vastakkain vaalealla huurteisella tasangolla, nähtynä vinosti ylhäältä.",
+    "Vasemmalla ylhäällä seisoo sininen armeija, noin sataviisikymmentä pientä sotilasta vinoissa riveissä, kaikilla molemmat kädet koholla.",
+    "Oikealla alhaalla seisoo paljon suurempi tumma sinivihreä armeija tiheässä salmiakinmuotoisessa joukossa, jonka takana on siistit rivit.",
+    "Tumma kivenjärkäle on oikealla ylhäällä, ja ruskean puukaton kulma näkyy vasemmassa yläkulmassa.",
+    "Pieniä valkoisia hiutaleita leijuu ilmassa, ja valo on kylmä ja vaaleansininen."
+  ],
+  "Challenge_Overproduction": [
+    "Lähikuva karkeasta oranssinruskeasta maasta, nähtynä vinosti ylhäältä.",
+    "Keskikohdan vasemmalla puolella seisoo mikä näyttää korkealta ruskealta nosturilta porrastetun neliönmuotoisen jalustan päällä.",
+    "Sen puomi nousee, taipuu oikealle ja päättyy alaspäin osoittavaan koukkukynteen.",
+    "Vaalea raidallinen polku kulkee vinosti sen alapuolella.",
+    "Kasa pyöreitä ruskeita putkia on polulla oikealla, ja pino rikkoutuneita kivilohkareita on oikealla alhaalla.",
+    "Vasemmalla ylhäällä on pyöreä tumma violetti merkki, jossa on kolme vaaleanpunaista noppaa, yksi suuri ja kaksi pientä.",
+    "Valo on lämmin ja ruskea."
+  ],
+  "Challenge_ProgressBad": [
+    "Kaksi armeijaa vastakkain vaalealla sinivihreällä sammaleisella maalla, nähtynä vinosti ylhäältä.",
+    "Vasemmalla ylhäällä seisoo vihreä armeija vinoissa riveissä, takana korkeita ohuita hahmoja ja edessä nelijalkaisia petoja.",
+    "Oikealla alhaalla seisoo kellanruskea armeija tiheässä lohkossa pyöreitä kyyristyviä hahmoja.",
+    "Sen edessä kulkee rivejä ohuita kellanruskeita sotilaita, joilla on pitkät tummat kiväärit.",
+    "Puu, jonka rungossa on vaaleat kasvot, seisoo ylhäällä, ja vihreälatvaisia puita seisoo alhaalla.",
+    "Valo on viileä ja sinivihreä."
+  ],
+  "Challenge_ProgressRevolt": [
+    "Kaksi armeijaa vastakkain oranssilla autiomaalla, nähtynä vinosti ylhäältä.",
+    "Vasemmalla seisoo tummanruskea rakennus, jossa on suippo katto, kermanväriset koristeet ja kulmatornit.",
+    "Sen vieressä seisoo kellanruskea armeija vinoissa riveissä: pitkiä kiväärejä pitäviä maassa makaavia sotilaita, pyöreitä kyyristyviä hahmoja ja pieniä mustia hahmoja.",
+    "Oikealla alhaalla seisoo musta armeija pitkissä vinoissa riveissä.",
+    "Sen edessä seisoo suuri musta kone kahdella paksulla jalalla, jonka rinnassa on pyöreä valkoinen levy.",
+    "Kasa pyöreitä ruskeita putkia on oikealla ylhäällä, ja valo on lämmin ja utuinen."
+  ],
+  "Challenge_ProgressTotalWar": [
+    "Kaksi armeijaa vastakkain oranssilla autiomaalla, nähtynä vinosti ylhäältä.",
+    "Vasemmalla ylhäällä seisoo tummanruskea rakennus, jossa on suippo katto, kermanväriset koristeet ja kulmatornit.",
+    "Sen vieressä seisoo kellanruskea armeija vinoissa riveissä: pitkiä kiväärejä pitäviä maassa makaavia sotilaita ja pyöreitä kyyristyviä hahmoja.",
+    "Alhaalla oikealla on paljon suurempi armeija pitkinä vinoina kaistoina, kukin kaista yhtä väriä.",
+    "Oikeasta yläkulmasta vasempaan alakulmaan ne ovat harmaa, tummanpunainen, ruskea, keltainen, vihreä, sinivihreä, sininen, tummansininen, violetti ja magenta.",
+    "Valo on lämmin ja utuinen."
+  ],
+  "Challenge_Replication": [
+    "Pieni valtakunta vaalealla sinivihreällä sammaleisella maalla, nähtynä vinosti ylhäältä, salmiakinmuotoisten tonttien ruudukossa, jonka viivat ovat ohuita ja valkoisia.",
+    "Keskimmäisellä tontilla seisoo tummanvihreä otus, jolla on kirkkaanvihreä liuskainen pää ja tummat käpristyvät juuret.",
+    "Sen ympärillä olevilla neljällä tontilla on kirkkaanpunaisia joukkoja: seitsemän pientä pyöreää otusta, luultavasti limaotuksia, vasemmalla ylhäällä, kuusi tanakkaa hahmoa oikealla ylhäällä, noin kaksitoista nelijalkaista petoa vasemmalla alhaalla ja seitsemän punamustaa sotilasta oikealla alhaalla.",
+    "Ulommat tontit on peitetty vihreiden pensaiden korotetuilla pedeillä.",
+    "Valo on viileä ja sinivihreä."
+  ],
+  "Challenge_Restructuring": [
+    "Pieni valtakunta koholla olevalla neliönmuotoisella harmaalla alustalla, nähtynä vinosti ylhäältä, kaikki harmaan, kermanvärin ja tummanruskean sävyissä.",
+    "Tumma tiiliseinä putoaa alas sen kahta etureunaa pitkin.",
+    "Ruudukolla seisoo ylhäällä kermanvärinen kivinen porttirakennus, neliönmuotoinen tiilitorni, kaksi kasaa kivilohkoja ja ristikkäisistä palkeista tehty kehikko.",
+    "Yhdellä tontilla oikealla on noin kolmekymmentä tummaa sotilasta ja toisella noin kymmenen ohutta hahmoa.",
+    "Violetti huppupäinen hahmo on vasemman reunan katkaisema.",
+    "Alareunassa kulkee rivi kolmea harmaata korttia, joiden nimi on Earthworks ja joissa jokaisessa näkyy rosoinen kermanvärinen halkeama tumman kallion läpi."
+  ],
+  "Challenge_Ridge": [
+    "Valtakunta vihreällä niityllä, nähtynä vinosti ylhäältä, ja suurin osa salmiakinmuotoisesta tonttiruudukosta on vajonnut syviin tummiin neliönmuotoisiin kuoppiin.",
+    "Yksi suora neljän tontin jono on maan tasalla ja kulkee vasemmalta sivulta alas kohti oikeaa alakulmaa.",
+    "Sen vasemmanpuoleisimmalla tontilla seisoo pieni harmaansininen kivilinna, jonka ikkunat hehkuvat sinisinä ja jonka päällä on ohut tanko.",
+    "Tummanvihreitä kuusia seisoo tiheässä alhaalla ja ylhäällä, ja harmaat kivimuurit ovat yläkulmissa.",
+    "Valo on viileä ja vihreä."
+  ],
+  "Challenge_Riots": [
+    "Pieni valtakunta vaalealla huurteisella tasangolla, nähtynä vinosti ylhäältä, salmiakinmuotoisten tonttien ruudukossa, jonka viivat ovat ohuita ja tummia.",
+    "Viidellä tontilla on pieniä sinisiä joukkoja.",
+    "Vasemmalla ylhäällä tungeksii noin kolmekymmentäviisi sotilasta, joilla on haarukkamaiset sauvat, ja oikealla ylhäällä on noin kahdeksantoista lisää.",
+    "Keskimmäisellä tontilla on noin yhdeksän ratsastajaa, ja jokaisella alatontilla on noin kahdeksan jousiampujaa.",
+    "Tummia kivilaattoja, joihin on kaiverrettu spiraaleja, on ruudukon ympärillä.",
+    "Pieniä valkoisia hiutaleita leijuu ilmassa, ja valo on kylmä ja vaaleansininen."
+  ],
+  "Challenge_Rite": [
+    "Yhdeksän tontin valtakunta vaalealla kivilaatoituksella, nähtynä vinosti ylhäältä, ja ympärillä on tummaa violettia ruohoa.",
+    "Ylhäällä seisoo matala punainen torni, ja keskellä tumma violetti jalusta kannattelee sinistä palloa.",
+    "Vasemmalla ylhäällä nousee tumma violetti linna, jossa on suippoja torneja, ja oikealla ylhäällä on neljä hehkuvaa vihreää laattaa.",
+    "Oranssi linnake on oikealla ja ohuiden pylväiden päällä oleva sinivihreä rakennus vasemmalla alhaalla.",
+    "Kolmella tontilla on pieniä tummia hahmoja, noin viidestätoista neljääkymmentä kullakin.",
+    "Sinisiä kristalleja seisoo lähellä yläreunaa, ja valo on viileä ja himmeä."
+  ],
+  "Challenge_RootsAndVeins": [
+    "Kaksi suurta armeijaa vastakkain paljaan punaruskean maan yli, nähtynä vinosti ylhäältä.",
+    "Vasemmalla ylhäällä reilusti yli sata pientä mustaa hahmoa, joiden reunat ovat punaiset, seisoo pitkissä vinoissa riveissä.",
+    "Oikealla alhaalla seisoo vihreä armeija pitkissä riveissä matalia kyhmyisiä vihreitä otuksia, ja korkeita ohuita tummanvihreitä hahmoja on sen oikeaa alareunaa pitkin.",
+    "Kierteisiä lehdettömiä puita, joiden tummissa rungoissa on kirkkaanpunaisia juovia, seisoo vasemmalla ylhäällä ja lähellä alareunaa.",
+    "Tummanpunaisia tahroja on oikeassa yläkulmassa ja vasemmassa alakulmassa.",
+    "Valo on lämmin ja punertava."
+  ],
+  "Challenge_RoyalGuard": [
+    "Pieni valtakunta vihreällä niityllä, nähtynä vinosti ylhäältä, sen yhdeksän tonttia merkitty salmiakin muotoon ohuilla valkoisilla viivoilla.",
+    "Yläkulmassa seisoo tummanharmaa linna, jossa on muurien ympäröimä piha ja neliönmuotoinen torni, jossa liehuu pieni lippu.",
+    "Sen vasemmalla puolella alhaalla on neljä harmaata laattaa kahden lyhyen pylvään välissä.",
+    "Keskimmäisellä tontilla on tiivis lohko noin kolmeakymmentä harmaata sotilasta, joilla on neliönmuotoiset kilvet.",
+    "Laattojen alapuolella on tumma alasin jalustalla, ja kummallakin puolella makaa valkopäinen työkalu.",
+    "Muut tontit ovat tyhjiä.",
+    "Tummanvihreitä kuusia seisoo joka puolella, ja valo on viileä ja sinivihreä."
+  ],
+  "Challenge_RubbleKingdom": [
+    "Yhdeksän tontin valtakunta huurteisella tasangolla, nähtynä vinosti ylhäältä, tontit merkitty salmiakin muotoon ohuilla tummanvihreillä viivoilla.",
+    "Kahdeksalla tontilla on kullakin kasa rikkoutunutta kiveä, vaaleansinistä ja tummansinisin halkeamin.",
+    "Keskimmäisellä tontilla on kuusi pientä sinistä ratsastajaa hevosen selässä, ja heillä on pitkät ritarikeihäät.",
+    "Tonttien ympärillä maa on vaalean harmaansininen.",
+    "Suuria tumman harmaanvihreitä kivenjärkäleitä, joihin on kaiverrettu kiemuroita, on vasemmalla ylhäällä, oikealla ylhäällä, vasemmalla ja vasemmalla alhaalla.",
+    "Pieniä vaaleita lumihiutaleita leijuu ilmassa, ja valo on kylmä ja vaalea."
+  ],
+  "Challenge_RushHour": [
+    "Valtakunta vaaleanvioleteilla laatoilla päällystetyllä lattialla, nähtynä vinosti ylhäältä, sen yhdeksän tonttia merkitty ohuilla tummanvihreillä viivoilla.",
+    "Vasemmassa kulmassa seisoo neliönmuotoinen vaaleanpunainen rakennus, jonka yläosa on auki ja jonka jokaisessa etuseinässä on pyöreä valkoinen hammasratas.",
+    "Sen alapuolella on tummanruskea tynnyrinmuotoinen kone pienillä valkoisilla pyörillä.",
+    "Keskellä lepää matala tumma sinivihreä kone, jonka päällä on lasipaneeli ja etuseinässä pieni valkoinen pääkallo.",
+    "Kahdella tontilla oikealla on violetteja joukkoja, noin kaksikymmentäviisi tanakkaa hahmoa ja kolmekymmentä ohutta.",
+    "Valo on pehmeä ja tasainen, violetin ja lilan sävyjä."
+  ],
+  "Challenge_SalvationDay": [
+    "Laaja ruudukko neliönmuotoisia tontteja huurteisella tasangolla, nähtynä vinosti ylhäältä, ja useimmat tontit ovat syviä tummanruskeita kuoppia.",
+    "Kuoppien välissä siksak-muotoinen noin kahdeksan tasaisen vaalean tontin jono kulkee vasemmasta yläkulmasta alas kohti oikeaa alakulmaa.",
+    "Sen keskivaiheilla seisoo noin kolmekymmentä pientä sinistä hahmoa kädet koholla.",
+    "Sen alapäässä tiivis noin kahdeksankymmenen sinisen hahmon lohko täyttää yhden tontin.",
+    "Tummia harmaanvihreitä kivenjärkäleitä, joihin on kaiverrettu kiemuroita, on oikealla ylhäällä ja vasemmalla alhaalla.",
+    "Valkoisia lumihiutaleita leijuu kaiken yllä, ja valo on kylmä ja vaalea."
+  ],
+  "Challenge_Sanctum": [
+    "Pieni ryhmä punaisia rakennuksia paljaalla punaruskealla maalla, nähtynä vinosti ylhäältä, tonttiruudukossa, jonka viivat ovat ohuita ja valkoisia.",
+    "Keskellä seisoo tummanpunainen pagodi, jossa on kaksi kerrosta kattoja, joiden kulmat käpristyvät ylöspäin.",
+    "Neljä pyhäkköä seisoo sen ympärillä, yksi kummallakin sivulla.",
+    "Jokainen on neliönmuotoinen alusta, jonka oranssissa yläpinnassa on vaalea tähti ja rengas, ja jokaisessa kulmassa on pieni kynttilä.",
+    "Kaksi seisoo korkeilla tummanpunaisilla jalustoilla, ja kaksi on matalia ja tasaisia.",
+    "Kierteisiä lehdettömiä puita, joissa on kirkkaanpunaisia juovia, seisoo ylhäällä ja alhaalla, ja valo on lämmin ja punertava."
+  ],
+  "Challenge_ShoppingSpree": [
+    "Suuri pelikortti roikkuu kahdesta ketjusta, kaikki kullan ja tummanruskean sävyissä.",
+    "Kortti on ruutujätkä, ja kahdessa sen kulmassa on J ja ruutu.",
+    "Sen päällä seisoo hahmo pitkässä, laskeutuvassa huppukaavussa, jonka kasvot ovat enimmäkseen varjossa.",
+    "Sen hartioiden yli on pitkä rullattu käärö, jonka oikeassa päässä näkyy spiraali.",
+    "Kasa vaaleita kyhmyisiä säkkejä, joissa on tummia pyöreitä täpliä, on käärön päällä.",
+    "Pieniä pulloja ja pusseja roikkuu nauhoissa sen oikealla sivulla.",
+    "Takana oleva seinä on tummankultainen ja täplikäs, ja valo on himmeä ja lämmin."
+  ],
+  "Challenge_Siege": [
+    "Lähikuva vaaleanharmaasta pölyisestä maasta, jonka keskellä seisoo yksi lyhyt pyöreä pylväs.",
+    "Pylväs on tummanharmaa, ja sen sivuilla on pieniä vaaleita lohkeamia ja lovia.",
+    "Sen tasainen yläpinta on vaaleanharmaa, ja kaksi tummaa viivaa leikkaa sen poikki X:n muotoon.",
+    "Tontteja tai ruudukon viivoja ei näy.",
+    "Yläosan poikki lepää kasa suuria pyöreitä kivenjärkäleitä, jotka ovat päältä tasaisia ja raidoitettu tummanharmaalla ja ruskealla.",
+    "Maassa on himmeitä tummempia juovia.",
+    "Värit ovat haalistuneet lähes harmaiksi, ja valo on himmeä ja tasainen."
+  ],
+  "Challenge_Slaughterhouse": [
+    "Valtakunta paljaalla punaruskealla maalla, nähtynä vinosti ylhäältä, laajassa tonttiruudukossa, jonka viivat ovat ohuita ja valkoisia.",
+    "Pieni tummanpunainen pagodi, jossa on kerroksiset katot, seisoo yksin keskellä, ja sen ympärillä on tyhjiä tontteja.",
+    "Kymmenen pyöreää punaista tynnyriä seisoo renkaana ruudukon reunalla: pieniä ylhäällä ja alhaalla, keskikokoisia niiden välissä ja suuria kyhmyisiä sivuilla, joissa on keltaisina hehkuvat pyöreät luukut.",
+    "Pieni tummanpunainen hahmo, jolla on pääkallon kasvot, seisoo vasemmalla ylhäällä.",
+    "Kierteisiä lehdettömiä puita, joissa on punaisia juovia, seisoo ylhäällä ja alhaalla, ja valo on lämmin ja punertava."
+  ],
+  "Challenge_SlimeRanch": [
+    "Lähikuva muutamasta suuresta tontista sinivihreän sinisellä maalla, nähtynä vinosti ylhäältä ja ohuiden valkoisten viivojen rajaamina.",
+    "Vasemmalla ylhäällä olevalla tontilla on tummanvihreä otus, jolla on pyöreä nelilohkoinen pää, joka hehkuu kirkkaanvihreänä, ja alapuolella sotkuinen vyyhti ohuita raajoja.",
+    "Keskimmäisellä tontilla istuu kuusi pientä pyöreää vaaleanpunaista otusta, luultavasti limaotuksia.",
+    "Kolme tonttia, oikealla ylhäällä, vasemmalla alhaalla ja oikealla alhaalla, on peitetty koholla olevilla kirkkaanvihreän sammalen kumpuilla.",
+    "Vihreitä lehtiä roikkuu yläreunaa pitkin.",
+    "Valo on viileä ja pehmeä."
+  ],
+  "Challenge_SpellsRevolt": [
+    "Kaksi armeijaa vastakkain tummalla violetinsinisellä kentällä yöllä, nähtynä vinosti ylhäältä.",
+    "Vasemmalla ylhäällä noin sata pientä sinistä sotilasta seisoo pitkissä vinoissa riveissä.",
+    "Oikealla alhaalla vielä suurempi armeija harmaita hahmoja seisoo tiiviisti riveissä.",
+    "Sen edessä suuri harmaa hahmo, jolla on leveä suippo hattu, nojaa eteenpäin pitkillä ohuilla jaloillaan ja pitää ojennettuna sauvaa, jonka päässä on hehkuva valkoinen valo.",
+    "Vaalea laatoitus näkyy vasemmassa yläkulmassa, ja kirkkaansinisiä kristalleja seisoo oikealla ylhäällä ja alareunassa.",
+    "Valo on himmeä ja viileä."
+  ],
+  "Challenge_SpellsTotalWar": [
+    "Kaksi armeijaa vastakkain tummalla violetinsinisellä kentällä yöllä, nähtynä vinosti ylhäältä.",
+    "Vasemmalla ylhäällä noin sata pientä sinistä sotilasta seisoo pitkissä vinoissa riveissä.",
+    "Niitä vastapäätä alapuoliskon poikki on paljon suurempi joukko useita satoja hahmoja, tiiviisti riveissä ja väreittäin ryhmiteltyinä.",
+    "Oikeasta reunasta kohti vasenta alakulmaa ryhmät ovat harmaa, punainen ja musta, oranssi, keltainen, vihreä, sininen, tumma violetti ja magenta.",
+    "Vaalea laatoitus näkyy vasemmassa yläkulmassa, ja kirkkaansinisiä kristalleja seisoo oikealla ylhäällä ja alareunassa.",
+    "Valo on himmeä ja viileä."
+  ],
+  "Challenge_Spired": [
+    "Pieni valtakunta vaalealla kivilaatoituksella, nähtynä vinosti ylhäältä, sen tontit merkitty salmiakin muotoon ohuilla valkoisilla viivoilla.",
+    "Keskellä seisoo tumma violetti linna, jonka korkeaa ohutta keskitornia ympäröi viisi matalampaa suippoa tornia.",
+    "Neljä tummaa violettia jalustaa seisoo sen ympärillä, yksi salmiakin jokaisessa kulmassa, ja jokainen kannattelee pyöreää tummansinistä palloa.",
+    "Ylin on suurin ja alin pienin.",
+    "Muut tontit ovat tyhjiä.",
+    "Tumma sinivioletti ruoho ympäröi laatoitusta, ja kirkkaansinisiä kristalleja on yläkulmissa.",
+    "Valo on viileä ja himmeä."
+  ],
+  "Challenge_StoneRevolt": [
+    "Kaksi armeijaa vastakkain vaaleanharmaalla pölyisellä maalla, nähtynä vinosti ylhäältä.",
+    "Vasemmalla ylhäällä seisoo tummanruskea armeija: kuusi pitkää hahmoriviä, jotka on yhdistetty piikkitangoilla, ja noin neljäkymmentä lyhyttä hahmoa riveissä niiden vieressä.",
+    "Pyöreitä kivipylväitä ja kaksi laatikkomaista tummanpunaruskeaa tornia seisoo niiden joukossa.",
+    "Oikealla alhaalla harmaa armeija, reilusti yli sata hahmoa, seisoo tiiviisti riveissä.",
+    "Sen edessä kyyristelee suuri otus, joka on tehty harmaista kivilohkoista ja jolla on raskaat nyrkit.",
+    "Tummia kivenjärkäleitä on ylhäällä, ja värit ovat haalistuneet lähes harmaiksi."
+  ],
+  "Challenge_StoneTotalWar": [
+    "Kaksi armeijaa vastakkain vaaleanharmaalla pölyisellä maalla, nähtynä vinosti ylhäältä.",
+    "Vasemmalla ylhäällä seisoo tummanruskea armeija: kuusi pitkää hahmoriviä, jotka on yhdistetty piikkitangoilla, ja noin neljäkymmentä lyhyttä hahmoa riveissä niiden vieressä.",
+    "Pyöreitä kivipylväitä ja kaksi laatikkomaista tummanpunaruskeaa tornia seisoo niiden joukossa.",
+    "Niitä vastapäätä alapuoliskon poikki on paljon suurempi joukko useita satoja hahmoja, tiiviisti riveissä ja väreittäin ryhmiteltyinä.",
+    "Oikeasta reunasta kohti vasenta alakulmaa ryhmät ovat harmaa, punainen ja musta, oranssi, keltainen, vihreä, sininen, tumma violetti ja magenta.",
+    "Valo on tasainen ja harmaa."
+  ],
+  "Challenge_Terraforming": [
+    "Tummansininen tausta, jossa on heikkoja täpliä, ja yksi pyöreä merkki lähellä vasenta yläkulmaa.",
+    "Merkki on tumman sinivihreä, ja sen reuna on vaaleampi.",
+    "Sen päällä leveä vaaleansininen kaista taipuu kaarelle vasemmalta.",
+    "Pieni ruutuinen laikku vaaleansinisiä ja tumman sinivihreitä neliöitä on sen oikeassa alakulmassa.",
+    "Pieni musta pyöristetty nimilappu merkin oikean laidan alapuolella lukee valkoisella 99x.",
+    "Muu tila on tyhjää ja tummaa, hieman vaaleampaa yläreunan lähellä.",
+    "Tontteja, rakennuksia tai joukkoja ei näy."
+  ],
+  "Challenge_TheWall": [
+    "Valtakunta koholla olevalla neliönmuotoisella vaaleanharmaalla alustalla, nähtynä vinosti ylhäältä, sen tontit merkitty ohuilla vihreillä viivoilla.",
+    "Korkeat tummanpunaruskeat tiiliseinät putoavat alas sen reunoilta.",
+    "Kolmella tontilla on tummanharmaita kivilinnoituksia, jokainen neliönmuotoinen lohko, jossa on kaariovi ja kaksi pientä pyöreää tornia sen vieressä.",
+    "Yksi linnoitus seisoo lähellä yläreunaa, yksi oikealla ja yksi vasemmalla alhaalla.",
+    "Keskikohdan vasemmalla puolella seisoo pieni vaalea kivilinnake, jonka matalat lovetut muurit ympäröivät avointa pihaa.",
+    "Harmaata maata on muurien takana, ja värit ovat haalistuneet harmaaksi ja tummanpunaiseksi."
+  ],
+  "Challenge_TimeRevolt": [
+    "Kaksi armeijaa vastakkain vaaleanvioleteilla laatoilla päällystetyllä lattialla, jossa on hieno ruudukko, nähtynä vinosti ylhäältä.",
+    "Vasemmalla ylhäällä noin sata violettia joukkoa seisoo löyhässä joukossa, korkeita magentan värisiä hattupäisiä hahmoja sekaisin lyhyiden pyöreiden tummien kanssa.",
+    "Oikealla alhaalla harmaa armeija seisoo pitkissä vinoissa riveissä.",
+    "Sen edessä seisoo suuri harmaa robotti, jolla on suippo hattu, kaksi pientä silmää, painavat käsivarret ja rinnassa pyöreä kellotaulu.",
+    "Suuria hehkuvia violetteja kuutioita, joiden reunat ovat valkoiset, seisoo ylhäällä, oikeassa reunassa ja vasemmalla alhaalla.",
+    "Valo on pehmeä ja tasainen."
+  ],
+  "Challenge_TimeTotalWar": [
+    "Kaksi armeijaa vastakkain vaaleanvioleteilla laatoilla päällystetyllä lattialla, jossa on hieno ruudukko, nähtynä vinosti ylhäältä.",
+    "Vasemmalla ylhäällä noin sata violettia joukkoa seisoo löyhässä joukossa, korkeita magentan värisiä hattupäisiä hahmoja sekaisin lyhyiden pyöreiden tummien kanssa.",
+    "Niitä vastapäätä alapuoliskon poikki on paljon suurempi joukko useita satoja hahmoja, tiiviisti riveissä ja väreittäin ryhmiteltyinä.",
+    "Oikeasta reunasta kohti vasenta alakulmaa ryhmät ovat harmaa, punainen ja musta, oranssi, keltainen, vihreä, sininen, tumma violetti ja magenta.",
+    "Suuria hehkuvia violetteja kuutioita, joiden reunat ovat valkoiset, seisoo ylhäällä ja oikeassa reunassa."
+  ],
+  "Challenge_TimeTraveler": [
+    "Valtakunta vaaleanvioleteilla laatoilla päällystetyllä lattialla, jossa on hieno ruudukko, nähtynä vinosti ylhäältä, ja laaja tonttiruudukko on merkitty ohuilla valkoisilla viivoilla.",
+    "Keskellä seisoo pieni neliönmuotoinen violetti rakennus, jonka jokaisessa etuseinässä on pyöreä kellotaulu.",
+    "Sen ympärillä renkaana seisoo kahdeksan korkeaa violettia kuunsirppiä, jokainen nousee matalasta tummasta jalustasta ja sen kaksi kärkeä osoittavat ylös.",
+    "Niiden välissä seisoo noin kuusitoista kapeaa tummaa kehystä, joista jotkut sisältävät putkia violettia nestettä, ja pienet tummat nuolet lattialla osoittavat oikealle ylös.",
+    "Valo on pehmeä ja tasainen."
+  ],
+  "Challenge_Tomeland": [
+    "Pieni valtakunta vaaleanvioleteilla laatoilla päällystetyllä lattialla, nähtynä vinosti ylhäältä, sen yhdeksän tonttia merkitty salmiakin muotoon ohuilla valkoisilla viivoilla.",
+    "Vasemmalla ylhäällä olevalla tontilla seisoo pieni neliönmuotoinen violetti rakennus, jonka jokaisessa etuseinässä on pyöreä kellotaulu.",
+    "Keskimmäisellä tontilla on kuusi pientä tanakkaa punaista otusta, ja muut tontit ovat tyhjiä.",
+    "Alareunassa kulkee rivi kortteja, reunoilta katkaistuina.",
+    "Kahdessa vihreässä kortissa lukee Clone, jonka kuvana on valkoinen kierteinen tikapuu, ja Procreate, jonka kuvana on valkoinen puu.",
+    "Sinisessä kortissa lukee Swords, ja siinä on vaaleansininen terä, ja neljäs sininen kortti on katkaistu."
+  ],
+  "Challenge_TotalDefense": [
+    "Valtakunta suurella salmiakinmuotoisella vaaleanpunaisella alueella, jossa on kermanvärisiä raitoja, nähtynä vinosti ylhäältä, pölyisellä oranssilla tasangolla.",
+    "Sen tontit on merkitty ohuilla vihreillä ja valkoisilla viivoilla, ja ruudukko jatkuu vasemman reunan yli.",
+    "Jokaisella näkyvällä tontilla on kuuden kellanruskean sotilaan ryhmä kahdessa rivissä, ja jokaisella on tummanruskea kilpi.",
+    "Kuusi ryhmää näkyy kokonaan ja kaksi on katkaistu.",
+    "Keskimmäisen ryhmän yllä leijuu valkoinen numero 10.",
+    "Muutama pieni kivi on hajallaan tasangolla, ja valo on lämmin ja kirkas."
+  ],
+  "Challenge_TrebuchetValley": [
+    "Pieni valtakunta vaaleanharmaalla pölyisellä maalla, nähtynä vinosti ylhäältä, sen yhdeksän tonttia merkitty salmiakin muotoon ohuilla vihreillä viivoilla.",
+    "Keskellä seisoo pieni vaalea kivilinnake, jonka matalat lovetut muurit ympäröivät avointa pihaa ja josta portaat johtavat kaariportille.",
+    "Neljä puista katapulttia seisoo sen ympärillä, tonteilla sen vasemmalla ylhäällä, oikealla ylhäällä, vasemmalla alhaalla ja oikealla alhaalla.",
+    "Jokaisessa on pitkä tumma palkki pystysuoran kehyksen päällä, ja vaalea paino roikkuu sen vasemmasta päästä.",
+    "Muut tontit ovat tyhjiä, ja värit ovat haalistuneet harmaaksi ja tummanruskeaksi."
+  ],
+  "Challenge_Unification": [
+    "Valtakunta huurteisella tasangolla, nähtynä vinosti ylhäältä, sen yhdeksän tonttia merkitty ohuilla tummanvihreillä viivoilla ja jokainen täynnä joukkoja.",
+    "Seitsemällä tontilla on kullakin tiivis lohko noin kolmeakymmentä pientä tummaa hahmoa, joiden reunat ovat siniset.",
+    "Oikealla ylhäällä olevalla tontilla on tiheämpi noin kahdeksankymmenen kirkkaamman sinisen hahmon joukko.",
+    "Vasemmalla alhaalla olevalla tontilla on noin kahdeksan sinistä ratsastajaa hevosen selässä, ja heillä on pitkät ritarikeihäät.",
+    "Tummia harmaanvihreitä kivenjärkäleitä, joihin on kaiverrettu kiemuroita, on tonttien ympärillä.",
+    "Lumihiutaleita leijuu ilmassa, ja valo on kylmä ja vaalea."
+  ],
+  "Challenge_Universe25": [
+    "Valtakunta pölyisellä oranssilla tasangolla, nähtynä vinosti ylhäältä, sen tontit merkitty ohuilla valkoisilla viivoilla leveän vaaleanpunaisen maakaistan päällä.",
+    "Neljällä tontilla on kullakin noin kaksitoista pientä kellanruskeaa rottaa, joilla on ohuet hännät: yksi lähellä yläreunaa, kaksi oikealla ja yksi vasemmalla alhaalla.",
+    "Niiden väliset tontit ovat tyhjiä.",
+    "Osa tummanruskeasta rakennuksesta näkyy vasemmassa reunassa katkaistuna.",
+    "Kasa ruskeita säkkejä ja kiviä on ylhäällä.",
+    "Valo on lämmin ja kirkas."
+  ],
+  "Gachaland": [
+    "Pieni valtakunta vaaleanharmaalla pölyisellä maalla, nähtynä vinosti ylhäältä, sen yhdeksän tonttia merkitty salmiakin muotoon ohuilla vihreillä viivoilla.",
+    "Keskellä seisoo pieni vaalea kivilinnake, jonka matalat lovetut muurit ympäröivät avointa pihaa.",
+    "Neljä kirkasta pylvästä seisoo sen ympärillä, yksi kummallakin sivulla.",
+    "Jokainen on matala, pyöreä ja kirkkaankeltainen, ja sen päällä on vihreä kupoli, jossa on vaaleankeltaisia täpliä.",
+    "Kupolin alla kulkee tummansininen kaista ja kermanvärinen kaista, jotka molemmat laskeutuvat etuosassa kärkeen.",
+    "Muut tontit ovat tyhjiä, ja pylväät erottuvat harmaasta maasta."
+  ]
+}

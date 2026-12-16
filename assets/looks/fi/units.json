@@ -1,0 +1,789 @@
+{
+  "Archer 1": [
+    "Pieni jousimies seisoo vasemmalla oikealle päin, pieni jousi ojennettuna eteen.",
+    "Pää on sileä ja keskisävyinen, kasvoton, ja sen alla on leveämpi vartalo.",
+    "Pään vasemmalla puolella ylhäällä törröttää pieni kyhmy, luultavasti jousta jännittävä kyynärpää tai nuoliviini.",
+    "Kaksi tummaa jalkaa seisoo vaaleiden jalkaterien päällä.",
+    "Jousi on lyhyt kaari, joka pullistuu oikealle, ja sen päät kääntyvät takaisin jousimiestä kohti.",
+    "Nuoli on jousen keskellä poikittain ja osoittaa oikealle."
+  ],
+  "Archer 2": [
+    "Pieni jousimies seisoo vasemmalla oikealle päin, jousi ojennettuna eteen.",
+    "Pään päällä on hyvin vaalea kärki, luultavasti lakki.",
+    "Kasvojen etuosassa on tumma piste, ja pään vasemmalla puolella törröttää pieni kyhmy, luultavasti jousta jännittävä kyynärpää tai nuoliviini.",
+    "Alla on leveämpi vartalo, joka seisoo kahden tumman jalan varassa, jalkaterät vaaleat.",
+    "Jousi on oikealle pullistuva kaari, ja sen ylä- ja alapäässä on vaaleat kärjet.",
+    "Nuoli on jousen keskellä poikittain ja osoittaa oikealle."
+  ],
+  "Archer 3": [
+    "Pieni jousimies seisoo vasemmalla oikealle päin, korkea jousi ojennettuna eteen.",
+    "Kolme hyvin vaaleaa neliötä muodostaa terävän huipun pään päälle, luultavasti hupun tai lakin.",
+    "Kasvojen etuosassa on tumma piste, ja pään vasemmalla puolella törröttää pieni kyhmy.",
+    "Alla on leveämpi vartalo, joka seisoo kahden tumman jalan varassa, jalkaterät vaaleat.",
+    "Jousi on jousimiestä korkeampi ja pullistuu oikealle.",
+    "Nuoli on jousen keskellä poikittain, ja sen hyvin vaalea kärki on jousen kohdalla."
+  ],
+  "Ballista 1": [
+    "Pieni sotakone jalustalla sivulta nähtynä, luultavasti suuri kiinnitetty varsijousi.",
+    "Sen pääosa on pitkä vaalea hirsi, joka laskee vasemmasta yläkulmasta oikeaan reunaan ja jonka alapuoli on tumma.",
+    "Tumma kupu peittää hirren vasemman yläpään, ja sen alta törröttää lyhyt vaalea kappale.",
+    "Paksu tumma pylväs seisoo pystyssä lähellä oikeaa päätä.",
+    "Keskikohdan alla vaalea jalka johtaa alas tummalle alustalle."
+  ],
+  "Ballista 2": [
+    "Pieni sotakone jalustalla sivulta nähtynä, luultavasti suuri kiinnitetty varsijousi.",
+    "Sen pääosa on pitkä vaalea hirsi, joka laskee vasemmasta yläkulmasta oikeaan reunaan ja jonka alapuoli on tumma.",
+    "Tumma kupu peittää vasemman yläpään, ja sen alta törröttää lyhyt vaalea kappale.",
+    "Korkea tumma pylväs nousee oikeassa päässä koneen koko korkeudelta.",
+    "Keskikohdan alla vaalea jalka johtaa alas hyvin tummalle alustalle."
+  ],
+  "Ballista 3": [
+    "Raskas sotakone jalustalla sivulta nähtynä, luultavasti suuri kiinnitetty varsijousi.",
+    "Sen pääosa on pitkä vaalea hirsi, joka laskee vasemmasta yläkulmasta oikeaan reunaan.",
+    "Tummat reunat kulkevat sen ylä- ja alapuolella, ja ne tekevät hirrestä paksun.",
+    "Lyhyt vaalea kappale törröttää vasemmassa alakulmassa.",
+    "Korkea tumma pylväs nousee oikeassa päässä koneen koko korkeudelta.",
+    "Keskikohdan alla vaalea jalka johtaa alas pitkälle, leveälle ja hyvin tummalle alustalle."
+  ],
+  "Boar Enemy 1": [
+    "Tanakka keskisävyinen villikarju sivulta nähtynä oikealle päin, neljällä lyhyellä jalalla.",
+    "Sen selkä nousee portaittain matalasta takapäästä korkeaan lapaan ja päähän.",
+    "Päässä on tumma silmä, ja kuonon etuosassa sen alla on vaalea torahammas.",
+    "Lyhyt häntä törröttää ylöspäin takapäästä vasemmassa yläkulmassa.",
+    "Vatsa on vaalea raita vartalon alareunassa.",
+    "Neljä jalkaa on yläosastaan vaaleita ja jalkaterien kohdalta varjostettuja, ja ne ovat harallaan askeleessa."
+  ],
+  "Boar Enemy 2": [
+    "Pitkä, matala keskisävyinen villikarju sivulta nähtynä oikealle päin, neljällä lyhyellä jalalla.",
+    "Sen selkä nousee portaittain takapäästä korkeaan päähän, ja selän yläreunalla kulkee vaaleampi harja.",
+    "Päässä on tumma silmä, ja kasvojen etuosaa pitkin kulkee vaalea raita.",
+    "Kuonosta törröttää kaksi lyhyttä vaaleaa torahammasta, toinen ylhäällä ja toinen alhaalla.",
+    "Ohut häntä nousee vinosti ylöspäin takapäästä vasemmassa yläkulmassa.",
+    "Vatsa on vaalea raita, ja jalat ovat yläosastaan vaaleat ja jalkaterien kohdalta varjostetut, harallaan askeleessa."
+  ],
+  "Boar Enemy 3": [
+    "Pitkä, matala keskisävyinen villikarju sivulta nähtynä oikealle päin, neljällä lyhyellä jalalla.",
+    "Pään päällä on kaksi vaaleaa piikkiä, ja kolmas vaalea piikki nousee selän keskikohdasta.",
+    "Selkä nousee portaittain takapäästä päähän.",
+    "Päässä on tumma silmä, ja kasvojen etuosaa pitkin kulkee vaalea raita.",
+    "Kuonosta osoittaa eteenpäin kaksi pitkää vaaleaa torahammasta, toinen ylhäällä ja toinen alhaalla.",
+    "Ohut häntä nousee vinosti ylöspäin takapäästä, ja neljä jalkaa ovat vaaleat ja jalkaterien kohdalta varjostetut."
+  ],
+  "Bomber 1": [
+    "Kapea, hyvin tumma hahmo seisoo pystyssä, kädet suoraan sivuille ojennettuina.",
+    "Pää nousee suippoon huppuun, ja kärjen alla on porras oikealle.",
+    "Vartalo on pitkä tumma pylväs.",
+    "Oikeasta kädestä nousee vaalea kiemura ylös ja oikealle, luultavasti savua.",
+    "Kaksi lyhyttä tummaa jalkaa seisoo vaaleiden jalkaterien päällä."
+  ],
+  "Bomber 2": [
+    "Kapea, hyvin tumma hahmo seisoo pystyssä, kädet suoraan sivuille ojennettuina.",
+    "Pää nousee suippoon huppuun, kärjen alla on porras oikealle, ja pieni tumma neliö killuu ilmassa oikealla ylhäällä.",
+    "Vartalo on pitkä tumma pylväs.",
+    "Kummastakin kädestä nousee vaalea koukkumainen kiemura ylös ja poispäin vartalosta, luultavasti savua.",
+    "Kaksi lyhyttä tummaa jalkaa seisoo vaaleiden jalkaterien päällä."
+  ],
+  "Bomber 3": [
+    "Kapea, hyvin tumma hahmo seisoo pystyssä, kädet suoraan sivuille ojennettuina.",
+    "Päässä on pieni kärki päällä, ja sen alla levittäytyvät leveät tummat hartiat.",
+    "Vartalo on pitkä tumma pylväs.",
+    "Kummastakin kädestä nousee vaalea koukkumainen kiemura ylös ja poispäin vartalosta, luultavasti savua.",
+    "Pieni vaalea neliö killuu ilmassa jokaisen kiemuran yläpuolella.",
+    "Kaksi lyhyttä tummaa jalkaa seisoo vaaleiden jalkaterien päällä."
+  ],
+  "Defender 1": [
+    "Matala, leveä ritari edestä nähtynä, korkea tumma kilpi kummallakin sivulla.",
+    "Kypärä on tumma, sen sisällä on ruudullinen vaalea ja keskisävyinen kasvoalue, ja sen alla on tumma leukasuoja.",
+    "Vaaleat käsivarret ojentuvat hartioista kilpien yläreunojen yli.",
+    "Vartalo on vaalea ja rinta varjostettu.",
+    "Alla seisoo kaksi lyhyttä tummaa jalkaa.",
+    "Vasemmalla oleva kilpi nojaa vartaloa vasten, ja oikealla oleva seisoo vähän erillään."
+  ],
+  "Defender 2": [
+    "Matala, leveä ritari edestä nähtynä, tumma kilpi kummallakin sivulla.",
+    "Kypärän sivut ovat tummat, kasvoalue on ruudullinen vaalea ja keskisävyinen, ja kasvojen alla on tumma leukasuoja.",
+    "Vaaleat käsivarret ojentuvat hartioista kilpien yläreunojen yli.",
+    "Vartalo on vaalea, rinta varjostettu, ja vyötäröllä on hyvin tumma vyö.",
+    "Alla seisoo kaksi lyhyttä tummaa jalkaa.",
+    "Oikealla oleva kilpi on leveämpi kuin vasemmalla oleva."
+  ],
+  "Defender 3": [
+    "Matala, leveä ritari edestä nähtynä, korkea hyvin tumma kilpi kummallakin sivulla.",
+    "Kypärän sivut ovat hyvin tummat, kasvoalue on ruudullinen, ja kasvojen alla on hyvin tumma leukasuoja.",
+    "Vaaleat käsivarret ojentuvat hartioista kilpien yläreunojen yli.",
+    "Vartalo on vaalea ja rinta varjostettu.",
+    "Leveä, hyvin tumma vyö kulkee vyötäröllä ja yhtyy vasemmalla olevaan kilpeen.",
+    "Alla seisoo kaksi lyhyttä tummaa jalkaa, ja molemmat kilvet ulottuvat maahan asti."
+  ],
+  "Demon 1": [
+    "Hyvin tumma demoni edestä nähtynä, seisoo pystyssä ja levittää leveät siivet molemmille sivuille.",
+    "Pään päältä nousee kaksi suoraa tummaa sarvea, ja niiden välissä on vaalea raita.",
+    "Vartalo on kapea tumma pylväs keskellä.",
+    "Kummankin siiven yläosa nousee portaittain koholla olevaan kärkeen, siiven reuna on hyvin tumma, ja sen sisällä on varjostettuja ja vaaleita levyjä.",
+    "Alla seisoo kaksi ohutta tummaa jalkaa, ja vasemmanpuoleisen jalan vieressä on pari pientä vaaleaa pistettä."
+  ],
+  "Dragon 1": [
+    "Lentävä lohikäärme, jonka vartalo viistää vasemmasta yläkulmasta oikeaan alakulmaan.",
+    "Pitkä kaula johtaa oikeassa alakulmassa olevaan pieneen päähän, jossa on tumma silmä ja sen takana ohut vaalea piikki.",
+    "Kaksi suurta keskisävyistä siipeä levittäytyy, toinen nousee oikealle ylös ja toinen ulottuu vasemmalle.",
+    "Hyvin tumma koukku on ylemmän siiven etureunassa.",
+    "Ohut jalka roikkuu vartalon alla.",
+    "Tumma häntä jatkuu vasemmalle ylös, ja sen yläreunalla on rivi lyhyitä piikkejä."
+  ],
+  "Dwarf 1": [
+    "Lyhyt, leveä kääpiö edestä nähtynä, seisoo kädet sivuille ojennettuina.",
+    "Kypärässä on kummallakin sivulla ylöspäin kaareutuva sarvi, ja keskellä kahden tumman silmän välissä kulkee vaalea suojus.",
+    "Lyhyt keskisävyinen parta päättyy kärkeen rinnan kohdalla.",
+    "Vartalo on hyvin tumma, hartioiden yli kulkee varjostetut hihnat, ja niiden päällä on tummat olkatyynyt.",
+    "Varjostetut käsivarret päättyvät vaaleisiin käsiin.",
+    "Oikeassa kädessä on hyvin tumma vasara, jonka varsi on vaakasuorassa ja pää pystyssä.",
+    "Alla seisoo kaksi varjostettua jalkaa."
+  ],
+  "Dwarf 2": [
+    "Lyhyt, leveä kääpiö edestä nähtynä, seisoo kädet sivuille ojennettuina.",
+    "Kypärässä on kummallakin sivulla ylöspäin kaareutuva sarvi, ja keskellä kahden tumman silmän välissä kulkee vaalea suojus.",
+    "Leveä keskisävyinen parta peittää suurimman osan rinnasta ja päättyy kärkeen vyötärön lähellä.",
+    "Vartalo on hyvin tumma, siinä on varjostetut hihnat ja suuret tummat olkatyynyt.",
+    "Varjostetut käsivarret päättyvät vaaleisiin käsiin.",
+    "Oikeassa kädessä on hyvin tumma vasara, jonka varsi on vaakasuorassa ja pää pystyssä.",
+    "Alla seisoo kaksi varjostettua jalkaa."
+  ],
+  "Dwarf 3": [
+    "Lyhyt, leveä kääpiö edestä nähtynä, seisoo kädet sivuille ojennettuina.",
+    "Kypärässä on kummallakin sivulla korkea sarvi ja päällä vaalea töyhtö.",
+    "Vaalea suojus kulkee keskellä kahden tumman silmän välissä.",
+    "Suuri keskisävyinen parta peittää koko rinnan ja ulottuu vyötärölle asti.",
+    "Vartalo on hyvin tumma, siinä on varjostetut hihnat ja suuret tummat olkatyynyt, joiden päissä on pieniä vaaleampia kärkiä.",
+    "Varjostetut käsivarret päättyvät vaaleisiin käsiin, ja oikeassa kädessä on korkea, hyvin tumma vasara.",
+    "Alla seisoo kaksi varjostettua jalkaa."
+  ],
+  "Elf 1": [
+    "Pitkä, ohut jousimies keskisävyisin ja vaaloin sävyin seisoo pystyssä, ja oikealla on korkea tumma jousi.",
+    "Pää on pitkä ja kapea ja nousee yhteen kärkeen, luultavasti huppuun.",
+    "Vartalon vasemmalla puolella roikkuu lyhyt tumma kappale, luultavasti nuoliviini.",
+    "Kaksi ohutta jalkaa seisoo erillään vartalon alla.",
+    "Nuoli kulkee rinnasta jousen luo.",
+    "Jousi on jousimiehen korkuinen, ja sen tummat päät kaareutuvat takaisin jousimiestä kohti ylhäällä ja alhaalla."
+  ],
+  "Elf 2": [
+    "Pitkä, ohut jousimies keskisävyisin ja vaaloin sävyin seisoo pystyssä, ja oikealla on korkea tumma jousi.",
+    "Pää on pitkä ja kapea ja nousee yhteen kärkeen, luultavasti huppuun.",
+    "Hartiat levittäytyvät molemmille sivuille pään alla, ja vartalon vasemmalla puolella roikkuu lyhyt tumma kappale, luultavasti nuoliviini.",
+    "Kaksi ohutta jalkaa seisoo erillään vartalon alla.",
+    "Nuoli kulkee rinnasta jousen luo.",
+    "Jousi on tumma, ja sen vaaleammat päät kaareutuvat takaisin jousimiestä kohti."
+  ],
+  "Elf 3": [
+    "Pitkä, ohut jousimies vaaleilla ja tummilla sävyillä seisoo pystyssä, ja oikealla on korkea raidallinen jousi.",
+    "Pää on pitkä, kapea ja hyvin vaalea, ja se nousee yhteen kärkeen, luultavasti huppuun.",
+    "Tumma kappale kaartuu vartalon vasemman alaosan ympäri, luultavasti nuoliviini, ja rinnan yli kulkee tummia viivoja.",
+    "Kaksi tummaa jalkaa seisoo erillään vartalon alla.",
+    "Nuoli kulkee rinnasta jousen luo.",
+    "Jousessa on koko pituudelta tummia ja vaaleampia raitoja, ja sen vaaleammat päät kaareutuvat takaisin jousimiestä kohti."
+  ],
+  "Executioner 1": [
+    "Huppupäinen hahmo edestä nähtynä, ja sillä on vyötärön korkeudella vaakasuorassa pitkä, hyvin tumma ase.",
+    "Huppu on korkea ja vaalea, ja sen alaosassa on hyvin vaalea kaista, josta kasvot näkyvät.",
+    "Sen alla rinta on tumma, ja vaaleat käsivarret levittäytyvät hartioista sivuille.",
+    "Vasemmalla oleva käsivarsi roikkuu alas vartalon vieressä.",
+    "Ase on oikealle ulottuva pitkä, raskas tanko, luultavasti terä, ja sen vasemman pään alla on lyhyt kahva.",
+    "Kaksi tummaa jalkaa päättyy vaaleisiin jalkateriin, ja oikea on lyhyempi."
+  ],
+  "Executioner 2": [
+    "Huppupäinen hahmo edestä nähtynä, ja sillä on vyötärön korkeudella vaakasuorassa pitkä, hyvin tumma ase.",
+    "Huppu on korkea ja vaalea, ja sen alaosassa on hyvin vaalea kaista, josta kasvot näkyvät.",
+    "Sen alla rinta on tumma, käsivarret ovat vaaleat, ja kummassakin päässä on tumma olkasuoja.",
+    "Vasemmalla oleva käsivarsi on tumma ja roikkuu alas vartalon vieressä.",
+    "Ase on hyvin pitkä, raskas tanko, joka ulottuu kauas oikealle, luultavasti terä, ja sen vasemman pään alla on lyhyt kahva.",
+    "Kaksi pitkää tummaa jalkaa seisoo erillään alla."
+  ],
+  "Executioner 3": [
+    "Huppupäinen hahmo edestä nähtynä, ja sillä on rinnan korkeudella vaakasuorassa pitkä, hyvin tumma ase.",
+    "Korkea vaalea huppu levenee alaosastaan, ja siinä on hyvin vaalea kaista, josta kasvot näkyvät.",
+    "Sen alla rinta on tumma, ja molemmilla sivuilla törröttää tumma olkasuoja.",
+    "Ase on pitkä tanko, joka ulottuu kauas oikealle ja kääntyy päästään suoraan ylöspäin, luultavasti kirveen terä.",
+    "Lyhyt kahva roikkuu sen vasemman pään alla vaalean käden vieressä.",
+    "Kaksi tummaa jalkaa seisoo erillään alla, vasemmalla oleva pidempi."
+  ],
+  "Frog 1": [
+    "Pieni, matala sammakko edestä nähtynä, leveämpi kuin korkea.",
+    "Sen vartalo on leveä tumma neliö keskellä.",
+    "Vartalon päältä törröttää kaksi pientä vaaleaa silmää, kumpikin lähellä omaa kulmaansa, ja niiden välissä on rako.",
+    "Keskisävyinen jalka kulkee kummallakin sivulla vartalon puolivälistä sen alapuolelle.",
+    "Vartalon alla jalkojen välissä on tyhjää."
+  ],
+  "Garrison 1": [
+    "Pieni, tanakka hahmo katsoo eteenpäin leveän, kupolimaisen kypärän alla.",
+    "Vaalea kypärä peittää hahmon yläpuoliskon ja on leveimmillään reunaltaan.",
+    "Reunalla on kaksi vaaleaa neliötä, niiden välissä tummempi neliö, ja alla näkyy kapeat kasvot.",
+    "Vaalea varsi kulkee vartalon poikki vinossa rinnan vasemmasta alaosasta oikean olkapään ohi, jossa se törröttää oikealle.",
+    "Vartalo on keskisävyinen, kummallakin sivulla on pieni käsi, ja alla on kaksi vaaleaa jalkaterää."
+  ],
+  "Ghost 1": [
+    "Pieni, hyvin vaalea aave, korkeampi kuin leveä, yläosa pyöreä.",
+    "Kaksi tummempaa neliönmuotoista silmää on vierekkäin pään yläosassa.",
+    "Niiden alla vartalo laskee suoraan alas ja levenee sitten alaosastaan.",
+    "Alareuna on rosoinen, ja raot jakavat sen epätasaisiksi liuskoiksi, jotka roikkuvat alas.",
+    "Vartalon oikea puoli on himmeästi varjostettu.",
+    "Käsiä tai jalkoja ei näy."
+  ],
+  "Gigafunghi 1": [
+    "Korkea, tumma sienihahmo kerroksina, jotka levenevät alaspäin.",
+    "Päällä on suippo hattu, jossa on kaksi suurta vaaleaa täplää ja jonka kärki kiertyy kierteeksi oikeassa yläkulmassa.",
+    "Hatun leveän reunuksen alla on pyöreämpi kerros, jonka kummallakin sivulla on vaalea täplä.",
+    "Keskiosa kapenee korkean, hyvin tumman aukon ympärillä, ja aukon reunaa kehystävät ohuet vaaleat viivat.",
+    "Alla vartalo levenee leveäksi jalustaksi, jossa on vaaleita laikkuja.",
+    "Ohuet tummat juuret kiertyvät kierteiksi molemmilla sivuilla alhaalla, ja lyhyitä juuria roikkuu alas."
+  ],
+  "Golem 1": [
+    "Leveä, raskas, melkein neliömäinen hahmo katsoo eteenpäin kahden lyhyen tumman jalan varassa.",
+    "Pieni neliönmuotoinen keskisävyinen pää on päällä, otsalla on tumma kaista ja sen alla kaksi kirkasta silmää.",
+    "Leveät keskisävyiset hartiat ulottuvat pään kummallekin sivulle, ja kumpikin päättyy tummaan kulmaan.",
+    "Rinta ja vatsa ovat hyvin tummat.",
+    "Paksut tummat käsivarret roikkuvat vartaloa pitkin suuriin, neliönmuotoisiin, keskisävyisiin nyrkkeihin lonkan korkeudella."
+  ],
+  "Golem 2": [
+    "Leveä, raskas hahmo, leveämpi kuin korkea, katsoo eteenpäin kahden lyhyen tumman jalan varassa.",
+    "Pieni neliönmuotoinen keskisävyinen pää on päällä, otsalla on tumma kaista ja sen alla kaksi kirkasta silmää.",
+    "Leveät hartiat ulottuvat pään kummallekin sivulle, ja kummankin päässä on kirkas kärki, joka törröttää ylös ja ulos.",
+    "Rinta ja vatsa ovat hyvin tummat.",
+    "Paksut tummat käsivarret roikkuvat vartaloa pitkin suuriin, neliönmuotoisiin, keskisävyisiin nyrkkeihin lonkan korkeudella."
+  ],
+  "Golem 3": [
+    "Leveä, raskas, melkein neliömäinen hahmo katsoo eteenpäin kahden ohuen tumman jalan varassa, jotka ovat kaukana toisistaan.",
+    "Pieni neliönmuotoinen keskisävyinen pää on päällä, otsalla on tumma kaista ja sen alla kaksi kirkasta silmää.",
+    "Leveät hartiat ulottuvat pään kummallekin sivulle, ja kummankin ulkopäätä peittää suuri, portaittainen kirkas laikku.",
+    "Rinta ja vatsa ovat hyvin tummat.",
+    "Paksut tummat käsivarret roikkuvat suuriin neliönmuotoisiin nyrkkeihin, joiden ulkosivulla kulkee kirkas raita."
+  ],
+  "Hound 1": [
+    "Pieni tumma koira seisoo sivuttain oikealle päin pää pystyssä.",
+    "Pään päällä törröttää yksi terävä korva, ja sen alla on hyvin tumma silmä.",
+    "Kuono ojentuu oikealle, ja sen alla on vaalea laikku.",
+    "Vartalo on lyhyt ja vaakasuora, ja lyhyt häntä törröttää ylös takana vasemmalla.",
+    "Kolme jalkaa näkyy, joiden jalkaterät ovat tummat: kaksi takaosan alla ja yksi rinnan alla."
+  ],
+  "Hound 2": [
+    "Pitkä, matala tumma koira seisoo sivuttain oikealle päin.",
+    "Korkea terävä korva törröttää pään takaosassa, ja sen edessä on hyvin tumma silmä.",
+    "Vaalea raita kulkee vinossa pään etuosaa pitkin kuonoon, ja silmän alla on vaalea laikku.",
+    "Vartalo on pitkä ja vaakasuora, ja lyhyt häntä törröttää ylös takana vasemmalla.",
+    "Sen alla on neljä ohutta keskisävyistä jalkaa, joista kolmella on tummat jalkaterät."
+  ],
+  "Hound 3": [
+    "Pitkä, matala tumma koira seisoo sivuttain oikealle päin, ja sen selkää pitkin hännästä niskaan kulkee keskisävyinen raita.",
+    "Pää on enimmäkseen vaalea, keskellä on hyvin tumma silmä ja sen takana törröttää tumma korva.",
+    "Keskisävyinen reuna kulkee korvan takaa niskaan, ja sen vieressä on vaalea raita.",
+    "Lyhyt keskisävyinen häntä törröttää ylös takana vasemmalla.",
+    "Vartalon alla on neljä ohutta jalkaa, joista kolmella on tummat jalkaterät."
+  ],
+  "Imp 1": [
+    "Pieni, hyvin tumma sarvekas olento seisoo pystyssä ja pitelee korkeaa tummaa seivästä oikealla puolellaan.",
+    "Neliönmuotoinen pää on vasemmassa yläkulmassa, ja sen päältä nousee lyhyt sarvi.",
+    "Tumma käsivarsi kulkee suoraan pään alta seivästä kohti.",
+    "Seiväs nousee ylös asti, ja sen yläpään lähellä törröttää lyhyt koukku oikealle, luultavasti hanko tai keihäs.",
+    "Käsivarren alla alavartalo on vaalea, siinä on kaksi lyhyttä tummaa jalkaa, ja alareunalla vasemmalla on leveä tumma jalkaterä."
+  ],
+  "Imp 2": [
+    "Pieni, hyvin tumma sarvekas olento seisoo pystyssä ja pitelee korkeaa tummaa seivästä oikealla puolellaan.",
+    "Neliönmuotoisella päällä on korkea vaalea sarvi vasemmalla sivulla ja lyhyt vaalea sarvi oikeassa yläkulmassa.",
+    "Tumma käsivarsi kulkee suoraan pään alta seivääseen, jonka yläpään lähellä on lyhyt koukku, luultavasti hanko tai keihäs.",
+    "Käsivarren alla alavartalo on vaalea, siinä on kaksi lyhyttä tummaa jalkaa, ja alareunalla vasemmalla on leveä tumma jalkaterä."
+  ],
+  "Imp 3": [
+    "Pieni, hyvin tumma sarvekas olento seisoo pystyssä ja pitelee korkeaa tummaa seivästä oikealla puolellaan.",
+    "Ylhäällä on kolme korkeaa vaaleaa kärkeä.",
+    "Kaksi ensimmäistä ovat sarvia, toinen neliönmuotoisen pään vasemmalla sivulla ja toinen sen oikeassa yläkulmassa, ja kolmas on seipään päässä.",
+    "Tumma käsivarsi kulkee suoraan pään alta seivääseen, jonka yläpään lähellä on lyhyt koukku, luultavasti hanko tai keihäs.",
+    "Käsivarren alla alavartalo on vaalea, ja alareunalla vasemmalla on leveä tumma jalkaterä."
+  ],
+  "Lab Rat 1": [
+    "Pieni, pitkä ja matala vaaleasävyinen eläin seisoo sivuttain oikealle päin.",
+    "Sen selkä nousee keskeltä loivaksi kyhmyksi ja laskee kohti kumpaakin päätä.",
+    "Oikeassa päässä on pää, jossa on hyvin tumma silmä, sen yläpuolella pystyssä vaalea korva ja nenänpäässä tumma kärki.",
+    "Lyhyt tumma hännänpää törröttää aivan vasemmalla.",
+    "Vartalon alla on kaksi lyhyttä tummaa jalkaa, toinen lähellä keskikohtaa ja toinen lähellä etuosaa."
+  ],
+  "Leech 1": [
+    "Lihava, jalaton olento, jolla on matala, pyöreä vartalo ja oikealle päin suuntautuva pyöreä suu.",
+    "Vartalo on yläosastaan vaalea ja alaosastaan keskisävyinen.",
+    "Hyvin tumma reuna kaartuu vasemmalla olevaa takapäätä pitkin, ja tumma raita kulkee alapuolella.",
+    "Oikeassa päässä suu on hyvin tumma ristin muotoinen aukko, jonka jokaisessa neljässä kulmassa on vaalea hammas."
+  ],
+  "Leech 2": [
+    "Lihava, jalaton olento, jolla on pitkä, matala, pyöreä vartalo ja oikealle päin suuntautuva pyöreä suu.",
+    "Vartalo on yläosastaan vaalea ja alaosastaan keskisävyinen.",
+    "Hyvin tumma reuna kaartuu vasemmalla olevaa takapäätä pitkin, ja tumma raita kulkee alapuolella.",
+    "Oikeassa päässä suu on hyvin tumma ristin muotoinen aukko, jota ympäröi kahdeksan vaaleaa hammasta.",
+    "Ristin jokaisessa kulmassa on yksi hammas ja jokaisen varren kärjessä yksi."
+  ],
+  "Leech 3": [
+    "Suuri, lihava, jalaton olento, jolla on pitkä, matala, pyöreä vartalo ja leveä, oikealle päin suuntautuva pyöreä suu.",
+    "Vartalo on yläosastaan vaalea ja alaosastaan keskisävyinen.",
+    "Hyvin tumma reuna kaartuu vasemmalla olevaa takapäätä pitkin, ja tumma raita kulkee alapuolella.",
+    "Oikeassa päässä suu on leveä, hyvin tumma kiekko.",
+    "Vaaleat hampaat kiertävät sen reunaa, ja neljä muuta on neliönä sen sisällä keskikohdan ympärillä."
+  ],
+  "MeatTroll 1": [
+    "Tanakka, raa'asta punaisesta lihasta tehty olento katsoo eteenpäin, ilman kaulaa ja selvää kasvoa.",
+    "Sen pää on pyöreä kupu, joka jatkuu suoraan alas leveiksi, viistoiksi hartioiksi.",
+    "Etuosa on kirjava, siinä on vaaleanpunertavan punaisia laikkuja ja tummanpunaisia juovia.",
+    "Kummastakin hartiasta roikkuu ohut käsivarsi, joka on irti vartalosta ja päättyy tummempaan kärkeen.",
+    "Hartioiden alla vartalo kapenee lyhyeksi, paksuksi rungoksi, jonka alla on kaksi tynkämäistä jalkaa.",
+    "Vaaleampi punainen raita kulkee kummankin jalan ulkosivua pitkin."
+  ],
+  "Mercenary 1": [
+    "Pieni sotilas katsoo eteenpäin, vasemmalla on neliönmuotoinen kilpi ja oikealla pystyssä korkea, hyvin tumma sauva, luultavasti keihäs.",
+    "Pään yläosa on tumma, kasvot keskisävyiset ja leuka hyvin tumma.",
+    "Rinta on vaalea, ja vasemmalla olkapäällä on tumma olkasuoja.",
+    "Oikea käsivarsi ojentuu tarttumaan keihääseen.",
+    "Kilpi on keskisävyinen, sen keskusta on tumma, ja se peittää alavartalon vasemmalla puolella.",
+    "Kaksi tummaa jalkaa päättyy vaaleisiin jalkateriin."
+  ],
+  "Mercenary 2": [
+    "Pieni sotilas katsoo eteenpäin, vasemmalla on neliönmuotoinen kilpi ja oikealla korkea, hyvin tumma sauva, luultavasti keihäs.",
+    "Kasvot ovat keskisävyiset, tumma kypärä peittää pään yläosan ja oikean puolen, ja leuka on hyvin tumma.",
+    "Suuri tumma olkasuoja peittää vasemman olkapään, ja rinta on vaalea.",
+    "Oikea käsivarsi pitelee keihästä, joka nousee sotilaan koko korkeudelta.",
+    "Kilven keskusta on tumma, sen alakulma on vaalea, ja se peittää alavartalon.",
+    "Kaksi tummaa jalkaa päättyy tummiin jalkateriin."
+  ],
+  "Mercenary 3": [
+    "Pieni, leveä sotilas katsoo eteenpäin, vasemmalla on neliönmuotoinen kilpi ja oikealla korkea, hyvin tumma sauva, luultavasti keihäs.",
+    "Hyvin tumma kypärä peittää pään yläosan ja oikean puolen, ja vasemmalle jää pienet keskisävyiset kasvot.",
+    "Leveät tummat olkasuojat ulottuvat vasemmalle, ja rinta on vaalea.",
+    "Oikea käsivarsi pitelee keihästä, joka nousee sotilaan koko korkeudelta.",
+    "Kilven keskusta on tumma, ja sen ympärillä on vaaleita pisteitä.",
+    "Kaksi tummaa jalkaa päättyy hyvin tummiin jalkateriin."
+  ],
+  "Mob 1": [
+    "Pieni vaaleasävyinen ihminen seisoo edestä nähtynä molemmat kädet ojennettuina.",
+    "Päälaelta rintaan asti vasen puoli on keskisävyinen ja oikea puoli vaalea.",
+    "Vasemmassa kädessä on pystyssä lyhyt tumma sauva.",
+    "Oikea käsi tarttuu korkeaan tummaan työkaluun, jonka pää on keskisävyinen kappale ja tumma kärki osoittaa vasemmalle ylös viistoon.",
+    "Vaalea vyö kulkee alavartalon poikki vinossa, ja alla seisoo kaksi jalkaa erillään."
+  ],
+  "Mob 2": [
+    "Pieni vaaleasävyinen ihminen seisoo edestä nähtynä molemmat kädet ojennettuina.",
+    "Tummat hiukset tai tumma lakki peittää pään yläosan.",
+    "Sen alla rintaan asti vasen puoli on keskisävyinen ja oikea puoli vaalea.",
+    "Vasemmassa kädessä on pystyssä lyhyt tumma sauva.",
+    "Oikea käsi tarttuu pystyssä olevaan korkeaan tummaan hankoon, jonka päässä on kaksi piikkiä.",
+    "Vaalea vyö kulkee alavartalon poikki vinossa, ja alla seisoo kaksi jalkaa erillään."
+  ],
+  "Mob 3": [
+    "Pieni vaaleasävyinen ihminen seisoo edestä nähtynä ja pitää kummassakin kädessä pystyssä korkeaa työkalua.",
+    "Tummat hiukset tai tumma lakki peittää pään yläosan, ja sen alla vasen puoli on keskisävyinen ja oikea puoli vaalea.",
+    "Vasen käsi tarttuu tummaan sauvaan, jonka päässä on keskisävyinen kappale ja vasemmalle ylös viistoon osoittava tumma kärki, luultavasti kuokka tai kirves.",
+    "Oikea käsi tarttuu korkeaan tummaan hankoon, jossa on kaksi piikkiä.",
+    "Vaalea vyö kulkee alavartalon poikki vinossa, ja alla seisoo kaksi jalkaa erillään."
+  ],
+  "Ogre 1": [
+    "Suuri, raskas hirviö, jolla on leveä, hyvin tumma vartalo ja pieni keskisävyinen pää, katsoo eteenpäin.",
+    "Päässä on kaksi tummaa silmää, niiden välissä vaalea nenä, alla tumma suu ja päälaella tumma piste.",
+    "Kummallakin sivulla törröttää pieni terävä korva.",
+    "Tummat hartiat levittäytyvät leveälle, ja lyhyet, paksut käsivarret törröttävät suoraan sivuille rinnan korkeudella, päältä hyvin tummat ja alta tummat.",
+    "Vartalo seisoo kahden ohuen tumman jalan varassa, jotka ovat ulkoreunoilla."
+  ],
+  "Ogre 2": [
+    "Suuri, korkea hirviö, jolla on leveä, hyvin tumma vartalo ja pieni keskisävyinen pää, katsoo eteenpäin.",
+    "Päässä on kaksi tummaa silmää, niiden välissä pitkä vaalea nenä, alla tumma suu ja päälaella tumma piste.",
+    "Kummallakin sivulla törröttää pieni terävä korva.",
+    "Tummat hartiat levittäytyvät leveälle, ja paksut käsivarret törröttävät sivuille.",
+    "Kumpikin käsivarsi on yläosastaan hyvin tumma ja alaosastaan tumma, ja sen päässä roikkuu keskisävyinen nyrkki.",
+    "Vartalo seisoo kahden ohuen tumman jalan varassa, jotka ovat ulkoreunoilla."
+  ],
+  "Ogre 3": [
+    "Suuri, leveä hirviö, jolla on laaja, hyvin tumma vartalo ja keskisävyinen pää, katsoo eteenpäin.",
+    "Päässä on kaksi tummaa silmää, niiden välissä leveä vaalea nenä, alla tumma suu ja leveä leuka.",
+    "Kummallakin sivulla törröttää pieni terävä korva.",
+    "Tummat hartiat levittäytyvät leveälle, ja kumpikin päättyy vaaleampaan kärkeen.",
+    "Paksut käsivarret törröttävät sivuille, yläosastaan hyvin tummat ja alaosastaan tummat, ja kummassakin on iso keskisävyinen nyrkki.",
+    "Vartalo seisoo kahden ohuen tumman jalan varassa, jotka ovat ulkoreunoilla."
+  ],
+  "Orbiter 1": [
+    "Pieni pystyssä seisova hahmo, kädet nostettuina, ja kummallakin sivulla leijuu lyhyt tanko.",
+    "Pää on pieni vaalea neliö, jonka keskellä kulkee tumma raita.",
+    "Pään alla kummallakin sivulla on ylöspäin osoittava hyvin tumma käsi, ja käsien välissä on rako.",
+    "Käsien alla oleva vartalo on hyvin tumma, kummassakin sivussa on vaalea pääty ja alareuna on vaalea.",
+    "Alla seisoo erillään kaksi neliönmuotoista tummaa jalkaterää, jotka eivät ole kiinni vartalossa.",
+    "Kaksi kapeaa tummaa tankoa leijuu alavartalon korkeudella koskematta siihen."
+  ],
+  "Orbiter 2": [
+    "Pieni pystyssä seisova hahmo, kädet nostettuina, ja kummallakin sivulla leijuu tumma tanko.",
+    "Pää on pieni vaalea neliö, jonka keskellä kulkee hyvin tumma raita.",
+    "Pään alla kummallakin sivulla on ylöspäin osoittava hyvin tumma käsi, ja käsien välissä on rako.",
+    "Käsien alla oleva vartalo on hyvin tumma, kummassakin sivussa on tumma pääty ja alareuna on tumma.",
+    "Alla seisoo erillään kaksi neliönmuotoista tummaa jalkaterää.",
+    "Vasemmalla oleva tanko on lyhyt, ja oikealla oleva ulottuu vartalon yläreunaan asti."
+  ],
+  "Orbiter 3": [
+    "Pieni pystyssä seisova hahmo tummin sävyin, kädet nostettuina, ja kummallakin sivulla leijuu tanko.",
+    "Pää on hyvin tumma neliö, jonka yläreunan keskellä on pieni keskisävyinen lovi.",
+    "Pään alla kummallakin sivulla on ylöspäin osoittava hyvin tumma käsi, ja käsien välissä on rako.",
+    "Käsien alla oleva vartalo on hyvin tumma, päädyt ovat tummat ja alareuna tumma.",
+    "Alla seisoo erillään kaksi neliönmuotoista jalkaterää, päältä tummat ja alta hyvin tummat.",
+    "Vasemmalla oleva tanko on lyhyt, ja korkeamman oikealla olevan tangon yläpää on hyvin tumma."
+  ],
+  "Paladin 1": [
+    "Pieni haarniskoitu ritari katsoo oikealle korkean kilven takana.",
+    "Pää on sileä ja vaalea, kasvoton.",
+    "Tumma olkasuoja peittää vasemman olkapään ja laskeutuu portaittain taaksepäin.",
+    "Vartalo on vaalea, ja vasemmassa reunassa on keskisävyinen reuna.",
+    "Kilpi peittää oikean puolen, sen kehys on keskisävyinen, etupinta vaalea, ja vasemmassa yläkulmassa on porras.",
+    "Pitkä tumma miekka vaakasuorassa kulkee alavartalon poikki vasemmasta reunasta kilpeen.",
+    "Alla seisoo pieni jalkaterä ja sen vieressä leveämpi."
+  ],
+  "Paladin 2": [
+    "Pieni haarniskoitu ritari katsoo oikealle korkean kilven takana.",
+    "Pää on tumma kypärä, jonka etualaosassa on vaalea aukko.",
+    "Tumma raita kulkee kypärästä alas vasenta sivua pitkin vyötärölle.",
+    "Vartalo on vaalea, ja vasen puoli on keskisävyinen.",
+    "Kilpi peittää oikean puolen, sen kehys on keskisävyinen, etupinta vaalea, ja vasemmassa yläkulmassa on porras.",
+    "Pitkä tumma miekka vaakasuorassa kulkee alavartalon poikki kilpeen.",
+    "Alla seisoo pieni jalkaterä ja sen vieressä leveämpi."
+  ],
+  "Paladin 3": [
+    "Pieni haarniskoitu ritari katsoo oikealle korkean kilven takana.",
+    "Pää on korkea tumma kypärä, jonka etuosan lähellä on hyvin tumma neliönmuotoinen rako.",
+    "Tumma raita kulkee vartalon vasenta sivua pitkin alas.",
+    "Vartalo on vaalea, ja vasen puoli on keskisävyinen.",
+    "Kilpi peittää oikean puolen, sen kehys on keskisävyinen, etupinta vaalea, ja vasemmassa yläkulmassa on porras.",
+    "Pitkä tumma miekka vaakasuorassa kulkee alavartalon poikki ja törröttää takaa ulos.",
+    "Alla seisoo pieni jalkaterä ja sen vieressä leveämpi."
+  ],
+  "Raptor 1": [
+    "Pieni kaksijalkainen matelija juoksee oikealle, ja sen vartalo nousee viistoon hännästä päähän.",
+    "Pää on oikealla ylhäällä pitkä ja matala, ja sen etuosan lähellä on tumma silmä.",
+    "Tumma raita kulkee kaulan yläreunaa ja yläselkää pitkin.",
+    "Vartalo on keskisävyinen, ja pieni vaalea käsivarsi ojentuu eteenpäin kaulan alla.",
+    "Pitkä häntä kapenee alas vasemmalle, ja sen kärki on vaalea.",
+    "Kaksi ohutta tummaa jalkaa törröttää alla, toinen taakse taivutettuna ja toinen astuen eteenpäin."
+  ],
+  "Raptor 2": [
+    "Pieni kaksijalkainen matelija juoksee oikealle, ja sen vartalo nousee viistoon hännästä päähän.",
+    "Päätä koristaa kahdesta lohkosta tehty tumma töyhtö, ja pään etuosan lähellä on tumma silmä.",
+    "Leveä tumma raita kulkee kaulan ja selän yläreunaa pitkin.",
+    "Keskisävyisellä vartalolla on pieni vaalea käsivarsi kaulan alla ja tumma laikku rinnassa.",
+    "Pitkä häntä kapenee alas vasemmalle, ja sen kärki on vaalea.",
+    "Kaksi pitkää, ohutta tummaa jalkaa ojentuu taakse ja astuu eteenpäin."
+  ],
+  "Raptor 3": [
+    "Pieni kaksijalkainen matelija juoksee oikealle, ja sen vartalo nousee viistoon hännästä päähän.",
+    "Päätä koristaa kahdesta lohkosta tehty tumma töyhtö.",
+    "Kuonon kärki ja silmä ovat tummat, ja tummassa alaleuassa on yksi vaalea lohko.",
+    "Tummat raidat kulkevat viistoon kaulan ja selän poikki.",
+    "Vaalea käsivarsi ojentuu eteenpäin kaulan alla.",
+    "Pitkä häntä kapenee alas vasemmalle, ja sen kärki on vaalea.",
+    "Kaksi paksua jalkaa, edestä vaaleita ja takaa tummia, ojentuu taakse ja astuu eteenpäin."
+  ],
+  "Replicator 1": [
+    "Pieni, kulmikas hahmo seisoo pystyssä kädet sivuille ojennettuina.",
+    "Sen neliönmuotoinen pää on ruudullinen: kulmat ovat vaaleat, kummankin sivun keskellä on tumma neliö ja keskellä vaalea.",
+    "Vartalossa on tummia ja hyvin tummia pystyraitoja, ja kaksi uloimpaa raitaa jatkuu alas jalkoina.",
+    "Lyhyt, hyvin tumma käsivarsi törröttää vasemmalle.",
+    "Oikealla hyvin tumma käsivarsi ojentuu eteenpäin, ja sen päässä on tumma käsi.",
+    "Kaksi tummaa jalkaa seisoo erillään."
+  ],
+  "Replicator 2": [
+    "Pieni, kulmikas hahmo seisoo pystyssä kädet sivuille ojennettuina.",
+    "Sen neliönmuotoinen pää on ruudullinen: kulmat ovat vaaleat, kummankin sivun keskellä on tumma neliö ja keskellä vaalea.",
+    "Leveässä vartalossa on tummia ja hyvin tummia pystyraitoja, ja kaksi uloimpaa raitaa jatkuu alas jalkoina.",
+    "Hyvin tumma, kaksi neliötä korkea käsivarsi törröttää vasemmalle.",
+    "Oikealla lyhyt tumma käsivarsi osoittaa ulospäin, ja sen kiinnityskohdan alla roikkuu tumma käsi."
+  ],
+  "Replicator 3": [
+    "Pieni, kulmikas hahmo seisoo pystyssä.",
+    "Sen neliönmuotoisessa päässä on vaaleat kulmat ja vaalea keskus, ja sen poikki kulkee tumma plusmerkki.",
+    "Plusmerkin varret ulottuvat pään ohi, yksi neliö ylöspäin ja yksi neliö kummallekin sivulle.",
+    "Leveässä, korkeassa vartalossa on tummia ja hyvin tummia pystyraitoja, ja kaksi uloimpaa raitaa jatkuu alas jalkoina.",
+    "Oikealla lyhyt tumma käsivarsi osoittaa ulospäin, ja sen kiinnityskohdan alla roikkuu tumma käsi."
+  ],
+  "Scapegoat 1": [
+    "Pieni nelijalkainen eläin, jolla on pitkä, matala vartalo, kävelee oikealle.",
+    "Pää nousee lyhyellä kaulalla oikeassa päässä, ja siinä on tumma silmä sekä vaalea laikku kasvojen alaetuosassa.",
+    "Litteä sarvi kulkee suoraan taaksepäin pään päältä.",
+    "Selkä on keskisävyinen ja vatsa vaalea.",
+    "Takajalka kaartuu ulos taakse ja keskijalka ojentuu alas, kummassakin tumma kavio, ja kaksi muuta jalkaa ovat tummia tynkiä."
+  ],
+  "Scapegoat 2": [
+    "Pieni nelijalkainen eläin, jolla on pitkä, matala vartalo, kävelee oikealle.",
+    "Pää nousee lyhyellä kaulalla oikeassa päässä, ja siinä on tumma silmä sekä vaalea laikku alaetuosassa.",
+    "Sarvi kulkee taaksepäin päästä ja päättyy pieneen ylöspäin käyrään kärkeen.",
+    "Selkä nousee matalaksi kyhmyksi, keskisävyinen ja siinä on vaaleampia laikkuja, ja vatsa on vaalea.",
+    "Takajalka kaartuu ulos taakse ja keskijalka ojentuu alas, kummassakin tumma kavio, ja kaksi muuta jalkaa ovat tummia tynkiä."
+  ],
+  "Scapegoat 3": [
+    "Pieni nelijalkainen eläin, jolla on pitkä, litteä vartalo, kävelee oikealle.",
+    "Oikeassa päässä on pää, jossa on tumma silmä ja sen alla vaalea laikku.",
+    "Pitkä vaalea sarvi kulkee taaksepäin päästä ja kääntyy kärjestä ylöspäin.",
+    "Pieni vaalea lohko on aivan leuan edessä ja alapuolella.",
+    "Selkä on keskisävyinen ja siinä on vaaleampia laikkuja, ja vatsa on vaalea.",
+    "Takajalka kaartuu ulos taakse ja keskijalka ojentuu alas, kummassakin tumma kavio, ja kaksi muuta jalkaa ovat tummia tynkiä."
+  ],
+  "Shaman 1": [
+    "Pieni kaapuun pukeutunut hahmo korkea suippo huppu päässä, yksi käsivarsi nostettuna oikealle.",
+    "Huppu on vaalea, sen etuosassa kulkee kapea tumma aukko, ja sen alla rinnan kohdalla on keskisävyinen laikku.",
+    "Kaapu on oikealta vaalea ja vasemmalta hyvin vaalea, ja siellä se levenee portaittain leveäksi helmaksi.",
+    "Tumma raita kulkee kaavun alaosan poikki.",
+    "Tumma käsivarsi ojentuu oikealta sivulta ja taittuu ylöspäin."
+  ],
+  "Shaman 2": [
+    "Pieni kaapuun pukeutunut hahmo korkea suippo huppu päässä, yksi käsivarsi nostettuna oikealle.",
+    "Kaksi pientä tummaa neliötä leijuu ylhäällä, yksi kummallakin puolella hupun kärkeä.",
+    "Huppu on vaalea, sen etuosassa kulkee kapea tumma aukko, ja sen alla rinnan kohdalla on keskisävyinen laikku.",
+    "Kaapu on oikealta vaalea ja vasemmalta hyvin vaalea, ja siellä se levenee portaittain pitkäksi helmaksi.",
+    "Tumma raita kulkee kaavun alaosan poikki.",
+    "Tumma käsivarsi ojentuu oikealta sivulta ja taittuu ylöspäin."
+  ],
+  "Shaman 3": [
+    "Pieni kaapuun pukeutunut hahmo korkea suippo huppu päässä, yksi käsivarsi nostettuna oikealle.",
+    "Pieni tumma L-kirjaimen muotoinen kappale on hupun kärjen kummallakin puolella koskematta siihen, ja sen jalka kääntyy ulospäin.",
+    "Huppu on vaalea, sen etuosassa kulkee kapea tumma aukko, ja sen alla rinnan kohdalla on keskisävyinen laikku.",
+    "Kaapu on oikealta vaalea ja vasemmalta hyvin vaalea, ja siellä se laskeutuu portaittain pitkäksi helmaksi.",
+    "Tumma vyö kulkee kaavun alaosan poikki.",
+    "Tumma käsivarsi ojentuu oikealta sivulta ja taittuu ylöspäin."
+  ],
+  "Skeleton 1": [
+    "Luultavasti pieni luuranko edestä nähtynä, tehty erillisistä vaaleista ja hyvin vaaleista luista, joiden välissä on rakoja.",
+    "Kallo on leveä vaalea palkki ylhäällä, ja sen keskikohdan alla on hyvin vaalea neliö, luultavasti leuka.",
+    "Alla kaksi vaaleaa neliötä on vierekkäin hartioina, ja raon alla on yksi neliö selkärankana.",
+    "Leveä hyvin vaalea palkki kulkee keskikohdan poikki, luultavasti lantio.",
+    "Sen alla on keskellä vaalea neliö, ja kummallakin sivulla on vaalea käsi.",
+    "Kaksi hyvin vaaleaa jalkaterää seisoo erillään alhaalla."
+  ],
+  "Slime 1": [
+    "Matala, sileä lima, jonka yläosa on pyöreä ja alapuoli tasainen, leveämpi kuin korkea.",
+    "Sillä ei ole kasvoja eikä raajoja.",
+    "Vartalo on yhtä keskisävyä ja nousee portaittain leveästä keskiosasta kapeaan yläosaan.",
+    "Vaalea reuna kulkee sen oikeaa yläsivua pitkin alas.",
+    "Alakulmat on leikattu pois, joten pohja on vähän keskikohtaa kapeampi."
+  ],
+  "SmallSlime 1": [
+    "Pieni, sileä lima, jonka yläosa on kupolimainen ja alapuoli tasainen, leveämpi kuin korkea.",
+    "Sillä ei ole kasvoja eikä raajoja.",
+    "Vartalo on yhtä keskisävyä ja kapenee portaittain lyhyeen, kapeaan yläosaan.",
+    "Vaalea reuna kulkee sen oikeaa yläsivua pitkin alas.",
+    "Alakulmat on leikattu pois, joten pohja on vähän keskikohtaa kapeampi."
+  ],
+  "Soldier 1": [
+    "Pieni sotilas seisoo pystyssä, ja sen oikealla puolella on pitkä ase, luultavasti keihäs.",
+    "Pää on sileä ja keskisävyinen, kasvoton, ja se on leveämmän vartalon päällä.",
+    "Kaksi tummaa jalkaa seisoo vaaleiden jalkaterien päällä.",
+    "Keihäs ei kosketa sotilasta.",
+    "Sen alapää on pystyssä, ja sitten se viistää ylös oikealle niin, että sen yläpää on pään yläreunan korkeudella."
+  ],
+  "Soldier 2": [
+    "Pieni sotilas seisoo pystyssä oikealle päin, ja sen oikealla puolella on pitkä ase, luultavasti keihäs.",
+    "Hyvin vaalea töyhtö on pään päällä takaosassa poikittain.",
+    "Pää on keskisävyinen, ja sen alaetuosassa on tumma piste.",
+    "Vaalea raita kulkee yläruumiin poikki, luultavasti käsivarsi.",
+    "Kaksi tummaa jalkaa seisoo vaaleiden jalkaterien päällä.",
+    "Keihään alapää on pystyssä, ja sitten se viistää ylös oikealle niin, että sen yläpää on pään korkeudella."
+  ],
+  "Soldier 3": [
+    "Pieni sotilas seisoo pystyssä oikealle päin, ja sen oikealla puolella on pitkä ase, luultavasti keihäs.",
+    "Vaalea töyhtö nousee pään päältä ja kulkee siksakina taakse vasemmalle ylös.",
+    "Pää on keskisävyinen, ja sen alaetuosassa on tumma piste.",
+    "Vaalea raita kulkee yläruumiin poikki, luultavasti käsivarsi.",
+    "Kaksi tummaa jalkaa seisoo vaaleiden jalkaterien päällä.",
+    "Keihään alapää on pystyssä, ja sitten se viistää ylös oikealle, ja viistolla osalla kulkee vaalea reuna."
+  ],
+  "Thief 1": [
+    "Pieni kyyristelevä hahmo jalat erillään, ja kummassakin kädessä on luultavasti vaalea tikari.",
+    "Pää on sileä ja vaalea, kasvoton, oikealla ylhäällä.",
+    "Tumma vartalo kumartuu pään takana ja alapuolella.",
+    "Vasemmalla oleva käsivarsi ojentuu vasemmalle, ja sen tikari osoittaa suoraan ylös aivan käden yläpuolella ja sen ohi.",
+    "Oikealla oleva käsivarsi on suorana vaakasuorassa, ja sen tikari roikkuu suoraan alas kädestä.",
+    "Kaksi ohutta jalkaa seisoo erillään alla, jalkaterät vaaleat."
+  ],
+  "Thief 2": [
+    "Pieni kyyristelevä hahmo jalat erillään, ja kummassakin kädessä on luultavasti vaalea tikari.",
+    "Pää on oikealla ylhäällä, päältä vaalea, ja tumma naamio peittää sen alaetuosan.",
+    "Tumma vartalo kumartuu pään takana ja alapuolella.",
+    "Vasemmalla oleva käsivarsi ojentuu vasemmalle, ja sen tikari osoittaa suoraan ylös aivan käden yläpuolella ja sen ohi.",
+    "Oikealla oleva käsivarsi on suorana vaakasuorassa, ja sen tikari roikkuu suoraan alas kädestä.",
+    "Kaksi ohutta tummaa jalkaa seisoo erillään alla, jalkaterät vaaleat."
+  ],
+  "Thief 3": [
+    "Pieni hahmo seisoo suorana jalat erillään, ja kummassakin kädessä on luultavasti vaalea tikari.",
+    "Päässä on päällä tumma lakki, sen alla vaalea kasvoalue ja kasvojen alaosassa tumma naamio.",
+    "Vaalea hihna kulkee viistoon tumman rinnan poikki.",
+    "Vasemmalla oleva käsivarsi ojentuu sivulle, ja sen tikari osoittaa suoraan ylös aivan käden yläpuolella ja sen ohi.",
+    "Oikealla oleva käsivarsi on suorana vaakasuorassa, ja sen tikari roikkuu suoraan alas kädestä.",
+    "Kaksi pitkää tummaa jalkaa seisoo erillään alla."
+  ],
+  "Trapper 1": [
+    "Pieni seisova hahmo edestä nähtynä, kädet ojennettuina alas ja jalat leveästi erillään.",
+    "Päässä on tumma suippo hattu, jonka kärki nousee vasemmalla.",
+    "Hatun alla on vaaleat kasvot, oikealta puolelta vähän enemmän varjostetut.",
+    "Leveä tumma raita kulkee hartioiden poikki.",
+    "Sen alla vaalealla vartalolla on kummallakin sivulla vaalea käsi, ja niiden välissä on rako.",
+    "Kaksi keskisävyistä jalkaa seisoo erillään ja ulottuu alareunaan asti."
+  ],
+  "Trapper 2": [
+    "Pieni seisova hahmo edestä nähtynä, kädet ojennettuina alas ja jalat leveästi erillään.",
+    "Päässä on tumma suippo hattu, jonka kärki nousee vasemmalla.",
+    "Hattu laskeutuu kasvojen vasemman puolen yli, ja vain keskisävyinen oikea puoli näkyy.",
+    "Leveä tumma raita kulkee hartioiden poikki.",
+    "Sen alla vaalealla vartalolla on kummallakin sivulla tumma käsi, ja niiden välissä on rako.",
+    "Kaksi keskisävyistä jalkaa päättyy tummiin saappaisiin."
+  ],
+  "Trapper 3": [
+    "Pieni seisova hahmo syvin, tummin sävyin edestä nähtynä, kädet ojennettuina alas ja jalat leveästi erillään.",
+    "Päässä on hyvin tumma suippo hattu, jonka kärki nousee vasemmalla.",
+    "Hatun alla kasvot ovat vasemmalta puolelta tummat ja oikealta keskisävyiset.",
+    "Leveä, hyvin tumma raita kulkee hartioiden poikki.",
+    "Sen alla tummalla vartalolla on kummallakin sivulla tumma käsi, ja niiden välissä on rako.",
+    "Kaksi keskisävyistä jalkaa päättyy tummiin saappaisiin."
+  ],
+  "Walls 1": [
+    "Pystyssä oleva, hyvin tumma punaruskea esine, munan muotoinen ja yläpäästään suippo.",
+    "Lähellä yläosaa on pyöreä lämpimän harmaa laikku, jonka reunat ovat tummemman harmaat.",
+    "Laikun alareunasta kulkee ohut tummanharmaa raita alas lähes alareunaan asti.",
+    "Raidan vasemmalla puolella levittäytyy leveämpi tummanharmaa laikku, jonka vasemmalla reunalla on kaksi pientä vaaleampaa harmaata pistettä.",
+    "Esineen oikea puolisko on pelkkää tummaa punaruskeaa."
+  ],
+  "Walls 2": [
+    "Pystyssä oleva, hyvin tumma punaruskea esine, korkea ja suorasivuinen, ylä- ja alapäästään pyöristetty.",
+    "Lähellä yläosaa on lämpimän harmaa risti, jonka varsien reunat ovat tummemman harmaat.",
+    "Vasenta puoliskoa pitkin kulkee kolmen tummanharmaan portaan pylväs, yksi toisen alla.",
+    "Jokainen porras laskee vasemmasta yläosastaan oikeaan alaosaansa.",
+    "Esineen oikea puolisko on pelkkää tummaa punaruskeaa."
+  ],
+  "Walls 3": [
+    "Pystyssä oleva, hyvin tumma punaruskea esine, korkea ja kapea, suorasivuinen ja ylä- ja alapäästään pyöristetty.",
+    "Yläosassa poikittain on leveä lämpimän harmaa laikku, jonka ylänurkat ovat tummanharmaat ja alanurkat vaalean vaaleanpunertavan harmaat.",
+    "Kaksi vaaleaa vaaleanpunertavan harmaata neliötä roikkuu sen alareunasta.",
+    "Vasenta puoliskoa pitkin kulkee kolmen porrastetun neliöparin pylväs, joissa toinen neliö on vaalea vaaleanpunertavan harmaa ja toinen tummanharmaa, ja se laskeutuu portaittain oikealle.",
+    "Esineen oikea puolisko on pelkkää tummaa punaruskeaa."
+  ],
+  "Warlock 1": [
+    "Pieni seisova hahmo edestä nähtynä, ja oikealla sillä on korkea keskisävyinen sauva.",
+    "Päässä on pieni keskisävyinen lakki, ja sen alla on tumma raita.",
+    "Kasvojen vasemmalla puolella on tumma laikku, ja leuka on tumma.",
+    "Keskisävyisen vartalon toinen käsivarsi ojentuu alas vasemmalle.",
+    "Toinen ojentuu suoraan sauvaan, joka seisoo pään korkeudelta lähes maahan asti.",
+    "Tummat jalat erkanevat vaalean, alareunasta levenevän helman sisällä."
+  ],
+  "Warlock 2": [
+    "Pieni seisova hahmo edestä nähtynä, ja oikealla sillä on korkea keskisävyinen sauva.",
+    "Hatun leveä litteä yläosa on kapeamman kupolin päällä.",
+    "Sen alla kasvot ovat tummat.",
+    "Keskisävyisen vartalon toinen käsivarsi ojentuu alas vasemmalle, ja sen kädessä hohtaa pieni kirkas neliö.",
+    "Toinen ojentuu suoraan sauvaan, jonka kärki on kirkas ja joka ulottuu lähes maahan asti.",
+    "Tummat jalat erkanevat vaalean, alareunasta levenevän helman sisällä."
+  ],
+  "Warlock 3": [
+    "Pieni seisova hahmo edestä nähtynä, ja oikealla sillä on korkea sauva.",
+    "Kirkas vaalea kaari kaartuu keskisävyisen pään yli, ja sen kaksi päätä laskeutuvat pään viereen.",
+    "Sen alla kasvot ja leuka ovat tummat.",
+    "Vartalon toinen käsivarsi ojentuu alas vasemmalle ja pitää pientä kirkasta kipinää, kolmea siksakiksi asetettua vaaleaa neliötä.",
+    "Toinen ojentuu suoraan sauvaan, joka on yläpäästään kirkas ja alempaa keskisävyinen.",
+    "Tummat jalat erkanevat vaalean helman sisällä alareunassa."
+  ],
+  "Warlord 1": [
+    "Ratsastaja laukkaavan nelijalkaisen eläimen selässä, oikealle päin.",
+    "Ratsastajalla, joka on takaosassa, on litteä, hyvin tumma lakki keskisävyisen pään päällä.",
+    "Käsivarsi nousee vasemmalle ylös, ja tumma jalka roikkuu alas.",
+    "Eläimen keskisävyinen vartalo on pitkä ja vaakasuora.",
+    "Sen pää nousee oikealle ylös, ja siinä on tummat reunat edessä ja takana sekä vaalea korva päällä.",
+    "Vaalea häntä viistää alas vasemmalle.",
+    "Neljä tummaa jalkaa on harallaan alla."
+  ],
+  "Warlord 2": [
+    "Ratsastaja laukkaavan nelijalkaisen eläimen selässä, oikealle päin.",
+    "Ratsastajalla, joka on takaosassa, on hyvin tumma suippo lakki keskisävyisen pään päällä.",
+    "Hyvin tumma raita kulkee kasvoista alas rinnan poikki.",
+    "Käsivarsi nousee vasemmalle ylös, ja tumma jalka roikkuu alas.",
+    "Eläimen vartalo on pitkä ja vaakasuora.",
+    "Sen pää oikealla ylhäällä on tumma, ja siinä on vaalea korva ja keskisävyinen turpa.",
+    "Vaalea häntä viistää alas vasemmalle.",
+    "Neljä tummaa jalkaa on harallaan alla."
+  ],
+  "Warlord 3": [
+    "Ratsastaja laukkaavan nelijalkaisen eläimen selässä, oikealle päin.",
+    "Ratsastajalla, joka on takaosassa, on hyvin tumma suippo lakki, joka peittää pään vasemman puolen ja jättää vaaleat kasvot esiin.",
+    "Hyvin tumma käsivarsi ojentuu vasemmalle ylös, ja tumma jalka roikkuu alas.",
+    "Eläimen vartalo on pitkä ja vaakasuora.",
+    "Sen pää oikealla ylhäällä on tumma, ja siinä on vaalea korva ja keskisävyinen turpa.",
+    "Vaalea häntä viistää alas vasemmalle.",
+    "Neljä tummaa jalkaa on harallaan alla."
+  ],
+  "Warlord 4": [
+    "Ratsastaja laukkaavan nelijalkaisen eläimen selässä, oikealle päin.",
+    "Ratsastajalla, joka on takaosassa, on hyvin tumma kypärä, jossa on lyhyt töyhtö ja jonka sivut kehystävät pieniä vaaleita kasvoja.",
+    "Hyvin tumma käsivarsi on taipunut niin, että kyynärvarsi osoittaa suoraan ylös, ja tumma jalka roikkuu alas.",
+    "Eläimen vartalo on pitkä ja vaakasuora.",
+    "Sen pää oikealla ylhäällä on tumma, ja sen ylä- ja etureunalla kulkee vaalea sävy.",
+    "Vaalea häntä viistää alas vasemmalle.",
+    "Neljä tummaa jalkaa on harallaan alla."
+  ],
+  "Warper 1": [
+    "Ohut seisova hahmo edestä nähtynä, päässä tumma hattu, leveät tummat hartiat ja pitkä vartalo.",
+    "Hatun kupu on lyhyt ja neliönmuotoinen, ja reuna on leveä.",
+    "Sen alla on vaaleat kasvot, ja leuan poikki kulkee tumma raita.",
+    "Leveät tummat hartiat levittäytyvät keskisävyisen rinnan kummallekin puolelle.",
+    "Lyhyt tumma käsivarsi roikkuu kummankin hartian alla, ja pieni tumma käsi on kauempana kummassakin reunassa.",
+    "Tasainen keskisävyinen pylväs kulkee rinnasta alareunaan, erillisiä jalkoja ei ole."
+  ],
+  "Warper 2": [
+    "Ohut seisova hahmo edestä nähtynä, päässä korkea tumma hattu, leveät tummat hartiat ja pitkä vartalo.",
+    "Hatun kupu on korkea ja neliönmuotoinen, ja reuna on leveä.",
+    "Sen alla on vaaleat kasvot, ja leuan poikki kulkee tumma raita.",
+    "Leveät tummat hartiat levittäytyvät keskisävyisen rinnan kummallekin puolelle.",
+    "Lyhyt tumma käsivarsi roikkuu kummankin hartian alla, ja pitkä tumma käsi roikkuu kauempana kummassakin reunassa.",
+    "Tasainen keskisävyinen pylväs kulkee rinnasta alareunaan, erillisiä jalkoja ei ole."
+  ],
+  "Warper 3": [
+    "Ohut seisova hahmo edestä nähtynä, päässä hyvin korkea tumma hattu, leveät tummat hartiat ja pitkä vartalo.",
+    "Hatun kupu on hyvin korkea ja neliönmuotoinen, ja reuna on leveä.",
+    "Sen alla on vaaleat kasvot, ja leuan poikki kulkee tumma raita.",
+    "Hartiat levittäytyvät pienen keskisävyisen rinnan ympärille, ja tumma raita kulkee vyötärön poikki.",
+    "Lyhyt tumma käsivarsi roikkuu kummankin hartian alla, ja pitkä tumma käsi roikkuu kauempana kummassakin reunassa.",
+    "Tasainen keskisävyinen pylväs kulkee vyötäröltä alareunaan."
+  ],
+  "WarperMinnion 1": [
+    "Lyhyt, leveä, tumma olento edestä nähtynä, ohuet käsivarret ja kaksi lyhyttä jalkaa.",
+    "Sen vartalo nousee portaittain kummallakin sivulla tasaiseen yläosaan.",
+    "Vartalon keskellä on pieni neliö, joka on ruudullinen vaaleista ja keskisävyisistä sävyistä.",
+    "Ohuet käsivarret viistävät alas vartalon sivuilta pieneen tummaan käteen kummassakin ulkoreunassa.",
+    "Tumma raita kulkee ruudullisen neliön alla, ja kaksi lyhyttä tummaa jalkaa seisoo erillään alla."
+  ],
+  "WarperMinnion 2": [
+    "Pieni tumma olento edestä nähtynä, korkea, neliönmuotoinen vartalo ja lyhyet jalat.",
+    "Kapea tumma raita kulkee vartalon yläosan poikki.",
+    "Vartalon etuosa on suuri sileä vaalea neliö, jonka sivut ovat tummat.",
+    "Hyvin tumma käsivarsi törröttää kummaltakin sivulta lähellä vartalon alaosaa, ja sen alla ja ulkopuolella on pieni tumma käsi.",
+    "Tumma raita kulkee vaalean neliön alla, ja kaksi tummaa jalkaa seisoo erillään alla."
+  ],
+  "WarperMinnion 3": [
+    "Lyhyt, leveä olento edestä nähtynä, käsivarret ja kaksi lyhyttä jalkaa.",
+    "Sen tumma vartalo nousee portaittain kummallakin sivulla kapeaan tasaiseen yläosaan.",
+    "Vartalon keskiosa on vaalea, ja sen poikki kulkee hyvin tumma taitettu viiva, joka laskee ylhäältä alas ja kääntyy sitten oikealle.",
+    "Tummat käsivarret viistävät alas kummallakin sivulla pieneen tummaan käteen kummassakin ulkoreunassa.",
+    "Vartalon alla kaksi lyhyttä tummaa jalkaa seisoo erillään."
+  ],
+  "Wizard 1": [
+    "Pieni kaapuun pukeutunut hahmo suuren, vinon hatun alla, ja oikealla on lyhyt sauva.",
+    "Keskisävyinen hattu taipuu yli, sen kärki osoittaa vasemmalle ylös, ja sen oikealla puolella törröttää toinen lyhyt kärki.",
+    "Sen lieri ulottuu vasemmalle.",
+    "Lierin alla on tumma kasvoalue, ja sen alla keskisävyinen parta.",
+    "Tummassa kaavussa on tummat käsivarret roikkumassa kummallakin sivulla ja vaalea helma, jota tummat laskokset jakavat.",
+    "Oikean käden yläpuolella nousee lyhyt sauva, jonka kärki on kirkas."
+  ],
+  "Wizard 2": [
+    "Pieni kaapuun pukeutunut hahmo suuren, vinon hatun alla, ja oikealla on pitkä sauva.",
+    "Keskisävyinen hattu taipuu yli, sen kärki osoittaa vasemmalle ylös, ja sen oikealla puolella törröttää toinen lyhyt kärki.",
+    "Lierin alla on leveä tumma kasvoalue, ja sen alla keskisävyinen parta.",
+    "Tummassa kaavussa on vaaleammat hartiat, tummat käsivarret roikkumassa kummallakin sivulla ja vaalea helma, jota tummat laskokset jakavat.",
+    "Oikean käden vieressä seisoo pitkä sauva, jonka kärki on kirkas ja joka ulottuu maahan asti."
+  ],
+  "Wizard 3": [
+    "Pieni kaapuun pukeutunut hahmo korkean, vinon hatun alla, ja oikealla on pitkä sauva.",
+    "Keskisävyinen hattu taipuu yli portaittain, sen kärki yltää vasempaan yläkulmaan, ja sen oikealla puolella törröttää toinen kärki.",
+    "Lierin alla on leveä tumma kasvoalue, ja sen alla keskisävyinen parta.",
+    "Tummassa kaavussa on vaaleat hartiat, tummat käsivarret kummallakin sivulla ja vaalea helma, jota tummat laskokset jakavat.",
+    "Pitkä sauva seisoo oikean käden vieressä, ja sen päällä on vaalea nelisakarainen tähti, jonka keskusta on kirkas."
+  ]
+}

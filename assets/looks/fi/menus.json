@@ -1,0 +1,108 @@
+{
+  "MenuMap_KingOfBlood": [
+    "Pieni kuningaskunta tummanpunaisia rakennuksia rikkoutuneiden kivilaattojen laikulla, punaruskean maan karulla tasangolla.",
+    "Vasemmalla seisoo leveä temppeli, jolla on viistot sivut, tasainen oranssi katto ja portaat yhdellä seinällä, ja sen vieressä pienempi nelikulmainen rakennus.",
+    "Seuraavaksi nousee korkea tummanpunainen torni, jossa on kolme kaarevaa kattokerrosta, ja sen takana on punaisia hautakiviä.",
+    "Oikealla seisoo suuri pyöreä punainen torni, joka on avoin ylhäältä.",
+    "Temppelin edessä seisoo noin tusina ohuita mustia hahmoja, ja pyöreän tornin vieressä seisoo noin neljäkymmentä pientä mustaa hahmoa.",
+    "Matalat tummat muurit edessä rajaavat lisää punaisia hautakiviä.",
+    "Vääntyneitä lehdettömiä puita, joiden rungoissa on kirkkaanpunaisia juovia, seisoo tasangon ympärillä, tiheimmin vasemmalla.",
+    "Tummanpunainen kivimuuri kulkee vasemman yläkulman poikki.",
+    "Valo on himmeää ja punaista."
+  ],
+  "MenuMap_KingOfGreed": [
+    "Pieni kuningaskunta kultaisia ja ruskeita rakennuksia avoimella kultaisella hiekalla.",
+    "Vasemmalla seisoo leveä kultainen halli, jonka etupuolella on pylväitä, ja sen takana yksinkertainen kultainen kuutio, jossa on yksi kapea ovi.",
+    "Seuraavana on pitkä ruskea halli, jossa on kaareva oviaukko.",
+    "Kaksi suurta tummanruskeaa tykkiä, joissa on kaksoispiiput, seisoo porrastetuilla jalustoilla, toinen hallien takana ja toinen aivan oikealla.",
+    "Kaksi muuta rakennusta kohoaa pariksi korkeita kaarevia sarvia, toinen oikealla ylhäällä ja toinen edessä.",
+    "Edessä noin kymmenen pientä keltaista hahmoa juoksee hajallaan, ja niiden vieressä noin kolmekymmentä oliivinvihreää hahmoa seisoo tiiviisti kasassa.",
+    "Pitkät vaaleanruskeasta kivestä tehdyt muurit, joissa on kaariaukkojen rivejä, kulkevat vasenta sivua ja yläreunaa pitkin.",
+    "Neljä raskasta hiekanväristä hahmoa makaa puoliksi haudattuna kaupungin ympärillä.",
+    "Valo on lämmintä ja kultaista."
+  ],
+  "MenuMap_KingOfNature": [
+    "Pieni kuningaskunta vihreitä kasveja sumuisella metsäaukiolla, jota peittää vaalea sinivihreä sammal.",
+    "Vasemmalla on vinoneliön muotoinen sammaleinen laikku, jonka keskellä on hehkuva vaaleansininen lampi.",
+    "Seuraavaksi tumma vääntynyt juuri kiertyy ylöspäin.",
+    "Keskellä on suuri vihreä pää, jolla on parrakkaat kasvot ja jonka juuret levittyvät sen taakse.",
+    "Pyöreitä vihreitä sieniä seisoo ryhminä pään alapuolella, ja oikealla on toinen sammaleinen laikku, jossa on keltaisia kukkia.",
+    "Kaksi lohkoa, joissa kummassakin on noin kymmenen ohutta vaaleanvihreää hahmoa, seisoo pään ylä- ja alapuolella, ja noin kymmenen vaaleanvihreää nelijalkaista otusta kyyhöttää sen oikealla ylhäällä.",
+    "Suuria puita, joilla on paksut sinertävänharmaat rungot, joissa on rengasraitoja, ja litteät vihreät latvukset, seisoo aukion ympärillä.",
+    "Valo on himmeää ja sinivihreää, ja paikka on hiljainen."
+  ],
+  "MenuMap_KingOfNomads": [
+    "Pieni leiri telttoja ja huurteisia kivikasoja leveällä vaalealla routaisen maan tasangolla.",
+    "Vasemmalla seisoo kaksi pientä tummansinistä telttaa, ja niiden oikealla puolella kaksi suurta sinisen kiven kumpua, jotka ovat paksusti huurteessa.",
+    "Keskellä kohoaa suuri raidallinen teltta, jota köydet pitävät pystyssä, ja sen takana oikealla on kolmas huurteinen kumpu sekä sen edessä matala tummanvihreä maja.",
+    "Noin kymmenen tummanharmaata nelijalkaista eläintä seisoo riveissä yläreunassa, ja noin kahdenkymmenen harmaan hahmon lohko nostaa molemmat kätensä suuren teltan edessä.",
+    "Oikealla noin kymmenen tummaa ratsastajaa hevosten selässä pitää keihäitä pystyssä.",
+    "Suuria tummia pyörteillä kaiverrettuja kivenjärkäleitä seisoo leirin ympärillä, ja tumma sinivihreä vesi yltää rantaan aivan vasemmalla.",
+    "Valo on kylmää ja vaaleaa."
+  ],
+  "MenuMap_KingOfNothing": [
+    "Pieni kuningaskunta tummia kivirakennuksia vihreällä niityllä, jota ympäröivät männyt.",
+    "Vasemmalla seisoo pyöreä tummansininen torni, jonka seinässä on hehkuvia vaaleansinisiä rakoja.",
+    "Seuraavaksi kaksi tummanharmaata tuulimyllyä, joiden siivet ovat ristissä, seisoo aidatuilla nelikulmaisilla tonteilla.",
+    "Keskellä on harmaa kivilinna, jossa on korkea päätorni ja oranssi ovi.",
+    "Sen oikealla puolella seisoo pieni suippokattoinen torni ja matala tumma maja.",
+    "Noin kymmenen jousia pitävää harmaata hahmoa seisoo linnan takana, ja noin kahdenkymmenen keihäillä varustetun hahmon lohko seisoo sen edessä.",
+    "Oikealla noin kaksitoista pyöreäselkäistä harmaanvihreää hahmoa seisoo löyhänä ryhmänä.",
+    "Paksu harmaiden kivien muuri kulkee yläreunan poikki, ja sininen järvi on vasemmalla alhaalla.",
+    "Valo on pehmeää ja vihreää."
+  ],
+  "MenuMap_KingOfProgress": [
+    "Pieni kuningaskunta tummia koneita vaaleanpunaisen maan raidallisella laikulla, pölyisen oranssilla tasangolla.",
+    "Vasemmalla seisoo leveä tumma pyöreä säiliö, jonka seinät ovat läpinäkyvät ja jonka pohjasta kiemurtelee mustia kaapeleita.",
+    "Kaksi oranssia kiekkoa seisoo kolmella jalalla, toinen tummalla alustalla keskikohdan takana ja toinen edessä.",
+    "Keskellä pieni laatikkomainen kone, jossa on hehkuvia sinisiä viivoja, leijuu oman varjonsa yllä.",
+    "Oikealla seisoo matala oranssi säiliö, jossa on tumma kansi.",
+    "Kolme noin kymmenen pienen hahmon ryhmää seisoo niiden ympärillä: yksi pitää mustia aseita, yksi on tumma ja pystyssä, yksi on oranssi ja ryömii neljällä jalalla.",
+    "Edessä seisoo noin kahdentoista neliömäisen oranssin ja mustan hahmon lohko.",
+    "Ruskeiden säkkien ja laatikoiden kasoja on kulmissa.",
+    "Valo on lämmintä ja oranssia."
+  ],
+  "MenuMap_KingOfSpells": [
+    "Pieni kuningaskunta tummaa kiveä ja ruskeaa puuta vaaleanlilan kiveyksen laikulla, tummalla sinivioletilla kentällä yöllä.",
+    "Vasemmalla seisoo kulma korkeita ruskeita puuhyllyjä vaaleanpunaisella lattialla.",
+    "Kolme korkeaa tummaa jalustaa kannattaa suuria hehkuvia sinisiä palloja, yksi keskikohdan takana ja kaksi sen edessä.",
+    "Etummaisten kahden välissä kohoaa tummanvioletti linna, jossa on ohuita suippoja torneja.",
+    "Oikealla rivi ruskeita hyllyjä seisoo pienten vaaleanpunaisten lattioiden ympärillä.",
+    "Noin kaksitoista pientä tummansinistä hahmoa seisoo vasemmalla, ja noin kymmenen vaaleansinistä huppupäistä hahmoa seisoo linnan takana.",
+    "Edessä noin kahdentoista hahmon lohko kantaa korkeita sauvoja.",
+    "Korkeita kirkkaansinisiä kristalliryhmiä seisoo kentällä.",
+    "Valo on himmeää ja viileää, syvänsinistä ja violettia."
+  ],
+  "MenuMap_KingOfStone": [
+    "Pieni muurien ympäröimä kuningaskunta leveällä vaalean harmaalla pölyisen maan tasangolla.",
+    "Matala tumman punaruskeista kivistä tehty muuri rajaa vinoneliön muotoisen pihan.",
+    "Muurin sisäpuolella kummallakin sivulla seisoo katapultti, puinen runko, jossa on pitkä varsi, vaaleiden pyöreiden kivien kasan vieressä.",
+    "Keskikohdan vasemmalla puolella seisoo tumma rakennus, jossa on nelikulmainen torni, ja sen edessä on tumma pata, jossa on vaaleanpunaista nestettä.",
+    "Keskellä seisoo kivilinnake, jonka lovetut muurit on reunustettu kermanvärillä.",
+    "Sen edessä seisoo korkea tumma torni pienillä pyörillä, luultavasti piiritystorni.",
+    "Noin kymmenen pientä mustavalkoista hahmoa seisoo linnakkeen takana, ja noin kymmenen ohutta mustaa hahmoa seisoo sen edessä.",
+    "Tummanharmaita kivenjärkäleitä on siroteltu muurin ulkopuolelle, ja kulmissa on tummien kallioiden kasoja.",
+    "Valo on himmeää ja harmaata."
+  ],
+  "MenuMap_KingOfTime": [
+    "Pieni kuningaskunta violetteja koneita koholla olevalla lattialla, jossa on vaaleanvioletteja laattoja hienossa ruudukossa.",
+    "Vasemmalla suuri vaaleanvioletti pallo lepää matalalla tummalla alustalla, ja sen edessä seisoo korkea soikea peili.",
+    "Keskellä seisoo nelikulmainen violetti rakennus, jonka yläosa on avoin ja jonka yläreunaa kiertävät pyöreät valkoiset mittarit.",
+    "Oikealla korkea kaareva kuunsirppi seisoo kahden kapean tumman tolpan välissä.",
+    "Noin kymmenen pientä violettia hahmoa, joilla on levitetyt kädet, seisoo vasemmalla, ja noin kymmenen tummaa pyöreäpäistä hahmoa seisoo rakennuksen edessä.",
+    "Oikealla noin kaksitoista ohutta violettia korkeahattuista hahmoa seisoo riveissä.",
+    "Suuria violetteja lohkoja, joiden ääriviiva on valkoinen, seisoo lattian ympärillä, ja sen kaukaisen reunan takana on tummanvioletti taivas.",
+    "Valo on himmeää ja violettia."
+  ],
+  "MenuMap_MultiplayerEnd": [
+    "Pieni kuningaskunta kirkkaankeltaisia, vihreitä, sinisiä ja tummanpunaisia rakennuksia vaalean harmaan kiven lattialla.",
+    "Vasemmalla keltavihreäraitainen pyöreä torni nousee tummasta rosoisesta jalustasta.",
+    "Sen vieressä seisoo kolme matalaa keltavihreää pylvästä sekä korkeaselkäinen keltainen tuoli sinisellä matolla.",
+    "Niiden takana kohoaa tummanpunainen rakennus, jolla on viistot sivut ja keltainen oviaukko.",
+    "Oikealla seisoo keltasininen raidallinen rumpu, jossa on vihreä kupu, ja sen edessä pieni tumma hahmo istuu porrastetulla jalustalla.",
+    "Noin viisitoista pientä pyöreää punaista kumpua on hajallaan vasemmalla.",
+    "Edessä seisoo noin kahdeksantoista pientä tummanpunaista hahmoa, ja oikealla noin kymmenen suurempaa, joilla on sarvipäät.",
+    "Niiden takana on rivejä punaisilta tykeiltä näyttäviä esineitä.",
+    "Valo on vaaleaa ja kylmää."
+  ]
+}

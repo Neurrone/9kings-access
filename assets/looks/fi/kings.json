@@ -1,0 +1,375 @@
+{
+ "Blood backdrop": [
+  "Karu punainen tasanko punaisen taivaan alla.",
+  "Vääntyneitä lehdettömiä mustia puita, joissa on tummanpunaisia juovia, seisoo siellä täällä punaruskealla maalla, suurimmat edessä vasemmalla ja oikealla.",
+  "Niiden takana matala tummien, rehottavien pensaiden nauha kulkee koko kuvan leveydeltä.",
+  "Yläpuolella taivas on kerroksittain aaltoilevia pilvikaistoja, horisontin lähellä kirkkaanpunaisia ja oransseja ja ylempänä tummemman punaisia.",
+  "Ylhäällä se muuttuu tummanpunaruskeaksi, ja yläreunaa pitkin on pieniä tummanpunaisia pilviä.",
+  "Valo on kuumaa ja punaista, ja paikka on kuiva ja elotona."
+ ],
+ "Blood card": [
+  "Punainen pelikortti, jonka vasemmassa yläkulmassa ja oikeassa alakulmassa on musta K ja musta ruutu.",
+  "Keskellä seisoo laiha punainen kuningas, kumartuneena eteenpäin ja kääntyneenä vasemmalle.",
+  "Hänen kasvonsa ovat kapeat ja luiset, ja pyöreissä mustissa silmäkuopissa on kummassakin pieni oranssi piste.",
+  "Hänen päässään on piikikäs musta kruunu, ja pitkät punaiset ja oranssit hiukset valuvat siitä taaksepäin oikealle.",
+  "Hänen ohuissa käsivarsissaan on rengasmaisia harjanteita, ja hänen jalkansa ovat mustat.",
+  "Molemmin käsin hän pitelee pitkää sauvaa, joka kulkee vinosti vasemmasta yläkulmasta alas kortin alareunaan.",
+  "Sen alapäässä on suuri kuunsirpinmuotoinen terä, jolla on valkoinen ääriviiva ja jonka yksi kärki koukistuu ylös vasemmalle.",
+  "Tausta on punainen, ja siinä on tummempia punaisia laikkuja."
+ ],
+ "Blood face": [
+  "Pyöreä muotokuva punaisella ja mustalla, lähikuva pääkallonaamaisesta kuninkaasta.",
+  "Piikikäs musta kruunu kulkee ympyrän yläosan poikki vasemmalle kallellaan.",
+  "Sen alapuolella kasvot ovat tummanpunaiset ja reunustettu paksusti mustalla.",
+  "Kahdessa pyöreässä mustassa silmäkuopassa on kummassakin pieni oranssi piste, ja kasvojen vasemmalla puolella on kirkkaanoranssi läikkä.",
+  "Oransseja hiussuortuvia näkyy oikeassa reunassa.",
+  "Tausta on kirkkaanpunainen."
+ ],
+ "Blood rebellion": [
+  "Vaurioitunut tummanpunainen pelikortti, jonka yläreunaan ja molempiin sivuihin on leikattu pyöreitä lovia ja jonka oikean alakulman lähellä on pyöreä reikä.",
+  "Vasen yläkulma on tummaksi tahriutunut, ja sen K ja ruutu ovat lähes kadonneet.",
+  "Oikeassa alakulmassa on jäljellä musta K ja ruutu.",
+  "Keskellä seisoo laiha punainen kuningas, kumartuneena eteenpäin ja kääntyneenä vasemmalle.",
+  "Mustat pystysuorat naarmut kulkevat alas hänen piikikkään mustan kruununsa ja hänen kasvojensa yli ja peittävät suurimman osan niistä.",
+  "Pitkät punaiset ja oranssit hiukset valuvat taaksepäin oikealle.",
+  "Molemmin käsin hän pitelee pitkää sauvaa, joka kulkee vinosti alas kortin alareunaan.",
+  "Sen alapäässä on suuri kuunsirpinmuotoinen terä, jolla on vaaleanharmaa ääriviiva.",
+  "Tummat tahrat värjäävät reunuksen ja kulmat."
+ ],
+ "Greed backdrop": [
+  "Leveä alue kumpuilevaa kirkkaankeltaista ja ruskeaa maata meripihkan värisen taivaan alla.",
+  "Horisontissa kulkee pitkä rivi oransseja kivipylväitä tasaisten kattojen alla, neljänä osana, joiden välissä on aukkoja.",
+  "Kirkkaankeltainen hehku nousee horisontin keskeltä, ja sen yläpuolella vaaleat säteet levittyvät viuhkaksi.",
+  "Paksut meripihkanväriset pilvet täyttävät taivaan yläkulmat.",
+  "Lähempänä ruskeat dyynit ovat sileiden kirkkaankeltaisten aaltojen takana.",
+  "Kultaisia aarrearkkuja on puoliksi uponneena keltaiseen, kaksi vasemmalla ja yksi oikealla.",
+  "Kaksi avointa kättä kurottaa sen seasta ylös, toinen vasemmalla ja toinen vähän keskikohdan oikealla puolella.",
+  "Oikealla alhaalla raskas virnistävä mies, jolla on korkea suippo kruunu, on uponnut rintaansa myöten keltaiseen.",
+  "Valo on lämmintä ja kultaista."
+ ],
+ "Greed card": [
+  "Kultaisenoranssi pelikortti, jonka vasemmassa yläkulmassa ja oikeassa alakulmassa on tummanruskea K ja ruutu.",
+  "Keskellä istuu suuri, raskas kuningas, jolla on leveät pyöreät kasvot ja virnistys.",
+  "Hänen päässään on korkea suippo kruunu, jonka etuosassa on pyöreä tunnus.",
+  "Tumma kangas kiertyy hänen kaulansa ja hartioidensa ympärille, ja kirkkaan kultainen kaulakoru riippuu hänen rinnallaan.",
+  "Sen alapuolella hänen vartalonsa on leveä pyöristetty kaapu.",
+  "Hänen vierellään, kortin oikealla puolella, hän pitää kultaista aarrearkkua, jolla on valkoinen ääriviiva ja jonka etupuolella on pieni lukko.",
+  "Hän istuu tummien aarrearkkujen kasan päällä, joka täyttää kortin alaosan.",
+  "Taustassa on sinne tänne himmeitä oransseja renkaita."
+ ],
+ "Greed face": [
+  "Pyöreä muotokuva oranssilla ja tummanruskealla, lähikuva raskaan kuninkaan kasvoista.",
+  "Hän virnistää leveästi, ja hänellä on täyteläiset posket ja leveä nenä.",
+  "Hänen otsansa yläpuolella on kruunun alaosa, ja sen yläkeskellä on rengasmainen tunnus.",
+  "Tummat poimut kehystävät hänen kasvojaan molemmilla puolilla, ja tumma kangas peittää hänen kaulansa leuan alla.",
+  "Vasemmalla näkyy tasaista oranssia taustaa."
+ ],
+ "Greed rebellion": [
+  "Vaurioitunut kultaisenoranssi pelikortti, jonka yläreunasta ja molemmista sivuista on revitty rosoisia lovia.",
+  "Tummanpunaiset tahrat levittyvät reunuksen ympärille ja kiipeävät oikean alakulman yläpuolelle.",
+  "Vasemman yläkulman K ja ruutu ovat poissa, ja oikeassa alakulmassa on jäljellä tummanruskea K ja ruutu.",
+  "Keskellä istuu suuri, raskas kuningas, jolla on korkea suippo kruunu ja sen etuosassa pyöreä tunnus.",
+  "Tummia pystyviivoja kulkee alas hänen kasvojensa yli ja peittää ne, ja edelleen alas kaapua pitkin.",
+  "Tumma kangas kiertyy hänen hartioidensa ympärille, ja kultainen kaulakoru kulkee hänen rintansa poikki.",
+  "Hänen vierellään hän pitää kultaista aarrearkkua, jolla on vaaleanharmaa ääriviiva ja jonka alla valuu tummanpunaista.",
+  "Hän istuu tummien aarrearkkujen kasan päällä.",
+  "Värit ovat himmeät ja haalistuneet."
+ ],
+ "Joker backdrop": [
+  "Sumuinen harmaa rauniomaa vaalean harmaan taivaan alla.",
+  "Kaukana sumussa seisoo rikkoutuneita torneja ja kivikaaria, ja horisontin keskellä alhaalla hehkuu kirkas valo.",
+  "Pelikortteja leijuu ilmassa: suuri kallellaan oleva kortti, jossa on K, vasemmalla, pystyssä oleva oikealla ja pienempiä siroteltuna taivaalle.",
+  "Etualalla on kasa raunioita ja ruutukuvioisia lattialaattoja.",
+  "Sen vasemmalla puolella matala kivipylväs nousee pallon takana, jolla on virnistävät kasvot.",
+  "Keskellä on kallellaan oleva tumma kehys ja suuri kellotaulu.",
+  "Sen oikealla puolella on toinen virnistävä pallo, toinen matala pylväs ja kruunu, jonka kärjissä on pallot ja joka lepää kivilohkareella.",
+  "Pitkä sauva makaa oikealla alhaalla, ja kulmassa sen vieressä on hammasratas."
+ ],
+ "Joker card": [
+  "Vaalean harmaa pelikortti, jonka vasenta ja oikeaa reunaa pitkin kulkee sana JOKER harmailla kirjaimilla.",
+  "Siinä ei ole K:ta eikä kortin maata osoittavaa merkkiä.",
+  "Keskellä istuu hovinarri, jonka molemmat käsivarret ovat levitettyinä ylös.",
+  "Hänen hatussaan on kummallakin puolella käyristyneet kärjet, joiden päässä on pieni pallo.",
+  "Hänen kasvonsa ovat vaaleat, suu leveä ja aaltoileva, ja suuri röyhelökaulus kiertää hänen kaulaansa.",
+  "Hänen yläpuolellaan yhdeksän pientä nelikulmaista vaaleansinistä korttia leijuu kaaressa, ja kussakin on piste keskellä.",
+  "Hänen vyötärönsä alapuolella on tumma kasa esineitä: suuri pyöreä kiekko, litteä laatikko, kellotaulu vasemmalla alhaalla, pääkallo oikealla ja pieni kuunsirppi.",
+  "Tummat kaarevat viivat kiertävät kasaa."
+ ],
+ "Joker face": [
+  "Pyöreä muotokuva vaalean harmaalla, vaaleansinisellä ja tummalla laivastonsinisellä, lähikuva hovinarrista.",
+  "Hänen hattunsa käyristyneet kärjet roikkuvat vasemmalle ja oikealle, kummankin päässä on pieni pallo, ja oikea puoli on tummassa varjossa.",
+  "Hänen kasvonsa ovat vaaleat, ja suu on leveä ja aaltoileva sekä vaaleansininen.",
+  "Sen alapuolella paksu röyhelökaulus, jossa on vaaleita ja harmaita poimuja, täyttää ympyrän alaosan."
+ ],
+ "Joker rebellion": [
+  "Vaurioitunut, tummunut harmaa pelikortti, jonka vasempaan yläkulmaan, yläreunaan ja oikeaan sivuun on leikattu pyöreitä lovia.",
+  "Sana JOKER vasemmalla ja oikealla reunalla on haalistunut ja osittain kadonnut.",
+  "Keskellä istuu hovinarri, jonka molemmat käsivarret ovat levitettyinä ylös.",
+  "Hänellä on hattu, jonka käyristyneiden kärkien päässä on pallot, vaaleat kasvot ja suuri röyhelökaulus.",
+  "Hänen yläpuolellaan yhdeksän pientä nelikulmaista siniharmaata korttia leijuu kaaressa, ja kussakin on piste keskellä.",
+  "Korkea, yksinkertainen harmaa alue, jonka yläpää on suippo, peittää alemman kortin keskiosan ja kätkee suurimman osan hovinarrin alla olevasta tummasta esinekasasta.",
+  "Sen oikealla puolella näkyy pääkallo ja vasemmalla osa litteää laatikkoa.",
+  "Tummat tahrat sumentavat reunuksen."
+ ],
+ "Nature backdrop": [
+  "Tumma metsä yöllä, nähtynä ruohoisen aukion reunalta.",
+  "Rivi kuutta pyöreää, lehtevää puuta seisoo keskellä, vihreän valaisemina syvää varjoa vasten.",
+  "Niiden takana ja välissä ohuet mustat rungot häipyvät pimeyteen mustanvihreän lehvästön alla.",
+  "Pieniä valkoisia silmäpareja hehkuu pimeässä runkojen välissä.",
+  "Neljän puun juurella pieniä vihreitä hahmoja seisoo runkoja vasten, kullakin pyöreä hehkuva pää ja ohuet oksamaiset kädet.",
+  "Edessä sammalen ja ruohon aukio vihreinä ja oliivinvihreinä laikkuina ulottuu alareunaan, ja siinä on vaaleita sinivihreitä tuppoja.",
+  "Tunnelma on himmeä ja hiljainen."
+ ],
+ "Nature card": [
+  "Vihreä pelikortti, jonka vasemmassa yläkulmassa ja oikeassa alakulmassa on musta K ja ruutu.",
+  "Keskellä istuu tummanvihreästä puusta tehty kuningas jalat ristissä kiemurtelevien juurten päällä.",
+  "Hänen päänsä on puunrunko, jossa on kasvot: suuret tuijottavat silmät, joiden keskusta on vaaleanvihreä, litteä nenä ja avoin suu.",
+  "Ohuita oksia törröttää hänen päänsä päältä, ja paksut haarat levittyvät sen takaa molemmille sivuille muodostaen lehvästön kortin yläosaan.",
+  "Hänen vartalonsa on runko, jossa on rengasmaisia harjanteita.",
+  "Hänen kätensä ojentuvat sivuille ja päättyvät kaareviin kynsiin.",
+  "Kaksi valkoista kiemurtelevaa vanaa nousee hänen ristikkäisten juuriensa molemmin puolin.",
+  "Tausta on vihreä, ja siinä on oliivinvihreitä laikkuja."
+ ],
+ "Nature face": [
+  "Pyöreä muotokuva vihreällä ja mustalla, lähikuva puusta tehdyistä kasvoista.",
+  "Kaksi suurta silmää, joiden keskusta on kirkkaanvihreä, tuijottaa suoraan eteenpäin raskaan, uurteisen otsan alla.",
+  "Nenä on leveä ja litteä, ja sen alla suu on auki, leveä ja tumma.",
+  "Syvät mustat urat halkovat poskia ja kulkevat kasvojen ympäri, ja tummanvihreät oksat täyttävät yläosan ja sivut."
+ ],
+ "Nature rebellion": [
+  "Vaurioitunut vihreä pelikortti, jonka yläreunasta ja molemmista sivuista on revitty pieniä lovia.",
+  "Tumman punaruskeita tahroja peittää reunuksen ja leviää ylös oikeasta alakulmasta.",
+  "Vasemman yläkulman K ja ruutu ovat poissa, ja oikeassa alakulmassa on jäljellä musta K ja ruutu.",
+  "Keskellä istuu tummanvihreästä puusta tehty kuningas jalat ristissä kiemurtelevien juurten päällä.",
+  "Paksut haarat levittyvät hänen päänsä takaa molemmille sivuille yläosan poikki.",
+  "Mustat pystysuorat juovat kulkevat alas hänen kasvojensa yli ja peittävät suurimman osan niistä, ja punaruskea tahra värjää hänen päänsä vasemman puolen.",
+  "Hänen vartalonsa on harjanteinen runko, ja hänen kätensä ojentuvat sivuille ja päättyvät kaareviin kynsiin.",
+  "Kaksi vaaleanharmaata kiemurtelevaa vanaa nousee hänen juuriensa molemmin puolin."
+ ],
+ "Nomads backdrop": [
+  "Leiri vaalealla avoimella aukiolla yöllä.",
+  "Kolme raidallista telttaa seisoo siinä, yksi vasemmalla ja kaksi oikealla, kauempana oleva pienempi.",
+  "Jokaisessa teltassa on tummia ja vaaleita pystyraitoja, suippo katto, jonka kärjessä on tolppa, ja katon alla valkoinen kaareva reunus.",
+  "Miekkoja törröttää maassa telttojen lähellä.",
+  "Aukion takana kohoaa pitkä tummien rosoisten vuorten jono.",
+  "Niiden yläpuolella täysikuu loistaa sinisen yötaivaan keskellä tummien pilvien seassa.",
+  "Pieniä vaaleita siivekkäitä lohikäärmeitä lentää taivaalla, kaksi vasemmalla ja yksi oikealla.",
+  "Valo on kylmää ja sinistä."
+ ],
+ "Nomads card": [
+  "Sininen pelikortti, jonka vasemmassa yläkulmassa ja oikeassa alakulmassa on tumma laivastonsininen K ja ruutu.",
+  "Keskellä seisoo parrakas mies kädet ristissä rinnan päällä.",
+  "Hänellä on pyöreä kypärä, jonka otsalla kulkee vaalea nauha, ja pitkä vaalea parta laskeutuu hänen rinnalleen.",
+  "Rivi lyhyitä vaaleita raitoja kulkee hänen vyötäisillään vyön, jossa on solki, yläpuolella.",
+  "Pitkä viitta laskeutuu poimuina kortin alareunaan.",
+  "Hänen takanaan vasemmalla ylhäällä tumma lohikäärme, jonka suu on auki ja leuat valkoreunaiset, kiertyy hänen päänsä ympärille.",
+  "Oikealla ylhäällä tumma kynsillä varustettu käsi kurottaa alas.",
+  "Valkoreunaiset tummat kiemurat kiertyvät vaaleansinisen taustan läpi vasemmalla ja alakulmissa."
+ ],
+ "Nomads face": [
+  "Pyöreä muotokuva sinisen sävyillä, lähikuva miehen kasvoista.",
+  "Hänellä on pyöreä kypärä, jonka yläosassa on valkoinen piste ja jonka otsalla kulkee vaalea nauha, jonka alareuna on lovettu.",
+  "Nauhan alla hänen kasvonsa ovat varjossa, ja oikealla on pieni kirkas kimallus.",
+  "Pitkä vaalea parta, jossa on tummia suortuvia, täyttää ympyrän alaosan."
+ ],
+ "Nomads rebellion": [
+  "Vaurioitunut pelikortti himmeän harmaansinisenä, jonka yläreunasta ja molemmista sivuista on revitty pieniä lovia.",
+  "Tummanpunaisia tahroja levittyy kulmiin ja hahmon päälle.",
+  "Vasen yläkulma on tummentunut ja sen K on lähes kadonnut, kun taas oikeassa alakulmassa on jäljellä tumma K ja ruutu.",
+  "Keskellä seisoo parrakas mies kädet ristissä rinnan päällä, päässään pyöreä kypärä ja yllään pitkä viitta, joka laskeutuu poimuina alareunaan.",
+  "Tummia pystysuoria juovia kulkee alas hänen kasvojensa yli ja peittää suurimman osan niistä.",
+  "Rivi lyhyitä vaaleita raitoja kulkee hänen vyötäisillään vyön yläpuolella.",
+  "Hänen takanaan vasemmalla ylhäällä tumma lohikäärme, jonka suu on auki, kiertyy hänen päänsä ympärille, ja oikealla ylhäällä tumma kynsillä varustettu käsi kurottaa alas."
+ ],
+ "Nothing backdrop": [
+  "Vihreä laakso kolmen lumisen vuoren juurella.",
+  "Mäntyjä seisoo ruohikolla vasenta ja oikeaa reunaa pitkin, suuria edessä ja pienempiä kauempana.",
+  "Laakson keskellä on pieni sininen järvi, ja siitä virtaa ohut puro kohti etualaa.",
+  "Muutama pieni mänty seisoo sen rannan lähellä.",
+  "Järven takana tumma männikkö ulottuu koko leveydelle.",
+  "Metsän yläpuolelle nousee kolme harmaata vuorta, joilla on valkoiset huiput, yksi vasemmalla, yksi keskellä ja yksi oikealla.",
+  "Vaaleita pilviä kerääntyy niiden huippujen ympärille.",
+  "Yläpuolella taivas on tasaisen vaimean vihreä.",
+  "Paikka on rauhallinen ja hiljainen, kokonaan pehmeän vihreä ja sinivihreä."
+ ],
+ "Nothing card": [
+  "Vaaleanvihreä pelikortti, jonka vasemmassa yläkulmassa ja oikeassa alakulmassa on tummanharmaa K ja ruutu.",
+  "Keskellä seisoo kuningas pitkässä tumman sinivihreässä viitassa, joka yltää maahan asti.",
+  "Hänen kruununsa on korkea vanne, jonka yläreunassa on neliömäisiä lovia ja jolla on vaaleansininen ääriviiva.",
+  "Tummat hiukset laskeutuvat hänen hartioilleen kasvojen molemmin puolin.",
+  "Vaaleansininen solki on oikealla olkapäällä.",
+  "Vasemman käsivarren taipeessa hän pitää avointa kirjaa, jonka sivut ovat vaaleansiniset ja jonka reunoilla on valkoinen ääriviiva.",
+  "Hänen päänsä ja hartioidensa takana suuri harmaa kierre, jonka reunalla on piikikkäitä kärkiä, peittää vihreän taustan.",
+  "Kortin reunus on täplittynyt vaaleanvihreillä laikuilla."
+ ],
+ "Nothing face": [
+  "Pyöreä muotokuva kuninkaan päästä ja hartioista.",
+  "Hänen kruununsa on korkea vanne, jonka yläreunassa on neliömäisiä lovia ja jolla on vaaleansininen ääriviiva.",
+  "Tummat hiukset riippuvat vihreällä varjostettujen kasvojen molemmin puolin.",
+  "Alhaalla tumman sinivihreä viitta peittää hänen hartiansa, ja oikealla puolella on vaaleansininen solki.",
+  "Harmaat ja vihreät kierteet täyttävät taustan hänen ympärillään."
+ ],
+ "Nothing rebellion": [
+  "Revitty vaaleanvihreä pelikortti, jossa on tummanpunaisia roiskeita ja oikeassa alakulmassa tummanharmaa K ja ruutu.",
+  "Punaiset tahrat peittävät vasemman yläkulman.",
+  "Reunat ovat repaleiset, ja yläreunaan, vasemmalle ja oikealle sivulle on leikattu aukkoja.",
+  "Keskellä seisoo kuningas pitkässä tumman sinivihreässä viitassa, joka yltää maahan asti.",
+  "Hänen kruununsa on korkea vanne, jonka yläreunassa on neliömäisiä lovia ja jolla on vaaleansininen ääriviiva.",
+  "Tummat juovat kulkevat alas hänen kasvojensa yli, ja niiden vieressä on pyöreä punainen tahra.",
+  "Vasemman käsivarren taipeessa hän pitää avointa kirjaa, jonka sivut ovat vaaleansiniset.",
+  "Harmaa kierre, jonka reunalla on piikikkäitä kärkejä, täyttää tilan hänen takanaan.",
+  "Pyöreitä punaisia pisaroita on roiskunut hänen viittansa poikki, ja paksut punaiset tahrat levittyvät alareunaa pitkin."
+ ],
+ "Progress backdrop": [
+  "Pölyisen oranssi tasanko pitkän renkaiden kasan edessä.",
+  "Renkaat ovat tummanruskeita ja pinottu matalaksi muuriksi, joka kulkee koko leveyden poikki.",
+  "Etualalla yksittäisiä renkaita on siroteltu kuivalle, laikukkaalle maalle.",
+  "Vasemmalla on pyöreältä kivikasalta näyttävä kasa: suuri vaaleanharmaa kivi, jota ympäröivät pienemmät oranssinruskeat kivet.",
+  "Oikeassa reunassa pieni tumma telaketjuilla kulkeva kaivukone nostaa pitkää taipunutta vartta rengaskasan edessä.",
+  "Taivas on vaaleanoranssi, ja yläreunassa on pehmeitä pilviä.",
+  "Valo on lämmintä ja utuista, ja kaikki on oranssin ja ruskean sävyissä."
+ ],
+ "Progress card": [
+  "Oranssinruskea pelikortti, jonka vasemmassa yläkulmassa ja oikeassa alakulmassa on musta K ja ruutu.",
+  "Keskellä seisoo lihaksikas paljasrintainen mies tummassa huppupäässä ja naamiossa.",
+  "Naamiossa on yksi pyöreä minttuvihreä silmä ja pitkä suippo nokka, joka osoittaa viistosti alas oikealle.",
+  "Hänen rintansa ja vatsansa ovat vaaleanruskeat, ja lihakset ovat suuret ja selvästi erottuvat.",
+  "Paksu tumma vyö kiertää hänen vyötäisiään.",
+  "Vasemmalla oleva käsivarsi on koukussa, ja olkapäällä on pyöreä pehmuste.",
+  "Hänen toinen käsivartensa riippuu alas oikealle, ja minttuvihreää valoa on kyynärvarressa ja nyrkissä.",
+  "Kaksi aaltoilevaa putkea, tummanruskeita ja minttuvihreäreunaisia, nousee hänen hartioidensa takaa kortin yläreunaan.",
+  "Tumma rengas on vasemmalla alhaalla.",
+  "Tausta hänen takanaan on tummanruskea."
+ ],
+ "Progress face": [
+  "Pyöreä muotokuva huppupäisestä ja naamioidusta päästä oranssia taustaa vasten.",
+  "Huppu on tummanruskea ja peittää koko pään.",
+  "Naamion keskellä on yksi pyöreä minttuvihreä silmä.",
+  "Silmän alla pitkä vaaleanruskea nokka osoittaa alas oikealle, ja sen yläreunassa on minttuvihreä reuna.",
+  "Tumma putki, jolla on minttuvihreä reuna, kaartuu alas oikeaa sivua pitkin.",
+  "Tummat hartiat täyttävät ympyrän alaosan."
+ ],
+ "Progress rebellion": [
+  "Revitty oranssinruskea pelikortti, jossa on tummanpunaisia tahroja ja oikeassa alakulmassa musta K ja ruutu.",
+  "Punaiset tahrat peittävät vasemman yläkulman, ja reunat ovat repaleiset: yläreunaan, vasemmalle ja oikealle sivulle on leikattu aukkoja.",
+  "Keskellä seisoo lihaksikas paljasrintainen mies tummassa huppupäässä ja naamiossa.",
+  "Naamiossa on yksi pyöreä minttuvihreä silmä ja pitkä suippo nokka, joka osoittaa viistosti alas oikealle.",
+  "Tummanpunaisia valumia kulkee alas hänen huppunsa ja vaaleanruskean rintansa yli.",
+  "Paksu tumma vyö kiertää hänen vyötäisiään.",
+  "Toinen käsivarsi on koukussa, ja toinen riippuu alas oikealle, ja kyynärvarressa on minttuvihreää valoa.",
+  "Kaksi aaltoilevaa minttuvihreäreunaista putkea nousee hänen hartioidensa takana.",
+  "Tumma rengas on vasemmalla alhaalla, ja punaiset tahrat levittyvät alareunoja pitkin."
+ ],
+ "Spells backdrop": [
+  "Ruohoinen kenttä yöllä suuren täysikuun alla.",
+  "Kuu on korkealla taivaan keskellä, vaaleanvioletti ja kraatterien merkitsemä.",
+  "Tummia pilviä roikkuu vasemmassa ja oikeassa yläkulmassa, ja alempana on pehmeämpiä violetteja pilviä.",
+  "Kentän keskellä kulkee pitkä matala kallioinen harjanne.",
+  "Suuria vaaleita kristalleja törröttää vinosti sen takaa, osa yksinään ja osa ryhminä.",
+  "Piikikkäitä tummia kasveja kasvaa niiden tyvillä.",
+  "Etualalla pieniä sinisiä kristalleja törröttää tummasta ruohosta vasemmalla ja oikealla.",
+  "Kaikki on syvänsinisen ja violetin sävyissä, ja valo on viileää ja hiljaista."
+ ],
+ "Spells card": [
+  "Sinivioletti pelikortti, jonka vasemmassa yläkulmassa ja oikeassa alakulmassa on tumma laivastonsininen K ja ruutu.",
+  "Keskellä istuu vanha kuningas katsoen suoraan eteenpäin.",
+  "Hänellä on korkea, päältä litteä kruunu, jonka päällä on pieni nuppi.",
+  "Hänen silmänsä ovat pienet ja kirkkaansiniset, ja pitkä vaalea parta laskeutuu hänen rinnalleen.",
+  "Hänen hartioidensa takaa nousee kaksi suurta siipeä, jotka näyttävät höyhenpeitteisiltä.",
+  "Hänellä on tumma, raskas kaapu.",
+  "Yksi käsi vyötärön kohdalla pitelee pitkää sauvaa, jolla on valkoinen ääriviiva.",
+  "Sauva kulkee hänen vartalonsa poikki vasemmasta alakulmasta oikeaan yläkulmaan, ja sen yläpää on kyhmyinen pyöreä nuppi."
+ ],
+ "Spells face": [
+  "Pyöreä muotokuva vanhasta kuninkaasta, jolla on tummanpunainen ääriviiva.",
+  "Hänellä on kruunu, jonka päällä on pieni piikki.",
+  "Kaksi pientä kirkkaansinistä silmää katsoo kruunun alta.",
+  "Pitkä vaaleanvioletti parta peittää hänen kasvojensa alapuolen, ja siinä on vaaleampia juovia.",
+  "Tummanpunaisella reunustettu huppu kehystää hänen päätään molemmin puolin.",
+  "Tausta on sinivioletti."
+ ],
+ "Spells rebellion": [
+  "Revitty sinivioletti pelikortti, jossa on tummanpunaisia tahroja ja oikeassa alakulmassa tumma laivastonsininen K ja ruutu.",
+  "Punaiset tahrat peittävät vasemman yläkulman, ja reunat ovat repaleiset: yläreunaan, vasemmalle ja oikealle sivulle on leikattu aukkoja.",
+  "Keskellä istuu vanha kuningas korkeassa, päältä litteässä kruunussa ja tummassa, raskaassa kaavussa.",
+  "Tummanpunaiset valumat kulkevat alas hänen kruunustaan hänen kasvojensa ja partansa yli ja peittävät ne.",
+  "Pyöreät punaiset tahrat värjäävät tilan hänen päänsä vieressä ja hänen rintansa vasemman puolen.",
+  "Hänen hartioidensa takaa nousee kaksi suurta siipeä, jotka näyttävät höyhenpeitteisiltä.",
+  "Yksi käsi pitelee pitkää sauvaa, jolla on valkoinen ääriviiva ja joka kulkee vasemmasta alakulmasta kyhmyiseen nuppiin oikealla ylhäällä.",
+  "Punaiset tahrat levittyvät alareunaa pitkin."
+ ],
+ "Stone backdrop": [
+  "Autio harmaa tasanko korkeiden päältä litteiden kalliopylväiden rivin edessä.",
+  "Pylväät ovat tummanharmaita, ja niiden sivuja pitkin valuu tummanpunaisia juovia.",
+  "Matalampia rikkoutuneita kallioita täyttää niiden väliset aukot.",
+  "Pylväiden edessä tummanpunainen viiva kulkee maan poikki laidasta laitaan.",
+  "Pyöreitä harmaita kivikupuja törröttää maasta vasemmalla ja oikealla, ja niiden vieressä on matalia tummanpunaisia kuoppia.",
+  "Alakeskellä tumma halkeamien laikku levittyy harmaalle maalle.",
+  "Taivas on tasaisen vaalean harmaa, ja yläreunassa on ohuita pilvenhaituvia.",
+  "Valo on himmeää ja paikka on tyhjä."
+ ],
+ "Stone card": [
+  "Harmaa pelikortti, jonka vasemmassa yläkulmassa ja oikeassa alakulmassa on tummanharmaa K ja ruutu.",
+  "Keskellä kyyrötää valtava tummanharmaa kivijätti, joka nojaa eteenpäin ja jolla on hyvin pitkät käsivarret.",
+  "Sen päästä nousee karkeista kivistä tehty kruunu: korkea pyöristetty laatta, jota halkoo valkoinen halkeama, pieniä nuppeja ja teräviä piikkejä.",
+  "Kruunun alla pieni valkoinen Y:n muotoinen halkeama merkitsee pään keskikohdan.",
+  "Sen hartiat ovat leveät ja raskaat.",
+  "Vasemmalla oleva käsivarsi taipuu alas suureen nyrkkiin kortin alareunan lähellä.",
+  "Toinen käsivarsi ulottuu alas oikeaa sivua pitkin kädeksi alareunan lähellä.",
+  "Ohut valkoinen viiva reunustaa molempien käsivarsien ulkoreunat.",
+  "Tummia teräviä kallioita nousee sen jalkojen välissä taustalla."
+ ],
+ "Stone face": [
+  "Pyöreä lähikuva tummanharmaasta kivipäästä.",
+  "Ylhäällä korkea tumma kivi nousee pystyyn, ja sen etupuolta halkoo valkoinen rosoinen halkeama.",
+  "Pienempi pyöristetty kivi seisoo sen vasemmalla puolella ja nelikulmainen kivi oikealla.",
+  "Niiden alla pää on tehty karkeista vinoista laatoista, ja keskellä on valkoinen Y:n muotoinen halkeama.",
+  "Vasemmalla alhaalla on pyöreä kaiverrus, joka näyttää silmältä.",
+  "Vaalean harmaata taustaa näkyy yläosassa."
+ ],
+ "Stone rebellion": [
+  "Revitty harmaa pelikortti, jossa on tummanpunaisia tahroja ja oikeassa alakulmassa himmeä harmaa K.",
+  "Punaiset tahrat peittävät vasemman yläkulman, ja reunat ovat repaleiset: yläreunaan, vasemmalle ja oikealle sivulle on leikattu aukkoja.",
+  "Keskellä kyyrötää valtava tummanharmaa kivijätti, joka nojaa eteenpäin ja jolla on hyvin pitkät käsivarret.",
+  "Sen päästä nousee karkeista kivistä ja piikeistä tehty kruunu.",
+  "Tummanpunaiset valumat kulkevat alas sen pään yli, ja pyöreät punaiset tahrat värjäävät sen päätä ja rintaa.",
+  "Vasemmalla oleva käsivarsi taipuu alas suureen nyrkkiin, ja toinen ulottuu alas oikeaa sivua pitkin kädeksi.",
+  "Ohut vaalea viiva reunustaa molempien käsivarsien ulkoreunat.",
+  "Paksut punaiset tahrat levittyvät alareunaa ja oikeaa reunaa pitkin."
+ ],
+ "Time backdrop": [
+  "Tasainen vaaleanvioletti ruudukkolattia ulottuu taaksepäin tumman yötaivaan alla.",
+  "Vaaleanpunaisia ja violetteja laatikoita, joilla on valkoiset ääriviivat ja pieniä kimalluksia, seisoo lattialla, kaksi suurta edessä vasemmalla ja oikealla ja pienempiä takana.",
+  "Lattian takana on violettien pilvien kerros.",
+  "Kolme pientä tummaa tiimalasia kallistuneissa kehyksissä leijuu pilvien yllä, ja kunkin hiekka hehkuu valkoisena.",
+  "Tummalla taivaalla ylhäällä on siroteltuna himmeitä ympyröitä, joissa on kellon viisarit, pieniä vinoneliöitä ja pieniä vaaleanpunaisia tähtiä.",
+  "Valo on himmeää ja violettia."
+ ],
+ "Time card": [
+  "Violetti pelikortti, jonka vasemmassa yläkulmassa ja oikeassa alakulmassa on tumma K ja ruutu.",
+  "Keskellä seisoo pitkä hahmo silinterihatussa ja pitkässä takissa, jonka päänä on kello.",
+  "Silinterihattu on tummanvioletti, ja siinä on vaaleanpunainen nauha ja etupuolella pieni kruunun muotoinen kuvio.",
+  "Lierin alla pää on pyöreä vaaleanpunainen kellotaulu, jossa on kaksi viisaria, yksi osoittaa ylös ja toinen vasemmalle.",
+  "Vaaleanpunaisia pisaroita roikkuu kellon alareunasta.",
+  "Tummassa takissa on yksi nappi ja repaleinen, revennyt helma.",
+  "Vasemmassa kädessä hän pitää keppiä, jolla on valkoinen ääriviiva ja jonka päässä on pieni kellotaulu.",
+  "Hänen toinen kätensä lepää lähellä lonkkaa, ja siihen hihaan on kiinnitetty pyöreä kappale."
+ ],
+ "Time face": [
+  "Pyöreä lähikuva kellonaamaisesta päästä silinterihatun alla.",
+  "Silinterihattu on tummanvioletti, ja siinä on leveä vaaleanpunainen nauha.",
+  "Sen leveä lieri kulkee ympyrän keskikohdan poikki.",
+  "Sen alla on pyöreä vaaleanpunainen kellotaulu, jota ympäröi tummanvioletti rengas ja jossa on kaksi mustaa viisaria, yksi osoittaa ylös ja toinen vasemmalle.",
+  "Tumma varjo laskeutuu oikeaa sivua pitkin."
+ ],
+ "Time rebellion": [
+  "Revitty violetti pelikortti, jonka oikeassa alakulmassa on tumma K ja ruutu.",
+  "Tummanvioletit tahrat peittävät kulmat, ja yläreunaan, vasempaan ja oikeaan reunaan on leikattu suuria aukkoja.",
+  "Keskellä seisoo pitkä hahmo silinterihatussa ja pitkässä takissa, jonka päänä on kello.",
+  "Silinterihattu on tummanvioletti ja siinä on vaaleanpunainen nauha, ja tummat kynsien jäljet halkovat sen etupuolen.",
+  "Lierin alla pyöreää vaaleanpunaista kellotaulua halkovat tummat pystysuorat naarmut, ja pisaroita roikkuu sen alareunasta.",
+  "Tummassa takissa on yksi nappi ja repaleinen helma.",
+  "Vasemmassa kädessä hän pitää keppiä, jonka päässä on pieni naarmuuntunut kellotaulu.",
+  "Hänen toinen kätensä lepää lähellä lonkkaa."
+ ]
+}

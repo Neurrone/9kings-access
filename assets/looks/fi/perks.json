@@ -1,0 +1,572 @@
+{
+  "Admiral": [
+    "Leveä kellanruskea hattu, jossa on pitkä tasainen lieri ja suippo kupu.",
+    "Ohut kaareva viiva kulkee kuvun yli.",
+    "Se on tummanruskealla kahdeksankulmaisella merkillä, jossa on kuparinvärinen reuna."
+  ],
+  "Aggressive": [
+    "Kaksi vaaleansinistä asetta ristissä X:n muotoon.",
+    "Oikealle ylös ulottuvalla aseella on leveä pää.",
+    "Ne ovat teräksensinisellä kahdeksankulmaisella merkillä, jossa on vaaleansininen reuna."
+  ],
+  "Agile": [
+    "Kaksi kirkkaan magentaa oikealle osoittavaa kulmaa, toinen toisen takana.",
+    "Kolme pientä onttoa neliötä on niiden ympärillä.",
+    "Kahdeksankulmainen merkki on tumma violetti, ja sen reuna on magenta."
+  ],
+  "Agricultural": [
+    "Syaani nuoli osoittaa suoraan ylös ja nousee kolmesta rivistä tasaisia lohkoja, jotka ovat pitkän pohjaviivan päällä.",
+    "Kahdeksankulmainen merkki on erittäin tumma sinivihreä."
+  ],
+  "Ambitious": [
+    "Vaalea harmaanvihreä kumpu, jonka pohja on leveä ja jonka päällä on pieni koholla oleva lohko.",
+    "Pieniä pisteistä tehtyjä salmiakkeja on sen ympärillä.",
+    "Merkki on tumma harmaanvihreä, ja siinä on neljä pyöreää uloketta."
+  ],
+  "Arcane": [
+    "Kirkkaansininen hahmo pitkässä kaavussa, pyöreä pää ja kädet levällään.",
+    "Ohuet säteet purkautuvat sen vartalosta joka suuntaan.",
+    "Kahdeksankulmainen merkki on tummansininen."
+  ],
+  "Armored": [
+    "Pyöreä kuparinvärinen kypärä, jonka etuosalla on pystysuorista tangoista tehty ritilä.",
+    "Kellanruskea heijastus kulkee sen vasenta reunaa alas.",
+    "Se on tummanruskealla kahdeksankulmaisella merkillä, jossa on kuparinvärinen reuna."
+  ],
+  "Authoritarian": [
+    "Pinkki salmiakki, jota ympäröivät pienet pisteet, vasemmalla ylhäällä.",
+    "Sen alapuolella oikealla kaksi ohutta pinkkiä viivaa leikkaa toisensa suorassa kulmassa.",
+    "Kahdeksankulmainen merkki on tumma luumunvioletti."
+  ],
+  "Ballisteer": [
+    "Himmeänharmaa pystypylväs, jonka yläpää on pyöreä ja jalka levenevä.",
+    "Se seisoo kahden tasaisen tangon päällä.",
+    "Kahdeksankulmainen merkki on hiilenharmaa, ja sen kuva on himmeä."
+  ],
+  "Banisher": [
+    "Suuri pinkki X.",
+    "Pieniä pinkkejä salmiakkeja on hajallaan sen ympärillä.",
+    "Kahdeksankulmainen merkki on tumma luumunvioletti."
+  ],
+  "Benevolent": [
+    "Kaksi syaania lintua on vastakkain siivet koholla, kumpikin lyhyen orren päällä.",
+    "Pieni sydän ja tasainen tanko ovat niiden yläpuolella.",
+    "Kahdeksankulmainen merkki on erittäin tumma sinivihreä."
+  ],
+  "Blighted": [
+    "Viisi kirkkaanpunaista onttoa neliötä, kooltaan erilaisia, hajallaan vasemmasta yläkulmasta oikeaan alakulmaan.",
+    "Kahdeksankulmainen merkki on tumma punaruskea."
+  ],
+  "Brewer": [
+    "Leveä himmeänharmaa pata, jonka päällä on vinossa pitkä melamainen vispilä.",
+    "Kaksi pientä ristiä leijuu sen yläpuolella.",
+    "Kahdeksankulmainen merkki on hiilenharmaa, ja sen kuva on himmeä."
+  ],
+  "Brutal": [
+    "Mikä näyttää kirkkaan magentan nyrkiksi, jonka käpertyneet sormet ovat vasemmalla alhaalla.",
+    "Kaksi teräväkärkistä piikkiä nousee siitä vasemmalle ylös ja oikealle ylös.",
+    "Kahdeksankulmainen merkki on tumma violetti, ja sen reuna on magenta."
+  ],
+  "Butcher": [
+    "Kirkkaanpunainen kulmikas riimu.",
+    "Kolme tankoa lähtee oikealle korkeasta pystysuorasta vedosta, ja ylimmät kaksi taipuvat päistään alas.",
+    "Kahdeksankulmainen merkki on tumma punaruskea."
+  ],
+  "Castellan": [
+    "Vaaleansininen linna, jonka keskellä on suippo torni ja kummallakin puolella leveä muuri.",
+    "Kaariovi avautuu sen alaosassa.",
+    "Kahdeksankulmainen merkki on tumma liuskeensininen."
+  ],
+  "Cold": [
+    "Vaaleansinisiä pyörteisiä juovia, katkenneita ja rosoisia, kulkee viistoon pinnan poikki.",
+    "Kahdeksankulmainen merkki on teräksensininen, ja sen reuna on vaaleansininen."
+  ],
+  "Cultist": [
+    "Kirkkaanpunainen riimu, joka koostuu päällekkäisistä kulmikkaista vedoista, ylhäällä pieni avoin laatikko ja alhaalla leveä tanko.",
+    "Kahdeksankulmainen merkki on tumma punaruskea."
+  ],
+  "Defensive": [
+    "Mikä näyttää vaaleansiniseltä pyöreältä kilveltä, jonka keskellä on tumma rengas.",
+    "Sen yläreunalla on rosoisia piikkejä.",
+    "Kahdeksankulmainen merkki on teräksensininen, ja sen reuna on vaaleansininen."
+  ],
+  "Destructive": [
+    "Mikä näyttää kirkkaanpinkiltä salamalta, jonka reunat ovat rosoiset ja joka mutkittelee Z:n muotoon.",
+    "Kaksi pientä onttoa neliötä on sen vieressä.",
+    "Kahdeksankulmainen merkki on tumma violetti, ja sen reuna on magenta."
+  ],
+  "Diabolical": [
+    "Kirkkaanpunainen neliönmuotoinen rengas, jonka keskellä on pieni neliö.",
+    "Kaksi pystysuoraa vetoa nousee sen yläreunasta, ja ne on yhdistetty alapäästä.",
+    "Kahdeksankulmainen merkki on tumma punaruskea."
+  ],
+  "Draculian": [
+    "Kirkkaanpunainen riimu: ylhäältä avoin laatikko, jonka sisällä on siksak-viiva.",
+    "Kolme vetoa nousee sen yläpuolelle ja kaksi lyhyttä viivaa roikkuu alapuolella.",
+    "Kahdeksankulmainen merkki on tumma punaruskea."
+  ],
+  "Ecofriendly": [
+    "Vaaleanvihreä spiraali leveän kaarevan kaaren yläpuolella.",
+    "Rivit lyhyitä pystysuoria vihreitä vetoja täyttävät tilan alapuolella.",
+    "Kahdeksankulmainen merkki on oliivinvihreä."
+  ],
+  "Eldritch": [
+    "Epäsäännöllisiä kirkkaansinisiä läiskiä hajallaan vasemmasta yläkulmasta oikeaan alakulmaan.",
+    "Niiden reunat ovat rosoiset.",
+    "Kahdeksankulmainen merkki on tummansininen."
+  ],
+  "Electric": [
+    "Rosoinen, haarautuva kirkkaansininen juova, joka kulkee ylhäältä alas.",
+    "Pieniä kipinöitä on hajallaan sen ympärillä.",
+    "Kahdeksankulmainen merkki on tummansininen."
+  ],
+  "Elevated": [
+    "Vaaleansininen muoto, joka nousee tasaisesta kaarevasta pohjasta kahdeksi korkeaksi käpristyväksi kärjeksi.",
+    "Lyhyet tasaiset viivat työntyvät ulos kummallakin sivulla.",
+    "Kahdeksankulmainen merkki on tumma liuskeensininen."
+  ],
+  "Elven": [
+    "Vaaleanvihreä suippokaari kahden pitkän jalan päällä.",
+    "Pienet lehtiset solmut ovat sen yläkulmissa.",
+    "Kahdeksankulmainen merkki on oliivinvihreä."
+  ],
+  "EmptyPerk": [
+    "Himmeä sinertävänharmaa kysymysmerkki.",
+    "Se on lähes mustalla kahdeksankulmaisella merkillä, jossa on harmaa reuna."
+  ],
+  "Entrepreneur": [
+    "Vaaleansininen kahdeksankulmainen kolikko, jonka reuna on paksu.",
+    "Vinoristi on sen pinnalla.",
+    "Kahdeksankulmainen merkki on tumma liuskeensininen."
+  ],
+  "Exiler": [
+    "Kirkkaanpinkkejä neliöitä asetettuna X:n muotoon, keskellä pieni ontto rengas.",
+    "Kahdeksankulmainen merkki on tumma violetti, ja sen reuna on magenta."
+  ],
+  "Expander": [
+    "Pinkki pyöreä muoto, jonka keskellä on tumma avaimenreikä, kahdeksankulmaisen kehyksen sisällä.",
+    "Pienet nuolet osoittavat vasemmalle ja oikealle, ja pienet salmiakit ympäröivät sitä.",
+    "Kahdeksankulmainen merkki on tumma luumunvioletti."
+  ],
+  "Expansionism": [
+    "Vaaleansininen lippu ohuessa tangossa, lippu osoittaa oikealle.",
+    "Tanko seisoo lyhyen tasaisen alustan päällä.",
+    "Kahdeksankulmainen merkki on tumma liuskeensininen."
+  ],
+  "Explosive": [
+    "Kirkkaanpunainen pyöreä pata, jonka keskellä on ontto neliö ja jonka yläpuolella on kansi.",
+    "Kolme pientä onttoa neliötä on kaaressa sen yläpuolella.",
+    "Kahdeksankulmainen merkki on tumma punaruskea."
+  ],
+  "Farsighted": [
+    "Syaani koukkumuoto vasemmalla ja kaareva kaari oikealla, jonka poikki kulkee lyhyitä viivoja.",
+    "Molemmat seisovat kahden tasaisen viivan päällä.",
+    "Kahdeksankulmainen merkki on erittäin tumma sinivihreä."
+  ],
+  "Fixer": [
+    "Oranssinkeltainen muoto, joka koostuu vinoista kylkiluista.",
+    "Se haarautuu ylhäällä kahdeksi pyöreäksi kärjeksi ja alhaalla kahdeksi lyhyeksi jalaksi.",
+    "Kahdeksankulmainen merkki on tumma kultainen."
+  ],
+  "Fortifier": [
+    "Vaaleansininen linnantorni, jonka yläreuna on lovettu.",
+    "Kaksi pientä tummaa ikkunaa on sen pinnalla, ja kaariovi avautuu sen alaosassa.",
+    "Kahdeksankulmainen merkki on tumma liuskeensininen."
+  ],
+  "Gardener": [
+    "Paljon pieniä vaaleanvihreitä versoja hajallaan koko pinnalla, tiheämmin alaosassa.",
+    "Kahdeksankulmainen merkki on oliivinvihreä."
+  ],
+  "Goon": [
+    "Oranssinkeltainen virnistävä naama, jonka kulmakarvat ovat vihaiset ja vinot.",
+    "Leveä hampaita täynnä oleva suu ulottuu sen alapuoliskon poikki.",
+    "Kahdeksankulmainen merkki on tumma kultainen."
+  ],
+  "Healer": [
+    "Vaaleanvihreä puu, jonka latvus on neliömäinen ja pyöristetty.",
+    "Sen lyhyt runko haarautuu alhaalla levittäytyviksi juuriksi.",
+    "Kahdeksankulmainen merkki on oliivinvihreä."
+  ],
+  "Heir": [
+    "Oranssinkeltainen kruunu, jonka keskellä on korkea piikki.",
+    "Pieni neliö ja silmänmuotoinen merkki ovat sen alapuolella.",
+    "Kahdeksankulmainen merkki on tumma kultainen."
+  ],
+  "Holy": [
+    "Pieni vaaleansininen hahmo, jolla on pyöreä pää ja kädet levällään.",
+    "Rengas, jonka ympärillä on lyhyitä säteitä, nousee pään taakse.",
+    "Kahdeksankulmainen merkki on tumma liuskeensininen."
+  ],
+  "Horologist": [
+    "Kirkkaanpinkki rasti keskellä.",
+    "Pienet pinkit merkit muodostavat renkaan sen ympärille.",
+    "Kahdeksankulmainen merkki on tumma violetti, ja sen reuna on magenta."
+  ],
+  "Hunter": [
+    "Rivi viittä lyhyttä pystysuoraa harmaata tankoa kolmen pitkän tasaisen viivan yläpuolella.",
+    "Kahdeksankulmainen merkki on hiilenharmaa, ja sen kuva on himmeä."
+  ],
+  "Hurler": [
+    "Kolme harmaata pyöreää kiveä, kooltaan erilaisia.",
+    "Pieni on ylhäällä, suuri soikea oikealla ja keskikokoinen vasemmalla alhaalla.",
+    "Kahdeksankulmainen merkki on hiilenharmaa."
+  ],
+  "Immigrant": [
+    "Vaaleansininen kirves, jonka leveä kaareva terä on vasemmalla ylhäällä.",
+    "Sen varsi kulkee oikealle alas.",
+    "Kahdeksankulmainen merkki on teräksensininen, ja sen reuna on vaaleansininen."
+  ],
+  "Impervious": [
+    "Kolme pystysuoraa harmaata laattaa, korkein vasemmalla ja matalin oikealla.",
+    "Ne seisovat L:n muotoisessa kulmassa.",
+    "Kahdeksankulmainen merkki on hiilenharmaa."
+  ],
+  "Incendiary": [
+    "Harmaa liekki, jonka muutama teräväkärkinen huippu nousee pyöreästä tyvestä.",
+    "Kahdeksankulmainen merkki on hiilenharmaa, ja sen kuva on himmeä."
+  ],
+  "Ingenious": [
+    "Neljä vaaleansinistä ääriviivoilla piirrettyä paneelia kahden kerroksen ja kahden sarakkeen ruudukossa.",
+    "Vasemmassa yläpaneelissa on rasti, ja oikeasta ylhäältä puuttuu kulma.",
+    "Kahdeksankulmainen merkki on tumma liuskeensininen."
+  ],
+  "Innovator": [
+    "Kellanruskea ja kuparinvärinen hehkulamppu, jonka sisällä on tumma hehkulanka.",
+    "Lyhyt uurrettu kanta on sen alapuolella, ja kaarevat viivat reunustavat sen sivuja.",
+    "Kahdeksankulmainen merkki on tummanruskea, ja sen reuna on kuparinvärinen."
+  ],
+  "Invoker": [
+    "Rosoinen kirkkaan magentan muoto, joka on rikkoutunut lohkoiksi ja on alhaalta leveämpi kuin ylhäältä.",
+    "Kahdeksankulmainen merkki on tumma violetti, ja sen reuna on magenta."
+  ],
+  "Jurassic": [
+    "Rosoinen vaaleansininen muoto, joka koostuu katkenneista vaakasuorista kaistoista ja on leveämpi kuin korkea.",
+    "Kahdeksankulmainen merkki on teräksensininen, ja sen reuna on vaaleansininen."
+  ],
+  "Khan": [
+    "Mikä näyttää vaaleansiniseltä hevosen päältä vasemmalle päin.",
+    "Sen korvat osoittavat ylös yläreunassa, ja kaula kaartuu oikealle alas.",
+    "Kahdeksankulmainen merkki on teräksensininen, ja sen reuna on vaaleansininen."
+  ],
+  "Leader": [
+    "Vaaleansininen viiri roikkuu korkeasta tangosta.",
+    "Pienempi pyöreä muoto on tangon oikealla puolella alhaalla.",
+    "Kahdeksankulmainen merkki on teräksensininen, ja sen reuna on vaaleansininen."
+  ],
+  "Leftist": [
+    "Pinkki kartio, joka levenee vasemmalta oikealle ja päättyy korkeaan pystysuoraan tankoon.",
+    "Pieniä pinkkejä pisteitä on sen ympärillä.",
+    "Kahdeksankulmainen merkki on tumma luumunvioletti."
+  ],
+  "Lucky": [
+    "Vaaleansininen ääriviivoilla piirretty laatikko, jonka etuosassa on pieni salpa.",
+    "Leveämpi lohko on sen päällä, ja alaspäin osoittava kolmio on sen yläpuolella.",
+    "Kahdeksankulmainen merkki on tumma liuskeensininen."
+  ],
+  "Lunatic": [
+    "Pinkki salmiakin ääriviiva, jonka keskellä on pyöreä muoto ja siinä tumma kaari.",
+    "Pieniä salmiakkeja on sen kulmien lähellä.",
+    "Kahdeksankulmainen merkki on tumma luumunvioletti."
+  ],
+  "Mad": [
+    "Kellanruskea ja kuparinvärinen otus istuu pystyssä tasaisen alustan päällä, pää taaksepäin kallistettuna.",
+    "Lyhyitä viivoja virtaa sen päästä oikealle.",
+    "Kahdeksankulmainen merkki on tummanruskea, ja sen reuna on kuparinvärinen."
+  ],
+  "Manipulative": [
+    "Kirkkaan magentan kaareva muoto, jonka alareunasta roikkuu pitkiä tippoja.",
+    "Kaksi tummaa reikää on sen vasemman laidan lähellä.",
+    "Kahdeksankulmainen merkki on tumma violetti, ja sen reuna on magenta."
+  ],
+  "Martyr": [
+    "Kirkkaanpunainen T:n muotoinen hahmo, jonka yläpuolella on neliömäinen pää ja alapuolella tasainen jalusta.",
+    "Pieniä punaisia pisteitä on sen käsivarsien vieressä.",
+    "Kahdeksankulmainen merkki on tumma punaruskea."
+  ],
+  "Mauler": [
+    "Syaani vaakaraidoista tehty salmiakki, jonka keskellä on kirkkaanvihreä kaista.",
+    "Kahdeksankulmainen merkki on erittäin tumma sinivihreä."
+  ],
+  "Moderate": [
+    "Mikä näyttää pinkiltä vaa'alta, kallellaan.",
+    "Sen pylväs seisoo matalan kummun päällä, ja sen vaakapuomi kallistuu oikealle ylös.",
+    "Litteä vaakakuppi roikkuu kummankin pään alla, vasen alempana.",
+    "Kahdeksankulmainen merkki on tumma luumunvioletti."
+  ],
+  "MultiplayerAuthoritarian": [
+    "Vaalea harmaanvihreä salmiakki vasemmalla ylhäällä.",
+    "Sen alapuolella oikealla kaksi viivaa leikkaa toisensa suorassa kulmassa.",
+    "Merkki on tumma harmaanvihreä, ja siinä on neljä pyöreää uloketta."
+  ],
+  "MultiplayerExpander": [
+    "Vaalea harmaanvihreä pyöreä muoto, jonka keskellä on tumma avaimenreikä, kahdeksankulmaisen kehyksen sisällä.",
+    "Merkki on tumma harmaanvihreä, ja siinä on neljä pyöreää uloketta."
+  ],
+  "MultiplayerHardy": [
+    "Vaalea harmaanvihreä laatikko, jonka keskellä on tumma kaista ja jonka päällä on koholla oleva lohko.",
+    "Merkki on tumma harmaanvihreä, ja siinä on neljä pyöreää uloketta."
+  ],
+  "MultiplayerLeftist": [
+    "Vaalea harmaanvihreä kartio, joka levenee vasemmalta oikealle ja päättyy korkeaan pystysuoraan tankoon.",
+    "Merkki on tumma harmaanvihreä, ja siinä on neljä pyöreää uloketta."
+  ],
+  "MultiplayerModerate": [
+    "Mikä näyttää vaalealta harmaanvihreältä vaa'alta, kallellaan.",
+    "Sen pylväs seisoo matalan kummun päällä, ja sen vaakapuomi kallistuu oikealle ylös.",
+    "Vaakakuppi roikkuu kummankin pään alla.",
+    "Merkki on tumma harmaanvihreä, ja siinä on neljä pyöreää uloketta."
+  ],
+  "MultiplayerVerticalist": [
+    "Vaalea harmaanvihreä salmiakki, jonka keskeltä kulkee halkaiseva rako.",
+    "Sen yläpuolisko osoittaa ylös ja alapuolisko alas.",
+    "Merkki on tumma harmaanvihreä, ja siinä on neljä pyöreää uloketta."
+  ],
+  "Mystic": [
+    "Kirkkaansininen hakku, joka kallistuu vasemmasta alakulmasta oikeaan yläkulmaan.",
+    "Aaltoilevia kiemuroita kiertyy sen terän ympärille.",
+    "Kahdeksankulmainen merkki on tummansininen."
+  ],
+  "Nationalist": [
+    "Pinkki suorakulmio, jonka keskellä on tumma salmiakin ääriviiva ja sen sisällä kirkas piste.",
+    "Pieniä pinkkejä ristejä on sen ympärillä.",
+    "Kahdeksankulmainen merkki on tumma luumunvioletti."
+  ],
+  "Nurturer": [
+    "Vaaleansininen pyöreä muoto, jonka keskellä on pisteistä tehty rengas.",
+    "Tippoja roikkuu sen vasemmasta alareunasta.",
+    "Kahdeksankulmainen merkki on tumma liuskeensininen."
+  ],
+  "Oligarch": [
+    "Suuri oranssi hahmo, jonka kädet ovat korkealla ilmassa.",
+    "Kuusi pientä tikkuhahmoa seisoo kahdessa rivissä sen alapuolella.",
+    "Kahdeksankulmainen merkki on tumma kultainen."
+  ],
+  "Opportunist": [
+    "Kellanruskea ja kuparinvärinen kasvot, joita kehystävät pitkät suorat hiukset.",
+    "Silmät ovat tummat ja kiristetyt, ja suu on suora.",
+    "Kahdeksankulmainen merkki on tummanruskea, ja sen reuna on kuparinvärinen."
+  ],
+  "Pagan": [
+    "Kirkkaanpunainen kohotettu käsi, jonka neljä sormea on levällään.",
+    "Tumma rako kulkee kämmenen poikki, ja pieni piste on sen oikealla puolella.",
+    "Kahdeksankulmainen merkki on tumma punaruskea."
+  ],
+  "Patron": [
+    "Kaksi oranssia kättä kuppina pyöreän kolikon ympärillä, jossa on S-kirjain.",
+    "Kahdeksankulmainen merkki on tumma kultainen."
+  ],
+  "Peddler": [
+    "Pyöreä oranssinkeltainen pallo, jonka pinnalla on tummia merkkejä.",
+    "Se seisoo lyhyen jalustan päällä, jonka jalka on tasainen.",
+    "Kahdeksankulmainen merkki on tumma kultainen."
+  ],
+  "Persistent": [
+    "Vaaleansininen neliönmuotoinen silmukka, joka on piirretty yhtenä viivana.",
+    "Se päättyy nuolenkärkeen, joka osoittaa oikealle oikeassa alakulmassa.",
+    "Kahdeksankulmainen merkki on tumma liuskeensininen."
+  ],
+  "Physicist": [
+    "Pari kirkkaan magentan suojalaseja, joissa on kaksi neliönmuotoista linssiä.",
+    "Hihna kaartuu yläreunan yli.",
+    "Kahdeksankulmainen merkki on tumma violetti, ja sen reuna on magenta."
+  ],
+  "Planner": [
+    "Oranssi ääriviivoilla piirretty kolikko, jossa on S-kirjain.",
+    "Se lepää kahden tasaisen soikion päällä.",
+    "Kahdeksankulmainen merkki on tumma kultainen."
+  ],
+  "Politician": [
+    "Pieni vaaleansininen hahmo, jolla on pyöreä pää, seisoo puhujakorokkeen takana.",
+    "Puhujakorokkeella on leveä tasainen jalusta.",
+    "Kahdeksankulmainen merkki on tumma liuskeensininen."
+  ],
+  "Pollinator": [
+    "Kolme pientä vaaleanvihreää hahmoa, joilla on pyöreät päät ja lyhyet jalat.",
+    "Vasemmalla alhaalla oleva on suurin.",
+    "Kahdeksankulmainen merkki on oliivinvihreä."
+  ],
+  "Prodigious": [
+    "Vaaleansininen matala kulho tasaisen alustan päällä.",
+    "Ohuita pystysuoria juovia nousee siitä.",
+    "Kahdeksankulmainen merkki on tumma liuskeensininen."
+  ],
+  "Progressive": [
+    "Kolme kellanruskeaa ja kuparinvärista kolmiota päällekkäin, kaikki osoittavat ylös.",
+    "Kahdeksankulmainen merkki on tummanruskea, ja sen reuna on kuparinvärinen."
+  ],
+  "Protector": [
+    "Syaani kilpi, jonka yläreunassa on kaksi kärkeä.",
+    "Raidat kulkevat sen alaosan poikki.",
+    "Kahdeksankulmainen merkki on erittäin tumma sinivihreä."
+  ],
+  "Quick": [
+    "Kaksi vaaleansinistä pyöreää muotoa, jotka kallistuvat oikealle ylös.",
+    "Kumpikin jättää taakseen lyhyitä juovia vasemmalle.",
+    "Kahdeksankulmainen merkki on tumma liuskeensininen."
+  ],
+  "Ranger": [
+    "Pieni kellanruskea ja kuparinvärinen hahmo suippohupussa, seisoo jalat harallaan.",
+    "Sen kädet ulottuvat pitelemään pitkää tankoa vartalon poikki.",
+    "Kahdeksankulmainen merkki on tummanruskea, ja sen reuna on kuparinvärinen."
+  ],
+  "Rebellious": [
+    "Kaksi vaaleansinistä kaarevaa terää ristissä X:n muotoon, kahvat alhaalla.",
+    "Kahdeksankulmainen merkki on teräksensininen, ja sen reuna on vaaleansininen."
+  ],
+  "Recruiter": [
+    "Syaani koukkumuoto ja lyhyt terä kohtaavat V:n muotoon.",
+    "Niiden alapuolella on pieni tangoista tehty alusta.",
+    "Kahdeksankulmainen merkki on erittäin tumma sinivihreä."
+  ],
+  "Reptilian": [
+    "Vaaleansininen vasemmalle päin oleva pää, jonka yläosa on suippo ja jossa on tummat silmämerkit.",
+    "Pieniä täpliä kulkee sen oikeaa sivua alas.",
+    "Kahdeksankulmainen merkki on teräksensininen, ja sen reuna on vaaleansininen."
+  ],
+  "Resilient": [
+    "Vaaleansininen pikari, jonka reuna on rosoinen.",
+    "Se seisoo lyhyen jalan ja leveän pohjan päällä.",
+    "Kahdeksankulmainen merkki on tumma liuskeensininen."
+  ],
+  "Ruthless": [
+    "Rosoisia kirkkaansinisiä kappaleita levittäytyy ylhäältä alas, ja tummat raot katkaisevat ne.",
+    "Kahdeksankulmainen merkki on tummansininen."
+  ],
+  "Scavenger": [
+    "Kaksi vaaleansinistä tiililohkoa, vasen korkeampi.",
+    "Epätasaisia pystysuoria piikkejä nousee niiden yläreunoilla.",
+    "Kahdeksankulmainen merkki on tumma liuskeensininen."
+  ],
+  "Scholar": [
+    "Kirkkaansininen muoto, joka on ylhäältä leveä ja rosoinen ja kapenee alhaalla pitkäksi kärjeksi.",
+    "Kahdeksankulmainen merkki on tummansininen."
+  ],
+  "Scientific": [
+    "Mikä näyttää kellanruskealta ja kuparinväriseltä hiireltä oikealle päin, kaksi pyöreää korvaa.",
+    "Sen vartalo ulottuu vasemmalle ja päättyy ohueen häntään.",
+    "Kahdeksankulmainen merkki on tummanruskea, ja sen reuna on kuparinvärinen."
+  ],
+  "Scrollmaster": [
+    "Kirkkaansininen auki rullattu kääröpaperi, jonka reunat ovat käpristyneet.",
+    "Tummat kirjoitusrivit peittävät sen pinnan.",
+    "Kahdeksankulmainen merkki on tummansininen."
+  ],
+  "Seasoned": [
+    "Kaksi pinkkiä kolmiota päällekkäin, kumpikin osoittaa ylös ja lepää tasaisen tangon päällä.",
+    "Pienet salmiakit ympäröivät niitä.",
+    "Kahdeksankulmainen merkki on tumma luumunvioletti."
+  ],
+  "Seer": [
+    "Kirkkaansininen läiskä, joka kallistuu vasemmasta yläkulmasta oikeaan alakulmaan.",
+    "Ohuita juovia valuu sen alareunasta.",
+    "Kahdeksankulmainen merkki on tummansininen."
+  ],
+  "Sentinel": [
+    "Syaani soikio, jota ympäröivät ohuet viivat.",
+    "Oikealle osoittava nuoli on sen sisällä.",
+    "Kahdeksankulmainen merkki on erittäin tumma sinivihreä."
+  ],
+  "Smuggler": [
+    "Oranssinkeltainen hahmo, jolla on leveälierinen hattu ja pitkä takki.",
+    "Se seisoo pienen kilven takana, jossa on kaksi T-kirjainta.",
+    "Kahdeksankulmainen merkki on tumma kultainen."
+  ],
+  "Sorcerous": [
+    "Kirkkaansinisiä kaarevia vetoja pyörii renkaan muodossa.",
+    "Piikikäs muoto on ylhäällä keskellä.",
+    "Kahdeksankulmainen merkki on tummansininen."
+  ],
+  "Spreader": [
+    "Epäsäännöllisiä vaaleanvihreitä pystysuoria juovia ja läiskiä.",
+    "Rivi pieniä pisteitä kulkee alareunaa pitkin.",
+    "Kahdeksankulmainen merkki on oliivinvihreä."
+  ],
+  "Stubborn": [
+    "Kolme syaania pistettä kolmion muodossa vasemmalla.",
+    "Neliömäinen numero 3 on niiden oikealla puolella.",
+    "Kahdeksankulmainen merkki on erittäin tumma sinivihreä."
+  ],
+  "Sturdy": [
+    "Harmaista tiilistä tehty muuri porrastetuissa riveissä.",
+    "Kahdeksankulmainen merkki on hiilenharmaa, ja sen kuva on himmeä."
+  ],
+  "Summoner": [
+    "Kirkkaanpunainen neliönmuotoinen kehys, jonka sisällä on kaksi pientä onttoa neliötä.",
+    "Tippoja valuu sen alareunasta alas.",
+    "Kahdeksankulmainen merkki on tumma punaruskea."
+  ],
+  "Swift": [
+    "Vaaleansininen pyöreä muoto keskellä, jonka sisällä on tumma koukku.",
+    "Katkenneet kaarevat kaaret kiertävät sitä.",
+    "Kahdeksankulmainen merkki on tumma liuskeensininen."
+  ],
+  "Tactician": [
+    "Harmaat renkaat pienen spiraalin ympärillä keskellä.",
+    "Ulommat renkaat on katkottu kaariksi.",
+    "Kahdeksankulmainen merkki on hiilenharmaa, ja sen kuva on himmeä."
+  ],
+  "Tamer": [
+    "Vaaleanvihreitä läiskiä levittäytyy pienen renkaan ympärille keskellä.",
+    "Niiden reunat ovat rosoiset.",
+    "Kahdeksankulmainen merkki on oliivinvihreä."
+  ],
+  "Tenacious": [
+    "Vaaleanvihreitä lohkomaisia muotoja kahdessa rivissä.",
+    "Pieni kuppimainen merkki on vasemmalla ylhäällä.",
+    "Kahdeksankulmainen merkki on oliivinvihreä."
+  ],
+  "Thorough": [
+    "Mikä näyttää vaaleansiniseltä vasaralta, kallellaan.",
+    "Sen pää kulkee yläreunassa vasemmasta yläkulmasta oikealle, ja varsi kallistuu vasemmalle alas.",
+    "Kahdeksankulmainen merkki on tumma liuskeensininen."
+  ],
+  "Toxic": [
+    "Vaaleanvihreä sammakko edestä nähtynä, sen pyöreä vartalo on täynnä tummia täpliä.",
+    "Kaksi suurta rengasmaista silmää pullistuu pään yläosasta.",
+    "Kahdeksankulmainen merkki on oliivinvihreä."
+  ],
+  "Trashy": [
+    "Kyhmyinen kellanruskea ja kuparinvärinen kasa, jossa on muutama tumma täplä.",
+    "Pieniä pisteitä on hajallaan sen ympärillä.",
+    "Kahdeksankulmainen merkki on tummanruskea, ja sen reuna on kuparinvärinen."
+  ],
+  "Tycoon": [
+    "Mikä näyttää rikkaan miehen kasvoilta: vino keltainen hattu leveällä lierillä, sen alla neliönmuotoinen monokkeli ja kihartunut oranssi viikset.",
+    "Ohut kävelykeppi seisoo sen oikealla puolella.",
+    "Kahdeksankulmainen merkki on tumma kultainen."
+  ],
+  "Vain": [
+    "Vaalea harmaanvihreä soikea kehys, jonka sisällä on kasvot, joilla on tummat silmät ja avoin suu.",
+    "Pieniä pisteistä tehtyjä salmiakkeja on sen ympärillä.",
+    "Merkki on tumma harmaanvihreä, ja siinä on neljä pyöreää uloketta."
+  ],
+  "Valiant": [
+    "Mikä näyttää syaanilta pystyssä seisovalta saappaalta, jonka kärki osoittaa vasemmalle.",
+    "Lyhyitä vaakaviivoja kulkee sen oikealle puolelle ja alapuolelle.",
+    "Kahdeksankulmainen merkki on erittäin tumma sinivihreä."
+  ],
+  "Verticalist": [
+    "Pinkki salmiakki, jonka keskeltä kulkee halkaiseva rako.",
+    "Sen yläpuolisko osoittaa ylös ja alapuolisko alas, ja pienet pisteet ympäröivät sitä.",
+    "Kahdeksankulmainen merkki on tumma luumunvioletti."
+  ],
+  "Vigilant": [
+    "Suuri vaalea harmaanvihreä pyöreä kilpi, jonka reunaa korostavat tummemmat pisteet.",
+    "Pieniä pisteistä tehtyjä salmiakkeja on sen ympärillä.",
+    "Merkki on tumma harmaanvihreä, ja siinä on neljä pyöreää uloketta."
+  ],
+  "Warden": [
+    "Harmaa torni, jonka yläreuna on lovettu ja joka seisoo leveän tasaisen alustan päällä.",
+    "Kahdeksankulmainen merkki on hiilenharmaa, ja sen kuva on himmeä."
+  ],
+  "Wise": [
+    "Pyöreä kirkkaan magentan muoto, jonka yläosa on kaareva.",
+    "Siihen on leikattu pieniä neliönmuotoisia reikiä, kaksi ylhäällä ja kaksi alempana.",
+    "Kahdeksankulmainen merkki on tumma violetti, ja sen reuna on magenta."
+  ],
+  "Wrathful": [
+    "Vaaleansininen lintu, jonka molemmat siivet ovat korkealla.",
+    "Se seisoo lyhyen tasaisen alustan päällä.",
+    "Kahdeksankulmainen merkki on tumma liuskeensininen."
+  ]
+}

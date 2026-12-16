@@ -1,0 +1,100 @@
+{
+  "Map_KingOfNothing": [
+    "Leveä vihreä niitty ylhäältä nähtynä, mäntyjen ympäröimänä.",
+    "Ruoho on pehmeän vihreää, ja siinä on himmeitä tummempia laikkuja. Keskusta on avoin.",
+    "Yläreunaa pitkin kulkee paksu harmaiden kivien muuri.",
+    "Se nousee vasemmasta reunasta ylös, laskee oikealla ylhäällä kärkeen ja nousee sitten oikeaan reunaan.",
+    "Tummanvihreitä mäntyjä seisoo tiheässä vasemmalla sivulla ja koko alareunassa.",
+    "Lisää mäntyjä seisoo löyhänä ryhmänä oikealla ja muurin juurella, ja puiden seassa on muutama matala pyöreä pensas.",
+    "Vasemmalla alhaalla on sininen järvi, jonka ranta on punaruskea, ja aivan vasemmassa reunassa on harmaa kivenjärkäle.",
+    "Valo on pehmeää ja vihreää, ja ilmassa leijuu pieniä keltaisia pilkkuja."
+  ],
+  "Map_KingOfSpells": [
+    "Tumma sinivioletti kenttä yöllä, ja keskellä leveä laikku vaaleaa katukiveystä.",
+    "Kiveys on lilanharmaata kiveä, haljennutta ja rikkoutunutta reunoilta, ja laattojen välissä on pieniä ruohotuppoja.",
+    "Sen ympärillä maata peittää tumma sinivioletti ruoho.",
+    "Korkeita kirkkaansinisiä kristalliryhmiä seisoo kentän reunoilla: useita vasemmalla, rivi yläreunassa, kolme suurta oikealla ja muutama alareunassa.",
+    "Ruohossa kasvaa pieniä kiemurtelevia kasveja, enimmäkseen sinivihreitä ja muutama tummanpunainen.",
+    "Vasemmassa ja oikeassa yläkulmassa kulkee reunoja pitkin tummia kivimuureja, joissa on ohuita sinisiä halkeamia, ja niiden takana on tasaista harmaanruskeaa maata.",
+    "Valo on himmeää ja viileää, syvänsinistä ja violettia."
+  ],
+  "Map_KingOfGreed": [
+    "Leveä, avoin kultaisen hiekan alue, jossa on rivejä aaltoilevia oransseja viivoja.",
+    "Kaksi pitkää matalaa vaaleanruskeasta kivestä tehtyä muuria kulkee vasenta ja oikeaa yläreunaa pitkin.",
+    "Kummassakin on rivi kaarevia aukkoja ja päällä tasainen kulkutie, jonka reunus on oliivinvihreä.",
+    "Kolmannen muurin kulma työntyy sisään vasemmasta reunasta alempana.",
+    "Muutama ruskea kivi on osittain hiekkaan uponneena.",
+    "Vasemmalla suuri, raskas hiekan värinen hahmo on uponnut hiekkaan rintaansa myöten, ja sillä on pyöreät kasvot sekä kummallakin puolella avoin käsi nostettuna hiekasta.",
+    "Alareunan lähellä yksi käsi törröttää hiekasta, ja oikealla alhaalla toinen puoliksi haudattu hahmo makaa kyljellään kallellaan.",
+    "Valo on lämmintä ja kultaista, kirkkainta keskellä."
+  ],
+  "Map_KingOfBlood": [
+    "Karu tasanko punaruskeaa maata, ja keskellä suuri laikku rikkoutuneita kivilaattoja.",
+    "Laatat ovat tumman punaruskeita, halkeilleita ja epätasaisia reunoiltaan, ja niiden välissä on pieniä kuivia oransseja ruohotuppoja.",
+    "Muutama halkeama sen vasemmassa alaosassa hehkuu oranssinpunaisena.",
+    "Sen ympärillä seisoo vääntyneitä lehdettömiä puita, joiden tummissa rungoissa on kirkkaanpunaisia juovia.",
+    "Neljä on vasemmalla sivulla, rivi yläreunassa, kaksi oikealla ylhäällä ja ryhmä alareunassa.",
+    "Oransseja täpliä sisältäviä tummanpunaisia tahroja on maassa yläreunan lähellä ja oikeassa reunassa, ja vasemmalla on pieni pyöreä kuoppa.",
+    "Vasemmassa ja oikeassa yläkulmassa kulkee tummanpunaisia kivimuureja, joiden kivien seassa on pieniä pääkalloja.",
+    "Valo on himmeää ja punaista, ja paikka on kuiva ja kuollut."
+  ],
+  "Map_KingOfNature": [
+    "Sumuinen aukio vanhassa metsässä, ja keskellä leveä alue vaalean sinivihreää sammalta.",
+    "Aukion reunoilla kasvaa tummempaa vihreää ruohoa.",
+    "Sen ympärillä seisoo suuria puita, joiden paksuissa sinertävänharmaissa rungoissa on rengasmaisia raitoja ja joiden juuret levittyvät maan päälle.",
+    "Monen rungon kaarnaan on upotettu pieniä vaaleita pyöreitä kasvoja, joilla on tummat silmät.",
+    "Jokaisella puulla on litteä, leveälle levittäytyvä latvus kirkkaanvihreitä lehtiä.",
+    "Puut tungeksivat yläreunassa ja vasenta sivua pitkin, ja yksi korkea ohut puu seisoo vähän niitä edempänä.",
+    "Lisää puita seisoo oikealla ylhäällä, ja rivi niitä kulkee alareunaa pitkin.",
+    "Valo on himmeää ja sinivihreää, ja paikka on hiljainen."
+  ],
+  "Map_KingOfNomads": [
+    "Leveä vaalea routaisen maan tasanko, jolla on siellä täällä suuria tummia kivenjärkäleitä.",
+    "Maa on vaalean harmaansinistä, ja siinä on himmeitä kinoksia ja juovia.",
+    "Kivenjärkäleet ovat tumman harmaanvihreitä, niihin on kaiverrettu pyörteileviä kuvioita ja niiden päällä on kevyt kerros hallaa.",
+    "Suuria on vasemmalla ylhäällä, yläreunassa, oikealla ylhäällä ja oikeassa reunassa.",
+    "Pienempiä pyöristettyjä on keskikohdan vasemmalla puolella, vasemmalla alhaalla ja alareunassa, ja alakeskellä on suuri litteä.",
+    "Ohut suippo kallio seisoo keskikohdan oikealla puolella lähellä yläreunaa.",
+    "Vasemmassa reunassa tumma sinivihreä vesi ulottuu sisään kahdesta kohdasta, ja sen rannalla on vaaleita kaistoja.",
+    "Valo on kylmää ja vaaleaa, kirkkainta keskellä, ja ilmassa leijuu pieniä kirkkaita pilkkuja."
+  ],
+  "Map_KingOfStone": [
+    "Leveä vaalean harmaa tasanko pölyistä maata, avoin keskeltä.",
+    "Tummia harmaita kivenjärkäleitä on siroteltu sen päälle, pyöreitä ja päältä litteitä, useimmat reunojen lähellä.",
+    "Kuivaa, piikikästä harmaanruskeaa ruohoa kasvaa siellä täällä laikkuina, joistakin kivenjärkäleen ympärillä.",
+    "Yläreunan lähellä, hieman keskikohdan oikealla puolella, on matala pyöreä tumman kiven kupu, jossa on porrastetut renkaat.",
+    "Oikeassa reunassa kolme pyöreää, päältä litteää kiveä on liittynyt yhteen ryhmäksi.",
+    "Tasangon takana vasemmassa ja oikeassa yläkulmassa sekä vasemmalla alhaalla on kasoja suuria, tummia, pyöristettyjä kallioita, sumeina ja himmeinä.",
+    "Valo on himmeää ja harmaata, ja paikka on paljas ja hiljainen."
+  ],
+  "Map_KingOfProgress": [
+    "Pölyisen oranssi tasanko, ja keskellä suuri vaaleanpunaisen maan vinoneliön muotoinen laikku.",
+    "Laikussa on ohuita vaaleanpunaisia ja kermanvärisiä raitoja.",
+    "Sen ympärillä on pieniä ruskeita kiviä ja vaaleita kiviä.",
+    "Ruskeiden säkkien ja laatikoiden kasoja on molemmissa yläkulmissa, vasemmalla alhaalla ja alareunassa.",
+    "Vasemmalla ylhäällä ja oikealla on pinoja, jotka näyttävät suurilta ruskeilta metallimuttereilta.",
+    "Oikealla ylhäällä on kasa, joka näyttää pyöreältä kivikasalta: suuri vaaleanharmaa kivi, jota ympäröivät pienemmät oranssinruskeat kivet.",
+    "Koukkuun taipuneet koneen varret, joissa on kynnet, ulottuvat sisään vasemmalla ylhäällä, kasan vieressä ja vasemmassa reunassa.",
+    "Vasemmalla alhaalla kokonainen tumma kaivukone seisoo raidallisella alustalla.",
+    "Valo on lämmintä ja utuisen oranssia."
+  ],
+  "Map_KingOfTime": [
+    "Koholla oleva lattia vaaleanvioletteja laattoja hienossa ruudukossa, avoin keskeltä.",
+    "Sen lähin reuna kulkee vasemman alaosan poikki, missä tummista ruudukon neliöistä koostuva seinä putoaa mustaan.",
+    "Sen kaukainen reuna kulkee oikeaa yläosaa pitkin, ja sen takana on tummanvioletti taivas, jossa on himmeitä pilviä.",
+    "Suuria violetteja lohkoja seisoo avoimen keskiosan ympärillä, kunkin ääriviiva on valkoinen ja niissä on pieniä kimalluksia.",
+    "Useita on yläreunassa, yksi oikealla, muutama vasemmalla ja kaksi lähellä etureunaa.",
+    "Vasemmassa reunassa ja etureunaa pitkin korkeat, kapeat, tummanvioletit kotelot, joiden yläpäät ovat suippoja, nojaavat vinoon.",
+    "Kussakin on kasvopuolella hehkuva valkoinen paneeli, jonka ympärillä on vaaleanpunainen hohde.",
+    "Valo on himmeää ja violettia, kirkkainta keskellä."
+  ],
+  "Map_MultiplayerEnd": [
+    "Tasainen sileän vaaleanharmaan kiven lattia, joka kohoaa mustan tyhjyyden yläpuolelle.",
+    "Vasenta yläreunaa pitkin pitkä porras nousee ylemmälle tasolle, ja sen sivu on verhoiltu harmailla tiilillä.",
+    "Oikeaa yläreunaa pitkin kulkee matala koholla oleva reunus koko kaukaisen reunan matkalta, ja sen takana on mustaa.",
+    "Lähin reuna kulkee vasemman alaosan poikki, missä lattia päättyy mustan yläpuolella tummaan kaistaan.",
+    "Reunojen lähellä lattialla on koholla ohuita neliönmuotoisia laattoja, joista osassa on pieniä halkeamia, ja siihen on upotettu neliönmuotoisia kuoppia, usein vierekkäin.",
+    "Avoin keskiosa on paljas ja sileä.",
+    "Valo on vaaleaa ja kylmää, kirkkainta keskellä ja himmenee reunoilla tummanharmaaksi."
+  ]
+}
