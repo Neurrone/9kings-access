@@ -1,0 +1,789 @@
+{
+  "Archer 1": [
+    "Un arcaș minuscul, în picioare în stânga, cu fața spre dreapta, ținând în față un arc mic.",
+    "Capul este simplu, de ton mediu, fără chip, deasupra unui corp mai lat.",
+    "O mică proeminență iese în stânga sus, lângă cap, probabil cotul care trage coarda sau o tolbă.",
+    "Două picioare închise la culoare stau pe tălpi palide.",
+    "Arcul este o curbă scurtă care se umflă spre dreapta, cu capetele întoarse spre arcaș.",
+    "O săgeată stă peste mijlocul lui, îndreptată spre dreapta."
+  ],
+  "Archer 2": [
+    "Un arcaș minuscul, în picioare în stânga, cu fața spre dreapta, ținând în față un arc.",
+    "Un vârf foarte pal stă deasupra capului, probabil o căciulă.",
+    "O pată închisă se află în fața chipului, iar o mică proeminență iese în stânga capului, probabil cotul care trage coarda sau o tolbă.",
+    "Dedesubt, un corp mai lat stă pe două picioare închise la culoare, cu tălpi palide.",
+    "Arcul este o curbă care se umflă spre dreapta, cu capete deschise la culoare sus și jos.",
+    "O săgeată stă peste mijlocul lui, îndreptată spre dreapta."
+  ],
+  "Archer 3": [
+    "Un arcaș minuscul, în picioare în stânga, cu fața spre dreapta, ținând în față un arc înalt.",
+    "Trei pătrate foarte palide formează un vârf ascuțit deasupra capului, probabil o glugă sau o căciulă.",
+    "O pată închisă se află în fața chipului, iar o mică proeminență iese în stânga capului.",
+    "Dedesubt, un corp mai lat stă pe două picioare închise la culoare, cu tălpi palide.",
+    "Arcul este mai înalt decât arcașul și se umflă spre dreapta.",
+    "O săgeată stă peste mijlocul lui, cu vârful foarte pal la arc."
+  ],
+  "Ballista 1": [
+    "O mică mașină de război pe un suport, văzută din lateral, probabil o arbaletă mare montată.",
+    "Partea ei principală este o grindă lungă și pală, care coboară oblic din stânga sus spre marginea din dreapta, cu partea de dedesubt închisă la culoare.",
+    "Un capăt închis la culoare acoperă capătul din stânga sus al grinzii, iar o piesă scurtă și palidă iese sub el.",
+    "Un stâlp gros și închis stă drept lângă capătul din dreapta.",
+    "Sub mijloc, un picior pal duce în jos la o bază închisă la culoare."
+  ],
+  "Ballista 2": [
+    "O mică mașină de război pe un suport, văzută din lateral, probabil o arbaletă mare montată.",
+    "Partea ei principală este o grindă lungă și pală, care coboară oblic din stânga sus spre marginea din dreapta, cu partea de dedesubt închisă la culoare.",
+    "Un capăt închis la culoare acoperă capătul din stânga sus, iar o piesă scurtă și palidă iese sub el.",
+    "Un stâlp înalt și închis se ridică pe toată înălțimea mașinii, la capătul din dreapta.",
+    "Sub mijloc, un picior pal duce în jos la o bază foarte închisă la culoare."
+  ],
+  "Ballista 3": [
+    "O mașină de război grea pe un suport, văzută din lateral, probabil o arbaletă mare montată.",
+    "Partea ei principală este o grindă lungă și pală, care coboară oblic din stânga sus spre marginea din dreapta.",
+    "Margini închise la culoare merg de-a lungul părții de sus și a celei de jos, făcând-o groasă.",
+    "O piesă scurtă și palidă iese în stânga jos.",
+    "Un stâlp înalt și închis se ridică pe toată înălțimea mașinii, la capătul din dreapta.",
+    "Sub mijloc, un picior pal duce în jos la o bază lungă, lată și foarte închisă la culoare."
+  ],
+  "Boar Enemy 1": [
+    "Un mistreț îndesat, de ton mediu, pe patru picioare scurte, văzut din lateral, cu fața spre dreapta.",
+    "Spatele i se ridică în trepte de la crupa joasă până la umărul și capul înalte.",
+    "Capul are un ochi închis la culoare, iar un colț pal se află în fața botului, sub ochi.",
+    "O coadă scurtă se ridică din crupă, în stânga sus.",
+    "Burta este o dungă palidă de-a lungul părții de jos a corpului.",
+    "Cele patru picioare sunt pale sus și umbrite la labe, depărtate, în mers."
+  ],
+  "Boar Enemy 2": [
+    "Un mistreț lung și jos, de ton mediu, pe patru picioare scurte, văzut din lateral, cu fața spre dreapta.",
+    "Spatele i se ridică în trepte de la crupă până la un cap înalt, cu o creastă mai deschisă pe partea de sus.",
+    "Capul are un ochi închis la culoare și o dungă palidă pe fața dinspre față.",
+    "Doi colți scurți și palizi ies din bot, unul sus și unul jos.",
+    "O coadă subțire se ridică oblic din crupă, în stânga sus.",
+    "Burta este o dungă palidă, iar picioarele sunt pale sus și umbrite la labe, depărtate, în mers."
+  ],
+  "Boar Enemy 3": [
+    "Un mistreț lung și jos, de ton mediu, pe patru picioare scurte, văzut din lateral, cu fața spre dreapta.",
+    "Doi țepi palizi stau pe creștetul capului, iar un al treilea țep pal se ridică deasupra mijlocului spatelui.",
+    "Spatele i se ridică în trepte de la crupă până la cap.",
+    "Capul are un ochi închis la culoare și o dungă palidă pe fața dinspre față.",
+    "Doi colți lungi și palizi țintesc înainte din bot, unul sus și unul jos.",
+    "O coadă subțire se ridică oblic din crupă, iar cele patru picioare sunt pale, cu labe umbrite."
+  ],
+  "Bomber 1": [
+    "O siluetă îngustă, foarte închisă la culoare, stând dreaptă, cu brațele întinse drept în lături.",
+    "Capul se ridică într-o glugă ascuțită, cu o treaptă spre dreapta sub vârf.",
+    "Corpul este o coloană înaltă și închisă la culoare.",
+    "De la mâna dreaptă se ridică o buclă palidă, în sus și spre dreapta, probabil fum.",
+    "Două picioare scurte și închise la culoare stau pe tălpi palide."
+  ],
+  "Bomber 2": [
+    "O siluetă îngustă, foarte închisă la culoare, stând dreaptă, cu brațele întinse drept în lături.",
+    "Capul se ridică într-o glugă ascuțită, cu o treaptă spre dreapta sub vârf, iar un mic pătrat închis la culoare atârnă în aer, în dreapta sus.",
+    "Corpul este o coloană înaltă și închisă la culoare.",
+    "La fiecare mână se ridică o buclă palidă, cu cârlig, în sus și departe de corp, probabil fum.",
+    "Două picioare scurte și închise la culoare stau pe tălpi palide."
+  ],
+  "Bomber 3": [
+    "O siluetă îngustă, foarte închisă la culoare, stând dreaptă, cu brațele întinse drept în lături.",
+    "Capul are un mic vârf deasupra, iar dedesubt se întind umeri largi și închiși la culoare.",
+    "Corpul este o coloană înaltă și închisă la culoare.",
+    "La fiecare mână se ridică o buclă palidă, cu cârlig, în sus și departe de corp, probabil fum.",
+    "Un mic pătrat pal atârnă în aer deasupra fiecărei bucle.",
+    "Două picioare scurte și închise la culoare stau pe tălpi palide."
+  ],
+  "Defender 1": [
+    "Un cavaler scund și lat, văzut din față, ținând în fiecare parte câte un scut înalt și închis la culoare.",
+    "Coiful este închis la culoare, cu un chip în carouri, deschis și de ton mediu, în interior, și o bărbiere închisă la culoare dedesubt.",
+    "Brațe deschise la culoare ies de la umeri, peste marginile de sus ale scuturilor.",
+    "Trupul este deschis la culoare, cu pieptul umbrit.",
+    "Dedesubt stau două picioare scurte și închise la culoare.",
+    "Scutul din stânga se sprijină de corp, iar cel din dreapta stă puțin depărtat."
+  ],
+  "Defender 2": [
+    "Un cavaler scund și lat, văzut din față, ținând în fiecare parte câte un scut închis la culoare.",
+    "Coiful are laturile închise la culoare, un chip în carouri, deschis și de ton mediu, și o bărbiere închisă la culoare sub chip.",
+    "Brațe deschise la culoare ies de la umeri, peste marginile de sus ale scuturilor.",
+    "Trupul este deschis la culoare, cu pieptul umbrit și un cordon foarte închis la culoare peste talie.",
+    "Dedesubt stau două picioare scurte și închise la culoare.",
+    "Scutul din dreapta este mai lat decât cel din stânga."
+  ],
+  "Defender 3": [
+    "Un cavaler scund și lat, văzut din față, ținând în fiecare parte câte un scut înalt și foarte închis la culoare.",
+    "Coiful are laturile foarte închise la culoare, un chip în carouri și o bărbiere foarte închisă la culoare sub chip.",
+    "Brațe deschise la culoare ies de la umeri, peste marginile de sus ale scuturilor.",
+    "Trupul este deschis la culoare, cu pieptul umbrit.",
+    "Un cordon lat și foarte închis la culoare trece peste talie și se unește cu scutul din stânga.",
+    "Dedesubt stau două picioare scurte și închise la culoare, iar ambele scuturi coboară până la pământ."
+  ],
+  "Demon 1": [
+    "Un demon foarte închis la culoare, văzut din față, stând drept, cu aripi largi desfăcute în ambele părți.",
+    "Două coarne drepte și închise la culoare se ridică din creștetul capului, cu o dungă deschisă între ele.",
+    "Corpul este o coloană îngustă și închisă la culoare, la mijloc.",
+    "Fiecare aripă urcă în trepte până la un vârf ridicat sus și are o margine foarte închisă la culoare, cu panouri umbrite și deschise înăuntru.",
+    "Dedesubt stau două picioare subțiri și închise la culoare, iar lângă cel din stânga se văd câteva mici pete palide."
+  ],
+  "Dragon 1": [
+    "Un dragon în zbor, cu corpul înclinat din stânga sus spre dreapta jos.",
+    "Un gât lung duce la capul mic din dreapta jos, care are un ochi închis la culoare și un țep subțire și deschis la culoare ridicat în spatele lui.",
+    "Două aripi mari, de ton mediu, sunt desfăcute, una ridicată spre dreapta sus și una întinsă spre stânga.",
+    "Un cârlig foarte închis la culoare se află în fața aripii de sus.",
+    "Un picior subțire atârnă sub corp.",
+    "Coada închisă la culoare se întinde spre stânga sus, cu un rând de țepi scurți de-a lungul părții de sus."
+  ],
+  "Dwarf 1": [
+    "Un pitic scund și lat, văzut din față, stând cu brațele întinse în lături.",
+    "Coiful are câte un corn curbat în sus de fiecare parte și o apărătoare deschisă la culoare pe mijloc, între doi ochi închiși la culoare.",
+    "O barbă scurtă, de ton mediu, se termină în vârf pe piept.",
+    "Trupul este foarte închis la culoare, cu curele umbrite peste umeri și plăci închise la culoare deasupra lor.",
+    "Brațe umbrite se termină în mâini deschise la culoare.",
+    "Mâna dreaptă ține un ciocan foarte închis la culoare, cu mânerul orizontal și capul stând drept.",
+    "Dedesubt stau două picioare umbrite."
+  ],
+  "Dwarf 2": [
+    "Un pitic scund și lat, văzut din față, stând cu brațele întinse în lături.",
+    "Coiful are câte un corn curbat în sus de fiecare parte și o apărătoare deschisă la culoare pe mijloc, între doi ochi închiși la culoare.",
+    "O barbă lată, de ton mediu, acoperă cea mai mare parte a pieptului și se termină în vârf aproape de talie.",
+    "Trupul este foarte închis la culoare, cu curele umbrite și plăci mari și închise la culoare pe umeri.",
+    "Brațe umbrite se termină în mâini deschise la culoare.",
+    "Mâna dreaptă ține un ciocan foarte închis la culoare, cu mânerul orizontal și capul stând drept.",
+    "Dedesubt stau două picioare umbrite."
+  ],
+  "Dwarf 3": [
+    "Un pitic scund și lat, văzut din față, stând cu brațele întinse în lături.",
+    "Coiful are câte un corn înalt ridicat de fiecare parte și un moț deschis la culoare deasupra.",
+    "O apărătoare deschisă la culoare coboară pe mijloc, între doi ochi închiși la culoare.",
+    "O barbă mare, de ton mediu, acoperă tot pieptul și ajunge până la talie.",
+    "Trupul este foarte închis la culoare, cu curele umbrite și plăci mari și închise la culoare pe umeri, cu vârfuri mici și mai deschise la capete.",
+    "Brațe umbrite se termină în mâini deschise la culoare, iar mâna dreaptă ține un ciocan înalt și foarte închis la culoare.",
+    "Dedesubt stau două picioare umbrite."
+  ],
+  "Elf 1": [
+    "Un arcaș înalt și subțire, în tonuri medii și deschise, stând drept, cu un arc înalt și închis la culoare ținut în dreapta.",
+    "Capul este lung și îngust și se ridică într-un singur vârf deasupra, probabil o glugă.",
+    "O piesă scurtă și închisă la culoare atârnă în partea stângă a corpului, probabil o tolbă.",
+    "Două picioare subțiri stau depărtate sub corp.",
+    "O săgeată merge de la piept până la arc.",
+    "Arcul are înălțimea întregului arcaș, iar capetele lui închise la culoare se curbează spre el, sus și jos."
+  ],
+  "Elf 2": [
+    "Un arcaș înalt și subțire, în tonuri medii și deschise, stând drept, cu un arc înalt și închis la culoare ținut în dreapta.",
+    "Capul este lung și îngust și se ridică într-un singur vârf deasupra, probabil o glugă.",
+    "Sub cap, umerii se întind în ambele părți, iar o piesă scurtă și închisă la culoare atârnă în partea stângă a corpului, probabil o tolbă.",
+    "Două picioare subțiri stau depărtate sub corp.",
+    "O săgeată merge de la piept până la arc.",
+    "Arcul este închis la culoare, cu capete mai deschise care se curbează spre arcaș."
+  ],
+  "Elf 3": [
+    "Un arcaș înalt și subțire, în tonuri deschise și închise, stând drept, cu un arc înalt și vărgat ținut în dreapta.",
+    "Capul este lung, îngust și foarte pal și se ridică într-un singur vârf deasupra, probabil o glugă.",
+    "O piesă închisă la culoare se curbează în jurul părții din stânga jos a corpului, probabil o tolbă, iar linii închise la culoare trec peste piept.",
+    "Două picioare închise la culoare stau depărtate sub corp.",
+    "O săgeată merge de la piept până la arc.",
+    "Arcul are dungi închise și mai deschise pe toată lungimea, cu capete mai deschise care se curbează spre arcaș."
+  ],
+  "Executioner 1": [
+    "O siluetă cu glugă, văzută din față, ținând orizontal peste talie o armă lungă și foarte închisă la culoare.",
+    "Gluga este înaltă și deschisă la culoare, cu o fâșie foarte palidă peste partea de jos, pe unde se vede chipul.",
+    "Sub ea, pieptul este închis la culoare, iar brațe deschise la culoare se desfac de la umeri.",
+    "Brațul stâng atârnă în jos, pe lângă corp.",
+    "Arma este o bară lungă și grea care se întinde spre dreapta, probabil o lamă, cu un mâner scurt sub capătul ei din stânga.",
+    "Două picioare închise la culoare se termină în tălpi deschise la culoare, cel din dreapta fiind mai scurt."
+  ],
+  "Executioner 2": [
+    "O siluetă cu glugă, văzută din față, ținând orizontal peste talie o armă lungă și foarte închisă la culoare.",
+    "Gluga este înaltă și deschisă la culoare, cu o fâșie foarte palidă peste partea de jos, pe unde se vede chipul.",
+    "Sub ea, pieptul este închis la culoare, cu brațe deschise la culoare și apărători de umăr închise la culoare la fiecare capăt.",
+    "Brațul stâng atârnă, închis la culoare, pe lângă corp.",
+    "Arma este o bară foarte lungă și grea care se întinde departe spre dreapta, probabil o lamă, cu un mâner scurt sub capătul ei din stânga.",
+    "Două picioare lungi și închise la culoare stau depărtate dedesubt."
+  ],
+  "Executioner 3": [
+    "O siluetă cu glugă, văzută din față, ținând orizontal peste piept o armă lungă și foarte închisă la culoare.",
+    "Gluga înaltă și deschisă la culoare se lărgește spre jos, cu o fâșie foarte palidă peste ea, pe unde se vede chipul.",
+    "Sub ea, pieptul este închis la culoare, cu apărători de umăr închise la culoare care ies în ambele părți.",
+    "Arma este o bară lungă care se întinde departe spre dreapta, unde capătul ei se întoarce drept în sus, probabil capul unei securi.",
+    "Un mâner scurt atârnă sub capătul ei din stânga, lângă o mână deschisă la culoare.",
+    "Două picioare închise la culoare stau depărtate dedesubt, cel din stânga fiind mai lung."
+  ],
+  "Frog 1": [
+    "O broască minusculă și joasă, văzută din față, mai lată decât înaltă.",
+    "Corpul ei este un pătrat lat și închis la culoare, la mijloc.",
+    "Doi ochi mici și palizi ies deasupra corpului, câte unul lângă fiecare colț, cu un gol între ei.",
+    "Câte un picior de ton mediu coboară pe fiecare latură, pornind de la jumătatea înălțimii corpului și ajungând sub el.",
+    "Spațiul de sub corp, între picioare, este deschis."
+  ],
+  "Garrison 1": [
+    "O siluetă mică și îndesată, cu fața înainte, sub un coif lat și bombat.",
+    "Coiful deschis la culoare acoperă jumătatea de sus a siluetei și este cel mai lat la margine.",
+    "Două pătrate palide stau de-a lungul marginii, cu un pătrat mai închis între ele, iar dedesubt se vede o față îngustă.",
+    "Un băț pal traversează corpul oblic, de la partea din stânga jos a pieptului în sus, pe lângă umărul drept, unde iese spre dreapta.",
+    "Corpul este de ton mediu, cu câte o mică mână în fiecare parte și două tălpi palide dedesubt."
+  ],
+  "Ghost 1": [
+    "O fantomă mică și foarte palidă, mai înaltă decât lată, cu vârful rotunjit.",
+    "Doi ochi pătrați, mai închiși, stau unul lângă altul aproape de creștetul capului.",
+    "Sub ei, corpul coboară drept, apoi se lărgește aproape de jos.",
+    "Marginea de jos este zdrențuită, spartă de goluri în fâșii neregulate care atârnă în jos.",
+    "Partea dreaptă a corpului este ușor umbrită.",
+    "Nu se văd nici brațe, nici picioare."
+  ],
+  "Gigafunghi 1": [
+    "O creatură înaltă și închisă la culoare, în formă de ciupercă, în etaje care se lărgesc spre bază.",
+    "Deasupra stă o pălărie ascuțită cu două pete mari și deschise la culoare, vârful ei răsucindu-se într-o spirală în dreapta sus.",
+    "Sub marginea lată a pălăriei se află un etaj mai rotund, cu câte o pată deschisă la culoare în fiecare parte.",
+    "Mijlocul se îngustează în jurul unei deschizături înalte și foarte închise la culoare, mărginite de linii subțiri și deschise la culoare.",
+    "Dedesubt, corpul se lărgește într-o bază largă, cu zone deschise la culoare.",
+    "Rădăcini subțiri și închise la culoare se răsucesc în spirale de ambele părți, jos, iar altele scurte atârnă în jos."
+  ],
+  "Golem 1": [
+    "O siluetă lată și grea, aproape pătrată, cu fața înainte, pe două picioare scurte și închise la culoare.",
+    "Un cap mic și pătrat, de ton mediu, stă deasupra, cu o dungă închisă la culoare peste frunte și doi ochi strălucitori dedesubt.",
+    "Umeri largi, de ton mediu, se întind în ambele părți ale capului, fiecare terminându-se într-un colț închis la culoare.",
+    "Pieptul și burta sunt foarte închise la culoare.",
+    "Brațe groase și închise la culoare atârnă pe lângă corp până la pumni mari, pătrați, de ton mediu, la înălțimea șoldurilor."
+  ],
+  "Golem 2": [
+    "O siluetă lată și grea, mai lată decât înaltă, cu fața înainte, pe două picioare scurte și închise la culoare.",
+    "Un cap mic și pătrat, de ton mediu, stă deasupra, cu o dungă închisă la culoare peste frunte și doi ochi strălucitori dedesubt.",
+    "Umeri largi se întind în ambele părți ale capului, fiecare având la capăt un vârf strălucitor care iese în sus și în afară.",
+    "Pieptul și burta sunt foarte închise la culoare.",
+    "Brațe groase și închise la culoare atârnă pe lângă corp până la pumni mari, pătrați, de ton mediu, la înălțimea șoldurilor."
+  ],
+  "Golem 3": [
+    "O siluetă lată, grea, aproape pătrată, cu fața înainte, pe două picioare subțiri și închise la culoare, așezate foarte departe unul de altul.",
+    "Un cap mic și pătrat, de ton mediu, stă deasupra, cu o dungă închisă la culoare peste frunte și doi ochi strălucitori dedesubt.",
+    "Umeri largi se întind în ambele părți ale capului, fiecare acoperit la capătul exterior de o pată mare, strălucitoare, în trepte.",
+    "Pieptul și burta sunt foarte închise la culoare.",
+    "Brațe groase și închise la culoare atârnă până la pumni mari și pătrați, fiecare cu o fâșie strălucitoare pe partea exterioară."
+  ],
+  "Hound 1": [
+    "Un câine mic și închis la culoare, stând din profil, cu fața spre dreapta și capul ridicat.",
+    "O singură ureche ascuțită stă dreaptă deasupra capului, iar un ochi foarte închis la culoare se află sub ea.",
+    "Botul iese spre dreapta, cu o pată deschisă la culoare sub el.",
+    "Corpul este scurt și orizontal, iar o coadă scurtă se ridică în spate, în stânga.",
+    "Se văd trei picioare, de ton mediu, cu labe închise la culoare: două sub jumătatea din spate și unul sub piept."
+  ],
+  "Hound 2": [
+    "Un câine lung și jos, închis la culoare, stând din profil, cu fața spre dreapta.",
+    "O ureche înaltă și ascuțită stă dreaptă în spatele capului, cu un ochi foarte închis la culoare în fața ei.",
+    "O dungă deschisă la culoare coboară oblic pe fața capului până la bot, iar o pată deschisă la culoare se află sub ochi.",
+    "Corpul este lung și orizontal, cu o coadă scurtă care se ridică în spate, în stânga.",
+    "Patru picioare subțiri, de ton mediu, stau sub el, trei dintre ele cu labe închise la culoare."
+  ],
+  "Hound 3": [
+    "Un câine lung și jos, închis la culoare, stând din profil, cu fața spre dreapta, cu o dungă de ton mediu pe spate, de la coadă până la gât.",
+    "Capul este în mare parte deschis la culoare, cu un ochi foarte închis la culoare la mijloc și o ureche închisă la culoare dreaptă în spatele lui.",
+    "O margine de ton mediu coboară pe spatele urechii până pe gât, cu o dungă deschisă la culoare alături.",
+    "O coadă scurtă, de ton mediu, se ridică în spate, în stânga.",
+    "Patru picioare subțiri stau sub corp, trei dintre ele cu labe închise la culoare."
+  ],
+  "Imp 1": [
+    "O creatură mică, foarte închisă la culoare, cu coarne, stând dreaptă și strângând în dreapta un băț înalt și închis la culoare.",
+    "Capul pătrat se află în stânga sus, cu un corn scurt ridicat deasupra.",
+    "Un braț închis la culoare merge drept pe sub cap spre băț.",
+    "Bățul se ridică până sus, cu un cârlig scurt care iese spre dreapta aproape de capătul de sus, probabil o furcă sau o suliță.",
+    "Sub braț, partea de jos a corpului este deschisă la culoare, cu două picioare scurte și închise la culoare și o labă lată și închisă la culoare de-a lungul marginii de jos, în stânga."
+  ],
+  "Imp 2": [
+    "O creatură mică, foarte închisă la culoare, cu coarne, stând dreaptă și strângând în dreapta un băț înalt și închis la culoare.",
+    "Capul pătrat se află în stânga sus, cu un corn înalt și deschis la culoare de-a lungul laturii din stânga și un corn scurt și deschis la culoare în dreapta sus.",
+    "Un braț închis la culoare merge drept pe sub cap până la băț, care are un cârlig scurt aproape de vârf, probabil o furcă sau o suliță.",
+    "Sub braț, partea de jos a corpului este deschisă la culoare, cu două picioare scurte și închise la culoare și o labă lată și închisă la culoare de-a lungul marginii de jos, în stânga."
+  ],
+  "Imp 3": [
+    "O creatură mică, foarte închisă la culoare, cu coarne, stând dreaptă și strângând în dreapta un băț înalt și închis la culoare.",
+    "Trei vârfuri înalte și deschise la culoare se ridică de-a lungul părții de sus.",
+    "Primele două sunt coarne, unul de-a lungul laturii din stânga a capului pătrat și unul în dreapta sus, iar al treilea încheie bățul.",
+    "Un braț închis la culoare merge drept pe sub cap până la băț, care are un cârlig scurt aproape de vârf, probabil o furcă sau o suliță.",
+    "Sub braț, partea de jos a corpului este deschisă la culoare, cu o labă lată și închisă la culoare de-a lungul marginii de jos, în stânga."
+  ],
+  "Lab Rat 1": [
+    "Un animal mic, lung și jos, de ton deschis, stând din profil, cu fața spre dreapta.",
+    "Spatele i se ridică într-o ușoară cocoașă la mijloc și coboară spre ambele capete.",
+    "La capătul din dreapta, capul are un ochi foarte închis la culoare, o ureche deschisă la culoare ridicată deasupra lui și un vârf închis la culoare la nas.",
+    "Vârful scurt și închis la culoare al cozii iese în extremitatea din stânga.",
+    "Două picioare scurte și închise la culoare stau sub corp, unul aproape de mijloc și unul aproape de față."
+  ],
+  "Leech 1": [
+    "O creatură grasă, fără picioare, cu corpul jos și rotunjit și o gură rotundă îndreptată spre dreapta.",
+    "Corpul este deschis la culoare pe partea de sus și de ton mediu dedesubt.",
+    "O margine foarte închisă la culoare se curbează de-a lungul capătului din spate, în stânga, iar o fâșie închisă la culoare merge de-a lungul părții de jos.",
+    "La capătul din dreapta, gura este o cruce foarte închisă la culoare, cu câte un dinte pal în fiecare dintre cele patru colțuri ale ei."
+  ],
+  "Leech 2": [
+    "O creatură grasă, fără picioare, cu corpul lung, jos și rotunjit și o gură rotundă îndreptată spre dreapta.",
+    "Corpul este deschis la culoare pe partea de sus și de ton mediu dedesubt.",
+    "O margine foarte închisă la culoare se curbează de-a lungul capătului din spate, în stânga, iar o fâșie închisă la culoare merge de-a lungul părții de jos.",
+    "La capătul din dreapta, gura este o cruce foarte închisă la culoare, înconjurată de opt dinți palizi.",
+    "Câte un dinte se află în fiecare colț al crucii și câte unul la vârful fiecărui braț."
+  ],
+  "Leech 3": [
+    "O creatură mare și grasă, fără picioare, cu corpul lung, jos și rotunjit și o gură largă și rotundă îndreptată spre dreapta.",
+    "Corpul este deschis la culoare pe partea de sus și de ton mediu dedesubt.",
+    "O margine foarte închisă la culoare se curbează de-a lungul capătului din spate, în stânga, iar o fâșie închisă la culoare merge de-a lungul părții de jos.",
+    "La capătul din dreapta, gura este un disc lat și foarte închis la culoare.",
+    "Dinți palizi îi înconjoară marginea, iar alți patru stau într-un pătrat înăuntru, în jurul centrului."
+  ],
+  "MeatTroll 1": [
+    "O creatură îndesată, făcută din carne crudă și roșie, cu fața înainte, fără gât și fără chip clar.",
+    "Capul este o cupolă rotunjită care coboară direct în umeri largi și înclinați.",
+    "Partea din față este pestriță, cu pete roșii-roz și dungi roșii închise la culoare.",
+    "Un braț subțire atârnă de fiecare umăr, ținut departe de corp, și se termină cu un vârf mai închis la culoare.",
+    "Sub umeri, corpul se îngustează într-un trunchi scurt și gros, pe două picioare mici și butucănoase.",
+    "O dungă roșie mai deschisă coboară pe partea exterioară a fiecărui picior."
+  ],
+  "Mercenary 1": [
+    "Un soldat mic, cu fața înainte, cu un scut pătrat în stânga și un băț înalt și foarte închis la culoare, drept, în dreapta, probabil o suliță.",
+    "Capul are creștetul închis la culoare, un chip de ton mediu și o bărbie foarte închisă la culoare.",
+    "Pieptul este deschis la culoare, cu o apărătoare de umăr închisă la culoare în stânga.",
+    "Brațul drept se întinde să apuce sulița.",
+    "Scutul este de ton mediu, cu centrul închis la culoare, și acoperă partea de jos a corpului, în stânga.",
+    "Două picioare închise la culoare se termină în tălpi deschise la culoare."
+  ],
+  "Mercenary 2": [
+    "Un soldat mic, cu fața înainte, cu un scut pătrat în stânga și un băț înalt și foarte închis la culoare în dreapta, probabil o suliță.",
+    "Capul are un chip de ton mediu, cu un coif închis la culoare care îi acoperă creștetul și partea dreaptă, și o bărbie foarte închisă la culoare.",
+    "O apărătoare mare și închisă la culoare acoperă umărul stâng, iar pieptul este deschis la culoare.",
+    "Brațul drept strânge sulița, care se ridică pe toată înălțimea soldatului.",
+    "Scutul are centrul închis la culoare și un colț deschis la culoare jos și acoperă partea de jos a corpului.",
+    "Două picioare închise la culoare se termină în tălpi închise la culoare."
+  ],
+  "Mercenary 3": [
+    "Un soldat mic și lat, cu fața înainte, cu un scut pătrat în stânga și un băț înalt și foarte închis la culoare în dreapta, probabil o suliță.",
+    "Un coif foarte închis la culoare acoperă creștetul și partea dreaptă a capului, lăsând în stânga un mic chip de ton mediu.",
+    "Apărători late și închise la culoare se întind spre stânga, iar pieptul este deschis la culoare.",
+    "Brațul drept strânge sulița, care se ridică pe toată înălțimea soldatului.",
+    "Scutul are centrul închis la culoare, cu pete deschise la culoare în jurul lui.",
+    "Două picioare închise la culoare se termină în tălpi foarte închise la culoare."
+  ],
+  "Mob 1": [
+    "O persoană mică, de ton deschis, stând cu fața înainte, cu ambele brațe întinse.",
+    "De la creștetul capului până la piept, jumătatea din stânga este de ton mediu, iar cea din dreapta este deschisă la culoare.",
+    "Mâna stângă ține drept un băț scurt și închis la culoare.",
+    "Mâna dreaptă strânge o unealtă înaltă și închisă la culoare, cu capul făcut dintr-o piesă de ton mediu cu un vârf închis la culoare, înclinat spre stânga sus.",
+    "O curea palidă trece oblic peste partea de jos a corpului, iar dedesubt stau depărtate două picioare."
+  ],
+  "Mob 2": [
+    "O persoană mică, de ton deschis, stând cu fața înainte, cu ambele brațe întinse.",
+    "Păr închis la culoare sau o căciulă închisă la culoare acoperă creștetul capului.",
+    "Sub el, până la piept, jumătatea din stânga este de ton mediu, iar cea din dreapta este deschisă la culoare.",
+    "Mâna stângă ține drept un băț scurt și închis la culoare.",
+    "Mâna dreaptă strânge o furcă înaltă și închisă la culoare, ținută dreaptă, cu două dinți deasupra.",
+    "O curea palidă trece oblic peste partea de jos a corpului, iar dedesubt stau depărtate două picioare."
+  ],
+  "Mob 3": [
+    "O persoană mică, de ton deschis, stând cu fața înainte, ținând în fiecare mână câte o unealtă înaltă, dreaptă.",
+    "Păr închis la culoare sau o căciulă închisă la culoare acoperă creștetul capului, iar sub el jumătatea din stânga este de ton mediu, iar cea din dreapta deschisă la culoare.",
+    "Mâna stângă strânge un băț închis la culoare, cu o piesă de ton mediu deasupra și un vârf închis la culoare înclinat spre stânga sus, probabil o sapă sau o secure.",
+    "Mâna dreaptă strânge o furcă înaltă și închisă la culoare, cu două dinți.",
+    "O curea palidă trece oblic peste partea de jos a corpului, iar dedesubt stau depărtate două picioare."
+  ],
+  "Ogre 1": [
+    "O brută mare și grea, cu un corp lat și foarte închis la culoare și un cap mic, de ton mediu, cu fața înainte.",
+    "Capul are doi ochi închiși la culoare, un nas deschis la culoare între ei, o gură închisă la culoare dedesubt și o pată închisă la culoare deasupra.",
+    "O mică ureche ascuțită iese în fiecare parte.",
+    "Umerii închiși la culoare se întind larg, iar brațe scurte și groase ies drept în lături la înălțimea pieptului, foarte închise la culoare deasupra și închise la culoare dedesubt.",
+    "Corpul stă pe două picioare subțiri și închise la culoare, la marginile lui exterioare."
+  ],
+  "Ogre 2": [
+    "O brută mare și înaltă, cu un corp lat și foarte închis la culoare și un cap mic, de ton mediu, cu fața înainte.",
+    "Capul are doi ochi închiși la culoare, un nas lung și deschis la culoare între ei, o gură închisă la culoare dedesubt și o pată închisă la culoare deasupra.",
+    "O mică ureche ascuțită iese în fiecare parte.",
+    "Umerii închiși la culoare se întind larg, iar brațe groase ies în lături.",
+    "Fiecare braț este foarte închis la culoare sus și închis la culoare jos, cu un pumn de ton mediu atârnând la capăt.",
+    "Corpul stă pe două picioare subțiri și închise la culoare, la marginile lui exterioare."
+  ],
+  "Ogre 3": [
+    "O brută mare și lată, cu un corp larg și foarte închis la culoare și un cap de ton mediu, cu fața înainte.",
+    "Capul are doi ochi închiși la culoare, un nas lat și deschis la culoare între ei, o gură închisă la culoare dedesubt și o falcă lată.",
+    "O mică ureche ascuțită iese în fiecare parte.",
+    "Umerii închiși la culoare se întind larg, fiecare terminându-se într-un vârf mai deschis la culoare.",
+    "Brațe groase ies în lături, foarte închise la culoare sus și închise la culoare jos, fiecare cu un pumn mare, de ton mediu.",
+    "Corpul stă pe două picioare subțiri și închise la culoare, la marginile lui exterioare."
+  ],
+  "Orbiter 1": [
+    "O siluetă minusculă, dreaptă, cu ambele mâini ridicate și cu o bară scurtă plutind în fiecare parte.",
+    "Capul ei este un mic pătrat deschis la culoare, cu o dungă închisă la culoare pe mijloc.",
+    "Sub cap, câte o mână foarte închisă la culoare arată în sus în fiecare parte, cu un gol între ele.",
+    "Corpul de sub mâini este foarte închis la culoare, cu un capăt deschis la culoare în fiecare parte și o margine de jos deschisă la culoare.",
+    "Două picioare pătrate și închise la culoare stau depărtate dedesubt, neunite cu corpul.",
+    "Cele două bare înguste și închise la culoare plutesc la nivelul părții de jos a corpului, fără să o atingă."
+  ],
+  "Orbiter 2": [
+    "O siluetă minusculă, dreaptă, cu ambele mâini ridicate și cu o bară închisă la culoare plutind în fiecare parte.",
+    "Capul ei este un mic pătrat deschis la culoare, cu o dungă foarte închisă la culoare pe mijloc.",
+    "Sub cap, câte o mână foarte închisă la culoare arată în sus în fiecare parte, cu un gol între ele.",
+    "Corpul de sub mâini este foarte închis la culoare, cu un capăt închis la culoare în fiecare parte și o margine de jos închisă la culoare.",
+    "Două picioare pătrate și închise la culoare stau depărtate dedesubt.",
+    "Bara din stânga este scurtă, iar cea din dreapta ajunge până sus, la corp."
+  ],
+  "Orbiter 3": [
+    "O siluetă minusculă, dreaptă, în tonuri închise, cu ambele mâini ridicate și cu o bară plutind în fiecare parte.",
+    "Capul ei este un pătrat foarte închis la culoare, cu o mică adâncitură de ton mediu în centrul de sus.",
+    "Sub cap, câte o mână foarte închisă la culoare arată în sus în fiecare parte, cu un gol între ele.",
+    "Corpul de sub mâini este foarte închis la culoare, cu capete închise la culoare și o margine de jos închisă la culoare.",
+    "Două picioare pătrate stau depărtate dedesubt, închise la culoare deasupra și foarte închise la culoare dedesubt.",
+    "Bara din stânga este scurtă, iar cea din dreapta, mai înaltă, are vârful foarte închis la culoare."
+  ],
+  "Paladin 1": [
+    "Un cavaler mic în armură, cu fața spre dreapta, în spatele unui scut înalt.",
+    "Capul lui este simplu și deschis la culoare, fără chip.",
+    "O apărătoare de umăr închisă la culoare acoperă umărul stâng și coboară în trepte spre spate.",
+    "Trupul este deschis la culoare, cu o margine de ton mediu în stânga.",
+    "Scutul acoperă partea dreaptă, cu o ramă de ton mediu, o față deschisă la culoare și o treaptă în stânga sus.",
+    "O sabie lungă și închisă la culoare, ținută orizontal, trece peste partea de jos a corpului, de la marginea din stânga până la scut.",
+    "Dedesubt stau un picior mic și unul mai lat."
+  ],
+  "Paladin 2": [
+    "Un cavaler mic în armură, cu fața spre dreapta, în spatele unui scut înalt.",
+    "Capul este un coif închis la culoare, cu o deschizătură deschisă la culoare în partea din față, jos.",
+    "O dungă închisă la culoare merge de la coif în jos pe partea stângă până la talie.",
+    "Trupul este deschis la culoare, cu partea stângă de ton mediu.",
+    "Scutul acoperă partea dreaptă, cu o ramă de ton mediu, o față deschisă la culoare și o treaptă în stânga sus.",
+    "O sabie lungă și închisă la culoare, ținută orizontal, trece peste partea de jos a corpului până la scut.",
+    "Dedesubt stau un picior mic și unul mai lat."
+  ],
+  "Paladin 3": [
+    "Un cavaler mic în armură, cu fața spre dreapta, în spatele unui scut înalt.",
+    "Capul este un coif înalt și închis la culoare, cu o fantă pătrată foarte închisă la culoare aproape de față.",
+    "O dungă închisă la culoare coboară pe partea stângă a corpului.",
+    "Trupul este deschis la culoare, cu partea stângă de ton mediu.",
+    "Scutul acoperă partea dreaptă, cu o ramă de ton mediu, o față deschisă la culoare și o treaptă în stânga sus.",
+    "O sabie lungă și închisă la culoare, ținută orizontal, trece peste partea de jos a corpului și iese dincolo de spate.",
+    "Dedesubt stau un picior mic și unul mai lat."
+  ],
+  "Raptor 1": [
+    "Un mic reptil biped care aleargă spre dreapta, cu corpul înclinat în sus de la coadă spre cap.",
+    "Capul, în dreapta sus, este lung și jos, cu un ochi închis la culoare aproape de partea din față.",
+    "O dungă închisă la culoare merge de-a lungul părții de sus a gâtului și a spatelui de sus.",
+    "Corpul este de ton mediu, cu un mic braț deschis la culoare întins înainte sub gât.",
+    "O coadă lungă se subțiază spre stânga în jos și este palidă la vârf.",
+    "Două picioare subțiri și închise la culoare ies dedesubt, unul îndoit spre spate și unul pășind înainte."
+  ],
+  "Raptor 2": [
+    "Un mic reptil biped care aleargă spre dreapta, cu corpul înclinat în sus de la coadă spre cap.",
+    "O creastă închisă la culoare, din două blocuri, stă deasupra capului, care are un ochi închis la culoare aproape de partea din față.",
+    "O dungă lată și închisă la culoare merge de-a lungul părții de sus a gâtului și a spatelui.",
+    "Corpul de ton mediu are un mic braț deschis la culoare sub gât și o pată închisă la culoare pe piept.",
+    "O coadă lungă se subțiază spre stânga în jos și este palidă la vârf.",
+    "Două picioare lungi și subțiri, închise la culoare, se întind spre spate și pășesc înainte."
+  ],
+  "Raptor 3": [
+    "Un mic reptil biped care aleargă spre dreapta, cu corpul înclinat în sus de la coadă spre cap.",
+    "O creastă închisă la culoare, din două blocuri, stă deasupra capului.",
+    "Botul are vârful închis la culoare și un ochi închis la culoare, iar falca de jos, închisă la culoare, ține un bloc pal.",
+    "Dungi închise la culoare traversează oblic gâtul și spatele.",
+    "Un braț deschis la culoare se întinde înainte sub gât.",
+    "O coadă lungă se subțiază spre stânga în jos și este palidă la vârf.",
+    "Două picioare groase, deschise la culoare în față și închise la culoare în spate, se întind spre spate și pășesc înainte."
+  ],
+  "Replicator 1": [
+    "O siluetă mică, de construcție pătrată, stând dreaptă, cu brațele întinse în lături.",
+    "Capul ei pătrat este în carouri, cu colțuri deschise la culoare, un pătrat închis la culoare la mijlocul fiecărei laturi și un centru deschis la culoare.",
+    "Corpul are dungi verticale închise și foarte închise la culoare, iar cele două dungi exterioare coboară mai departe ca picioare.",
+    "Un braț scurt și foarte închis la culoare iese spre stânga.",
+    "În dreapta, un braț foarte închis la culoare se întinde până la o mână închisă la culoare, la capătul lui.",
+    "Cele două picioare închise la culoare stau depărtate."
+  ],
+  "Replicator 2": [
+    "O siluetă mică, de construcție pătrată, stând dreaptă, cu brațele întinse în lături.",
+    "Capul ei pătrat este în carouri, cu colțuri deschise la culoare, un pătrat închis la culoare la mijlocul fiecărei laturi și un centru deschis la culoare.",
+    "Corpul lat are dungi verticale închise și foarte închise la culoare, iar cele două dungi exterioare coboară mai departe ca picioare.",
+    "Un braț foarte închis la culoare, înalt de două pătrate, iese spre stânga.",
+    "În dreapta, un braț scurt și închis la culoare arată în afară, cu o mână închisă la culoare atârnând dedesubt, acolo unde se unește cu corpul."
+  ],
+  "Replicator 3": [
+    "O siluetă mică, de construcție pătrată, stând dreaptă.",
+    "Capul ei pătrat are colțuri deschise la culoare și un centru deschis la culoare, străbătut de un semn plus închis la culoare.",
+    "Brațele semnului plus ies dincolo de cap, câte un pătrat în sus și câte un pătrat în afară, în fiecare parte.",
+    "Corpul lat și înalt are dungi verticale închise și foarte închise la culoare, iar cele două dungi exterioare coboară mai departe ca picioare.",
+    "În dreapta, un braț scurt și închis la culoare arată în afară, cu o mână închisă la culoare atârnând dedesubt, acolo unde se unește cu corpul."
+  ],
+  "Scapegoat 1": [
+    "Un animal mic, cu patru picioare și corpul lung și jos, mergând spre dreapta.",
+    "Capul se ridică pe un gât scurt la capătul din dreapta, cu un ochi închis la culoare și o pată palidă în partea din față, jos, a chipului.",
+    "Un corn turtit merge drept spre spate din creștetul capului.",
+    "Spatele este de ton mediu, iar burta palidă.",
+    "Piciorul din spate se desface înapoi și unul de la mijloc coboară în jos, ambele cu copite închise la culoare, iar celelalte două sunt cioturi închise la culoare."
+  ],
+  "Scapegoat 2": [
+    "Un animal mic, cu patru picioare și corpul lung și jos, mergând spre dreapta.",
+    "Capul se ridică pe un gât scurt la capătul din dreapta, cu un ochi închis la culoare și o pată palidă în partea din față, jos.",
+    "Un corn merge spre spate din cap și se termină cu un mic vârf întors în sus.",
+    "Spatele se ridică într-o cocoașă joasă, de ton mediu, cu pete mai deschise, iar burta este palidă.",
+    "Piciorul din spate se desface înapoi și unul de la mijloc coboară în jos, ambele cu copite închise la culoare, iar celelalte două sunt cioturi închise la culoare."
+  ],
+  "Scapegoat 3": [
+    "Un animal mic, cu patru picioare și corpul lung și plat, mergând spre dreapta.",
+    "Capul de la capătul din dreapta are un ochi închis la culoare și o pată palidă sub el.",
+    "Un corn lung și deschis la culoare merge spre spate din cap și se întoarce în sus la vârf.",
+    "Un mic bloc pal se află chiar în fața bărbiei și sub ea.",
+    "Spatele este de ton mediu, cu pete mai deschise, iar burta este palidă.",
+    "Piciorul din spate se desface înapoi și unul de la mijloc coboară în jos, ambele cu copite închise la culoare, iar celelalte două sunt cioturi închise la culoare."
+  ],
+  "Shaman 1": [
+    "O siluetă mică într-o robă, cu o glugă înaltă și ascuțită, cu un braț ridicat spre dreapta.",
+    "Gluga este palidă, cu o deschizătură îngustă și închisă la culoare pe față și o pată de ton mediu pe piept, dedesubt.",
+    "Roba este deschisă la culoare în dreapta și palidă în stânga, unde se desface în trepte până la tiv, care este lat.",
+    "O dungă închisă la culoare trece peste partea de jos a robei.",
+    "Un braț închis la culoare iese din partea dreaptă și se îndoaie în sus."
+  ],
+  "Shaman 2": [
+    "O siluetă mică într-o robă, cu o glugă înaltă și ascuțită, cu un braț ridicat spre dreapta.",
+    "Două mici pătrate închise la culoare plutesc deasupra, câte unul de fiecare parte a vârfului gliei.",
+    "Gluga este palidă, cu o deschizătură îngustă și închisă la culoare pe față și o pată de ton mediu pe piept.",
+    "Roba este deschisă la culoare în dreapta și palidă în stânga, unde se desface în trepte până la un tiv lung.",
+    "O dungă închisă la culoare trece peste partea de jos a robei.",
+    "Un braț închis la culoare iese din partea dreaptă și se îndoaie în sus."
+  ],
+  "Shaman 3": [
+    "O siluetă mică într-o robă, cu o glugă înaltă și ascuțită, cu un braț ridicat spre dreapta.",
+    "O mică piesă închisă la culoare, în formă de L, stă de fiecare parte a vârfului gliei, fără să îl atingă, cu talpa întoarsă în afară.",
+    "Gluga este palidă, cu o deschizătură îngustă și închisă la culoare pe față și o pată de ton mediu pe piept.",
+    "Roba este deschisă la culoare în dreapta și palidă în stânga, unde se întinde în trepte până la un tiv lung.",
+    "Un cordon închis la culoare trece peste partea de jos a robei.",
+    "Un braț închis la culoare iese din partea dreaptă și se îndoaie în sus."
+  ],
+  "Skeleton 1": [
+    "Ceea ce pare un schelet minuscul, văzut din față, făcut din oase separate, deschise la culoare și palide, cu goluri între ele.",
+    "Craniul este o bară lată și deschisă la culoare sus, cu un pătrat pal sub mijlocul ei, probabil falca.",
+    "Dedesubt, două pătrate deschise la culoare stau unul lângă altul ca umeri, cu un singur pătrat sub gol, pentru coloana vertebrală.",
+    "O bară lată și palidă trece prin mijloc, probabil șoldurile.",
+    "Sub ea, un pătrat deschis la culoare atârnă în centru, cu câte o mână deschisă la culoare în fiecare parte.",
+    "Două tălpi palide stau depărtate jos."
+  ],
+  "Slime 1": [
+    "O gelatină joasă și simplă, cu partea de sus rotunjită și partea de jos plată, mai lată decât înaltă.",
+    "Nu are chip și nici membre.",
+    "Corpul este de un singur ton mediu și se ridică în trepte de la un mijloc lat la un vârf îngust.",
+    "O margine deschisă la culoare coboară pe partea din dreapta sus.",
+    "Colțurile de jos sunt tăiate, așa că partea de jos este puțin mai îngustă decât mijlocul."
+  ],
+  "SmallSlime 1": [
+    "O gelatină mică și simplă, cu partea de sus boltită și partea de jos plată, mai lată decât înaltă.",
+    "Nu are chip și nici membre.",
+    "Corpul este de un singur ton mediu și se îngustează în trepte până la un vârf scurt și îngust.",
+    "O margine deschisă la culoare coboară pe partea din dreapta sus.",
+    "Colțurile de jos sunt tăiate, așa că partea de jos este puțin mai îngustă decât mijlocul."
+  ],
+  "Soldier 1": [
+    "Un soldat minuscul, stând drept, cu o armă lungă lângă el, în dreapta, probabil o suliță.",
+    "Capul lui este simplu, de ton mediu, fără chip, deasupra unui corp mai lat.",
+    "Două picioare închise la culoare stau pe tălpi palide.",
+    "Sulița nu atinge soldatul.",
+    "Stă dreaptă la capătul de jos, apoi se înclină în sus spre dreapta, cu vârful la nivelul creștetului capului."
+  ],
+  "Soldier 2": [
+    "Un soldat minuscul, stând drept, cu fața spre dreapta, cu o armă lungă lângă el, în dreapta, probabil o suliță.",
+    "O creastă palidă stă peste creștetul capului, spre spate.",
+    "Capul este de ton mediu, cu o pată închisă la culoare în partea din față, jos.",
+    "O dungă deschisă la culoare traversează partea de sus a corpului, probabil un braț.",
+    "Două picioare închise la culoare stau pe tălpi palide.",
+    "Sulița stă dreaptă la capătul de jos, apoi se înclină în sus spre dreapta, cu vârful la nivelul capului."
+  ],
+  "Soldier 3": [
+    "Un soldat minuscul, stând drept, cu fața spre dreapta, cu o armă lungă lângă el, în dreapta, probabil o suliță.",
+    "Un penaj palid se ridică din creștetul capului și merge spre spate, în stânga sus, în zigzag.",
+    "Capul este de ton mediu, cu o pată închisă la culoare în partea din față, jos.",
+    "O dungă deschisă la culoare traversează partea de sus a corpului, probabil un braț.",
+    "Două picioare închise la culoare stau pe tălpi palide.",
+    "Sulița stă dreaptă la capătul de jos, apoi se înclină în sus spre dreapta, cu o margine palidă de-a lungul părții înclinate."
+  ],
+  "Thief 1": [
+    "O siluetă mică, ghemuită, cu picioarele depărtate, cu ceea ce par două pumnale palide, câte unul în fiecare mână.",
+    "Capul ei este simplu și deschis la culoare, în dreapta sus, fără chip.",
+    "Un corp închis la culoare stă gârbovit în spatele capului și sub el.",
+    "Brațul stâng se întinde spre stânga, iar pumnalul lui arată drept în sus, chiar deasupra mâinii și dincolo de ea.",
+    "Brațul drept se întinde orizontal, iar pumnalul lui atârnă drept în jos din mână.",
+    "Două picioare subțiri stau depărtate dedesubt, cu tălpi palide."
+  ],
+  "Thief 2": [
+    "O siluetă mică, ghemuită, cu picioarele depărtate, cu ceea ce par două pumnale palide, câte unul în fiecare mână.",
+    "Capul se află în dreapta sus, deschis la culoare deasupra, cu o mască închisă la culoare care acoperă partea de jos a feței.",
+    "Un corp închis la culoare stă gârbovit în spatele capului și sub el.",
+    "Brațul stâng se întinde spre stânga, iar pumnalul lui arată drept în sus, chiar deasupra mâinii și dincolo de ea.",
+    "Brațul drept se întinde orizontal, iar pumnalul lui atârnă drept în jos din mână.",
+    "Două picioare subțiri și închise la culoare stau depărtate dedesubt, cu tălpi palide."
+  ],
+  "Thief 3": [
+    "O siluetă mică, stând înaltă, cu picioarele depărtate, cu ceea ce par două pumnale palide, câte unul în fiecare mână.",
+    "Capul are deasupra o căciulă închisă la culoare, dedesubt un chip deschis la culoare și o mască închisă la culoare peste partea de jos a chipului.",
+    "O curea palidă trece oblic peste pieptul închis la culoare.",
+    "Brațul stâng se întinde în afară, iar pumnalul lui arată drept în sus, chiar deasupra mâinii și dincolo de ea.",
+    "Brațul drept se întinde orizontal, iar pumnalul lui atârnă drept în jos din mână.",
+    "Două picioare lungi și închise la culoare stau depărtate dedesubt."
+  ],
+  "Trapper 1": [
+    "O siluetă mică, stând în picioare, văzută din față, cu mâinile ținute în jos, depărtate, și cu picioarele larg depărtate.",
+    "O pălărie ascuțită și închisă la culoare stă pe cap, cu vârful ridicat în stânga.",
+    "Sub pălărie se află un chip deschis la culoare, ceva mai umbrit în jumătatea din dreapta.",
+    "O bandă lată și închisă la culoare trece peste umeri.",
+    "Sub ea, trupul deschis la culoare are câte o mână deschisă la culoare în fiecare parte, cu un gol între ele.",
+    "Două picioare de ton mediu stau depărtate și ajung până jos."
+  ],
+  "Trapper 2": [
+    "O siluetă mică, stând în picioare, văzută din față, cu mâinile ținute în jos, depărtate, și cu picioarele larg depărtate.",
+    "O pălărie ascuțită și închisă la culoare stă pe cap, cu vârful ridicat în stânga.",
+    "Pălăria coboară peste jumătatea din stânga a chipului și se vede doar jumătatea din dreapta, de ton mediu.",
+    "O bandă lată și închisă la culoare trece peste umeri.",
+    "Sub ea, trupul deschis la culoare are câte o mână închisă la culoare în fiecare parte, cu un gol între ele.",
+    "Două picioare de ton mediu se termină în ghete închise la culoare."
+  ],
+  "Trapper 3": [
+    "O siluetă mică, stând în picioare, în tonuri adânci și închise, văzută din față, cu mâinile ținute în jos, depărtate, și cu picioarele larg depărtate.",
+    "O pălărie ascuțită și foarte închisă la culoare stă pe cap, cu vârful ridicat în stânga.",
+    "Sub pălărie, chipul este închis la culoare în jumătatea din stânga și de ton mediu în cea din dreapta.",
+    "O bandă lată și foarte închisă la culoare trece peste umeri.",
+    "Sub ea, trupul închis la culoare are câte o mână închisă la culoare în fiecare parte, cu un gol între ele.",
+    "Două picioare de ton mediu se termină în ghete închise la culoare."
+  ],
+  "Walls 1": [
+    "Un obiect vertical, de un maro-roșcat foarte închis, în formă de ou, cu vârful ascuțit.",
+    "Aproape de vârf se află o pată rotunjită, de un gri cald, cu margini de un gri mai închis.",
+    "De la partea de jos a petei, o fâșie subțire de un gri închis coboară aproape până la marginea de jos.",
+    "O pată mai lată, de un gri închis, se întinde lângă fâșie, în stânga ei, cu două mici pete de un gri mai deschis de-a lungul laturii ei din stânga.",
+    "Jumătatea din dreapta a obiectului este simplă, de un maro-roșcat închis."
+  ],
+  "Walls 2": [
+    "Un obiect vertical, de un maro-roșcat foarte închis, înalt, cu laturile drepte și cu partea de sus și cea de jos rotunjite.",
+    "Aproape de vârf se află o cruce de un gri cald, cu brațele mărginite de un gri mai închis.",
+    "Pe jumătatea din stânga coboară o coloană de trei trepte de un gri închis, una sub alta.",
+    "Fiecare treaptă coboară de la partea ei din stânga sus spre partea ei din dreapta jos.",
+    "Jumătatea din dreapta a obiectului este simplă, de un maro-roșcat închis."
+  ],
+  "Walls 3": [
+    "Un obiect vertical, de un maro-roșcat foarte închis, înalt și îngust, cu laturile drepte și cu partea de sus și cea de jos rotunjite.",
+    "Peste partea de sus se află o pată lată, de un gri cald, cu colțurile de sus de un gri închis și cu colțurile de jos de un gri-roz pal.",
+    "Două pătrate de un gri-roz pal atârnă de marginea ei de jos.",
+    "Pe jumătatea din stânga coboară o coloană de trei perechi de pătrate decalate, unul de un gri-roz pal și unul de un gri închis, coborând în trepte spre dreapta.",
+    "Jumătatea din dreapta a obiectului este simplă, de un maro-roșcat închis."
+  ],
+  "Warlock 1": [
+    "O siluetă mică, stând în picioare, văzută din față, ținând în dreapta un toiag înalt, de ton mediu.",
+    "O mică căciulă de ton mediu stă pe cap, cu o dungă închisă la culoare sub ea.",
+    "Chipul are o pată închisă la culoare în partea stângă și o bărbie închisă la culoare.",
+    "Un braț al corpului de ton mediu coboară în stânga.",
+    "Celălalt se întinde drept până la toiag, care se ridică de la înălțimea capului aproape până la pământ.",
+    "Picioare închise la culoare se desfac în interiorul unui tiv deschis la culoare, care se lărgește jos."
+  ],
+  "Warlock 2": [
+    "O siluetă mică, stând în picioare, văzută din față, ținând în dreapta un toiag înalt, de ton mediu.",
+    "Pălăria are un vârf lat și plat deasupra unei calote mai înguste.",
+    "Sub ea chipul este închis la culoare.",
+    "Un braț al corpului de ton mediu coboară în stânga, iar un mic pătrat strălucitor luminează la mâna lui.",
+    "Celălalt se întinde drept până la toiag, care are un vârf strălucitor și ajunge aproape până la pământ.",
+    "Picioare închise la culoare se desfac în interiorul unui tiv deschis la culoare, care se lărgește jos."
+  ],
+  "Warlock 3": [
+    "O siluetă mică, stând în picioare, văzută din față, ținând în dreapta un toiag înalt.",
+    "Un arc strălucitor și palid se curbează deasupra capului de ton mediu, cu cele două laturi ale lui coborând de-a lungul capului.",
+    "Chipul și bărbia de dedesubt sunt închise la culoare.",
+    "Un braț al corpului coboară în stânga și ține o mică scânteie strălucitoare, trei pătrate palide așezate în zigzag.",
+    "Celălalt se întinde drept până la toiag, care este strălucitor la capătul de sus și de ton mediu dedesubt.",
+    "Picioare închise la culoare se desfac în interiorul unui tiv deschis la culoare, jos."
+  ],
+  "Warlord 1": [
+    "Un călăreț pe un animal cu patru picioare care galopează, cu fața spre dreapta.",
+    "Călărețul, spre spate, are o căciulă plată, foarte închisă la culoare, pe un cap de ton mediu.",
+    "Un braț se ridică spre stânga sus, iar un picior închis la culoare atârnă în jos.",
+    "Corpul animalului, de ton mediu, este lung și orizontal.",
+    "Capul lui se ridică în dreapta sus, cu margini închise la culoare în față și în spate și o ureche deschisă la culoare deasupra.",
+    "O coadă palidă coboară oblic spre stânga jos.",
+    "Patru picioare închise la culoare se desfac dedesubt."
+  ],
+  "Warlord 2": [
+    "Un călăreț pe un animal cu patru picioare care galopează, cu fața spre dreapta.",
+    "Călărețul, spre spate, are o căciulă ascuțită, foarte închisă la culoare, pe un cap de ton mediu.",
+    "O dungă foarte închisă la culoare merge de la chip în jos, peste piept.",
+    "Un braț se ridică spre stânga sus, iar un picior închis la culoare atârnă în jos.",
+    "Corpul animalului este lung și orizontal.",
+    "Capul lui, în dreapta sus, este închis la culoare, cu o ureche deschisă la culoare și un bot de ton mediu.",
+    "O coadă palidă coboară oblic spre stânga jos.",
+    "Patru picioare închise la culoare se desfac dedesubt."
+  ],
+  "Warlord 3": [
+    "Un călăreț pe un animal cu patru picioare care galopează, cu fața spre dreapta.",
+    "Călărețul, spre spate, poartă o căciulă ascuțită, foarte închisă la culoare, care acoperă partea stângă a capului și lasă un chip deschis la culoare.",
+    "Un braț foarte închis la culoare se ridică spre stânga sus, iar un picior închis la culoare atârnă în jos.",
+    "Corpul animalului este lung și orizontal.",
+    "Capul lui, în dreapta sus, este închis la culoare, cu o ureche deschisă la culoare și un bot de ton mediu.",
+    "O coadă palidă coboară oblic spre stânga jos.",
+    "Patru picioare închise la culoare se desfac dedesubt."
+  ],
+  "Warlord 4": [
+    "Un călăreț pe un animal cu patru picioare care galopează, cu fața spre dreapta.",
+    "Călărețul, spre spate, poartă un coif foarte închis la culoare, cu o creastă scurtă, ale cărui laturi încadrează un mic chip deschis la culoare.",
+    "Un braț foarte închis la culoare este îndoit, cu antebrațul ridicat drept în sus, iar un picior închis la culoare atârnă în jos.",
+    "Corpul animalului este lung și orizontal.",
+    "Capul lui, în dreapta sus, este închis la culoare, cu o margine de ton deschis de-a lungul părții de sus și din față.",
+    "O coadă palidă coboară oblic spre stânga jos.",
+    "Patru picioare închise la culoare se desfac dedesubt."
+  ],
+  "Warper 1": [
+    "O siluetă subțire, stând în picioare, văzută din față, cu o pălărie închisă la culoare, umeri largi și închiși la culoare și un corp lung.",
+    "Pălăria are o calotă scurtă și pătrată și boruri late.",
+    "Sub ea se află un chip deschis la culoare, cu o dungă închisă la culoare peste bărbie.",
+    "Umeri largi și închiși la culoare se întind de ambele părți ale unui piept de ton mediu.",
+    "Un braț scurt și închis la culoare atârnă sub fiecare umăr, iar o mică mână închisă la culoare se află mai în afară, la fiecare margine.",
+    "O coloană simplă, de ton mediu, merge de la piept până jos, fără picioare separate."
+  ],
+  "Warper 2": [
+    "O siluetă subțire, stând în picioare, văzută din față, cu o pălărie înaltă și închisă la culoare, umeri largi și închiși la culoare și un corp lung.",
+    "Pălăria are o calotă înaltă și pătrată și boruri late.",
+    "Sub ea se află un chip deschis la culoare, cu o dungă închisă la culoare peste bărbie.",
+    "Umeri largi și închiși la culoare se întind de ambele părți ale unui piept de ton mediu.",
+    "Un braț scurt și închis la culoare atârnă sub fiecare umăr, iar o mână lungă și închisă la culoare atârnă mai în afară, la fiecare margine.",
+    "O coloană simplă, de ton mediu, merge de la piept până jos, fără picioare separate."
+  ],
+  "Warper 3": [
+    "O siluetă subțire, stând în picioare, văzută din față, cu o pălărie foarte înaltă și închisă la culoare, umeri largi și închiși la culoare și un corp lung.",
+    "Pălăria are o calotă foarte înaltă și pătrată și boruri late.",
+    "Sub ea se află un chip deschis la culoare, cu o dungă închisă la culoare peste bărbie.",
+    "Umerii se întind în jurul unui piept mic, de ton mediu, iar o dungă închisă la culoare trece peste talie.",
+    "Un braț scurt și închis la culoare atârnă sub fiecare umăr, iar o mână lungă și închisă la culoare atârnă mai în afară, la fiecare margine.",
+    "O coloană simplă, de ton mediu, merge de la talie până jos."
+  ],
+  "WarperMinnion 1": [
+    "O creatură scundă, lată și închisă la culoare, văzută din față, cu brațe subțiri și două picioare scurte.",
+    "Corpul ei urcă în trepte pe ambele laturi până la un vârf plat.",
+    "La mijlocul corpului se află un mic pătrat în carouri, în tonuri deschise și medii.",
+    "Brațe subțiri coboară oblic de pe laturile corpului până la câte o mică mână închisă la culoare, la fiecare margine din depărtare.",
+    "O fâșie închisă la culoare trece sub pătratul în carouri, iar dedesubt stau depărtate două picioare scurte și închise la culoare."
+  ],
+  "WarperMinnion 2": [
+    "O creatură mică și închisă la culoare, cu un corp înalt și pătrat și picioare scurte, văzută din față.",
+    "O fâșie îngustă și închisă la culoare trece peste partea de sus a corpului.",
+    "Partea din față a corpului este un pătrat mare, simplu și deschis la culoare, cu laturile închise la culoare.",
+    "Un braț foarte închis la culoare iese din fiecare latură, aproape de partea de jos a corpului, cu o mică mână închisă la culoare dedesubt și dincolo de el.",
+    "O fâșie închisă la culoare trece sub pătratul deschis la culoare, iar dedesubt stau depărtate două picioare închise la culoare."
+  ],
+  "WarperMinnion 3": [
+    "O creatură scundă și lată, văzută din față, cu brațe și două picioare scurte.",
+    "Corpul ei închis la culoare urcă în trepte pe ambele laturi până la un vârf plat și îngust.",
+    "Mijlocul corpului este deschis la culoare, străbătut de o linie frântă, foarte închisă la culoare, care coboară de sus și apoi se întoarce spre dreapta.",
+    "Brațe închise la culoare coboară oblic pe fiecare parte până la câte o mică mână închisă la culoare, la fiecare margine din depărtare.",
+    "Sub corp stau depărtate două picioare scurte și închise la culoare."
+  ],
+  "Wizard 1": [
+    "O siluetă mică într-o robă, sub o pălărie mare și strâmbă, cu un toiag scurt în dreapta.",
+    "Pălăria de ton mediu se îndoaie, cu vârful spre stânga sus și cu un al doilea vârf scurt în dreapta ei.",
+    "Borul ei se întinde spre stânga.",
+    "Sub bor se află un chip închis la culoare, cu o barbă de ton mediu dedesubt.",
+    "Roba închisă la culoare are brațe închise la culoare atârnând pe ambele laturi și un tiv palid, despicat de cute închise la culoare.",
+    "Deasupra mâinii drepte se ridică o vergea scurtă, cu un vârf strălucitor."
+  ],
+  "Wizard 2": [
+    "O siluetă mică într-o robă, sub o pălărie mare și strâmbă, cu un toiag lung în dreapta.",
+    "Pălăria de ton mediu se îndoaie, cu vârful spre stânga sus și cu un al doilea vârf scurt în dreapta ei.",
+    "Sub bor se află un chip lat și închis la culoare, cu o barbă de ton mediu dedesubt.",
+    "Roba închisă la culoare are umeri mai deschiși, brațe închise la culoare atârnând pe ambele laturi și un tiv palid, despicat de cute închise la culoare.",
+    "Lângă mâna dreaptă stă un toiag lung, cu un vârf strălucitor, care ajunge până la pământ."
+  ],
+  "Wizard 3": [
+    "O siluetă mică într-o robă, sub o pălărie înaltă și strâmbă, cu un toiag lung în dreapta.",
+    "Pălăria de ton mediu se îndoaie în trepte, cu vârful ajungând în colțul din stânga sus și cu un al doilea vârf în dreapta ei.",
+    "Sub bor se află un chip lat și închis la culoare, cu o barbă de ton mediu dedesubt.",
+    "Roba închisă la culoare are umeri palizi, brațe închise la culoare pe ambele laturi și un tiv palid, despicat de cute închise la culoare.",
+    "Un toiag lung stă lângă mâna dreaptă, cu o stea palidă cu patru colțuri în vârf, având centrul strălucitor."
+  ]
+}

@@ -1,0 +1,572 @@
+{
+  "Admiral": [
+    "O pălărie largă, bej, cu boruri lungi și plate și cu un vârf ascuțit.",
+    "O linie subțire și curbată face un arc peste vârf.",
+    "Stă pe o insignă maro închis, cu opt laturi și margine de culoarea cuprului."
+  ],
+  "Aggressive": [
+    "Două arme albastru pal, încrucișate în formă de X.",
+    "Cea care urcă spre dreapta sus are capul lat.",
+    "Stau pe o insignă albastru oțel, cu opt laturi și margine albastru pal."
+  ],
+  "Agile": [
+    "Doi cevroni magenta aprins, orientați spre dreapta, unul în spatele celuilalt.",
+    "Trei pătrățele mici și goale se află în jurul lor.",
+    "Insigna este mov închis, cu opt laturi și margine magenta."
+  ],
+  "Agricultural": [
+    "O săgeată cyan îndreptată drept în sus, care iese din trei rânduri de blocuri plate așezate pe o linie lungă de bază.",
+    "Insigna este verde-albăstrui foarte închis, cu opt laturi."
+  ],
+  "Ambitious": [
+    "Un deal gri-verzui pal, lat la bază, cu un mic bloc ridicat în vârf.",
+    "Mici romburi punctate se află în jurul lui.",
+    "Insigna este gri-verzui închis, cu patru lobi rotunjiți."
+  ],
+  "Arcane": [
+    "O siluetă albastru aprins, într-o robă lungă, cu capul rotund și brațele larg desfăcute.",
+    "Raze subțiri țâșnesc din corpul ei în toate direcțiile.",
+    "Insigna este bleumarin închis, cu opt laturi."
+  ],
+  "Armored": [
+    "O cască rotunjită, de culoarea cuprului, cu o grilă de bare verticale pe partea din față.",
+    "O dungă luminoasă bej coboară pe partea ei stângă.",
+    "Stă pe o insignă maro închis, cu opt laturi și margine de culoarea cuprului."
+  ],
+  "Authoritarian": [
+    "Un romb roz, înconjurat de puncte mici, în stânga sus.",
+    "Mai jos și spre dreapta, două linii roz subțiri se încrucișează în unghi drept.",
+    "Insigna este prună închis, cu opt laturi."
+  ],
+  "Ballisteer": [
+    "Un stâlp drept, gri mat, cu vârful rotunjit și cu piciorul lățit.",
+    "Stă pe două bare plate.",
+    "Insigna este gri cărbune, cu opt laturi, iar simbolul de pe ea abia se vede."
+  ],
+  "Banisher": [
+    "Un X mare, roz.",
+    "Mici romburi roz sunt împrăștiate în jurul lui.",
+    "Insigna este prună închis, cu opt laturi."
+  ],
+  "Benevolent": [
+    "Două păsări cyan stau față în față, cu aripile ridicate, fiecare pe câte o stinghie scurtă.",
+    "Deasupra lor se află o inimioară și o bară plată.",
+    "Insigna este verde-albăstrui foarte închis, cu opt laturi."
+  ],
+  "Blighted": [
+    "Cinci pătrate goale, roșu aprins, de mărimi diferite, împrăștiate din stânga sus spre dreapta jos.",
+    "Insigna este roșu-brun închis, cu opt laturi."
+  ],
+  "Brewer": [
+    "Un ceaun lat, gri mat, cu o lopățică lungă pusă în diagonală peste gura lui.",
+    "Două cruciulițe mici plutesc deasupra.",
+    "Insigna este gri cărbune, cu opt laturi, iar simbolul de pe ea abia se vede."
+  ],
+  "Brutal": [
+    "Ceea ce pare un pumn strâns, magenta aprins, cu degetele îndoite în stânga jos.",
+    "Doi spini ascuțiți se ridică din el, unul spre stânga sus și unul spre dreapta sus.",
+    "Insigna este mov închis, cu opt laturi și margine magenta."
+  ],
+  "Butcher": [
+    "O rună roșu aprins, cu muchii drepte.",
+    "Trei bare pornesc spre dreapta dintr-o linie verticală înaltă, iar cele două de sus se îndoaie în jos la capete.",
+    "Insigna este roșu-brun închis, cu opt laturi."
+  ],
+  "Castellan": [
+    "Un castel albastru pal, cu un turn ascuțit la mijloc și ziduri late de fiecare parte.",
+    "La baza lui se deschide o ușă arcuită.",
+    "Insigna este gri-albastru închis, cu opt laturi."
+  ],
+  "Cold": [
+    "Dungi albastru pal, răsucite, rupte și zdrențuite, care taie fața insignei în diagonală.",
+    "Insigna este albastru oțel, cu opt laturi și margine albastru pal."
+  ],
+  "Cultist": [
+    "O rună roșu aprins, din linii drepte suprapuse, cu o căsuță mică deschisă sus și o bară lată jos.",
+    "Insigna este roșu-brun închis, cu opt laturi."
+  ],
+  "Defensive": [
+    "Ceea ce pare un scut rotund, albastru pal, cu un inel întunecat în centru.",
+    "Țepi zimțați stau de-a lungul marginii de sus.",
+    "Insigna este albastru oțel, cu opt laturi și margine albastru pal."
+  ],
+  "Destructive": [
+    "Ceea ce pare un fulger roz aprins, cu margini zimțate, care face zigzag în formă de Z.",
+    "Două pătrățele mici și goale se află lângă el.",
+    "Insigna este mov închis, cu opt laturi și margine magenta."
+  ],
+  "Diabolical": [
+    "Un inel pătrat roșu aprins, cu un pătrățel în centru.",
+    "Două linii verticale se ridică din partea lui de sus, unite la bază.",
+    "Insigna este roșu-brun închis, cu opt laturi."
+  ],
+  "Draculian": [
+    "O rună roșu aprins: o căsuță deschisă sus, cu un zigzag înăuntru.",
+    "Trei linii se ridică deasupra ei, iar două liniuțe scurte atârnă dedesubt.",
+    "Insigna este roșu-brun închis, cu opt laturi."
+  ],
+  "Ecofriendly": [
+    "O spirală verde deschis, deasupra unui arc lat și curbat.",
+    "Rânduri de liniuțe verzi, scurte și drepte, umplu spațiul de dedesubt.",
+    "Insigna este verde măsliniu, cu opt laturi."
+  ],
+  "Eldritch": [
+    "Pete neregulate, albastru aprins, împrăștiate din stânga sus spre dreapta jos.",
+    "Marginile lor sunt zdrențuite.",
+    "Insigna este bleumarin închis, cu opt laturi."
+  ],
+  "Electric": [
+    "O dungă albastru aprins, zimțată și ramificată, de sus până jos.",
+    "Mici scântei se împrăștie în jurul ei.",
+    "Insigna este bleumarin închis, cu opt laturi."
+  ],
+  "Elevated": [
+    "O formă albastru pal care se ridică dintr-o bază plată și curbată și se termină cu două vârfuri înalte, răsucite.",
+    "Mici liniuțe plate ies în fiecare parte.",
+    "Insigna este gri-albastru închis, cu opt laturi."
+  ],
+  "Elven": [
+    "O arcadă ascuțită, verde deschis, pe două picioare înalte.",
+    "Mici noduri de frunze se află în colțurile ei de sus.",
+    "Insigna este verde măsliniu, cu opt laturi."
+  ],
+  "EmptyPerk": [
+    "Un semn de întrebare albastru-cenușiu șters.",
+    "Stă pe o insignă aproape neagră, cu opt laturi și margine gri."
+  ],
+  "Entrepreneur": [
+    "O monedă albastru pal, cu opt laturi și cu o margine groasă.",
+    "O cruce în diagonală marchează fața ei.",
+    "Insigna este gri-albastru închis, cu opt laturi."
+  ],
+  "Exiler": [
+    "Pătrate roz aprins, așezate în formă de X, cu un mic inel gol în centru.",
+    "Insigna este mov închis, cu opt laturi și margine magenta."
+  ],
+  "Expander": [
+    "O formă rotunjită roz, cu o gaură de cheie întunecată în centru, în interiorul unui cadru cu opt laturi.",
+    "Mici săgeți arată spre stânga și spre dreapta, iar romburi minuscule o înconjoară.",
+    "Insigna este prună închis, cu opt laturi."
+  ],
+  "Expansionism": [
+    "Un steag albastru pal, pe un par subțire, cu steagul îndreptat spre dreapta.",
+    "Parul stă pe o bază scurtă și plată.",
+    "Insigna este gri-albastru închis, cu opt laturi."
+  ],
+  "Explosive": [
+    "Un ceaun rotunjit, roșu aprins, cu un pătrat gol în centru și un capac deasupra.",
+    "Trei pătrățele mici și goale formează un arc peste vârf.",
+    "Insigna este roșu-brun închis, cu opt laturi."
+  ],
+  "Farsighted": [
+    "O formă cyan cu cârlig în stânga și un arc curbat, străbătut de linii scurte, în dreapta.",
+    "Amândouă stau pe două linii plate.",
+    "Insigna este verde-albăstrui foarte închis, cu opt laturi."
+  ],
+  "Fixer": [
+    "O formă portocalie și galbenă, făcută din coaste oblice.",
+    "În partea de sus se desparte în două vârfuri rotunjite, iar jos are două picioare scurte.",
+    "Insigna este auriu închis, cu opt laturi."
+  ],
+  "Fortifier": [
+    "Un turn de castel albastru pal, cu vârful crenelat.",
+    "Două ferestre mici și întunecate se află pe fața lui, iar la bază se deschide o ușă arcuită.",
+    "Insigna este gri-albastru închis, cu opt laturi."
+  ],
+  "Gardener": [
+    "Multe lăstari mici, verde deschis, împrăștiați pe toată fața insignei, mai deși spre partea de jos.",
+    "Insigna este verde măsliniu, cu opt laturi."
+  ],
+  "Goon": [
+    "O față portocalie și galbenă, rânjind, cu sprâncene oblice și furioase.",
+    "O gură largă, plină de dinți, se întinde pe jumătatea ei de jos.",
+    "Insigna este auriu închis, cu opt laturi."
+  ],
+  "Healer": [
+    "Un copac verde deschis, cu coroana pătrățoasă și rotunjită.",
+    "Trunchiul lui scurt se desparte jos în rădăcini răsfirate.",
+    "Insigna este verde măsliniu, cu opt laturi."
+  ],
+  "Heir": [
+    "O coroană portocalie și galbenă, cu un vârf înalt în centru.",
+    "Dedesubt se află un pătrățel și un semn în formă de ochi.",
+    "Insigna este auriu închis, cu opt laturi."
+  ],
+  "Holy": [
+    "O siluetă mică, albastru pal, cu capul rotund și brațele desfăcute.",
+    "În spatele capului se ridică un inel cu raze scurte.",
+    "Insigna este gri-albastru închis, cu opt laturi."
+  ],
+  "Horologist": [
+    "O bifă roz aprins în centru.",
+    "Mici semne roz formează un inel în jurul ei.",
+    "Insigna este mov închis, cu opt laturi și margine magenta."
+  ],
+  "Hunter": [
+    "Un rând de cinci bare scurte și verticale, gri, deasupra a trei linii lungi și plate.",
+    "Insigna este gri cărbune, cu opt laturi, iar simbolul de pe ea abia se vede."
+  ],
+  "Hurler": [
+    "Trei pietre rotunjite, gri, de mărimi diferite.",
+    "Una mică se află sus, un oval mare în dreapta și una mijlocie în stânga jos.",
+    "Insigna este gri cărbune, cu opt laturi."
+  ],
+  "Immigrant": [
+    "O secure albastru pal, cu un fier lat și curbat în stânga sus.",
+    "Mânerul ei coboară spre dreapta jos.",
+    "Insigna este albastru oțel, cu opt laturi și margine albastru pal."
+  ],
+  "Impervious": [
+    "Trei plăci drepte, gri, cea mai înaltă în stânga și cea mai scurtă în dreapta.",
+    "Stau într-un colț în formă de L.",
+    "Insigna este gri cărbune, cu opt laturi."
+  ],
+  "Incendiary": [
+    "O flacără gri, cu câteva vârfuri ascuțite care se ridică dintr-o bază rotunjită.",
+    "Insigna este gri cărbune, cu opt laturi, iar simbolul de pe ea abia se vede."
+  ],
+  "Ingenious": [
+    "Patru panouri albastru pal, doar cu contur, așezate două câte două.",
+    "Panoul din stânga sus conține o bifă, iar cel din dreapta sus are un colț tăiat.",
+    "Insigna este gri-albastru închis, cu opt laturi."
+  ],
+  "Innovator": [
+    "Un bec bej și de culoarea cuprului, cu un filament întunecat înăuntru.",
+    "Dedesubt are o bază scurtă, cu striuri, iar linii curbe îi încadrează laturile.",
+    "Stă pe o insignă maro închis, cu opt laturi și margine de culoarea cuprului."
+  ],
+  "Invoker": [
+    "O formă zimțată, magenta aprins, ruptă în blocuri, mai lată jos decât sus.",
+    "Insigna este mov închis, cu opt laturi și margine magenta."
+  ],
+  "Jurassic": [
+    "O formă zdrențuită, albastru pal, din benzi orizontale rupte, mai lată decât înaltă.",
+    "Insigna este albastru oțel, cu opt laturi și margine albastru pal."
+  ],
+  "Khan": [
+    "Ceea ce pare un cap de cal albastru pal, cu fața spre stânga.",
+    "Urechile îi stau ridicate în vârf, iar gâtul coboară curbat spre dreapta jos.",
+    "Insigna este albastru oțel, cu opt laturi și margine albastru pal."
+  ],
+  "Leader": [
+    "Un steag albastru pal, atârnat de un par înalt.",
+    "O formă rotunjită, mai mică, se află în dreapta jos a parului.",
+    "Insigna este albastru oțel, cu opt laturi și margine albastru pal."
+  ],
+  "Leftist": [
+    "Un con roz care se lărgește de la stânga la dreapta și se termină cu o bară înaltă, verticală.",
+    "Puncte mici roz îl înconjoară.",
+    "Insigna este prună închis, cu opt laturi."
+  ],
+  "Lucky": [
+    "O cutie albastru pal, doar cu contur, cu un mic zăvor pe partea din față.",
+    "Deasupra ei se află un bloc mai lat, iar deasupra acestuia un triunghi cu vârful în jos.",
+    "Insigna este gri-albastru închis, cu opt laturi."
+  ],
+  "Lunatic": [
+    "Un contur de romb roz, cu o formă rotunjită în centru, marcată de o curbă întunecată.",
+    "Romburi minuscule se află lângă colțurile lui.",
+    "Insigna este prună închis, cu opt laturi."
+  ],
+  "Mad": [
+    "O creatură bej și de culoarea cuprului, care stă dreaptă pe o bază plată, cu capul dat pe spate.",
+    "Linii scurte pornesc de la cap spre dreapta.",
+    "Stă pe o insignă maro închis, cu opt laturi și margine de culoarea cuprului."
+  ],
+  "Manipulative": [
+    "O formă arcuită, magenta aprins, cu picături lungi care atârnă de marginea ei de jos.",
+    "Două găuri întunecate se află lângă partea ei stângă.",
+    "Insigna este mov închis, cu opt laturi și margine magenta."
+  ],
+  "Martyr": [
+    "O siluetă roșu aprins în formă de T, cu un cap pătrat deasupra și o bază plată dedesubt.",
+    "Mici puncte roșii se află lângă brațele ei.",
+    "Insigna este roșu-brun închis, cu opt laturi."
+  ],
+  "Mauler": [
+    "Un romb cyan din dungi orizontale, cu o bandă verde aprins peste mijloc.",
+    "Insigna este verde-albăstrui foarte închis, cu opt laturi."
+  ],
+  "Moderate": [
+    "Ceea ce pare o balanță roz, înclinată.",
+    "Stâlpul ei stă pe un deal scund, iar brațul se înclină în sus spre dreapta.",
+    "Sub fiecare capăt atârnă un taler plat, cel din stânga mai jos.",
+    "Insigna este prună închis, cu opt laturi."
+  ],
+  "MultiplayerAuthoritarian": [
+    "Un romb gri-verzui pal în stânga sus.",
+    "Mai jos și spre dreapta, două linii se încrucișează în unghi drept.",
+    "Insigna este gri-verzui închis, cu patru lobi rotunjiți."
+  ],
+  "MultiplayerExpander": [
+    "O formă rotunjită, gri-verzui pal, cu o gaură de cheie întunecată în centru, în interiorul unui cadru cu opt laturi.",
+    "Insigna este gri-verzui închis, cu patru lobi rotunjiți."
+  ],
+  "MultiplayerHardy": [
+    "O cutie gri-verzui pal, cu o bandă întunecată peste mijloc și un bloc ridicat deasupra.",
+    "Insigna este gri-verzui închis, cu patru lobi rotunjiți."
+  ],
+  "MultiplayerLeftist": [
+    "Un con gri-verzui pal care se lărgește de la stânga la dreapta și se termină cu o bară înaltă, verticală.",
+    "Insigna este gri-verzui închis, cu patru lobi rotunjiți."
+  ],
+  "MultiplayerModerate": [
+    "Ceea ce pare o balanță gri-verzui pal, înclinată.",
+    "Stâlpul ei stă pe un deal scund, iar brațul se înclină în sus spre dreapta.",
+    "Sub fiecare capăt atârnă un taler.",
+    "Insigna este gri-verzui închis, cu patru lobi rotunjiți."
+  ],
+  "MultiplayerVerticalist": [
+    "Un romb gri-verzui pal, tăiat la mijloc de un gol.",
+    "Jumătatea de sus are vârful în sus, iar cea de jos are vârful în jos.",
+    "Insigna este gri-verzui închis, cu patru lobi rotunjiți."
+  ],
+  "Mystic": [
+    "Un târnăcop albastru aprins, în diagonală, de la stânga jos spre dreapta sus.",
+    "Linii ondulate se răsucesc în jurul capului lui.",
+    "Insigna este bleumarin închis, cu opt laturi."
+  ],
+  "Nationalist": [
+    "Un dreptunghi roz, cu un contur de romb întunecat în centru și un punct aprins înăuntru.",
+    "Mici cruciulițe roz îl înconjoară.",
+    "Insigna este prună închis, cu opt laturi."
+  ],
+  "Nurturer": [
+    "O formă rotunjită, albastru pal, cu un inel punctat în centru.",
+    "Picături atârnă de marginea ei din stânga jos.",
+    "Insigna este gri-albastru închis, cu opt laturi."
+  ],
+  "Oligarch": [
+    "O siluetă mare, portocalie, cu brațele ridicate sus.",
+    "Șase siluete mici, făcute din linii, stau dedesubt, în două rânduri.",
+    "Insigna este auriu închis, cu opt laturi."
+  ],
+  "Opportunist": [
+    "O față bej și de culoarea cuprului, încadrată de păr lung și drept.",
+    "Are ochii întunecați și îngustați și gura dreaptă.",
+    "Stă pe o insignă maro închis, cu opt laturi și margine de culoarea cuprului."
+  ],
+  "Pagan": [
+    "O mână ridicată, roșu aprins, cu patru degete desfăcute.",
+    "O despicătură întunecată îi traversează palma, iar un punct mic se află în dreapta ei.",
+    "Insigna este roșu-brun închis, cu opt laturi."
+  ],
+  "Patron": [
+    "Două mâini portocalii, făcute căuș în jurul unei monede rotunde, marcate cu un S.",
+    "Insigna este auriu închis, cu opt laturi."
+  ],
+  "Peddler": [
+    "Un glob rotund, portocaliu și galben, cu semne întunecate pe el.",
+    "Stă pe un suport scurt, cu talpa plată.",
+    "Insigna este auriu închis, cu opt laturi."
+  ],
+  "Persistent": [
+    "O buclă pătrată albastru pal, trasă dintr-o singură linie.",
+    "Se termină cu un vârf de săgeată îndreptat spre dreapta, în colțul din dreapta jos.",
+    "Insigna este gri-albastru închis, cu opt laturi."
+  ],
+  "Physicist": [
+    "O pereche de ochelari de protecție magenta aprins, cu două lentile pătrate.",
+    "O curea face un arc peste partea de sus.",
+    "Insigna este mov închis, cu opt laturi și margine magenta."
+  ],
+  "Planner": [
+    "O monedă portocalie, doar cu contur, marcată cu un S.",
+    "Se sprijină pe două ovaluri plate.",
+    "Insigna este auriu închis, cu opt laturi."
+  ],
+  "Politician": [
+    "O siluetă mică, albastru pal, cu capul rotund, care stă în spatele unui pupitru.",
+    "Pupitrul se sprijină pe o bază lată și plată.",
+    "Insigna este gri-albastru închis, cu opt laturi."
+  ],
+  "Pollinator": [
+    "Trei siluete mici, verde deschis, cu capetele rotunde și picioarele scurte.",
+    "Cea din stânga jos este cea mai mare.",
+    "Insigna este verde măsliniu, cu opt laturi."
+  ],
+  "Prodigious": [
+    "Un castron puțin adânc, albastru pal, pe o bază plată.",
+    "Dungi subțiri și verticale se ridică din el.",
+    "Insigna este gri-albastru închis, cu opt laturi."
+  ],
+  "Progressive": [
+    "Trei triunghiuri bej și de culoarea cuprului, așezate unul peste altul, toate cu vârful în sus.",
+    "Insigna este maro închis, cu opt laturi și margine de culoarea cuprului."
+  ],
+  "Protector": [
+    "Un scut cyan, cu două vârfuri pe marginea de sus.",
+    "Dungi traversează partea lui de jos.",
+    "Insigna este verde-albăstrui foarte închis, cu opt laturi."
+  ],
+  "Quick": [
+    "Două forme rotunjite, albastru pal, înclinate în sus spre dreapta.",
+    "Fiecare lasă în urma ei, în stânga, dungi scurte.",
+    "Insigna este gri-albastru închis, cu opt laturi."
+  ],
+  "Ranger": [
+    "O siluetă mică, bej și de culoarea cuprului, cu glugă ascuțită, care stă cu picioarele depărtate.",
+    "Brațele ei se întind ca să țină o bară lungă pusă peste corp.",
+    "Stă pe o insignă maro închis, cu opt laturi și margine de culoarea cuprului."
+  ],
+  "Rebellious": [
+    "Două lame curbate, albastru pal, încrucișate în formă de X, cu mânerele jos.",
+    "Insigna este albastru oțel, cu opt laturi și margine albastru pal."
+  ],
+  "Recruiter": [
+    "O formă cyan cu cârlig și o lamă scurtă se întâlnesc într-un V.",
+    "Dedesubt se află o bază mică, din bare.",
+    "Insigna este verde-albăstrui foarte închis, cu opt laturi."
+  ],
+  "Reptilian": [
+    "Un cap albastru pal, cu fața spre stânga, cu vârful ascuțit și cu semne întunecate pentru ochi.",
+    "Mici pete se înșiră pe partea lui dreaptă.",
+    "Insigna este albastru oțel, cu opt laturi și margine albastru pal."
+  ],
+  "Resilient": [
+    "Un pocal albastru pal, cu marginea zimțată.",
+    "Stă pe un picior scurt și pe o talpă lată.",
+    "Insigna este gri-albastru închis, cu opt laturi."
+  ],
+  "Ruthless": [
+    "Fragmente zimțate, albastru aprins, răspândite de sus până jos și despărțite de goluri întunecate.",
+    "Insigna este bleumarin închis, cu opt laturi."
+  ],
+  "Scavenger": [
+    "Două blocuri de cărămidă albastru pal, cel din stânga mai înalt.",
+    "Țepi neregulați și drepți se ridică de-a lungul vârfurilor lor.",
+    "Insigna este gri-albastru închis, cu opt laturi."
+  ],
+  "Scholar": [
+    "O formă albastru aprins, lată și zdrențuită sus, care se îngustează jos într-un vârf lung.",
+    "Insigna este bleumarin închis, cu opt laturi."
+  ],
+  "Scientific": [
+    "Ceea ce pare un șoarece bej și de culoarea cuprului, cu fața spre dreapta, cu două urechi rotunjite.",
+    "Corpul i se întinde spre stânga și se termină cu o coadă subțire.",
+    "Stă pe o insignă maro închis, cu opt laturi și margine de culoarea cuprului."
+  ],
+  "Scrollmaster": [
+    "Un sul desfăcut, albastru aprins, cu marginile răsucite.",
+    "Rânduri întunecate de scris acoperă fața lui.",
+    "Insigna este bleumarin închis, cu opt laturi."
+  ],
+  "Seasoned": [
+    "Două triunghiuri roz, unul peste altul, fiecare cu vârful în sus și sprijinit pe o bară plată.",
+    "Romburi mici le înconjoară.",
+    "Insigna este prună închis, cu opt laturi."
+  ],
+  "Seer": [
+    "O pată albastru aprins, înclinată de la stânga sus spre dreapta jos.",
+    "Dungi subțiri se lasă din marginea ei de jos.",
+    "Insigna este bleumarin închis, cu opt laturi."
+  ],
+  "Sentinel": [
+    "Un oval cyan, înconjurat de linii subțiri.",
+    "O săgeată îndreptată spre dreapta se află în el.",
+    "Insigna este verde-albăstrui foarte închis, cu opt laturi."
+  ],
+  "Smuggler": [
+    "O siluetă portocalie și galbenă, cu pălărie cu boruri largi și cu palton lung.",
+    "Stă în spatele unui scut mic, marcat cu două litere T.",
+    "Insigna este auriu închis, cu opt laturi."
+  ],
+  "Sorcerous": [
+    "Linii curbe, albastru aprins, răsucite într-un inel.",
+    "O formă ascuțită se află sus, în centru.",
+    "Insigna este bleumarin închis, cu opt laturi."
+  ],
+  "Spreader": [
+    "Dungi și pete neregulate, verde deschis, în poziție verticală.",
+    "Un rând de puncte mici se întinde de-a lungul părții de jos.",
+    "Insigna este verde măsliniu, cu opt laturi."
+  ],
+  "Stubborn": [
+    "Trei puncte cyan, în formă de triunghi, în stânga.",
+    "O cifră 3 pătrățoasă stă în dreapta lor.",
+    "Insigna este verde-albăstrui foarte închis, cu opt laturi."
+  ],
+  "Sturdy": [
+    "Un zid de cărămizi gri, în rânduri decalate.",
+    "Insigna este gri cărbune, cu opt laturi, iar simbolul de pe ea abia se vede."
+  ],
+  "Summoner": [
+    "Un cadru pătrat, roșu aprins, cu două pătrățele goale înăuntru.",
+    "Picături curg din marginea lui de jos.",
+    "Insigna este roșu-brun închis, cu opt laturi."
+  ],
+  "Swift": [
+    "O formă rotundă, albastru pal, în centru, cu un cârlig întunecat înăuntru.",
+    "Arcuri curbe și rupte o înconjoară.",
+    "Insigna este gri-albastru închis, cu opt laturi."
+  ],
+  "Tactician": [
+    "Inele gri în jurul unei spirale mici din centru.",
+    "Inelele de la exterior sunt rupte în arcuri.",
+    "Insigna este gri cărbune, cu opt laturi, iar simbolul de pe ea abia se vede."
+  ],
+  "Tamer": [
+    "Pete verde deschis, răspândite în jurul unui inel mic din centru.",
+    "Marginile lor sunt zdrențuite.",
+    "Insigna este verde măsliniu, cu opt laturi."
+  ],
+  "Tenacious": [
+    "Forme verde deschis, din blocuri, în două rânduri.",
+    "Un mic semn în formă de cupă se află în stânga sus.",
+    "Insigna este verde măsliniu, cu opt laturi."
+  ],
+  "Thorough": [
+    "Ceea ce pare un ciocan albastru pal, înclinat.",
+    "Capul lui merge pe sus, de la stânga sus spre dreapta, iar mânerul coboară oblic spre stânga jos.",
+    "Insigna este gri-albastru închis, cu opt laturi."
+  ],
+  "Toxic": [
+    "O broască verde deschis, văzută din față, cu corpul rotund acoperit de pete întunecate.",
+    "Doi ochi mari, în formă de inel, ies în afară din partea de sus a capului.",
+    "Insigna este verde măsliniu, cu opt laturi."
+  ],
+  "Trashy": [
+    "Un morman noduros, bej și de culoarea cuprului, cu câteva pete întunecate.",
+    "Mici fărâme sunt împrăștiate în jurul lui.",
+    "Insigna este maro închis, cu opt laturi și margine de culoarea cuprului."
+  ],
+  "Tycoon": [
+    "Ceea ce pare chipul unui om bogat: o pălărie galbenă, înclinată, pe boruri late, un monoclu pătrat sub ea și o mustață portocalie, răsucită.",
+    "Un baston subțire stă în dreapta lui.",
+    "Insigna este auriu închis, cu opt laturi."
+  ],
+  "Vain": [
+    "Un cadru oval, gri-verzui pal, care înconjoară o față cu ochii întunecați și gura deschisă.",
+    "Mici romburi punctate o înconjoară.",
+    "Insigna este gri-verzui închis, cu patru lobi rotunjiți."
+  ],
+  "Valiant": [
+    "Ceea ce pare o gheată cyan, în picioare, cu vârful spre stânga.",
+    "Linii scurte și orizontale se întind în dreapta ei și dedesubt.",
+    "Insigna este verde-albăstrui foarte închis, cu opt laturi."
+  ],
+  "Verticalist": [
+    "Un romb roz, tăiat la mijloc de un gol.",
+    "Jumătatea de sus are vârful în sus, iar cea de jos are vârful în jos, iar mici puncte îl înconjoară.",
+    "Insigna este prună închis, cu opt laturi."
+  ],
+  "Vigilant": [
+    "Un scut mare, rotunjit, gri-verzui pal, conturat cu puncte mai închise.",
+    "Mici romburi punctate se află în jurul lui.",
+    "Insigna este gri-verzui închis, cu patru lobi rotunjiți."
+  ],
+  "Warden": [
+    "Un turn gri, cu vârful crenelat, care stă pe o bază lată și plată.",
+    "Insigna este gri cărbune, cu opt laturi, iar simbolul de pe ea abia se vede."
+  ],
+  "Wise": [
+    "O formă rotunjită, magenta aprins, cu partea de sus arcuită.",
+    "În ea sunt tăiate mici găuri pătrate, două lângă partea de sus și două dedesubt.",
+    "Insigna este mov închis, cu opt laturi și margine magenta."
+  ],
+  "Wrathful": [
+    "O pasăre albastru pal, cu ambele aripi ridicate sus.",
+    "Stă pe o bază scurtă și plată.",
+    "Insigna este gri-albastru închis, cu opt laturi."
+  ]
+}
