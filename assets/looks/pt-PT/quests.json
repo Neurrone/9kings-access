@@ -1,0 +1,671 @@
+{
+  "Challenge_AgainstTheVoid": [
+    "Dois exércitos frente a frente numa areia laranja aberta, vistos de cima na diagonal.",
+    "No canto superior esquerdo ergue-se um palácio castanho escuro, com um telhado escalonado em forma de pirâmide, um parapeito branco a meio e uma torre redonda em cada canto.",
+    "À volta dele estão cerca de setenta pequenos soldados cor de areia, em fiadas soltas, muitos com escudos pretos.",
+    "Em baixo à direita, bem mais de cem pequenas criaturas verde-azuladas apinham-se em fiadas inclinadas.",
+    "Uma faixa de pavimento de riscas cor-de-rosa claro atravessa o canto superior esquerdo, e um monte de tubos castanhos, curtos e redondos, está no canto superior direito.",
+    "A luz é quente e alaranjada."
+  ],
+  "Challenge_Arboretum": [
+    "Uma grande grelha de terrenos em losango, num chão de calçada azul-acinzentada, vista de cima na diagonal e contornada por linhas brancas finas.",
+    "Em quase todos os terrenos, cerca de dezoito ao todo, cresce uma árvore sem folhas, com o tronco retorcido verde escuro.",
+    "Riscos branco-esverdeados brilham ao lado de algumas.",
+    "No terreno do meio está uma criatura verde escura, com uma cabeça redonda de lóbulos verdes brilhantes e raízes emaranhadas por baixo.",
+    "Ao longo do topo, relva verde-azulada escura sobe até grossos troncos azul-acinzentados, um deles cravejado de pequenas caveiras brancas.",
+    "Arbustos verdes e frondosos enchem os cantos de baixo.",
+    "A luz é fraca e fria."
+  ],
+  "Challenge_Battlecamp": [
+    "Um acampamento militar sobre gelo azul-claro, visto de cima na diagonal, numa grelha de terrenos em losango contornados a branco e verde escuro.",
+    "Dezasseis tendas azuis, com telhados pontiagudos de quatro lados, estão aos pares, oito à esquerda da grelha e oito à direita.",
+    "Os telhados são azul escuros com bordas azul-claras.",
+    "No espaço livre do meio, cerca de sete pequenos cavaleiros azuis a cavalo estão num grupo solto.",
+    "Pequenas pintas brancas de neve salpicam o gelo.",
+    "Na borda de cima entra uma rocha verde-azulada escura, com marcas enroladas.",
+    "A luz é fria e pálida."
+  ],
+  "Challenge_BeaconValley": [
+    "Um grupo de terrenos em losango em forma de cruz, sobre areia dourada, visto de cima na diagonal e contornado a verde-azulado escuro.",
+    "No meio ergue-se um edifício baixo castanho escuro, com acabamentos dourados e uma porta em arco dourada.",
+    "Seis torres castanho escuras rodeiam-no: duas em cima, duas em baixo, uma na ponta esquerda e uma na ponta direita.",
+    "Cada uma tem uma base maciça e duas torres altas e pontiagudas, com uma luz amarela brilhante entre elas.",
+    "Muros baixos de pedra, com arcos e musgo verde por cima, correm ao longo dos cantos de cima.",
+    "Uma rocha com musgo está no canto superior esquerdo, e um montículo com musgo está meio enterrado em baixo.",
+    "A luz é quente e dourada."
+  ],
+  "Challenge_Blitz": [
+    "Um ecrã roxo muito escuro, quase preto em direção ao fundo, com o contorno ténue de um reino por trás.",
+    "No canto superior direito, números digitais brancos indicam 00:09:00.",
+    "Por trás da escuridão, o reino só se vê em contornos vermelho escuros e esbatidos.",
+    "Uma torre alta de madeira, com degraus de escada, ergue-se de cada lado.",
+    "No meio, uma grande moldura em forma de U assenta numa laje plana, e duas pequenas setas ao lado apontam para cima e para a direita.",
+    "Linhas finas e diagonais de uma grelha de terrenos atravessam a metade de baixo.",
+    "Uma faixa vermelho escura corre ao longo da borda de cima.",
+    "O ambiente é escuro e calmo."
+  ],
+  "Challenge_BloodMoney": [
+    "Dois grandes exércitos numa areia dourada aberta, vistos de cima na diagonal, sem terrenos à vista.",
+    "No canto superior esquerdo, cerca de duzentos pequenos soldados cor de areia estão apinhados num bloco em forma de losango.",
+    "Um bloco maior e mais denso de figuras vermelho escuras, com pequenos cornos, ocupa o lado direito, com uma linha fina de figuras pretas à frente.",
+    "Uma rocha verde com musgo está entre os dois exércitos.",
+    "Duas colunas de rochas castanhas empilhadas erguem-se em baixo à esquerda.",
+    "Um muro de pedra, com arcos e musgo verde por cima, atravessa o canto superior direito.",
+    "A luz é quente e dourada."
+  ],
+  "Challenge_BloodRevolt": [
+    "Um exército de frente para uma grande multidão escura, num chão castanho-avermelhado, visto de cima na diagonal.",
+    "No canto superior esquerdo, cerca de cem pequenas figuras pretas com bordas vermelhas estão em fiadas inclinadas, com seis criaturas aladas vermelho escuras, maiores, no meio delas.",
+    "Uma multidão densa de centenas de figuras pretas e cinzentas escuras enche o lado direito.",
+    "À frente dela está uma grande figura cinzenta, que estende para o lado uma arma preta com rebordo dourado.",
+    "Árvores retorcidas e sem folhas, de troncos escuros com riscos vermelho vivo, estão no canto superior esquerdo e em baixo.",
+    "Uma laje partida vermelho escura está no canto superior direito.",
+    "A luz é quente e vermelha."
+  ],
+  "Challenge_BloodTotalWar": [
+    "Dois exércitos num chão castanho-avermelhado, vistos de cima na diagonal.",
+    "No canto superior esquerdo, cerca de cem pequenas figuras pretas com bordas vermelhas estão em fiadas inclinadas, com seis criaturas aladas vermelho escuras, maiores, no meio delas.",
+    "Pela direita e por baixo estende-se um enorme exército em longas faixas inclinadas de cor.",
+    "Do canto superior direito ao canto inferior esquerdo, as faixas são cinzenta, vermelho escura, dourada, verde, verde-azulada, azul, azul escura e roxa, cada uma com centenas de pequenas figuras.",
+    "Árvores retorcidas e sem folhas, de troncos escuros com riscos vermelho vivo, estão no canto superior esquerdo e em baixo.",
+    "A luz é quente e vermelha."
+  ],
+  "Challenge_Boarnanza": [
+    "Uma pequena grelha de terrenos em losango, num chão de calçada azul-acinzentada, vista de cima na diagonal e contornada por linhas brancas finas.",
+    "No terreno da ponta esquerda está uma criatura verde escura, com uma cabeça redonda de lóbulos verdes brilhantes e raízes emaranhadas por baixo.",
+    "O terreno ao lado está coberto de fiadas cerradas de plantas verde escuras e frondosas.",
+    "Três terrenos são manchas de relva elevadas, rodeadas de pedregulhos com musgo, e uma tem pequenas flores amarelas.",
+    "Os outros terrenos estão vazios.",
+    "Ao longo do topo, relva verde-azulada escura sobe até grossos troncos azul-acinzentados cravejados de pequenas caveiras brancas, e arbustos frondosos estão nos cantos de baixo.",
+    "A luz é fraca e fria."
+  ],
+  "Challenge_Bombermen": [
+    "Uma pequena grelha de terrenos em losango, num chão de calçada vermelho-salmão, vista de cima na diagonal e contornada a branco e verde escuro.",
+    "No terreno da esquerda ergue-se um pagode vermelho escuro, com três telhados empilhados que se curvam para cima nos cantos, com riscos vermelho vivo.",
+    "Outros três terrenos, à direita e por baixo dele, estão cheios de fiadas cerradas de estacas pretas, altas e finas, com curtos espinhos laterais, vermelho escuras na base.",
+    "O resto da grelha está vazio.",
+    "Por cima e por baixo da grelha há árvores retorcidas e sem folhas, de troncos escuros com riscos vermelho vivo.",
+    "A luz é quente e vermelha."
+  ],
+  "Challenge_BreakEven": [
+    "Uma grelha de terrenos em losango sobre areia dourada, vista de cima na diagonal e contornada a verde-azulado escuro.",
+    "Perto da esquerda ergue-se um edifício castanho escuro, com acabamentos dourados e uma porta em arco dourada.",
+    "Sete edifícios baixos, de caixotes verdes e azuis com tampas amarelas, estão noutros terrenos, cada um coroado pelo que parece ser um funil branco com a aba escura.",
+    "Cerca de seis terrenos mais têm multidões densas de pequenos soldados cor de areia, uns cinquenta por terreno.",
+    "Muros de pedra, com arcos e musgo verde por cima, correm ao longo dos cantos de cima.",
+    "Um montículo com musgo está meio enterrado em baixo.",
+    "A luz é quente e dourada."
+  ],
+  "Challenge_BrokeAsHell": [
+    "Um pequeno reino numa floresta de pinheiros verde escuros, visto de cima na diagonal, numa grelha de terrenos em losango contornados por linhas brancas finas.",
+    "No canto esquerdo da grelha ergue-se um castelo de pedra cinzenta, com telhados azul-acinzentados escuros, uma pequena bandeira e uma porta vermelha.",
+    "Dois pequenos fortes laranja, com ameias e chamas amarelas nos cantos, estão nos terrenos à direita dele.",
+    "O resto da grelha é relva vazia.",
+    "Pinheiros verde escuros apinham-se por todo o lado, mais densos em baixo.",
+    "Um muro de pedra cinzenta corre ao longo da borda superior esquerda, ao lado de dois pequenos cristais verde-azulados brilhantes.",
+    "A luz é fria e verde."
+  ],
+  "Challenge_Caravan": [
+    "Tropas azuis numa grelha de sete terrenos em losango, sobre gelo azul-claro, vista de cima na diagonal e contornada a branco e verde escuro.",
+    "Os terrenos de cima e de baixo têm cada um três fiadas inclinadas de animais azuis de quatro patas.",
+    "Os terrenos da esquerda e do canto inferior esquerdo têm cada um uma multidão de cerca de vinte pequenas figuras azuis.",
+    "Os terrenos da direita e do canto inferior direito têm fiadas de figuras azuis, altas e finas, com lanças compridas.",
+    "No terreno do meio, cerca de sete cavaleiros azuis a cavalo estão num grupo solto.",
+    "Rochas verde-acinzentadas escuras entram pela esquerda, e flocos de neve flutuam pela cena.",
+    "A luz é fria e pálida."
+  ],
+  "Challenge_Chasm": [
+    "Uma grelha de terrenos em losango num chão cinzento claro e pedregoso, vista de cima na diagonal, com a maior parte afundada em poços fundos.",
+    "Sete terrenos são buracos quadrados, de paredes castanho escuras que descem em declive até um ponto.",
+    "À direita, dois terrenos continuam em chão firme, contornados a branco e verde escuro.",
+    "No primeiro está um pequeno edifício de pedra vermelho escura, com ameias brancas e nuvens amarelo-claras ao lado.",
+    "O segundo, cortado em parte pela borda, tem o que parece ser uma catapulta de madeira sobre uma pedra redonda e clara.",
+    "Pedras redondas escuras estão em crateras castanhas e rachadas, em cima e em baixo.",
+    "A luz é baça e cinzenta."
+  ],
+  "Challenge_CoinAge": [
+    "Dois exércitos num chão de ladrilhos cor de alfazema, com um fino padrão de losangos, vistos de cima na diagonal.",
+    "No canto superior esquerdo, cerca de cem pequenas figuras roxas estão num bloco em forma de losango, uma mistura de figuras altas magenta, com chapéus pontiagudos, e figuras baixas, redondas e escuras.",
+    "Em baixo à direita, cerca de cento e cinquenta pequenas figuras castanho-douradas estão apinhadas noutro bloco.",
+    "Grandes cubos magenta brilhantes, com rebordo branco e finas linhas ciano, pairam logo acima do chão, no canto superior direito e no canto inferior esquerdo.",
+    "O canto superior direito esbate-se na escuridão.",
+    "A luz é fria e roxa."
+  ],
+  "Challenge_Colorfoe": [
+    "Um fundo liso, mosqueado, verde escuro, com um pequeno retrato redondo na metade de baixo.",
+    "O retrato é um círculo roxo com a cabeça de uma criatura coroada, provavelmente uma rã, em laranja, verde, azul escuro e vermelho escuro.",
+    "Uma coroa amarelo-clara de três pontas está na cabeça.",
+    "Por baixo da coroa saltam dois grandes olhos redondos, ou óculos, cada um um anel laranja em volta de um centro verde.",
+    "Por baixo deles, uma boca laranja e curva sorri ao lado de uma bochecha verde-clara, por cima de um colarinho de folhas verde-claras e verde-azuladas.",
+    "Um pequeno brilho amarelo-claro está no canto superior esquerdo do círculo, e um triângulo verde-azulado claro está fora dele, em baixo à direita."
+  ],
+  "Challenge_Crossroads": [
+    "Uma grande grelha de terrenos em losango, num chão de calçada vermelho-salmão, vista de cima na diagonal, a maior parte afundada em poços fundos e pretos.",
+    "Duas linhas de terrenos firmes cruzam-se em X pelo meio, uma do canto superior esquerdo ao canto inferior direito e outra do canto superior direito ao canto inferior esquerdo.",
+    "Onde se encontram ergue-se um pequeno pagode vermelho escuro, de telhados empilhados que se curvam para cima nos cantos, num terreno contornado a branco e verde escuro.",
+    "Todos os outros terrenos são buracos quadrados de paredes escuras e inclinadas.",
+    "Árvores retorcidas e sem folhas, com riscos vermelho vivo, estão por baixo da grelha e nos cantos.",
+    "A luz é quente e vermelha."
+  ],
+  "Challenge_Deforestation": [
+    "Um grande losango de terrenos cobertos de floresta verde e densa, sobre areia dourada, visto de cima na diagonal.",
+    "No meio, uma pequena mancha de areia nua tem um edifício castanho escuro, com acabamentos dourados e uma porta em arco dourada, e um pequeno poste dourado às riscas em cada canto da frente.",
+    "À volta dele, copas de árvores espessas rodeiam pequenas clareiras de relva, salpicadas de minúsculos brilhos amarelos.",
+    "Quatro clareiras perto do edifício têm pequenos montes de cristais ciano vivo e brilhantes.",
+    "Muros de pedra, com arcos e musgo verde por cima, correm ao longo dos cantos de cima, e uma rocha com musgo está no canto superior esquerdo.",
+    "A luz é quente e dourada."
+  ],
+  "Challenge_Elftopia": [
+    "Uma grelha de terrenos em losango, num chão de calçada azul-acinzentada, vista de cima na diagonal e contornada por linhas brancas finas.",
+    "Três terrenos na parte de baixo, ao meio, têm pequenos arqueiros verdes, cada um com um arco ao lado.",
+    "Cerca de sete estão no terreno de baixo à esquerda, cerca de doze no do meio e cerca de oito no da direita.",
+    "Os terrenos por cima deles estão vazios.",
+    "Ao longo da borda de cima crescem fiadas de plantas frondosas verde-azuladas e suaves, com um tufo de folhas verde-azuladas mais escuras cortado no canto superior direito.",
+    "O resto do chão é calçada aberta, em azul e verde-azulado.",
+    "A luz é fria e calma."
+  ],
+  "Challenge_Farmlands": [
+    "Um reino agrícola numa floresta de pinheiros, visto de cima na diagonal, numa grelha de terrenos em losango contornados a branco.",
+    "No canto esquerdo ergue-se um pequeno castelo de pedra cinzenta, com uma bandeira e os topos das torres azul-claros.",
+    "Cinco terrenos são quintas, dispostas em cruz: uma em cima, três no meio e uma em baixo.",
+    "Cada uma é um campo cinzento-azulado escuro, com fiadas de culturas verdes, curtas torres escuras de telhados azul-claros nos cantos e um alpendre escuro ao fundo.",
+    "Pinheiros verde escuros estão por todo o lado.",
+    "A luz é fria e verde."
+  ],
+  "Challenge_FeebleArmy": [
+    "Uma grelha de terrenos em losango, sobre um pedaço de pavimento de pedra lilás claro, vista de cima na diagonal, com relva roxa por todo o lado.",
+    "No meio ergue-se um pequeno castelo roxo escuro, com três torres coroadas por cúpulas escuras em forma de cebola.",
+    "Nos quatro terrenos dos cantos há multidões de pequenas figuras azul escuras, cerca de vinte e cinco em cada um.",
+    "Os outros terrenos estão vazios, e o pavimento está rachado e partido nas bordas.",
+    "Dois tufos de folhas azuis, com flores cor-de-rosa claras, crescem nos cantos de cima, e pequenos rebentos enrolados, verde-azulados e vermelhos, salpicam a relva.",
+    "A luz é suave e roxa."
+  ],
+  "Challenge_Fugitive": [
+    "Uma vista de perto de areia dourada, com um longo muro de pedra e dois marcadores de jogo no canto superior esquerdo.",
+    "Em cima à esquerda, uma pequena gema laranja em forma de losango está ao lado do número branco 930.",
+    "Por baixo dela está uma moeda redonda verde-azulada, marcada com um cifrão, com uma pequena etiqueta preta onde se lê 9x.",
+    "Pela metade de baixo, um muro de pedra com aberturas escuras em arco e um caminho com musgo por cima vai do canto inferior esquerdo até à borda direita.",
+    "Por baixo do muro, em baixo à direita, uma mão castanha com riscos verdes sai da areia.",
+    "A luz é quente e de fim de tarde."
+  ],
+  "Challenge_Furnaces": [
+    "Um reino apinhado numa floresta de pinheiros, visto de cima na diagonal, dentro de uma vedação em losango de estacas de madeira vermelho escuras.",
+    "Um pequeno castelo de pedra cinzenta, com uma bandeira, está perto do meio dos seus nove terrenos.",
+    "À volta dele estão dois edifícios baixos e atarracados, verde-azulados escuros, com uma caveira branca na frente, uma torre alta azul escura com janelas azuis brilhantes, duas cabanas azul escuras de telhado pontiagudo e um edifício escuro em arco.",
+    "À direita e em baixo estão duas pequenas cabanas vermelho escuras, cada uma ao lado de uma pilha de troncos e de espigões de madeira clara.",
+    "Há pinheiros dentro e fora da vedação.",
+    "A luz é fria e verde."
+  ],
+  "Challenge_Futurists": [
+    "Um pequeno reino numa ampla plataforma de pranchas às riscas cor-de-rosa claro, no meio de um deserto laranja, visto de cima na diagonal.",
+    "Uma grelha de nove terrenos em losango, contornados a verde-azulado escuro, cobre a plataforma.",
+    "No terreno do meio ergue-se um edifício redondo castanho escuro, com o topo pontiagudo, uma torre curta e redonda de cada lado e linhas cor de creme brilhantes na frente.",
+    "Os terrenos de cima, de baixo, da esquerda e da direita têm cada um dois caixotes verdes com tampas amarelas, ao lado do que parece ser um funil branco com a aba escura.",
+    "Os terrenos dos cantos estão vazios.",
+    "Rochas castanhas estão espalhadas pela areia.",
+    "A luz é quente e laranja."
+  ],
+  "Challenge_Gigantafield": [
+    "Uma grelha de nove terrenos em losango, sobre pavimento de pedra lilás claro, vista de cima na diagonal, com relva roxa à volta.",
+    "À esquerda ergue-se um pequeno castelo roxo escuro, com torres finas coroadas por cúpulas escuras em forma de cebola.",
+    "Ao lado dele apinham-se cerca de cinquenta pequenas figuras azul escuras.",
+    "O terreno do meio tem um largo monte vermelho, axadrezado em vermelho vivo e vermelho escuro, que passa além das bordas do terreno, com aberturas pretas e costelas vermelho escuras à volta da base.",
+    "À direita dele, um suporte roxo escuro segura uma esfera redonda azul escura.",
+    "Tufos de folhas azuis com flores cor-de-rosa crescem na relva, em cima.",
+    "A luz é suave e roxa."
+  ],
+  "Challenge_Goats": [
+    "Uma grelha de nove terrenos em losango, sobre areia dourada, vista de cima na diagonal e contornada por linhas finas verde-azuladas escuras.",
+    "No terreno da esquerda ergue-se um edifício castanho escuro, com acabamentos dourados e uma porta em arco dourada.",
+    "Outros três terrenos, em cima à direita, em baixo à esquerda e em baixo à direita, têm cada um cerca de doze pequenos animais vermelhos de quatro patas, em fiadas.",
+    "O resto da grelha é areia vazia.",
+    "A areia está marcada por todo o lado com linhas laranja onduladas.",
+    "Uma rocha castanha com musgo está no canto superior esquerdo, com o canto de uma estrutura castanho escura na borda de cima, à esquerda.",
+    "A luz é quente e dourada."
+  ],
+  "Challenge_GreatLibrary": [
+    "Uma grelha de nove terrenos em losango, sobre pavimento de pedra lilás claro, vista de cima na diagonal, com relva roxa à volta.",
+    "No terreno da esquerda ergue-se um pequeno castelo roxo escuro, com três torres coroadas por cúpulas escuras em forma de cebola.",
+    "Outros três terrenos têm estantes altas de madeira vermelho escura, sobre chão cor-de-rosa.",
+    "Em cima à direita, duas paredes de estantes encontram-se num canto, à volta de um tapete cor-de-rosa com padrões.",
+    "Em baixo à esquerda, duas estantes formam um L, e em baixo à direita, quatro estantes baixas estão em anel.",
+    "Rebentos enrolados verde-azulados e vermelhos e grandes cristais verde-azulados salpicam a relva, em cima.",
+    "A luz é suave e roxa."
+  ],
+  "Challenge_GreedRevolt": [
+    "Dois exércitos frente a frente numa areia dourada, vistos de cima na diagonal.",
+    "À esquerda está um bloco de algumas centenas de pequenos soldados castanhos, em fiadas cerradas.",
+    "À direita, um grande gigante cinzento, de cabeça calva e peito nu, ergue-se de uma poça preta, com os braços muito abertos.",
+    "Cerca de duzentos pequenos soldados cinzentos escuros apinham-se em fiadas por baixo dele.",
+    "Uma rocha castanha com musgo está entre os exércitos.",
+    "Linhas laranja onduladas marcam a areia, parte de um muro cor de areia com uma abertura em arco está no canto superior direito, e uma mão castanha sai do chão em baixo à esquerda.",
+    "A luz é quente e dourada."
+  ],
+  "Challenge_GreedTotalWar": [
+    "Dois exércitos frente a frente numa areia dourada, vistos de cima na diagonal.",
+    "No canto superior esquerdo está um bloco de algumas centenas de pequenos soldados castanhos, em fiadas cerradas.",
+    "Em baixo e à direita está um exército muito maior, em longas faixas diagonais de soldados, cavaleiros e feras, cada faixa de uma só cor.",
+    "Do canto superior direito ao canto inferior esquerdo, as cores são cinzenta, vermelho escura, castanha, amarela, verde, verde-azulada, azul, azul escura, roxa e magenta.",
+    "Uma rocha castanha com musgo está entre os exércitos.",
+    "Linhas laranja onduladas marcam a areia, e parte de um muro cor de areia está no canto superior direito.",
+    "A luz é quente e dourada."
+  ],
+  "Challenge_HuntingGame": [
+    "Um pequeno reino numa clareira de floresta verde, visto de cima na diagonal, numa grelha em losango de terrenos marcados por linhas brancas finas.",
+    "Perto da esquerda, um terreno tem um pequeno castelo de pedra azul-acinzentada, com janelas azuis brilhantes e um mastro fino no topo.",
+    "Cerca de oito terrenos estão cobertos por canteiros elevados de arbustos verdes.",
+    "Dois à direita têm flores amarelas, e um em baixo à esquerda tem um brilho ciano ao centro.",
+    "Os restantes são relva nua.",
+    "Pinheiros verde escuros estão à volta da grelha, e um muro de pedra cinzenta corre ao longo do topo.",
+    "A luz é fria e verde."
+  ],
+  "Challenge_Imperium": [
+    "Um grande reino em terra castanho-avermelhada, visto de cima na diagonal, com uma grelha em losango de cerca de duas dúzias de terrenos que sai pelos dois lados.",
+    "Todos os terrenos estão cheios de pequenos soldados pretos marcados a vermelho, em fiadas cerradas.",
+    "Os terrenos de cima e de baixo têm figuras vermelho escuras, mais altas, com o topo espetado.",
+    "No terreno central ergue-se uma torre vermelho escura, com dois andares de telhados curvos.",
+    "Árvores escuras e retorcidas, com riscos vermelho vivo, estão em cima e nos cantos de baixo.",
+    "Espigões vermelhos e curvos erguem-se do chão, no canto superior direito.",
+    "A luz é fraca e vermelha."
+  ],
+  "Challenge_Incantation": [
+    "Um pequeno reino numa grelha em losango de terrenos pavimentados com pedra lilás clara, visto de cima na diagonal, rodeado de relva roxo-azulada.",
+    "No canto superior esquerdo ergue-se um castelo roxo escuro, de torres pontiagudas, entre duas paredes de canto de madeira castanho-avermelhada.",
+    "À direita dele, um terreno tem cerca de quarenta lanceiros azuis, e um terreno da frente tem cerca de vinte mais.",
+    "Ao longo da parte de baixo corre uma fiada de quatro cartas cortadas.",
+    "Uma azul diz Fros, com uma lua crescente clara, e uma vermelha diz Carna, com um rosto vermelho.",
+    "Uma castanha diz Precis, com um olho rodeado por um anel, e uma roxa mostra parte de uma figura branca."
+  ],
+  "Challenge_Infertility": [
+    "Um pequeno reino num deserto laranja, visto de cima na diagonal, com uma grelha em losango de terrenos sobre uma mancha de chão às riscas cor-de-rosa e castanhas.",
+    "No terreno central ergue-se um edifício redondo castanho escuro, com o topo cor de creme brilhante e pequenos depósitos de cada lado.",
+    "Cerca de dez terrenos na orla da grelha têm cada um uma cápsula redonda laranja sobre três pernas finas e pretas.",
+    "Os terrenos entre eles estão nus.",
+    "Rochas castanhas salpicam a areia, com um monte de pedregulhos no canto superior direito.",
+    "A luz é quente e enevoada."
+  ],
+  "Challenge_Landfill": [
+    "Um pequeno reino num deserto laranja, visto de cima na diagonal, com uma grelha em losango de terrenos sobre uma mancha de chão às riscas cor-de-rosa e castanhas.",
+    "À esquerda do centro ergue-se um edifício alto castanho escuro, de dois andares e com acabamentos cor de creme.",
+    "No topo dele está um frasco de vidro com uma tampa escura, cheio de pedaços castanhos.",
+    "Mais sete frascos iguais estão nos terrenos à volta, três deles cortados pela borda esquerda, cada um sobre uma base escura com asas enroladas.",
+    "Rochas castanhas salpicam a areia, com um monte de pedregulhos no canto superior direito.",
+    "A luz é quente e enevoada."
+  ],
+  "Challenge_LastStand": [
+    "Um chão roxo com um padrão de losangos, visto de cima na diagonal, com uma coluna de emblemas redondos e coloridos ao longo do lado esquerdo.",
+    "Cada emblema tem uma etiqueta preta onde se lê 2x.",
+    "De cima para baixo, são roxo, dourado com uma espiral, vermelho com uma caveira clara, verde com fiadas de minúsculas figuras, cinzento escuro com uma torre clara, azul-claro e laranja.",
+    "Por trás deles está uma caixa roxo escura, contornada por um brilho cor-de-rosa e verde-azulado.",
+    "Duas pedras estreitas e roxo escuras estão no chão, cada uma com uma cavidade de borda cor-de-rosa na face.",
+    "Uma parede escura desce em baixo à esquerda, e a luz é fraca e roxa."
+  ],
+  "Challenge_Minefield": [
+    "Um pequeno reino num chão cinzento e plano, visto de cima na diagonal, com parte de uma grelha em losango de terrenos no canto superior esquerdo.",
+    "Dois terrenos têm cada um cerca de vinte pequenos soldados pretos de braços abertos.",
+    "Os outros terrenos estão nus.",
+    "Um largo trilho de cerca de setenta pequenos discos brancos de centro escuro, provavelmente minas, vai do canto inferior esquerdo para a borda direita, denso no meio e espalhado nas pontas.",
+    "Uma cratera queimada com um pedregulho escuro lá dentro está em baixo à esquerda, e algumas rochas escuras estão no canto superior direito e em baixo.",
+    "A luz é baça e cinzenta."
+  ],
+  "Challenge_Mycotocracy": [
+    "Um pequeno reino num chão de musgo verde-azulado claro, visto de cima na diagonal, com uma grelha em losango de terrenos marcados por linhas brancas finas.",
+    "No terreno central está uma criatura verde escura, com uma cabeça lobulada verde viva e raízes escuras e enroladas.",
+    "Os terrenos de cima e de baixo têm cada um três grandes cogumelos verdes.",
+    "Quatro terrenos à volta do centro têm cada um um cogumelo médio e três minúsculos.",
+    "Grandes cogumelos verdes estão na ponta esquerda e na ponta direita, cortados pelas bordas.",
+    "Relva verde escura e um tronco de árvore com rostos claros ladeiam o topo, e a luz é fria e verde-azulada."
+  ],
+  "Challenge_NatureRevolt": [
+    "Dois exércitos frente a frente num chão de musgo verde-azulado claro, vistos de cima na diagonal.",
+    "No canto superior esquerdo está um exército verde de algumas centenas, em fiadas diagonais, com figuras altas e finas atrás e feras de quatro patas à frente.",
+    "À direita está um exército cinzento escuro de feras e soldados, em longas fiadas diagonais.",
+    "À frente dele avança um grande gigante cinzento escuro, de topo largo e irregular e pernas grossas.",
+    "Árvores com rostos claros nos troncos estão em cima, por cima de cerca de vinte pequenos cogumelos claros, e árvores de copa verde estão em baixo.",
+    "A luz é fria e verde-azulada."
+  ],
+  "Challenge_NatureTotalWar": [
+    "Dois exércitos frente a frente num chão de musgo verde-azulado claro, vistos de cima na diagonal.",
+    "No canto superior esquerdo está um exército verde de algumas centenas, em fiadas diagonais, com figuras altas e finas atrás e feras de quatro patas à frente.",
+    "Em baixo e à direita está um exército muito maior, em longas faixas diagonais, cada faixa de uma só cor.",
+    "Do canto superior direito ao canto inferior esquerdo, as cores são cinzenta, vermelho escura, castanha, amarela, verde, verde-azulada, azul, azul escura, roxa e magenta.",
+    "Árvores com rostos claros nos troncos estão em cima, por cima de cerca de vinte pequenos cogumelos claros.",
+    "A luz é fria e verde-azulada."
+  ],
+  "Challenge_Necropolis": [
+    "Um reino de cemitério em terra castanho-avermelhada, visto de cima na diagonal, com uma grelha em losango de cerca de uma dúzia de terrenos rodeados por finas vedações de madeira escura.",
+    "No canto esquerdo ergue-se uma torre vermelho escura, com dois andares de telhados curvos e uma bandeira no topo.",
+    "Quatro terrenos têm cada um cerca de seis lápides vermelhas arredondadas, em fiadas.",
+    "Os terrenos entre eles têm cruzes de madeira escura envoltas em pano vermelho, com pequenos rebentos vermelhos.",
+    "Árvores escuras e retorcidas, com riscos vermelhos, estão em cima e em baixo, e espigões vermelhos e curvos erguem-se perto do topo.",
+    "A luz é fraca e vermelha."
+  ],
+  "Challenge_NomadsRevolt": [
+    "Dois exércitos frente a frente numa planície pálida e gelada, vistos de cima na diagonal.",
+    "No canto superior esquerdo está um exército azul de cerca de duzentos pequenos soldados, em fiadas diagonais.",
+    "Por cima dele voa um grande dragão azul, de asas longas e largas e cauda recortada.",
+    "À direita está um exército escuro, em longas fiadas diagonais.",
+    "À frente dele está uma grande fera cinzenta e preta, de pé sobre duas patas, com espigões ao longo do dorso e uma cauda pesada.",
+    "Um pedregulho escuro está perto do topo.",
+    "Pequenas pintas brancas flutuam no ar, e a luz é fria e azul-clara."
+  ],
+  "Challenge_NomadsTotalWar": [
+    "Dois exércitos frente a frente numa planície pálida e gelada, vistos de cima na diagonal.",
+    "No canto superior esquerdo está um exército azul de cerca de duzentos pequenos soldados, em fiadas diagonais.",
+    "Por cima dele voa um grande dragão azul, de asas longas e largas e cauda recortada.",
+    "Em baixo e à direita está um exército muito maior, em longas faixas diagonais, cada faixa de uma só cor.",
+    "Do canto superior direito ao canto inferior esquerdo, as cores são cinzenta, vermelho escura, castanha, amarela, verde, verde-azulada, azul, azul escura, roxa e magenta.",
+    "Pequenas pintas brancas flutuam no ar, e a luz é fria e azul-clara."
+  ],
+  "Challenge_Northlands": [
+    "Dois exércitos frente a frente num campo roxo-azulado escuro, vistos de cima na diagonal.",
+    "No canto superior esquerdo está um exército de pequenos soldados azul-marinho escuros, em cerca de uma dúzia de fiadas diagonais.",
+    "Em baixo à direita está um exército maior de soldados azul vivo e feras de quatro patas, em longas fiadas, mais densas à frente.",
+    "Pavimento lilás claro ocupa o canto superior esquerdo.",
+    "Um alto aglomerado de cristais azul vivo ergue-se no canto superior direito, e plantas enroladas verde-azuladas salpicam a relva.",
+    "A luz é fraca e fria, em azul e roxo profundos."
+  ],
+  "Challenge_NothingRevolt": [
+    "Dois exércitos frente a frente num prado verde, vistos de cima na diagonal.",
+    "No canto superior esquerdo está um exército azul-acinzentado, em fiadas diagonais, com pequenos arqueiros atrás e grandes porta-escudos maciços à frente.",
+    "À direita, uma densa multidão de soldados cinzentos escuros enche a borda.",
+    "À frente dela está um grande cavaleiro preto, de elmo com cornos e duas frestas brancas para os olhos, que levanta uma espada larga.",
+    "Pinheiros verde escuros estão ao longo do topo e da parte de baixo.",
+    "A luz é suave e verde."
+  ],
+  "Challenge_NothingTotalWar": [
+    "Dois exércitos frente a frente num prado verde, vistos de cima na diagonal.",
+    "No canto superior esquerdo está um exército azul-acinzentado, em fiadas diagonais, com pequenos arqueiros atrás e grandes porta-escudos maciços à frente.",
+    "Em baixo e à direita está um exército muito maior, em longas faixas diagonais, cada faixa de uma só cor.",
+    "Do canto superior direito ao canto inferior esquerdo, as cores são cinzenta, vermelho escura, castanha, amarela, verde, verde-azulada, azul, azul escura, roxa e magenta.",
+    "Pinheiros verde escuros estão ao longo do topo e da parte de baixo.",
+    "A luz é suave e verde."
+  ],
+  "Challenge_Nowhereland": [
+    "Dois exércitos frente a frente numa planície pálida e gelada, vistos de cima na diagonal.",
+    "No canto superior esquerdo está um exército azul de cerca de cento e cinquenta pequenos soldados, em fiadas diagonais, cada um com os dois braços levantados.",
+    "Em baixo à direita está um exército verde-azulado escuro muito maior, apinhado numa densa multidão em forma de losango, com fiadas arrumadas atrás.",
+    "Um pedregulho escuro está no canto superior direito, e o canto de um telhado castanho de madeira aparece em cima, à esquerda.",
+    "Pequenas pintas brancas flutuam no ar, e a luz é fria e azul-clara."
+  ],
+  "Challenge_Overproduction": [
+    "Uma vista de perto de um chão rugoso laranja-acastanhado, visto de cima na diagonal.",
+    "À esquerda do centro ergue-se o que parece ser um guindaste alto castanho, sobre uma base quadrada e escalonada.",
+    "O braço sobe, dobra-se para a direita e acaba numa garra em gancho virada para baixo.",
+    "Um caminho claro às riscas corre na diagonal por baixo dele.",
+    "Um monte de tubos castanhos e redondos está no caminho, à direita, e uma pilha de blocos de pedra partidos está em baixo à direita.",
+    "No canto superior esquerdo está um emblema redondo roxo escuro, com três dados cor-de-rosa, um grande e dois pequenos.",
+    "A luz é quente e acastanhada."
+  ],
+  "Challenge_ProgressBad": [
+    "Dois exércitos frente a frente num chão de musgo verde-azulado claro, vistos de cima na diagonal.",
+    "No canto superior esquerdo está um exército verde, em fiadas diagonais, com figuras altas e finas atrás e feras de quatro patas à frente.",
+    "Em baixo à direita está um exército cor de areia, num denso bloco de figuras redondas e agachadas.",
+    "Ao longo da frente correm fiadas de finos soldados cor de areia, com longas espingardas escuras.",
+    "Uma árvore com rostos claros no tronco está em cima, e árvores de copa verde estão em baixo.",
+    "A luz é fria e verde-azulada."
+  ],
+  "Challenge_ProgressRevolt": [
+    "Dois exércitos frente a frente num deserto laranja, vistos de cima na diagonal.",
+    "À esquerda ergue-se um edifício castanho escuro, de telhado pontiagudo, acabamentos cor de creme e torres nos cantos.",
+    "Ao lado dele está um exército cor de areia, em fiadas diagonais de soldados deitados com longas espingardas, figuras redondas e agachadas e pequenas figuras pretas.",
+    "Em baixo à direita está um exército preto, em longas fiadas diagonais.",
+    "À frente dele está uma grande máquina preta sobre duas pernas grossas, com uma placa redonda e branca no peito.",
+    "Um monte de tubos castanhos e redondos está no canto superior direito, e a luz é quente e enevoada."
+  ],
+  "Challenge_ProgressTotalWar": [
+    "Dois exércitos frente a frente num deserto laranja, vistos de cima na diagonal.",
+    "No canto superior esquerdo ergue-se um edifício castanho escuro, de telhado pontiagudo, acabamentos cor de creme e torres nos cantos.",
+    "Ao lado dele está um exército cor de areia, em fiadas diagonais de soldados deitados com longas espingardas e figuras redondas e agachadas.",
+    "Em baixo e à direita está um exército muito maior, em longas faixas diagonais, cada faixa de uma só cor.",
+    "Do canto superior direito ao canto inferior esquerdo, as cores são cinzenta, vermelho escura, castanha, amarela, verde, verde-azulada, azul, azul escura, roxa e magenta.",
+    "A luz é quente e enevoada."
+  ],
+  "Challenge_Replication": [
+    "Um pequeno reino num chão de musgo verde-azulado claro, visto de cima na diagonal, com uma grelha em losango de terrenos marcados por linhas brancas finas.",
+    "No terreno central está uma criatura verde escura, com uma cabeça lobulada verde viva e raízes escuras e enroladas.",
+    "Quatro terrenos à volta dela têm tropas vermelho vivo: sete pequenas criaturas redondas, provavelmente limos, em cima à esquerda, seis figuras corpulentas em cima à direita, cerca de doze feras de quatro patas em baixo à esquerda e sete soldados vermelhos e pretos em baixo à direita.",
+    "Os terrenos de fora estão cobertos por canteiros elevados de arbustos verdes.",
+    "A luz é fria e verde-azulada."
+  ],
+  "Challenge_Restructuring": [
+    "Um pequeno reino numa plataforma quadrada e elevada de chão cinzento, visto de cima na diagonal, todo em cinzento, creme e castanho escuro.",
+    "Uma parede de tijolo escuro desce ao longo das duas bordas da frente.",
+    "Na grelha estão uma guarita de pedra cor de creme em cima, uma torre quadrada de tijolo, dois montes de blocos de pedra e uma estrutura de vigas cruzadas.",
+    "Um terreno à direita tem cerca de trinta soldados escuros, e outro tem cerca de dez figuras finas.",
+    "Uma figura roxa de capuz está cortada na borda esquerda.",
+    "Ao longo da parte de baixo corre uma fiada de três cartas cinzentas chamadas Earthworks, cada uma com uma rachadura recortada cor de creme através de rocha escura."
+  ],
+  "Challenge_Ridge": [
+    "Um reino num prado verde, visto de cima na diagonal, onde a maior parte da grelha em losango de terrenos está afundada em poços quadrados, fundos e escuros.",
+    "Uma única faixa reta de quatro terrenos fica ao nível do chão, e vai do lado esquerdo para baixo, em direção ao canto inferior direito.",
+    "No terreno mais à esquerda ergue-se um pequeno castelo de pedra azul-acinzentada, com janelas azuis brilhantes e um mastro fino no topo.",
+    "Pinheiros verde escuros estão cerrados ao longo da parte de baixo e do topo, com muros de pedra cinzenta nos cantos de cima.",
+    "A luz é fria e verde."
+  ],
+  "Challenge_Riots": [
+    "Um pequeno reino numa planície pálida e gelada, visto de cima na diagonal, com uma grelha em losango de terrenos marcados por linhas escuras e finas.",
+    "Cinco terrenos têm pequenas tropas azuis.",
+    "Em cima à esquerda apinham-se cerca de trinta e cinco soldados com bastões bifurcados, e o terreno de cima à direita tem cerca de dezoito mais.",
+    "O terreno central tem cerca de nove cavaleiros, e cada terreno de baixo tem cerca de oito arqueiros.",
+    "Lajes de pedra escura, gravadas com espirais, estão à volta da grelha.",
+    "Pequenas pintas brancas flutuam no ar, e a luz é fria e azul-clara."
+  ],
+  "Challenge_Rite": [
+    "Um reino de nove terrenos sobre pavimento de pedra clara, visto de cima na diagonal, com relva roxo escura à volta.",
+    "Em cima ergue-se uma torre vermelha e baixa, e no centro um pedestal roxo escuro sustenta uma esfera azul.",
+    "Em cima à esquerda ergue-se um castelo roxo escuro de torres pontiagudas, e em cima à direita estão quatro ladrilhos verdes brilhantes.",
+    "Um forte laranja está à direita, e um edifício verde-azulado sobre postes finos está em baixo à esquerda.",
+    "Três terrenos têm pequenas figuras escuras, de cerca de quinze a quarenta em cada um.",
+    "Cristais azuis estão perto do topo, e a luz é fria e fraca."
+  ],
+  "Challenge_RootsAndVeins": [
+    "Dois grandes exércitos frente a frente numa terra nua castanho-avermelhada, vistos de cima na diagonal.",
+    "No canto superior esquerdo, bem mais de cem pequenas figuras pretas com bordas vermelhas estão em longas fiadas inclinadas.",
+    "Em baixo à direita está um exército verde, em longas fiadas de criaturas verdes, baixas e irregulares, com figuras altas e finas, verde escuras, ao longo da borda inferior direita.",
+    "Árvores retorcidas e sem folhas, de troncos escuros com riscos vermelho vivo, estão em cima à esquerda e perto da parte de baixo.",
+    "Manchas vermelho escuras estão nos cantos superior direito e inferior esquerdo.",
+    "A luz é quente e avermelhada."
+  ],
+  "Challenge_RoyalGuard": [
+    "Um pequeno reino num prado verde, visto de cima na diagonal, com os nove terrenos marcados em losango por linhas brancas finas.",
+    "No canto de cima ergue-se um castelo cinzento escuro, com um pátio murado e uma torre quadrada que ostenta uma pequena bandeira.",
+    "Em baixo à esquerda dele estão quatro ladrilhos cinzentos entre dois postes curtos.",
+    "O terreno central tem um bloco cerrado de cerca de trinta soldados cinzentos com escudos quadrados.",
+    "Por baixo dos ladrilhos está uma bigorna escura num suporte, com uma ferramenta de cabeça branca de cada lado.",
+    "Os outros terrenos estão vazios.",
+    "Pinheiros verde escuros estão por todo o lado, e a luz é fria e verde-azulada."
+  ],
+  "Challenge_RubbleKingdom": [
+    "Um reino de nove terrenos numa planície gelada, visto de cima na diagonal, com os terrenos marcados em losango por linhas finas verde escuras.",
+    "Oito terrenos têm cada um um monte de pedra partida, azul-clara com rachaduras azul escuras.",
+    "O terreno central tem seis pequenos cavaleiros azuis a cavalo, com longas lanças.",
+    "À volta dos terrenos, o chão é cinzento-azulado claro.",
+    "Grandes pedregulhos verde-acinzentados escuros, com redemoinhos gravados, estão no canto superior esquerdo, no canto superior direito, à esquerda e em baixo à esquerda.",
+    "Pequenas pintas claras de neve pairam no ar, e a luz é fria e pálida."
+  ],
+  "Challenge_RushHour": [
+    "Um reino num chão de ladrilhos roxo claros, visto de cima na diagonal, com os nove terrenos marcados por linhas finas verde escuras.",
+    "No canto esquerdo ergue-se um edifício quadrado cor-de-rosa, aberto em cima, com uma roda dentada branca e redonda em cada parede da frente.",
+    "Por baixo dele está uma máquina castanho escura, em forma de barril, sobre pequenas rodas brancas.",
+    "No centro está uma máquina baixa verde-azulada escura, com um painel de vidro no topo e uma pequena caveira branca na frente.",
+    "Dois terrenos à direita têm tropas roxas, cerca de vinte e cinco figuras robustas e trinta finas.",
+    "A luz é suave e uniforme, em roxo e lilás."
+  ],
+  "Challenge_SalvationDay": [
+    "Uma ampla grelha de terrenos quadrados numa planície gelada, vista de cima na diagonal, onde a maior parte dos terrenos são poços fundos e castanho escuros.",
+    "Entre os poços, uma faixa em ziguezague de cerca de oito terrenos claros e ao nível do chão vai do canto superior esquerdo para baixo, em direção ao canto inferior direito.",
+    "Perto do meio estão cerca de trinta pequenas figuras azuis com os braços levantados.",
+    "Na ponta de baixo, um denso bloco de cerca de oitenta figuras azuis enche um terreno.",
+    "Pedregulhos verde-acinzentados escuros, gravados com redemoinhos, estão no canto superior direito e em baixo à esquerda.",
+    "Pintas brancas de neve flutuam por tudo, e a luz é fria e pálida."
+  ],
+  "Challenge_Sanctum": [
+    "Um pequeno grupo de edifícios vermelhos numa terra nua castanho-avermelhada, visto de cima na diagonal, numa grelha de terrenos marcados por linhas brancas finas.",
+    "No meio ergue-se um pagode vermelho escuro, com dois andares de telhados de cantos virados para cima.",
+    "Quatro santuários estão à volta dele, um de cada lado.",
+    "Cada um é uma plataforma quadrada com o topo laranja, marcado por uma estrela e um anel claros, e uma pequena vela em cada canto.",
+    "Dois estão sobre bases altas vermelho escuras, e dois são baixos e planos.",
+    "Árvores retorcidas e sem folhas, com riscos vermelho vivo, estão em cima e em baixo, e a luz é quente e avermelhada."
+  ],
+  "Challenge_ShoppingSpree": [
+    "Uma grande carta de jogar pendurada em duas correntes, tudo em tons de dourado e castanho escuro.",
+    "A carta é um valete de ouros, com um J e um losango em dois dos cantos.",
+    "Sobre ela está uma figura com um longo manto solto e de capuz, com o rosto quase todo na sombra.",
+    "Atravessado nos ombros tem um longo fardo enrolado, e a ponta direita dele mostra uma espiral.",
+    "Um monte de sacos claros e irregulares, com manchas redondas escuras, está em cima do fardo.",
+    "Pequenas garrafas e bolsas pendem de cordões do lado direito.",
+    "A parede por trás é dourada escura e salpicada, e a luz é fraca e quente."
+  ],
+  "Challenge_Siege": [
+    "Uma vista de perto de um chão cinzento claro e poeirento, com um único poste curto e redondo no meio.",
+    "O poste é cinzento escuro, com pequenas lascas e entalhes claros nos lados.",
+    "O topo plano é cinzento claro, atravessado por duas linhas escuras em X.",
+    "Não se veem terrenos nem linhas de grelha.",
+    "Pela parte de cima estende-se um monte de grandes pedregulhos arredondados, planos em cima, com bandas cinzentas escuras e castanhas.",
+    "O chão tem leves marcas mais escuras.",
+    "As cores estão desbotadas, quase cinzentas, e a luz é fraca e uniforme."
+  ],
+  "Challenge_Slaughterhouse": [
+    "Um reino numa terra nua castanho-avermelhada, visto de cima na diagonal, numa ampla grelha de terrenos marcados por linhas brancas finas.",
+    "Um pequeno pagode vermelho escuro, de telhados em andares, está sozinho no meio, com terrenos vazios à volta.",
+    "Dez cubas vermelhas e redondas estão em anel na orla da grelha: pequenas em cima e em baixo, médias no meio e grandes e irregulares nos lados, com escotilhas redondas de brilho amarelo.",
+    "Uma pequena figura vermelho escura, com rosto de caveira, está no canto superior esquerdo.",
+    "Árvores retorcidas e sem folhas, com riscos vermelhos, estão em cima e em baixo, e a luz é quente e avermelhada."
+  ],
+  "Challenge_SlimeRanch": [
+    "Uma vista de perto de alguns grandes terrenos num chão azul-esverdeado, visto de cima na diagonal, marcados por linhas brancas finas.",
+    "O terreno de cima à esquerda tem uma criatura verde escura, com uma cabeça redonda de quatro lóbulos de brilho verde vivo e um emaranhado de membros finos por baixo.",
+    "No terreno central estão seis pequenas criaturas cor-de-rosa e arredondadas, provavelmente limos.",
+    "Três terrenos, em cima à direita, em baixo à esquerda e em baixo à direita, estão cobertos por montes elevados de musgo verde vivo.",
+    "Folhas verdes pendem ao longo da borda de cima.",
+    "A luz é fria e suave."
+  ],
+  "Challenge_SpellsRevolt": [
+    "Dois exércitos frente a frente num campo roxo-azulado escuro, à noite, vistos de cima na diagonal.",
+    "No canto superior esquerdo, cerca de cem pequenos soldados azuis estão em longas fiadas inclinadas.",
+    "Em baixo à direita, um exército mais numeroso de figuras cinzentas está apinhado em fiadas.",
+    "À frente dele, uma grande figura cinzenta, de chapéu largo e pontiagudo, inclina-se para a frente sobre pernas longas e finas, e estende um cajado com uma luz branca brilhante na ponta.",
+    "Pavimento claro aparece no canto superior esquerdo, e cristais azul vivo estão no canto superior direito e ao longo da parte de baixo.",
+    "A luz é fraca e fria."
+  ],
+  "Challenge_SpellsTotalWar": [
+    "Dois exércitos frente a frente num campo roxo-azulado escuro, à noite, vistos de cima na diagonal.",
+    "No canto superior esquerdo, cerca de cem pequenos soldados azuis estão em longas fiadas inclinadas.",
+    "À frente deles, pela metade de baixo, está uma hoste muito maior, de várias centenas de figuras, apinhadas em fiadas e agrupadas por cor.",
+    "Da borda direita para o canto inferior esquerdo, os grupos são cinzento, vermelho e preto, laranja, amarelo, verde, azul, roxo escuro e magenta.",
+    "Pavimento claro aparece no canto superior esquerdo, e cristais azul vivo estão no canto superior direito e ao longo da parte de baixo.",
+    "A luz é fraca e fria."
+  ],
+  "Challenge_Spired": [
+    "Um pequeno reino sobre pavimento de pedra clara, visto de cima na diagonal, com os terrenos marcados em losango por linhas brancas finas.",
+    "No centro ergue-se um castelo roxo escuro, com uma torre central alta e fina rodeada por cinco torres pontiagudas mais baixas.",
+    "Quatro pedestais roxo escuros estão à volta dele, um em cada canto do losango, cada um a sustentar uma esfera redonda azul escura.",
+    "A de cima é a maior e a de baixo é a mais pequena.",
+    "Os outros terrenos estão vazios.",
+    "Relva azul-arroxeada escura rodeia o pavimento, com cristais azul vivo nos cantos de cima.",
+    "A luz é fria e fraca."
+  ],
+  "Challenge_StoneRevolt": [
+    "Dois exércitos frente a frente num chão cinzento claro e poeirento, vistos de cima na diagonal.",
+    "No canto superior esquerdo está um exército castanho escuro: seis longas fiadas de figuras unidas por postes com espigões e cerca de quarenta figuras baixas em fiadas ao lado.",
+    "Postes redondos de pedra e duas torres quadradas vermelho-acastanhadas escuras estão no meio deles.",
+    "Em baixo à direita, um exército cinzento de bem mais de cem figuras apinha-se em fiadas.",
+    "À frente dele agacha-se uma grande criatura feita de blocos de pedra cinzenta, com punhos pesados.",
+    "Pedregulhos escuros estão em cima, e as cores estão desbotadas, quase cinzentas."
+  ],
+  "Challenge_StoneTotalWar": [
+    "Dois exércitos frente a frente num chão cinzento claro e poeirento, vistos de cima na diagonal.",
+    "No canto superior esquerdo está um exército castanho escuro: seis longas fiadas de figuras unidas por postes com espigões e cerca de quarenta figuras baixas em fiadas ao lado.",
+    "Postes redondos de pedra e duas torres quadradas vermelho-acastanhadas escuras estão no meio deles.",
+    "À frente deles, pela metade de baixo, está uma hoste muito maior, de várias centenas de figuras, apinhadas em fiadas e agrupadas por cor.",
+    "Da borda direita para o canto inferior esquerdo, os grupos são cinzento, vermelho e preto, laranja, amarelo, verde, azul, roxo escuro e magenta.",
+    "A luz é baça e cinzenta."
+  ],
+  "Challenge_Terraforming": [
+    "Um fundo azul-marinho escuro, ligeiramente salpicado, com um único emblema redondo perto do canto superior esquerdo.",
+    "O emblema é verde-azulado escuro, com um rebordo mais claro.",
+    "Nele, uma larga faixa azul-clara curva-se por cima, vinda da esquerda.",
+    "Um pequeno quadrado axadrezado de ladrilhos azul-claros e verde-azulados escuros está em baixo à direita dela.",
+    "Uma pequena etiqueta preta e arredondada, por baixo do lado direito do emblema, tem escrito 99x a branco.",
+    "O resto do espaço está vazio e escuro, um pouco mais claro perto do topo.",
+    "Não se veem terrenos, edifícios nem tropas."
+  ],
+  "Challenge_TheWall": [
+    "Um reino numa plataforma quadrada e elevada de chão cinzento claro, visto de cima na diagonal, com os terrenos marcados por linhas verdes finas.",
+    "Altas paredes de tijolo vermelho-acastanhado escuro descem das bordas.",
+    "Três terrenos têm fortalezas de pedra cinzenta escura, cada uma um bloco quadrado com uma porta em arco e duas pequenas torres redondas ao lado.",
+    "Uma fortaleza está perto do topo, uma à direita e uma em baixo à esquerda.",
+    "À esquerda do centro está um pequeno forte de pedra clara, com muros baixos e recortados à volta de um pátio aberto.",
+    "Chão cinzento estende-se para lá das paredes, e as cores estão desbotadas em cinzento e vermelho escuro."
+  ],
+  "Challenge_TimeRevolt": [
+    "Dois exércitos frente a frente num chão de ladrilhos roxo claros, numa grelha fina, vistos de cima na diagonal.",
+    "No canto superior esquerdo, cerca de cem tropas roxas estão numa multidão solta, figuras altas magenta, de chapéu, misturadas com figuras baixas, redondas e escuras.",
+    "Em baixo à direita, um exército cinzento está em longas fiadas inclinadas.",
+    "À frente dele está um grande robô cinzento, de chapéu pontiagudo, dois pequenos olhos, braços pesados e um mostrador de relógio redondo no peito.",
+    "Grandes cubos roxos brilhantes, com rebordo branco, estão em cima, na borda direita e em baixo à esquerda.",
+    "A luz é suave e uniforme."
+  ],
+  "Challenge_TimeTotalWar": [
+    "Dois exércitos frente a frente num chão de ladrilhos roxo claros, numa grelha fina, vistos de cima na diagonal.",
+    "No canto superior esquerdo, cerca de cem tropas roxas estão numa multidão solta, figuras altas magenta, de chapéu, misturadas com figuras baixas, redondas e escuras.",
+    "À frente delas, pela metade de baixo, está uma hoste muito maior, de várias centenas de figuras, apinhadas em fiadas e agrupadas por cor.",
+    "Da borda direita para o canto inferior esquerdo, os grupos são cinzento, vermelho e preto, laranja, amarelo, verde, azul, roxo escuro e magenta.",
+    "Grandes cubos roxos brilhantes, com rebordo branco, estão em cima e na borda direita."
+  ],
+  "Challenge_TimeTraveler": [
+    "Um reino num chão de ladrilhos roxo claros, numa grelha fina, visto de cima na diagonal, com uma ampla grelha de terrenos marcados por linhas brancas finas.",
+    "No meio ergue-se um pequeno edifício quadrado roxo, com um mostrador de relógio redondo em cada parede da frente.",
+    "À volta dele, em anel, estão oito altos crescentes roxos, cada um a sair de uma base baixa e escura, com as duas pontas para cima.",
+    "Entre eles estão cerca de dezasseis molduras estreitas e escuras, algumas com tubos de líquido roxo, e pequenas setas escuras no chão apontam para o canto superior direito.",
+    "A luz é suave e uniforme."
+  ],
+  "Challenge_Tomeland": [
+    "Um pequeno reino num chão de ladrilhos roxo claros, visto de cima na diagonal, com os nove terrenos marcados em losango por linhas brancas finas.",
+    "No terreno de cima à esquerda ergue-se um pequeno edifício quadrado roxo, com um mostrador de relógio redondo em cada parede da frente.",
+    "O terreno central tem seis pequenas criaturas vermelhas e atarracadas, e os outros terrenos estão vazios.",
+    "Ao longo da parte de baixo corre uma fiada de cartas, cortadas nas bordas.",
+    "Duas verdes dizem Clone, com uma escada branca e retorcida, e Procreate, com uma árvore branca.",
+    "Uma azul diz Swords, com uma lâmina azul-clara, e uma quarta carta azul está cortada."
+  ],
+  "Challenge_TotalDefense": [
+    "Um reino num grande losango de chão cor-de-rosa claro às riscas cor de creme, visto de cima na diagonal, numa planície laranja e poeirenta.",
+    "Os terrenos estão marcados por linhas finas verdes e brancas, e a grelha sai pela borda esquerda.",
+    "Cada terreno visível tem um pelotão de seis soldados cor de areia, em duas fiadas, cada um com um escudo castanho escuro.",
+    "Seis pelotões veem-se por inteiro, e mais dois estão cortados.",
+    "Sobre o pelotão do meio flutua o número 10 a branco.",
+    "Algumas pequenas pedras salpicam a planície, e a luz é quente e clara."
+  ],
+  "Challenge_TrebuchetValley": [
+    "Um pequeno reino num chão cinzento claro e poeirento, visto de cima na diagonal, com os nove terrenos marcados em losango por linhas verdes finas.",
+    "No centro ergue-se um pequeno forte de pedra clara, com muros baixos e recortados à volta de um pátio aberto e degraus até um portão em arco.",
+    "Quatro catapultas de madeira estão à volta dele, nos terrenos em cima à esquerda, em cima à direita, em baixo à esquerda e em baixo à direita.",
+    "Cada uma tem uma longa trave escura sobre uma armação vertical, com um peso claro pendurado na ponta esquerda.",
+    "Os outros terrenos estão vazios, e as cores estão desbotadas em cinzento e castanho escuro."
+  ],
+  "Challenge_Unification": [
+    "Um reino numa planície gelada, visto de cima na diagonal, com os nove terrenos marcados por linhas finas verde escuras e todos cheios de tropas.",
+    "Sete terrenos têm cada um um bloco cerrado de cerca de trinta pequenas figuras escuras com bordas azuis.",
+    "O terreno de cima à direita tem uma multidão mais densa de cerca de oitenta figuras azuis mais vivas.",
+    "O terreno de baixo à esquerda tem cerca de oito cavaleiros azuis a cavalo, com longas lanças.",
+    "Pedregulhos verde-acinzentados escuros, gravados com redemoinhos, estão à volta dos terrenos.",
+    "Pintas de neve flutuam no ar, e a luz é fria e pálida."
+  ],
+  "Challenge_Universe25": [
+    "Um reino numa planície laranja e poeirenta, visto de cima na diagonal, com os terrenos marcados por linhas brancas finas sobre uma ampla faixa de chão cor-de-rosa claro.",
+    "Quatro terrenos têm cada um cerca de doze pequenos ratos cor de areia, de caudas finas: um perto do topo, dois à direita e um em baixo à esquerda.",
+    "Os terrenos entre eles estão vazios.",
+    "Parte de um edifício castanho escuro aparece na borda esquerda, cortada.",
+    "Um monte de sacos castanhos e rochas está em cima.",
+    "A luz é quente e clara."
+  ],
+  "Gachaland": [
+    "Um pequeno reino num chão cinzento claro e poeirento, visto de cima na diagonal, com os nove terrenos marcados em losango por linhas verdes finas.",
+    "No centro ergue-se um pequeno forte de pedra clara, com muros baixos e recortados à volta de um pátio aberto.",
+    "Quatro postes de cores vivas estão à volta dele, um de cada lado.",
+    "Cada um é curto, arredondado e amarelo vivo, coroado por uma cúpula verde salpicada de amarelo claro.",
+    "Por baixo da cúpula correm uma banda azul escura e uma banda cor de creme, ambas a descer em ponta na frente.",
+    "Os outros terrenos estão vazios, e os postes destacam-se contra o chão cinzento."
+  ]
+}

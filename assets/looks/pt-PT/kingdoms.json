@@ -1,0 +1,100 @@
+{
+  "Map_KingOfNothing": [
+    "Um prado verde e amplo, visto de cima, rodeado de pinheiros.",
+    "A relva é verde-suave com manchas mais escuras e ténues, e o meio está aberto.",
+    "Ao longo da parte de cima corre uma muralha espessa de pedras cinzentas.",
+    "Sobe do bordo esquerdo até ao topo, desce até uma ponta em cima à direita e volta a subir até ao bordo direito.",
+    "Pinheiros verde-escuros erguem-se cerrados ao longo do lado esquerdo e em toda a parte de baixo.",
+    "Mais pinheiros formam um grupo solto à direita e ao longo do pé da muralha, com alguns arbustos baixos e redondos entre as árvores.",
+    "Em baixo à esquerda fica um lago azul com uma margem castanho-avermelhada, e um rochedo cinzento ergue-se no extremo do bordo esquerdo.",
+    "A luz é suave e esverdeada, com pequenos pontos amarelos a flutuar no ar."
+  ],
+  "Map_KingOfSpells": [
+    "Um campo roxo-azulado escuro, de noite, com uma larga zona de pavimento pálido no meio.",
+    "O pavimento é de pedra cinzento-lilás, rachada e partida nos bordos, com pequenos tufos de erva entre as lajes.",
+    "À volta, o chão está coberto de relva azul-arroxeada escura.",
+    "Grupos de cristais azul-vivos e altos erguem-se à volta do campo: vários à esquerda, uma fila em cima, três grandes à direita e alguns em baixo.",
+    "Pequenas plantas enroladas crescem na relva, a maioria verde-azuladas e algumas vermelho-escuras.",
+    "Nos cantos de cima, à esquerda e à direita, muralhas de pedra escura com finas rachas azuis correm ao longo dos bordos, com chão plano cinzento-acastanhado para lá delas.",
+    "A luz é fraca e fria, em azul-escuro e roxo."
+  ],
+  "Map_KingOfGreed": [
+    "Uma extensão ampla e aberta de areia dourada, marcada com fileiras de linhas onduladas cor de laranja.",
+    "Duas muralhas compridas e baixas, de pedra castanho-clara, correm ao longo dos bordos de cima, à esquerda e à direita.",
+    "Cada uma tem uma fila de aberturas em arco e um caminho plano no topo, com acabamento verde-azeitona.",
+    "O canto de uma terceira muralha entra pelo bordo esquerdo, mais abaixo.",
+    "Algumas rochas castanhas estão meio enterradas na areia.",
+    "À esquerda, uma figura grande e pesada, da cor da areia, está enterrada até ao peito, com um rosto redondo e uma mão aberta erguida da areia de cada lado.",
+    "Perto da parte de baixo, uma única mão sai da areia, e em baixo à direita uma segunda figura meio enterrada está deitada de lado, inclinada.",
+    "A luz é quente e dourada, mais forte no meio."
+  ],
+  "Map_KingOfBlood": [
+    "Uma planície árida de terra castanho-avermelhada, com uma grande zona de lajes de pedra partidas no meio.",
+    "As lajes são castanho-avermelhadas escuras, rachadas e irregulares nos bordos, com pequenos tufos secos de erva cor de laranja entre elas.",
+    "Algumas rachas, em baixo à esquerda, brilham em laranja-avermelhado.",
+    "À volta erguem-se árvores retorcidas e sem folhas, com troncos escuros riscados de vermelho-vivo.",
+    "Há quatro ao longo do lado esquerdo, uma fila em cima, duas em cima à direita e um grupo em baixo.",
+    "Manchas vermelho-escuras salpicadas de laranja estão no chão perto do topo e no bordo direito, e um pequeno poço redondo fica à esquerda.",
+    "Nos cantos de cima, à esquerda e à direita, correm muralhas de pedra vermelho-escura com pequenas caveiras entre as pedras.",
+    "A luz é fraca e vermelha, e o lugar é seco e morto."
+  ],
+  "Map_KingOfNature": [
+    "Uma clareira com névoa numa floresta antiga, com uma larga zona de musgo azul-esverdeado pálido no meio.",
+    "Relva verde mais escura cresce nos bordos da clareira.",
+    "Árvores grandes erguem-se à volta, com troncos grossos azul-acinzentados, marcados por anéis, e raízes que se espalham pelo chão.",
+    "Pequenos rostos redondos e pálidos, com olhos escuros, estão incrustados na casca de muitos troncos.",
+    "Cada árvore tem uma copa plana e larga de folhas verde-vivas.",
+    "As árvores aglomeram-se ao longo da parte de cima e do lado esquerdo, com uma árvore alta e fina um pouco mais à frente delas.",
+    "Várias outras ficam em cima à direita, e uma fila delas corre ao longo da parte de baixo.",
+    "A luz é fraca e azul-esverdeada, e o lugar é silencioso."
+  ],
+  "Map_KingOfNomads": [
+    "Uma planície ampla e pálida de terreno coberto de geada, com grandes rochedos escuros espalhados.",
+    "O chão é cinzento-azulado pálido, marcado com leves acumulações e riscas.",
+    "Os rochedos são cinzento-esverdeados escuros, com padrões em espiral esculpidos e uma camada de geada no topo.",
+    "Os grandes estão em cima à esquerda, no topo, em cima à direita e no bordo direito.",
+    "Os mais pequenos e arredondados ficam à esquerda do meio, em baixo à esquerda e ao longo da parte de baixo, com um grande e plano no centro, em baixo.",
+    "Uma rocha fina e pontiaguda ergue-se à direita do centro, para o lado de cima.",
+    "No bordo esquerdo, água verde-azulada escura entra em dois pontos, com faixas pálidas ao longo da margem.",
+    "A luz é fria e pálida, mais forte no meio, e pequenos pontos brilhantes flutuam no ar."
+  ],
+  "Map_KingOfStone": [
+    "Uma planície ampla, cinzento-pálida, de terra poeirenta, aberta no meio.",
+    "Rochedos cinzento-escuros estão espalhados por ela, arredondados e planos no topo, a maioria junto aos bordos.",
+    "Manchas de erva seca e espinhosa, cinzento-acastanhada, estão aqui e ali, algumas à volta de um rochedo.",
+    "Perto do topo, um pouco à direita do centro, está uma cúpula baixa e redonda de pedra escura, com anéis em degraus.",
+    "No bordo direito, três pedras redondas, de topo plano, estão unidas num grupo.",
+    "Para lá da planície, nos cantos de cima, à esquerda e à direita, e em baixo à esquerda, há montes de rochas grandes, escuras e arredondadas, desfocadas e fracas.",
+    "A luz é baça e cinzenta, e o lugar é despido e silencioso."
+  ],
+  "Map_KingOfProgress": [
+    "Uma planície poeirenta cor de laranja, com uma grande zona em forma de losango, de terra rosa-pálida, no meio.",
+    "A zona tem riscas finas, cor-de-rosa e creme.",
+    "À volta há pequenas pedras castanhas e seixos pálidos.",
+    "Montes de sacos e caixotes castanhos estão nos dois cantos de cima, em baixo à esquerda e ao longo da parte de baixo.",
+    "Pilhas do que parecem ser grandes porcas de metal castanhas estão em cima à esquerda e à direita.",
+    "Em cima à direita está o que parece ser um monte redondo de rochas: uma grande pedra cinzento-pálida rodeada de pedras mais pequenas, laranja-acastanhadas.",
+    "Braços de máquina dobrados, com garras, entram em cima à esquerda, ao lado desse monte e no bordo esquerdo.",
+    "Em baixo à esquerda, uma máquina de escavar inteira, escura, está sobre uma plataforma com riscas.",
+    "A luz é quente e enevoada, cor de laranja."
+  ],
+  "Map_KingOfTime": [
+    "Um piso elevado de ladrilhos roxo-pálidos numa grelha fina, aberto no meio.",
+    "O bordo mais próximo corre por baixo à esquerda, onde uma parede de quadrados escuros em grelha cai até ao preto.",
+    "O bordo mais afastado corre ao longo da parte de cima à direita, e para lá dele há um céu roxo-escuro com nuvens ténues.",
+    "Grandes blocos roxos erguem-se à volta do meio aberto, cada um contornado a branco e salpicado de pequenas faíscas.",
+    "Vários ficam ao longo do topo, um à direita, alguns à esquerda e dois perto do bordo da frente.",
+    "No bordo esquerdo e ao longo da frente, caixas altas, estreitas e roxo-escuras, de topo pontiagudo, inclinam-se em vários ângulos.",
+    "Cada uma tem na frente um painel branco brilhante, com um brilho cor-de-rosa à volta.",
+    "A luz é fraca e roxa, mais forte no meio."
+  ],
+  "Map_MultiplayerEnd": [
+    "Um piso plano de pedra cinzento-pálida e lisa, elevado sobre um vazio preto.",
+    "Ao longo da parte de cima, à esquerda, um degrau comprido sobe para um nível mais alto, com o lado revestido de tijolos cinzentos.",
+    "Ao longo da parte de cima, à direita, um rebordo baixo e elevado corre por todo o bordo mais afastado, com preto para lá dele.",
+    "O bordo mais próximo corre por baixo à esquerda, onde o piso termina numa faixa escura sobre o preto.",
+    "Perto dos bordos, ladrilhos quadrados e finos estão levantados no piso, alguns com pequenas rachas, e covas quadradas afundam-se nele, muitas vezes lado a lado.",
+    "O meio aberto é despido e liso.",
+    "A luz é pálida e fria, mais forte no centro e a esbater-se para cinzento-escuro nos bordos."
+  ]
+}

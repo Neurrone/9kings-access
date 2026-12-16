@@ -1,0 +1,572 @@
+{
+  "Admiral": [
+    "Um chapéu largo cor de areia, com uma aba comprida e plana e uma copa em bico.",
+    "Uma linha fina e curva arqueia-se sobre o topo.",
+    "Assenta num emblema octogonal castanho escuro com rebordo de cobre."
+  ],
+  "Aggressive": [
+    "Duas armas azul-claras cruzadas em X.",
+    "A que sobe para o canto superior direito tem a ponta larga.",
+    "Estão sobre um emblema octogonal azul-aço com rebordo azul-claro."
+  ],
+  "Agile": [
+    "Dois ângulos magenta brilhantes a apontar para a direita, um atrás do outro.",
+    "Três pequenos quadrados vazados estão à volta deles.",
+    "O emblema é octogonal, roxo escuro, com rebordo magenta."
+  ],
+  "Agricultural": [
+    "Uma seta ciano a apontar para cima, que sobe de três fiadas de blocos achatados numa longa linha de base.",
+    "O emblema é octogonal, verde-azulado muito escuro."
+  ],
+  "Ambitious": [
+    "Um monte verde-acinzentado claro, largo na base, com um pequeno bloco elevado no topo.",
+    "Pequenos losangos de pontos estão espalhados à volta.",
+    "O emblema é verde-acinzentado escuro, com quatro lóbulos arredondados."
+  ],
+  "Arcane": [
+    "Uma figura azul brilhante com uma túnica comprida, cabeça redonda e braços muito abertos.",
+    "Raios finos saem do corpo em todas as direções.",
+    "O emblema é octogonal, azul-marinho escuro."
+  ],
+  "Armored": [
+    "Um elmo redondo cor de cobre, com uma grade de barras verticais na frente.",
+    "Um realce cor de areia desce pelo lado esquerdo.",
+    "Assenta num emblema octogonal castanho escuro com rebordo de cobre."
+  ],
+  "Authoritarian": [
+    "Um losango rosa rodeado de pequenos pontos, no canto superior esquerdo.",
+    "Em baixo e à direita, duas linhas finas cor-de-rosa cruzam-se em ângulo reto.",
+    "O emblema é octogonal, cor de ameixa escuro."
+  ],
+  "Ballisteer": [
+    "Um poste cinzento fosco, direito, com o topo arredondado e o pé alargado.",
+    "Assenta sobre duas barras planas.",
+    "O emblema é octogonal, cinzento-carvão, com o símbolo esbatido."
+  ],
+  "Banisher": [
+    "Um grande X cor-de-rosa.",
+    "Pequenos losangos cor-de-rosa estão espalhados à volta.",
+    "O emblema é octogonal, cor de ameixa escuro."
+  ],
+  "Benevolent": [
+    "Duas aves ciano frente a frente, com as asas levantadas, cada uma pousada num pequeno poleiro.",
+    "Um pequeno coração e uma barra plana estão por cima delas.",
+    "O emblema é octogonal, verde-azulado muito escuro."
+  ],
+  "Blighted": [
+    "Cinco quadrados vazados vermelho vivo, de tamanhos diferentes, espalhados do canto superior esquerdo ao canto inferior direito.",
+    "O emblema é octogonal, vermelho-acastanhado escuro."
+  ],
+  "Brewer": [
+    "Um tacho largo cinzento fosco, com uma pá comprida atravessada na diagonal sobre a boca.",
+    "Duas pequenas cruzes flutuam por cima.",
+    "O emblema é octogonal, cinzento-carvão, com o símbolo esbatido."
+  ],
+  "Brutal": [
+    "O que parece ser um punho cerrado magenta brilhante, com os dedos dobrados em baixo à esquerda.",
+    "Dois espinhos pontiagudos erguem-se dele, para o canto superior esquerdo e para o canto superior direito.",
+    "O emblema é octogonal, roxo escuro, com rebordo magenta."
+  ],
+  "Butcher": [
+    "Uma runa angulosa vermelho vivo.",
+    "Três barras saem para a direita de um traço alto e vertical, e as duas de cima dobram para baixo nas pontas.",
+    "O emblema é octogonal, vermelho-acastanhado escuro."
+  ],
+  "Castellan": [
+    "Um castelo azul-claro com uma torre pontiaguda ao centro e muralhas largas de cada lado.",
+    "Uma porta em arco abre-se na base.",
+    "O emblema é octogonal, cor de ardósia escura."
+  ],
+  "Cold": [
+    "Riscos azul-claros em redemoinho, partidos e irregulares, que atravessam a face na diagonal.",
+    "O emblema é octogonal, azul-aço, com rebordo azul-claro."
+  ],
+  "Cultist": [
+    "Uma runa vermelho vivo de traços angulosos sobrepostos, com uma pequena caixa aberta no topo e uma barra larga na base.",
+    "O emblema é octogonal, vermelho-acastanhado escuro."
+  ],
+  "Defensive": [
+    "O que parece ser um escudo redondo azul-claro, com um anel escuro ao centro.",
+    "Espinhos aguçados erguem-se ao longo da borda de cima.",
+    "O emblema é octogonal, azul-aço, com rebordo azul-claro."
+  ],
+  "Destructive": [
+    "O que parece ser um raio cor-de-rosa vivo, de bordas irregulares, em ziguezague com a forma de um Z.",
+    "Dois pequenos quadrados vazados estão ao lado.",
+    "O emblema é octogonal, roxo escuro, com rebordo magenta."
+  ],
+  "Diabolical": [
+    "Um anel quadrado vermelho vivo com um pequeno quadrado ao centro.",
+    "Dois traços verticais erguem-se do topo, unidos na base.",
+    "O emblema é octogonal, vermelho-acastanhado escuro."
+  ],
+  "Draculian": [
+    "Uma runa vermelho vivo: uma caixa aberta em cima, com um ziguezague dentro.",
+    "Três traços erguem-se por cima e dois pequenos traços curtos pendem por baixo.",
+    "O emblema é octogonal, vermelho-acastanhado escuro."
+  ],
+  "Ecofriendly": [
+    "Uma espiral verde-clara por cima de um arco largo e curvo.",
+    "Fiadas de pequenos traços verticais verdes enchem o espaço de baixo.",
+    "O emblema é octogonal, verde-azeitona."
+  ],
+  "Eldritch": [
+    "Manchas irregulares azul brilhante, espalhadas do canto superior esquerdo ao canto inferior direito.",
+    "As bordas são irregulares.",
+    "O emblema é octogonal, azul-marinho escuro."
+  ],
+  "Electric": [
+    "Um risco azul brilhante, em ziguezague e bifurcado, que vai de cima a baixo.",
+    "Pequenas faíscas espalham-se à volta.",
+    "O emblema é octogonal, azul-marinho escuro."
+  ],
+  "Elevated": [
+    "Uma forma azul-clara que sobe de uma base plana e curva até duas pontas altas e enroladas.",
+    "Pequenos traços planos saem de cada lado.",
+    "O emblema é octogonal, cor de ardósia escura."
+  ],
+  "Elven": [
+    "Um arco ogival verde-claro sobre duas pernas altas.",
+    "Pequenos nós de folhas estão nos cantos de cima.",
+    "O emblema é octogonal, verde-azeitona."
+  ],
+  "EmptyPerk": [
+    "Um ponto de interrogação azul-acinzentado apagado.",
+    "Assenta num emblema octogonal quase preto, com rebordo cinzento."
+  ],
+  "Entrepreneur": [
+    "Uma moeda octogonal azul-clara, com um rebordo grosso.",
+    "Uma cruz na diagonal marca a face.",
+    "O emblema é octogonal, cor de ardósia escura."
+  ],
+  "Exiler": [
+    "Quadrados cor-de-rosa vivo dispostos em X, com um pequeno anel vazado ao centro.",
+    "O emblema é octogonal, roxo escuro, com rebordo magenta."
+  ],
+  "Expander": [
+    "Uma forma redonda cor-de-rosa com um buraco de fechadura escuro ao centro, dentro de uma moldura octogonal.",
+    "Pequenas setas apontam para a esquerda e para a direita, e minúsculos losangos rodeiam-na.",
+    "O emblema é octogonal, cor de ameixa escuro."
+  ],
+  "Expansionism": [
+    "Uma bandeira azul-clara num mastro fino, com a bandeira a apontar para a direita.",
+    "O mastro assenta numa base baixa e plana.",
+    "O emblema é octogonal, cor de ardósia escura."
+  ],
+  "Explosive": [
+    "Um pote redondo vermelho vivo, com um quadrado vazado ao centro e uma tampa por cima.",
+    "Três pequenos quadrados vazados formam um arco sobre o topo.",
+    "O emblema é octogonal, vermelho-acastanhado escuro."
+  ],
+  "Farsighted": [
+    "Uma forma ciano em gancho, à esquerda, e um arco curvo cruzado por linhas curtas, à direita.",
+    "Ambos assentam em duas linhas planas.",
+    "O emblema é octogonal, verde-azulado muito escuro."
+  ],
+  "Fixer": [
+    "Uma forma laranja e amarela feita de costelas inclinadas.",
+    "Divide-se em duas pontas arredondadas em cima e dois pés curtos em baixo.",
+    "O emblema é octogonal, dourado escuro."
+  ],
+  "Fortifier": [
+    "Uma torre de castelo azul-clara com o topo recortado.",
+    "Duas pequenas janelas escuras estão na face, e uma porta em arco abre-se na base.",
+    "O emblema é octogonal, cor de ardósia escura."
+  ],
+  "Gardener": [
+    "Muitos pequenos rebentos verde-claros espalhados por toda a face, mais densos em direção ao fundo.",
+    "O emblema é octogonal, verde-azeitona."
+  ],
+  "Goon": [
+    "Um rosto laranja e amarelo, de sorriso aberto, com sobrancelhas zangadas e inclinadas.",
+    "Uma boca larga, cheia de dentes, estende-se pela metade de baixo.",
+    "O emblema é octogonal, dourado escuro."
+  ],
+  "Healer": [
+    "Uma árvore verde-clara com a copa quadrada e arredondada.",
+    "O tronco curto divide-se em raízes abertas em baixo.",
+    "O emblema é octogonal, verde-azeitona."
+  ],
+  "Heir": [
+    "Uma coroa laranja e amarela com um espigão alto ao centro.",
+    "Um pequeno quadrado e uma marca em forma de olho estão por baixo.",
+    "O emblema é octogonal, dourado escuro."
+  ],
+  "Holy": [
+    "Uma pequena figura azul-clara com a cabeça redonda e os braços abertos.",
+    "Um anel com pequenos raios ergue-se atrás da cabeça.",
+    "O emblema é octogonal, cor de ardósia escura."
+  ],
+  "Horologist": [
+    "Um visto cor-de-rosa vivo ao centro.",
+    "Pequenas marcas cor-de-rosa formam um anel à volta.",
+    "O emblema é octogonal, roxo escuro, com rebordo magenta."
+  ],
+  "Hunter": [
+    "Uma fiada de cinco barras cinzentas, curtas e verticais, por cima de três linhas longas e planas.",
+    "O emblema é octogonal, cinzento-carvão, com o símbolo esbatido."
+  ],
+  "Hurler": [
+    "Três pedras cinzentas arredondadas, de tamanhos diferentes.",
+    "Uma pequena está em cima, um grande oval à direita e uma média em baixo à esquerda.",
+    "O emblema é octogonal, cinzento-carvão."
+  ],
+  "Immigrant": [
+    "Um machado azul-claro com uma lâmina larga e curva no canto superior esquerdo.",
+    "O cabo desce até ao canto inferior direito.",
+    "O emblema é octogonal, azul-aço, com rebordo azul-claro."
+  ],
+  "Impervious": [
+    "Três lajes cinzentas verticais, a mais alta à esquerda e a mais baixa à direita.",
+    "Estão num canto em forma de L.",
+    "O emblema é octogonal, cinzento-carvão."
+  ],
+  "Incendiary": [
+    "Uma chama cinzenta com algumas pontas aguçadas, que sobe de uma base redonda.",
+    "O emblema é octogonal, cinzento-carvão, com o símbolo esbatido."
+  ],
+  "Ingenious": [
+    "Quatro painéis azul-claros só com o contorno, numa grelha de dois por dois.",
+    "O painel de cima à esquerda tem um visto, e o de cima à direita tem um canto cortado.",
+    "O emblema é octogonal, cor de ardósia escura."
+  ],
+  "Innovator": [
+    "Uma lâmpada cor de areia e cobre, com um filamento escuro lá dentro.",
+    "Uma pequena base canelada está por baixo, e linhas curvas enquadram os lados.",
+    "O emblema é octogonal, castanho escuro, com rebordo de cobre."
+  ],
+  "Invoker": [
+    "Uma forma irregular magenta brilhante, partida em blocos, mais larga em baixo do que em cima.",
+    "O emblema é octogonal, roxo escuro, com rebordo magenta."
+  ],
+  "Jurassic": [
+    "Uma forma irregular azul-clara, feita de faixas horizontais partidas, mais larga do que alta.",
+    "O emblema é octogonal, azul-aço, com rebordo azul-claro."
+  ],
+  "Khan": [
+    "O que parece ser uma cabeça de cavalo azul-clara, voltada para a esquerda.",
+    "As orelhas apontam para cima, e o pescoço curva para baixo, até ao canto inferior direito.",
+    "O emblema é octogonal, azul-aço, com rebordo azul-claro."
+  ],
+  "Leader": [
+    "Um estandarte azul-claro pendurado num mastro alto.",
+    "Uma forma redonda mais pequena está em baixo, à direita do mastro.",
+    "O emblema é octogonal, azul-aço, com rebordo azul-claro."
+  ],
+  "Leftist": [
+    "Um cone cor-de-rosa que alarga da esquerda para a direita e acaba numa barra vertical alta.",
+    "Pequenos pontos cor-de-rosa rodeiam-no.",
+    "O emblema é octogonal, cor de ameixa escuro."
+  ],
+  "Lucky": [
+    "Uma caixa azul-clara só com o contorno, com um pequeno fecho na frente.",
+    "Um bloco mais largo está em cima, e um triângulo a apontar para baixo repousa por cima desse.",
+    "O emblema é octogonal, cor de ardósia escura."
+  ],
+  "Lunatic": [
+    "O contorno de um losango cor-de-rosa com uma forma redonda ao centro, marcada por uma curva escura.",
+    "Minúsculos losangos estão junto dos cantos.",
+    "O emblema é octogonal, cor de ameixa escuro."
+  ],
+  "Mad": [
+    "Uma criatura cor de areia e cobre, sentada direita numa base plana, com a cabeça inclinada para trás.",
+    "Linhas curtas saem da cabeça para a direita.",
+    "O emblema é octogonal, castanho escuro, com rebordo de cobre."
+  ],
+  "Manipulative": [
+    "Uma forma arqueada magenta brilhante, com longos pingos a pender da borda de baixo.",
+    "Dois buracos escuros estão perto do lado esquerdo.",
+    "O emblema é octogonal, roxo escuro, com rebordo magenta."
+  ],
+  "Martyr": [
+    "Uma figura vermelho vivo em forma de T, com uma cabeça quadrada em cima e uma base plana em baixo.",
+    "Pequenos pontos vermelhos estão ao lado dos braços.",
+    "O emblema é octogonal, vermelho-acastanhado escuro."
+  ],
+  "Mauler": [
+    "Um losango ciano feito de riscas horizontais, com uma faixa verde brilhante a meio.",
+    "O emblema é octogonal, verde-azulado muito escuro."
+  ],
+  "Moderate": [
+    "O que parece ser uma balança cor-de-rosa, inclinada.",
+    "O pé assenta num pequeno monte, e o travessão sobe inclinado para a direita.",
+    "Um prato plano pende de cada ponta, o da esquerda mais baixo.",
+    "O emblema é octogonal, cor de ameixa escuro."
+  ],
+  "MultiplayerAuthoritarian": [
+    "Um losango verde-acinzentado claro, no canto superior esquerdo.",
+    "Em baixo e à direita, duas linhas cruzam-se em ângulo reto.",
+    "O emblema é verde-acinzentado escuro, com quatro lóbulos arredondados."
+  ],
+  "MultiplayerExpander": [
+    "Uma forma redonda verde-acinzentada clara, com um buraco de fechadura escuro ao centro, dentro de uma moldura octogonal.",
+    "O emblema é verde-acinzentado escuro, com quatro lóbulos arredondados."
+  ],
+  "MultiplayerHardy": [
+    "Uma caixa verde-acinzentada clara, com uma faixa escura a meio e um bloco elevado no topo.",
+    "O emblema é verde-acinzentado escuro, com quatro lóbulos arredondados."
+  ],
+  "MultiplayerLeftist": [
+    "Um cone verde-acinzentado claro que alarga da esquerda para a direita e acaba numa barra vertical alta.",
+    "O emblema é verde-acinzentado escuro, com quatro lóbulos arredondados."
+  ],
+  "MultiplayerModerate": [
+    "O que parece ser uma balança verde-acinzentada clara, inclinada.",
+    "O pé assenta num pequeno monte, e o travessão sobe inclinado para a direita.",
+    "Um prato pende de cada ponta.",
+    "O emblema é verde-acinzentado escuro, com quatro lóbulos arredondados."
+  ],
+  "MultiplayerVerticalist": [
+    "Um losango verde-acinzentado claro, dividido a meio por um intervalo.",
+    "A metade de cima aponta para cima e a de baixo aponta para baixo.",
+    "O emblema é verde-acinzentado escuro, com quatro lóbulos arredondados."
+  ],
+  "Mystic": [
+    "Um pico azul brilhante inclinado do canto inferior esquerdo para o canto superior direito.",
+    "Linhas onduladas enroscam-se à volta da cabeça.",
+    "O emblema é octogonal, azul-marinho escuro."
+  ],
+  "Nationalist": [
+    "Um retângulo cor-de-rosa com o contorno de um losango escuro ao centro e um ponto brilhante lá dentro.",
+    "Pequenas cruzes cor-de-rosa rodeiam-no.",
+    "O emblema é octogonal, cor de ameixa escuro."
+  ],
+  "Nurturer": [
+    "Uma forma redonda azul-clara, com um anel de pontos ao centro.",
+    "Pingos pendem da borda inferior esquerda.",
+    "O emblema é octogonal, cor de ardósia escura."
+  ],
+  "Oligarch": [
+    "Uma grande figura laranja com os braços muito levantados.",
+    "Seis pequenas figuras de palitos estão em duas fiadas por baixo dela.",
+    "O emblema é octogonal, dourado escuro."
+  ],
+  "Opportunist": [
+    "Um rosto cor de areia e cobre, enquadrado por cabelo comprido e liso.",
+    "Tem os olhos escuros e semicerrados e a boca direita.",
+    "O emblema é octogonal, castanho escuro, com rebordo de cobre."
+  ],
+  "Pagan": [
+    "Uma mão levantada vermelho vivo, com quatro dedos abertos.",
+    "Uma ranhura escura atravessa a palma, e um pequeno ponto está à direita.",
+    "O emblema é octogonal, vermelho-acastanhado escuro."
+  ],
+  "Patron": [
+    "Duas mãos laranja em concha à volta de uma moeda redonda marcada com um S.",
+    "O emblema é octogonal, dourado escuro."
+  ],
+  "Peddler": [
+    "Um globo redondo laranja e amarelo, com marcas escuras por cima.",
+    "Assenta num pequeno suporte com um pé plano.",
+    "O emblema é octogonal, dourado escuro."
+  ],
+  "Persistent": [
+    "Um laço quadrado azul-claro, desenhado com uma só linha.",
+    "Acaba numa ponta de seta a apontar para a direita, no canto inferior direito.",
+    "O emblema é octogonal, cor de ardósia escura."
+  ],
+  "Physicist": [
+    "Um par de óculos de proteção magenta brilhantes, com duas lentes quadradas.",
+    "Uma tira arqueia-se por cima.",
+    "O emblema é octogonal, roxo escuro, com rebordo magenta."
+  ],
+  "Planner": [
+    "Uma moeda laranja só com o contorno, marcada com um S.",
+    "Repousa sobre dois ovais planos.",
+    "O emblema é octogonal, dourado escuro."
+  ],
+  "Politician": [
+    "Uma pequena figura azul-clara, de cabeça redonda, de pé atrás de um púlpito.",
+    "O púlpito assenta numa base larga e plana.",
+    "O emblema é octogonal, cor de ardósia escura."
+  ],
+  "Pollinator": [
+    "Três pequenas figuras verde-claras, com cabeças redondas e pernas curtas.",
+    "A que está em baixo à esquerda é a maior.",
+    "O emblema é octogonal, verde-azeitona."
+  ],
+  "Prodigious": [
+    "Uma taça rasa azul-clara numa base plana.",
+    "Riscos finos e verticais sobem dela.",
+    "O emblema é octogonal, cor de ardósia escura."
+  ],
+  "Progressive": [
+    "Três triângulos cor de areia e cobre, empilhados uns sobre os outros, todos a apontar para cima.",
+    "O emblema é octogonal, castanho escuro, com rebordo de cobre."
+  ],
+  "Protector": [
+    "Um escudo ciano com duas pontas ao longo da borda de cima.",
+    "Riscas atravessam a parte de baixo.",
+    "O emblema é octogonal, verde-azulado muito escuro."
+  ],
+  "Quick": [
+    "Duas formas redondas azul-claras, inclinadas para cima e para a direita.",
+    "Cada uma deixa pequenos riscos para trás, à esquerda.",
+    "O emblema é octogonal, cor de ardósia escura."
+  ],
+  "Ranger": [
+    "Uma pequena figura cor de areia e cobre, com um capuz pontiagudo, de pé e com as pernas afastadas.",
+    "Os braços estendem-se para segurar uma barra comprida à frente do corpo.",
+    "O emblema é octogonal, castanho escuro, com rebordo de cobre."
+  ],
+  "Rebellious": [
+    "Duas lâminas curvas azul-claras cruzadas em X, com os cabos em baixo.",
+    "O emblema é octogonal, azul-aço, com rebordo azul-claro."
+  ],
+  "Recruiter": [
+    "Uma forma ciano em gancho e uma lâmina curta encontram-se num V.",
+    "Por baixo deles há uma pequena base de barras.",
+    "O emblema é octogonal, verde-azulado muito escuro."
+  ],
+  "Reptilian": [
+    "Uma cabeça azul-clara voltada para a esquerda, com o topo pontiagudo e marcas escuras nos olhos.",
+    "Pequenas pintas descem pelo lado direito.",
+    "O emblema é octogonal, azul-aço, com rebordo azul-claro."
+  ],
+  "Resilient": [
+    "Um cálice azul-claro com a borda recortada.",
+    "Assenta numa haste curta e num pé largo.",
+    "O emblema é octogonal, cor de ardósia escura."
+  ],
+  "Ruthless": [
+    "Fragmentos irregulares azul brilhante, espalhados de cima a baixo e cortados por intervalos escuros.",
+    "O emblema é octogonal, azul-marinho escuro."
+  ],
+  "Scavenger": [
+    "Dois blocos de tijolo azul-claros, o da esquerda mais alto.",
+    "Espigões desiguais e verticais erguem-se ao longo do topo.",
+    "O emblema é octogonal, cor de ardósia escura."
+  ],
+  "Scholar": [
+    "Uma forma azul brilhante, larga e irregular em cima, que se estreita até uma longa ponta em baixo.",
+    "O emblema é octogonal, azul-marinho escuro."
+  ],
+  "Scientific": [
+    "O que parece ser um rato cor de areia e cobre, voltado para a direita, com duas orelhas redondas.",
+    "O corpo estende-se para a esquerda e acaba numa cauda fina.",
+    "O emblema é octogonal, castanho escuro, com rebordo de cobre."
+  ],
+  "Scrollmaster": [
+    "Um pergaminho azul brilhante, desenrolado, com as bordas enroladas.",
+    "Linhas escuras de escrita cobrem a face.",
+    "O emblema é octogonal, azul-marinho escuro."
+  ],
+  "Seasoned": [
+    "Dois triângulos cor-de-rosa, um por cima do outro, cada um a apontar para cima e assente numa barra plana.",
+    "Pequenos losangos rodeiam-nos.",
+    "O emblema é octogonal, cor de ameixa escuro."
+  ],
+  "Seer": [
+    "Uma mancha azul brilhante, inclinada do canto superior esquerdo para o canto inferior direito.",
+    "Riscos finos descem da borda de baixo.",
+    "O emblema é octogonal, azul-marinho escuro."
+  ],
+  "Sentinel": [
+    "Um oval ciano rodeado de linhas finas.",
+    "Uma seta a apontar para a direita está lá dentro.",
+    "O emblema é octogonal, verde-azulado muito escuro."
+  ],
+  "Smuggler": [
+    "Uma figura laranja e amarela, com um chapéu de aba larga e um casaco comprido.",
+    "Está atrás de um pequeno escudo marcado com dois T.",
+    "O emblema é octogonal, dourado escuro."
+  ],
+  "Sorcerous": [
+    "Traços curvos azul brilhante, em redemoinho, formando um anel.",
+    "Uma forma espetada está no topo, ao centro.",
+    "O emblema é octogonal, azul-marinho escuro."
+  ],
+  "Spreader": [
+    "Riscos e manchas verde-claros, irregulares e verticais.",
+    "Uma fiada de pequenos pontos corre ao longo da base.",
+    "O emblema é octogonal, verde-azeitona."
+  ],
+  "Stubborn": [
+    "Três pontos ciano em triângulo, à esquerda.",
+    "Um algarismo 3 quadrado está à direita deles.",
+    "O emblema é octogonal, verde-azulado muito escuro."
+  ],
+  "Sturdy": [
+    "Um muro de tijolos cinzentos em fiadas desencontradas.",
+    "O emblema é octogonal, cinzento-carvão, com o símbolo esbatido."
+  ],
+  "Summoner": [
+    "Uma moldura quadrada vermelho vivo, com dois pequenos quadrados vazados lá dentro.",
+    "Pingos escorrem da borda de baixo.",
+    "O emblema é octogonal, vermelho-acastanhado escuro."
+  ],
+  "Swift": [
+    "Uma forma redonda azul-clara ao centro, com um gancho escuro lá dentro.",
+    "Arcos curvos e partidos circundam-na.",
+    "O emblema é octogonal, cor de ardósia escura."
+  ],
+  "Tactician": [
+    "Anéis cinzentos à volta de uma pequena espiral ao centro.",
+    "Os anéis de fora estão partidos em arcos.",
+    "O emblema é octogonal, cinzento-carvão, com o símbolo esbatido."
+  ],
+  "Tamer": [
+    "Manchas verde-claras espalham-se à volta de um pequeno anel ao centro.",
+    "As bordas são irregulares.",
+    "O emblema é octogonal, verde-azeitona."
+  ],
+  "Tenacious": [
+    "Formas verde-claras, aos blocos, em duas fiadas.",
+    "Uma pequena marca em forma de taça está no canto superior esquerdo.",
+    "O emblema é octogonal, verde-azeitona."
+  ],
+  "Thorough": [
+    "O que parece ser um martelo azul-claro, inclinado.",
+    "A cabeça atravessa o topo, do canto superior esquerdo para a direita, e o cabo desce na diagonal até ao canto inferior esquerdo.",
+    "O emblema é octogonal, cor de ardósia escura."
+  ],
+  "Toxic": [
+    "Uma rã verde-clara vista de frente, com o corpo redondo coberto de pintas escuras.",
+    "Dois grandes olhos em forma de anel saltam do topo da cabeça.",
+    "O emblema é octogonal, verde-azeitona."
+  ],
+  "Trashy": [
+    "Um monte irregular cor de areia e cobre, com algumas pintas escuras.",
+    "Pequenas manchas estão espalhadas à volta.",
+    "O emblema é octogonal, castanho escuro, com rebordo de cobre."
+  ],
+  "Tycoon": [
+    "O que parece ser o rosto de um homem rico: um chapéu amarelo inclinado numa aba larga, um monóculo quadrado por baixo e um bigode laranja enrolado.",
+    "Uma bengala fina está à direita.",
+    "O emblema é octogonal e dourado escuro."
+  ],
+  "Vain": [
+    "Uma moldura oval verde-acinzentada clara, com um rosto de olhos escuros e boca aberta.",
+    "Pequenos losangos de pontos rodeiam-na.",
+    "O emblema é verde-acinzentado escuro, com quatro lóbulos arredondados."
+  ],
+  "Valiant": [
+    "O que parece ser uma bota ciano, de pé, com a ponta virada para a esquerda.",
+    "Linhas horizontais curtas saem para a direita e por baixo dela.",
+    "O emblema é octogonal, verde-azulado muito escuro."
+  ],
+  "Verticalist": [
+    "Um losango cor-de-rosa, dividido a meio por um intervalo.",
+    "A metade de cima aponta para cima e a de baixo aponta para baixo, e pequenos pontos rodeiam-no.",
+    "O emblema é octogonal, cor de ameixa escuro."
+  ],
+  "Vigilant": [
+    "Um grande escudo redondo verde-acinzentado claro, contornado por pontos mais escuros.",
+    "Pequenos losangos de pontos estão à volta.",
+    "O emblema é verde-acinzentado escuro, com quatro lóbulos arredondados."
+  ],
+  "Warden": [
+    "Uma torre cinzenta com o topo recortado, assente numa base larga e plana.",
+    "O emblema é octogonal, cinzento-carvão, com o símbolo esbatido."
+  ],
+  "Wise": [
+    "Uma forma redonda magenta brilhante, com o topo arqueado.",
+    "Pequenos buracos quadrados estão abertos nela, dois perto do topo e dois por baixo.",
+    "O emblema é octogonal, roxo escuro, com rebordo magenta."
+  ],
+  "Wrathful": [
+    "Uma ave azul-clara com as duas asas muito levantadas.",
+    "Está pousada numa pequena base plana.",
+    "O emblema é octogonal, cor de ardósia escura."
+  ]
+}

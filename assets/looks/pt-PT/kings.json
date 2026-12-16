@@ -1,0 +1,375 @@
+{
+ "Blood backdrop": [
+  "Uma planície vermelha e árida sob um céu vermelho.",
+  "Árvores pretas, retorcidas e sem folhas, com riscas vermelho-escuras, estão espalhadas sobre um chão castanho-avermelhado, as maiores à frente, à esquerda e à direita.",
+  "Atrás delas, uma faixa baixa de arbustos escuros e rasteiros percorre toda a largura da cena.",
+  "Em cima, o céu tem camadas de nuvens onduladas, vermelho-vivo e cor de laranja junto ao horizonte e vermelho mais escuro mais acima.",
+  "No topo torna-se castanho-avermelhado escuro, com pequenas nuvens vermelho-escuras ao longo do bordo de cima.",
+  "A luz é quente e vermelha, e o lugar é seco e sem vida."
+ ],
+ "Blood card": [
+  "Uma carta de jogar vermelha, com um K preto e um ouros preto nos cantos de cima à esquerda e de baixo à direita.",
+  "No meio está um rei vermelho e magro, inclinado para a frente e virado para a esquerda.",
+  "O rosto é estreito e ossudo, com órbitas redondas e pretas, cada uma com um pequeno ponto cor de laranja.",
+  "Uma coroa preta e espigada assenta na cabeça, e um cabelo comprido, vermelho e cor de laranja, flui dela para trás, para a direita.",
+  "Os braços magros têm sulcos em anel, e as pernas são pretas.",
+  "Com as duas mãos agarra uma vara comprida que corre na diagonal, do canto superior esquerdo até à parte de baixo da carta.",
+  "Na ponta de baixo tem uma grande lâmina em crescente, com contorno branco, e uma das pontas curva-se para cima, para a esquerda.",
+  "O fundo é vermelho com manchas vermelho-escuras."
+ ],
+ "Blood face": [
+  "Um retrato redondo em vermelho e preto, de perto, de um rei com cara de caveira.",
+  "Uma coroa preta e espigada atravessa a parte de cima do círculo, inclinada para a esquerda.",
+  "Por baixo, o rosto é vermelho-escuro e tem um contorno preto bem marcado.",
+  "Duas órbitas pretas e redondas têm cada uma um pequeno ponto cor de laranja, e uma mancha cor de laranja viva está no lado esquerdo do rosto.",
+  "Fios de cabelo cor de laranja aparecem no bordo direito.",
+  "O fundo é vermelho-vivo."
+ ],
+ "Blood rebellion": [
+  "Uma carta de jogar vermelho-escura e danificada, com entalhes redondos cortados no bordo de cima e nos dois lados, e um buraco redondo perto do canto inferior direito.",
+  "O canto superior esquerdo está borrado de escuro e o K e o ouros quase desapareceram.",
+  "Um K preto e um ouros ficam no canto inferior direito.",
+  "No meio está um rei vermelho e magro, inclinado para a frente e virado para a esquerda.",
+  "Riscos pretos verticais descem sobre a coroa preta e espigada e sobre o rosto, escondendo quase tudo.",
+  "Cabelo comprido, vermelho e cor de laranja, flui para trás, para a direita.",
+  "Com as duas mãos agarra uma vara comprida que corre na diagonal até à parte de baixo da carta.",
+  "Na ponta de baixo tem uma grande lâmina em crescente, com contorno cinzento-claro.",
+  "Manchas escuras sujam a margem e os cantos."
+ ],
+ "Greed backdrop": [
+  "Uma extensão ampla de terreno ondulado, amarelo-vivo e castanho, sob um céu cor de âmbar.",
+  "Ao longo do horizonte corre uma longa fila de colunas de pedra cor de laranja sob telhados planos, em quatro secções com intervalos entre elas.",
+  "Um brilho amarelo-vivo sobe do meio do horizonte, e raios pálidos abrem-se em leque por cima dele.",
+  "Nuvens espessas cor de âmbar enchem os cantos de cima do céu.",
+  "Mais perto, dunas castanhas ficam atrás de ondas lisas de amarelo-vivo.",
+  "Baús de tesouro dourados estão meio afundados no amarelo, dois à esquerda e um à direita.",
+  "Duas mãos abertas erguem-se dele, uma à esquerda e outra um pouco à direita do centro.",
+  "Em baixo à direita, um homem pesado e de sorriso largo, com uma coroa alta e pontiaguda, está enterrado até ao peito no amarelo.",
+  "A luz é quente e dourada."
+ ],
+ "Greed card": [
+  "Uma carta de jogar laranja-dourada, com um K e um ouros castanho-escuros nos cantos de cima à esquerda e de baixo à direita.",
+  "No meio está sentado um rei grande e pesado, de rosto largo e redondo, a sorrir.",
+  "Na cabeça tem uma coroa alta e pontiaguda, com um emblema redondo à frente.",
+  "Um pano escuro envolve-lhe o pescoço e os ombros, e um colar dourado brilhante pende-lhe sobre o peito.",
+  "Por baixo, o corpo é uma túnica larga e arredondada.",
+  "Ao seu lado, à direita da carta, segura um baú de tesouro dourado, com contorno branco e uma pequena fechadura na frente.",
+  "Está sentado sobre uma pilha de baús de tesouro escuros que enche a parte de baixo da carta.",
+  "Anéis cor de laranja ténues pontilham o fundo."
+ ],
+ "Greed face": [
+  "Um retrato redondo em laranja e castanho-escuro, de perto, do rosto de um rei pesado.",
+  "Sorri muito, com bochechas cheias e um nariz largo.",
+  "Acima da testa está a parte inferior de uma coroa, com um emblema em forma de anel no centro, em cima.",
+  "Pregas escuras emolduram-lhe o rosto dos dois lados, e um pano escuro cobre-lhe o pescoço, por baixo do queixo.",
+  "Um fundo laranja liso aparece à esquerda."
+ ],
+ "Greed rebellion": [
+  "Uma carta de jogar laranja-dourada e danificada, com entalhes irregulares rasgados no bordo de cima e nos dois lados.",
+  "Manchas vermelho-escuras espalham-se pela margem e sobem pelo canto inferior direito.",
+  "O K e o ouros de cima à esquerda desapareceram, e um K e um ouros castanho-escuros ficam no canto inferior direito.",
+  "No meio está sentado um rei grande e pesado, com uma coroa alta e pontiaguda com um emblema redondo à frente.",
+  "Linhas escuras verticais descem sobre o rosto, escondendo-o, e continuam pela túnica abaixo.",
+  "Um pano escuro envolve-lhe os ombros e um colar dourado atravessa-lhe o peito.",
+  "Ao seu lado segura um baú de tesouro dourado, com contorno cinzento-claro, com vermelho-escuro a escorrer por baixo dele.",
+  "Está sentado sobre uma pilha de baús de tesouro escuros.",
+  "As cores são baças e desbotadas."
+ ],
+ "Joker backdrop": [
+  "Um descampado cinzento e enevoado, de ruínas, sob um céu cinzento-pálido.",
+  "Ao longe, torres partidas e arcos de pedra erguem-se na neblina, e uma luz brilhante resplandece baixa, no centro do horizonte.",
+  "Cartas de jogar flutuam no ar: uma carta grande e inclinada, com um K, à esquerda, uma na vertical à direita, e outras mais pequenas espalhadas pelo céu.",
+  "Em primeiro plano há um monte de entulho e de ladrilhos de chão em xadrez.",
+  "À esquerda dele, um pilar curto de pedra ergue-se atrás de uma bola com um rosto sorridente.",
+  "No meio estão uma moldura escura inclinada e um grande mostrador de relógio.",
+  "À direita dele há uma segunda bola sorridente, outro pilar curto e uma coroa de pontas com bolas na ponta, assente num bloco de pedra.",
+  "Uma vara comprida está em baixo à direita, ao lado de uma engrenagem no canto."
+ ],
+ "Joker card": [
+  "Uma carta de jogar cinzento-pálida, com a palavra JOKER em letras cinzentas ao longo dos bordos esquerdo e direito.",
+  "Não tem K nem naipe.",
+  "No meio está sentado um bobo, com os dois braços bem abertos e erguidos.",
+  "O chapéu tem pontas enroladas de cada lado, cada uma a acabar numa pequena bola.",
+  "O rosto é pálido, com uma boca larga e ondulada, e uma grande gola pregueada rodeia-lhe o pescoço.",
+  "Por cima dele, nove pequenas cartas quadradas azul-claras flutuam em arco, cada uma com um ponto no meio.",
+  "Abaixo da cintura há um monte escuro de objetos: um grande disco redondo, uma caixa plana, um mostrador de relógio em baixo à esquerda, uma caveira à direita e uma pequena lua em crescente.",
+  "Linhas escuras e curvas rodeiam o monte."
+ ],
+ "Joker face": [
+  "Um retrato redondo em cinzento-pálido, azul-claro e azul-marinho escuro, de perto, de um bobo.",
+  "O chapéu tem pontas enroladas que pendem para a esquerda e para a direita, cada uma a acabar numa pequena bola, com o lado direito em sombra escura.",
+  "O rosto é pálido, com uma boca larga e ondulada em azul-claro.",
+  "Por baixo, uma gola grossa e pregueada, de pregas pálidas e cinzentas, enche a parte de baixo do círculo."
+ ],
+ "Joker rebellion": [
+  "Uma carta de jogar cinzenta, danificada e escurecida, com entalhes redondos cortados no canto superior esquerdo, no bordo de cima e no lado direito.",
+  "A palavra JOKER, ao longo dos bordos esquerdo e direito, está desbotada e em parte desapareceu.",
+  "No meio está sentado um bobo, com os dois braços bem abertos e erguidos.",
+  "Tem um chapéu de pontas enroladas com bolas na ponta, um rosto pálido e uma grande gola pregueada.",
+  "Por cima dele, nove pequenas cartas quadradas azul-acinzentadas flutuam em arco, cada uma com um ponto no meio.",
+  "Uma zona cinzenta, alta e lisa, de topo pontiagudo, cobre o meio da parte de baixo da carta, escondendo a maior parte de um monte escuro de objetos por baixo do bobo.",
+  "Uma caveira aparece à direita dela e parte de uma caixa plana à esquerda.",
+  "Manchas escuras turvam a margem."
+ ],
+ "Nature backdrop": [
+  "Uma floresta escura, de noite, vista do limite de uma clareira de erva.",
+  "Uma fila de seis árvores redondas e frondosas está atravessada no meio, iluminadas de verde contra a sombra profunda.",
+  "Atrás delas e entre elas, troncos pretos e finos esbatem-se na escuridão, sob uma copa preta e esverdeada.",
+  "Pares de pequenos olhos brancos brilham no escuro, entre os troncos.",
+  "Ao pé de quatro das árvores, pequenas figuras verdes encostam-se aos troncos, cada uma com uma cabeça redonda e brilhante e braços finos de ramos.",
+  "À frente, uma clareira de musgo e erva, em manchas verdes e cor de azeitona, estende-se até à parte de baixo, pontilhada de tufos azul-esverdeados pálidos.",
+  "A cena é pouco iluminada e silenciosa."
+ ],
+ "Nature card": [
+  "Uma carta de jogar verde, com um K preto e um ouros preto nos cantos de cima à esquerda e de baixo à direita.",
+  "No meio está sentado um rei feito de madeira verde-escura, de pernas cruzadas sobre um emaranhado de raízes retorcidas.",
+  "A cabeça é um tronco de árvore com rosto: olhos grandes e fixos com o centro verde-claro, um nariz chato e uma boca muito aberta.",
+  "Ramos finos espetam-se do topo da cabeça, e ramos grossos abrem-se de trás dela para os dois lados, formando uma copa por toda a parte de cima da carta.",
+  "O corpo é um tronco marcado por sulcos em anel.",
+  "Os braços estendem-se para os lados e acabam em garras curvas.",
+  "Dois fios brancos e enrolados sobem de cada lado das raízes cruzadas.",
+  "O fundo é verde com manchas cor de azeitona."
+ ],
+ "Nature face": [
+  "Um retrato redondo em verdes e preto, de perto, de um rosto feito de madeira.",
+  "Dois olhos grandes, com o centro verde-vivo, olham em frente, sob uma testa pesada e sulcada.",
+  "O nariz é largo e chato e, por baixo, a boca está aberta, larga e escura.",
+  "Sulcos pretos e fundos cortam as bochechas e rodeiam o rosto, e ramos verde-escuros enchem a parte de cima e os lados."
+ ],
+ "Nature rebellion": [
+  "Uma carta de jogar verde e danificada, com pequenos entalhes rasgados no bordo de cima e nos dois lados.",
+  "Manchas castanho-avermelhadas escuras cobrem a margem e sobem do canto inferior direito.",
+  "O K e o ouros de cima à esquerda desapareceram, e um K preto e um ouros ficam no canto inferior direito.",
+  "No meio está sentado um rei feito de madeira verde-escura, de pernas cruzadas sobre raízes retorcidas.",
+  "Ramos grossos abrem-se de trás da cabeça para os dois lados, ao longo da parte de cima.",
+  "Riscos pretos verticais descem sobre o rosto, escondendo quase tudo, e uma mancha castanho-avermelhada suja o lado esquerdo da cabeça.",
+  "O corpo é um tronco com sulcos, e os braços estendem-se para os lados e acabam em garras curvas.",
+  "Dois fios cinzento-pálidos e enrolados sobem de cada lado das raízes."
+ ],
+ "Nomads backdrop": [
+  "Um acampamento numa clareira pálida e aberta, de noite.",
+  "Três tendas às riscas erguem-se nela, uma à esquerda e duas à direita, a mais afastada mais pequena.",
+  "Cada tenda tem riscas verticais escuras e pálidas, um telhado pontiagudo com um mastro na ponta e um debrum branco recortado por baixo do telhado.",
+  "Espadas estão espetadas no chão, perto das tendas.",
+  "Atrás da clareira ergue-se uma longa cadeia de montanhas escuras e recortadas.",
+  "Por cima delas, uma lua cheia brilha no meio de um céu azul de noite, entre nuvens escuras.",
+  "Pequenos dragões pálidos e alados voam pelo céu, dois à esquerda e um à direita.",
+  "A luz é fria e azul."
+ ],
+ "Nomads card": [
+  "Uma carta de jogar azul, com um K e um ouros azul-marinho escuros nos cantos de cima à esquerda e de baixo à direita.",
+  "No meio está um homem de barba, com os braços cruzados sobre o peito.",
+  "Usa um elmo arredondado com uma faixa pálida na testa, e uma barba comprida e pálida cai-lhe sobre o peito.",
+  "Uma fila de riscas curtas e pálidas atravessa-lhe a cintura, acima de um cinto com fivela.",
+  "Uma capa comprida cai em pregas até à parte de baixo da carta.",
+  "Atrás dele, em cima à esquerda, um dragão escuro, de goela aberta com bordos brancos, enrola-se à volta da sua cabeça.",
+  "Em cima à direita, uma mão escura e com garras estende-se para baixo.",
+  "Espirais escuras com contorno branco enrolam-se no fundo azul-claro, à esquerda e nos cantos de baixo."
+ ],
+ "Nomads face": [
+  "Um retrato redondo em tons de azul, de perto, do rosto de um homem.",
+  "Usa um elmo arredondado com uma mancha branca no topo e uma faixa pálida na testa, com o bordo inferior recortado.",
+  "Sob a faixa, o rosto está na sombra, com um pequeno brilho vivo à direita.",
+  "Uma barba comprida e pálida, com fios escuros, enche a parte de baixo do círculo."
+ ],
+ "Nomads rebellion": [
+  "Uma carta de jogar danificada, em cinzento-azulado baço, com pequenos entalhes rasgados no bordo de cima e nos dois lados.",
+  "Manchas vermelho-escuras espalham-se pelos cantos e sobre a figura.",
+  "O canto superior esquerdo está escurecido e o K quase desapareceu, enquanto um K e um ouros escuros ficam no canto inferior direito.",
+  "No meio está um homem de barba, com os braços cruzados sobre o peito, um elmo arredondado na cabeça e uma capa comprida que cai em pregas até à parte de baixo.",
+  "Riscos escuros verticais descem sobre o rosto, escondendo quase tudo.",
+  "Uma fila de riscas curtas e pálidas atravessa-lhe a cintura, acima de um cinto.",
+  "Atrás dele, em cima à esquerda, um dragão escuro de goela aberta enrola-se à volta da sua cabeça, e uma mão escura e com garras estende-se para baixo, em cima à direita."
+ ],
+ "Nothing backdrop": [
+  "Um vale verde ao pé de três montanhas nevadas.",
+  "Pinheiros erguem-se na relva ao longo dos bordos esquerdo e direito, grandes à frente e mais pequenos atrás.",
+  "No meio do vale há um pequeno lago azul, com um riacho fino que corre dele para a frente.",
+  "Alguns pinheiros pequenos estão perto da margem.",
+  "Atrás do lago, uma floresta escura de pinheiros estende-se por toda a largura.",
+  "Por cima da floresta erguem-se três montanhas cinzentas com cumes brancos, uma à esquerda, uma no meio e uma à direita.",
+  "Nuvens pálidas juntam-se à volta dos cumes.",
+  "O céu lá em cima é de um verde liso e apagado.",
+  "O lugar é calmo e silencioso, todo em verde suave e verde-azulado."
+ ],
+ "Nothing card": [
+  "Uma carta de jogar verde-pálida, com um K e um ouros cinzento-escuros nos cantos de cima à esquerda e de baixo à direita.",
+  "No meio está um rei com uma capa comprida, verde-azulada escura, que chega ao chão.",
+  "A coroa é uma faixa alta com entalhes quadrados no bordo de cima, com contorno azul-claro.",
+  "Cabelo escuro cai-lhe até aos ombros, dos dois lados do rosto.",
+  "Um fecho azul-claro está no ombro da direita.",
+  "Na dobra do braço da esquerda segura um livro aberto, com páginas azul-claras e os bordos com contorno branco.",
+  "Atrás da cabeça e dos ombros, uma grande espiral cinzenta, com pontas espetadas à volta do rebordo, cobre o fundo verde.",
+  "A margem da carta é salpicada de manchas de verde mais claro."
+ ],
+ "Nothing face": [
+  "Um retrato redondo da cabeça e dos ombros de um rei.",
+  "A coroa é uma faixa alta com entalhes quadrados no bordo de cima, com contorno azul-claro.",
+  "Cabelo escuro pende dos dois lados de um rosto sombreado de verde.",
+  "Por baixo, uma capa verde-azulada escura cobre-lhe os ombros, com um fecho azul-claro do lado direito.",
+  "Espirais cinzentas e verdes enchem o fundo à volta dele."
+ ],
+ "Nothing rebellion": [
+  "Uma carta de jogar verde-pálida e rasgada, salpicada de manchas vermelho-escuras, com um K e um ouros cinzento-escuros no canto inferior direito.",
+  "Manchas vermelhas cobrem o canto superior esquerdo.",
+  "Os bordos são irregulares, com falhas cortadas em cima, à esquerda e à direita.",
+  "No meio está um rei com uma capa comprida, verde-azulada escura, que chega ao chão.",
+  "A coroa é uma faixa alta com entalhes quadrados no bordo de cima, com contorno azul-claro.",
+  "Riscos escuros descem sobre o rosto, e uma mancha vermelha e redonda fica ao lado dele.",
+  "Na dobra do braço da esquerda segura um livro aberto com páginas azul-claras.",
+  "Uma espiral cinzenta de pontas espetadas enche o espaço atrás dele.",
+  "Pingos vermelhos e redondos salpicam-lhe a capa, e manchas vermelhas espessas espalham-se ao longo do bordo de baixo."
+ ],
+ "Progress backdrop": [
+  "Uma planície poeirenta cor de laranja diante de um longo monte de pneus empilhados.",
+  "Os pneus são castanho-escuros, empilhados numa muralha baixa que atravessa toda a largura.",
+  "Em primeiro plano, pneus soltos estão espalhados pelo chão seco e irregular.",
+  "À esquerda está o que parece ser um monte redondo de rochas: uma grande pedra cinzento-pálida rodeada de pedras mais pequenas, laranja-acastanhadas.",
+  "No bordo direito, uma pequena máquina de escavar, escura e de lagartas, ergue um braço comprido e dobrado diante da pilha de pneus.",
+  "O céu é cor de laranja pálido, com nuvens suaves ao longo da parte de cima.",
+  "A luz é quente e enevoada, e tudo está em tons de laranja e castanho."
+ ],
+ "Progress card": [
+  "Uma carta de jogar laranja-acastanhada, com um K e um ouros pretos nos cantos de cima à esquerda e de baixo à direita.",
+  "No meio está um homem musculoso, de tronco nu, com um capuz e uma máscara escuros.",
+  "A máscara tem um olho redondo verde-menta e um bico comprido e pontiagudo que desce inclinado para a direita.",
+  "O peito e a barriga são castanho-claros, com músculos grandes e bem marcados.",
+  "Um cinto escuro e grosso rodeia-lhe a cintura.",
+  "O braço da esquerda está dobrado, com uma almofada redonda no ombro.",
+  "O outro braço pende para a direita, com luz verde-menta ao longo do antebraço e no punho.",
+  "Dois tubos ondulados, castanho-escuros com bordos verde-menta, sobem de trás dos ombros até ao topo da carta.",
+  "Um pneu escuro está em baixo à esquerda.",
+  "O fundo atrás dele é castanho-escuro."
+ ],
+ "Progress face": [
+  "Um retrato redondo de uma cabeça com capuz e máscara, sobre um fundo cor de laranja.",
+  "O capuz é castanho-escuro e cobre toda a cabeça.",
+  "No meio da máscara há um olho redondo verde-menta.",
+  "Por baixo do olho, um bico comprido e castanho-pálido aponta para baixo, para a direita, com um bordo verde-menta ao longo do topo.",
+  "Um tubo escuro com um bordo verde-menta curva-se pelo lado direito abaixo.",
+  "Ombros escuros enchem a parte de baixo do círculo."
+ ],
+ "Progress rebellion": [
+  "Uma carta de jogar laranja-acastanhada e rasgada, manchada de vermelho-escuro, com um K e um ouros pretos no canto inferior direito.",
+  "Manchas vermelhas cobrem o canto superior esquerdo, e os bordos são irregulares, com falhas cortadas em cima, à esquerda e à direita.",
+  "No meio está um homem musculoso, de tronco nu, com um capuz e uma máscara escuros.",
+  "A máscara tem um olho redondo verde-menta e um bico comprido e pontiagudo que desce inclinado para a direita.",
+  "Pingos vermelho-escuros escorrem sobre o capuz e sobre o peito castanho-claro.",
+  "Um cinto escuro e grosso rodeia-lhe a cintura.",
+  "Um braço está dobrado e o outro pende para a direita, com luz verde-menta ao longo do antebraço.",
+  "Dois tubos ondulados com bordos verde-menta sobem atrás dos ombros.",
+  "Um pneu escuro está em baixo à esquerda, e manchas vermelhas espalham-se pelos bordos de baixo."
+ ],
+ "Spells backdrop": [
+  "Um campo de erva, de noite, sob uma grande lua cheia.",
+  "A lua está alta, no meio do céu, violeta-pálida e marcada por crateras.",
+  "Nuvens escuras pairam nos cantos de cima, à esquerda e à direita, com nuvens violeta mais suaves mais abaixo.",
+  "Pelo meio do campo corre uma crista rochosa, longa e baixa.",
+  "Grandes cristais pálidos espetam-se, inclinados, por detrás dela, alguns sozinhos e outros em grupos.",
+  "Plantas escuras e espinhosas crescem junto às suas bases.",
+  "Em primeiro plano, pequenos cristais azuis espetam-se da erva escura, à esquerda e à direita.",
+  "Tudo está em azul-escuro e roxo, e a luz é fria e silenciosa."
+ ],
+ "Spells card": [
+  "Uma carta de jogar azul-violeta, com um K e um ouros azul-marinho escuros nos cantos de cima à esquerda e de baixo à direita.",
+  "No meio está sentado um rei velho, de frente.",
+  "Usa uma coroa alta, de topo plano, com um pequeno botão em cima.",
+  "Os olhos são pequenos e azul-vivos, e uma barba comprida e pálida cai-lhe sobre o peito.",
+  "Atrás dos ombros erguem-se o que parecem ser duas grandes asas de penas.",
+  "Veste uma túnica escura e pesada.",
+  "Uma mão, junto à cintura, agarra um cajado comprido com contorno branco.",
+  "O cajado atravessa-lhe o corpo, de baixo à esquerda até cima à direita, e o topo é um botão arredondado e irregular."
+ ],
+ "Spells face": [
+  "Um retrato redondo de um rei velho, com contorno vermelho-escuro.",
+  "Usa uma coroa com uma pequena ponta em cima.",
+  "Dois olhos pequenos e azul-vivos olham de baixo da coroa.",
+  "Uma barba comprida, violeta-pálida, cobre a metade de baixo do rosto, riscada de linhas mais claras.",
+  "Um capuz com bordos vermelho-escuros emoldura-lhe a cabeça dos dois lados.",
+  "O fundo é azul-violeta."
+ ],
+ "Spells rebellion": [
+  "Uma carta de jogar azul-violeta e rasgada, manchada de vermelho-escuro, com um K e um ouros azul-marinho escuros no canto inferior direito.",
+  "Manchas vermelhas cobrem o canto superior esquerdo, e os bordos são irregulares, com falhas cortadas em cima, à esquerda e à direita.",
+  "No meio está sentado um rei velho, com uma coroa alta de topo plano e uma túnica escura e pesada.",
+  "Pingos vermelho-escuros escorrem da coroa sobre o rosto e a barba, escondendo-os.",
+  "Manchas vermelhas e redondas sujam o espaço ao lado da cabeça e o lado esquerdo do peito.",
+  "Atrás dos ombros erguem-se o que parecem ser duas grandes asas de penas.",
+  "Uma mão agarra um cajado comprido com contorno branco, que vai de baixo à esquerda até um botão irregular em cima à direita.",
+  "Manchas vermelhas espalham-se ao longo do bordo de baixo."
+ ],
+ "Stone backdrop": [
+  "Uma planície cinzenta e desolada, diante de uma fila de altos pilares de rocha de topo plano.",
+  "Os pilares são cinzento-escuros, riscados de vermelho-escuro que escorre pelos lados.",
+  "Rochas mais baixas e partidas enchem os espaços entre eles.",
+  "Diante dos pilares, uma linha vermelho-escura atravessa o chão de um lado ao outro.",
+  "Cúpulas redondas de pedra cinzenta espetam-se do chão, à esquerda e à direita, com covas pouco fundas, vermelho-escuras, ao lado.",
+  "Em baixo, ao centro, uma mancha escura de fendas espalha-se pelo chão cinzento.",
+  "O céu é de um cinzento-pálido liso, com fios finos de nuvem ao longo da parte de cima.",
+  "A luz é baça e o lugar é vazio."
+ ],
+ "Stone card": [
+  "Uma carta de jogar cinzenta, com um K e um ouros cinzento-escuros nos cantos de cima à esquerda e de baixo à direita.",
+  "No meio está curvado um enorme gigante de pedra cinzento-escura, inclinado para a frente, com braços muito compridos.",
+  "Uma coroa de pedras toscas ergue-se do topo da cabeça: uma laje alta e arredondada com uma racha branca, pequenos botões e espigões afiados.",
+  "Por baixo da coroa, uma pequena racha branca em forma de Y marca o meio da cabeça.",
+  "Os ombros são largos e pesados.",
+  "O braço da esquerda dobra-se para baixo até um grande punho, perto da parte de baixo da carta.",
+  "O outro braço desce pelo lado direito até uma mão, perto da parte de baixo.",
+  "Uma linha branca e fina contorna os bordos exteriores dos dois braços.",
+  "Rochas escuras e pontiagudas erguem-se entre as pernas, ao fundo."
+ ],
+ "Stone face": [
+  "Um grande plano redondo de uma cabeça de pedra cinzento-escura.",
+  "Em cima ergue-se uma pedra alta e escura, com uma racha branca e irregular pela frente.",
+  "Uma pedra arredondada mais pequena fica à esquerda dela e uma pedra quadrada à direita.",
+  "Por baixo, a cabeça é feita de lajes toscas e inclinadas, com uma racha branca em forma de Y no meio.",
+  "Em baixo à esquerda está o que parece ser um olho redondo, esculpido.",
+  "Um fundo cinzento-pálido aparece em cima."
+ ],
+ "Stone rebellion": [
+  "Uma carta de jogar cinzenta e rasgada, manchada de vermelho-escuro, com um K cinzento e ténue no canto inferior direito.",
+  "Manchas vermelhas cobrem o canto superior esquerdo, e os bordos são irregulares, com falhas cortadas em cima, à esquerda e à direita.",
+  "No meio está curvado um enorme gigante de pedra cinzento-escura, inclinado para a frente, com braços muito compridos.",
+  "Uma coroa de pedras toscas e espigões ergue-se do topo da cabeça.",
+  "Pingos vermelho-escuros escorrem sobre a cabeça, e manchas vermelhas e redondas sujam a cabeça e o peito.",
+  "O braço da esquerda dobra-se para baixo até um grande punho, e o outro desce pelo lado direito até uma mão.",
+  "Uma linha pálida e fina contorna os bordos exteriores dos dois braços.",
+  "Manchas vermelhas espessas espalham-se ao longo dos bordos de baixo e da direita."
+ ],
+ "Time backdrop": [
+  "Um piso plano de grelha roxo-pálida que se estende para o fundo, sob um céu escuro de noite.",
+  "Caixas cor-de-rosa e roxas, com contorno branco e pequenas faíscas, estão sobre o piso, duas grandes à frente, à esquerda e à direita, e outras mais pequenas atrás.",
+  "Para lá do piso há um banco de nuvens roxas.",
+  "Três pequenas ampulhetas escuras, em armações inclinadas, flutuam sobre as nuvens, com a areia de cada uma a brilhar em branco.",
+  "No céu escuro lá em cima estão espalhados círculos ténues com ponteiros de relógio, pequenos losangos e minúsculas estrelas cor-de-rosa.",
+  "A luz é fraca e roxa."
+ ],
+ "Time card": [
+  "Uma carta de jogar roxa, com um K e um ouros escuros nos cantos de cima à esquerda e de baixo à direita.",
+  "No meio está uma figura alta, de cartola e casaco comprido, com um relógio no lugar da cabeça.",
+  "A cartola é roxo-escura, com uma fita cor-de-rosa pálida e uma pequena forma de coroa na frente.",
+  "Por baixo da aba, a cabeça é um mostrador de relógio redondo e cor-de-rosa, com dois ponteiros, um a apontar para cima e outro para a esquerda.",
+  "Pingos cor-de-rosa pendem do bordo de baixo do relógio.",
+  "O casaco escuro tem um só botão e uma bainha irregular e rasgada.",
+  "Na mão da esquerda segura uma bengala com contorno branco, rematada por um pequeno mostrador de relógio.",
+  "A outra mão repousa perto da anca, e uma peça redonda está presa a essa manga."
+ ],
+ "Time face": [
+  "Um grande plano redondo de uma cabeça com mostrador de relógio, sob uma cartola.",
+  "A cartola é roxo-escura, com uma larga fita cor-de-rosa pálida.",
+  "A aba larga atravessa o meio do círculo.",
+  "Por baixo está um mostrador de relógio redondo e cor-de-rosa, rodeado de roxo mais escuro, com dois ponteiros pretos, um a apontar para cima e outro para a esquerda.",
+  "Uma sombra escura cai pelo lado direito."
+ ],
+ "Time rebellion": [
+  "Uma carta de jogar roxa e rasgada, com um K e um ouros escuros no canto inferior direito.",
+  "Manchas roxo-escuras cobrem os cantos, e grandes falhas estão cortadas nos bordos de cima, da esquerda e da direita.",
+  "No meio está uma figura alta, de cartola e casaco comprido, com um relógio no lugar da cabeça.",
+  "A cartola é roxo-escura, com uma fita cor-de-rosa pálida, e riscos escuros de garras atravessam-lhe a frente.",
+  "Por baixo da aba, o mostrador redondo e cor-de-rosa está golpeado por riscos escuros verticais, e pingos pendem do bordo de baixo.",
+  "O casaco escuro tem um só botão e uma bainha irregular.",
+  "Na mão da esquerda segura uma bengala rematada por um pequeno mostrador de relógio riscado.",
+  "A outra mão repousa perto da anca."
+ ]
+}
