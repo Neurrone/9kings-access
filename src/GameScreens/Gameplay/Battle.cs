@@ -16,7 +16,7 @@ namespace NineKingsAccess.GameScreens.Gameplay
     /// ghosts left when the game shows them, and the base's attack charge. Read as a stop named
     /// "Battle" while the bar is up, and announced: "Battle Start" when it comes up, then the enemy's
     /// army once it has all arrived ("King of Spells: 3 Wizards, 2 Warlocks"), each army's losses
-    /// and gains by unit (once the numbers have held still for 0.2 seconds, as one batch: "King of
+    /// and gains by unit (once the numbers have held still for 0.3 seconds, as one batch: "King of
     /// Nature lost 2 Wolves, 1 Boar, 12 left"), what each base attack fired did (BaseAttackReport),
     /// and "The Battle Is Over" with the final numbers.
     ///
@@ -38,7 +38,7 @@ namespace NineKingsAccess.GameScreens.Gameplay
         private static bool _wasUp;
         // Units alive when last spoken, and as now seen; a change is spoken once the numbers have held
         // still for a moment, as one batch, so a burst of deaths is one line rather than many.
-        private const float BatchQuiet = 0.2f;
+        private const float BatchQuiet = 0.3f;
         private static string _allySpoken, _enemySpoken, _allySeen, _enemySeen;
         private static float _batchAt = -1f;
         private static bool _wasReady;
