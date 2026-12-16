@@ -1,0 +1,108 @@
+{
+  "MenuMap_KingOfBlood": [
+    "Malé království tmavě červených budov na ploše rozbitých kamenných dlaždic, uprostřed pusté roviny z červenohnědé země.",
+    "Vlevo stojí široký chrám se šikmými stěnami, plochým oranžovým vrchem a schody na jedné straně, vedle něj je menší čtvercová budova.",
+    "Vedle se zvedá vysoká tmavě červená věž se třemi patry zakřivených střech a za ní jsou červené náhrobky.",
+    "Vpravo stojí velká kulatá červená věž, nahoře otevřená.",
+    "Před chrámem stojí asi tucet tenkých černých postav a u kulaté věže asi čtyřicet malých černých postav.",
+    "Nízké tmavé zdi vpředu ohraničují další červené náhrobky.",
+    "Kolem roviny stojí zkroucené stromy bez listí s jasně červenými pruhy, nejhustěji vlevo.",
+    "Tmavě červená kamenná zeď vede přes levý horní roh.",
+    "Světlo je tlumené a červené."
+  ],
+  "MenuMap_KingOfGreed": [
+    "Malé království zlatých a hnědých budov na otevřeném zlatém písku.",
+    "Vlevo stojí široká zlatá síň se sloupy v přední části a za ní jednoduchá zlatá kostka s jedněmi úzkými dveřmi.",
+    "Vedle je dlouhá hnědá síň s obloukovým vchodem.",
+    "Dvě velká tmavě hnědá dvouhlavňová děla stojí na stupňovitých podstavcích, jedno za síněmi a jedno úplně vpravo.",
+    "Další dvě budovy se zvedají do dvojice vysokých zakřivených rohů, jedna vpravo nahoře a jedna vpředu.",
+    "Vpředu volně pobíhá asi deset malých žlutých postav a vedle nich stojí natěsnáno asi třicet olivově zelených postav.",
+    "Dlouhé zdi z béžového kamene s řadami oblouků vedou podél levé strany a horního okraje.",
+    "Čtyři mohutné postavy barvy písku leží napůl zasypané kolem města.",
+    "Světlo je teplé a zlaté."
+  ],
+  "MenuMap_KingOfNature": [
+    "Malé království zelených rostoucích věcí na mlhavé lesní mýtině pokryté bledým modrozeleným mechem.",
+    "Vlevo leží kosočtvercová mechová plocha se zářícím bledě modrým jezírkem uprostřed.",
+    "Vedle se stáčí vzhůru tmavý zkroucený kořen.",
+    "Uprostřed sedí velká zelená hlava s vousatou tváří a za ní se rozprostírají její kořeny.",
+    "Kulaté zelené houby stojí ve shlucích pod hlavou a vpravo leží druhá mechová plocha posetá žlutými květy.",
+    "Dva bloky asi deseti tenkých světle zelených postav stojí nad hlavou a pod ní a asi deset bledě zelených čtyřnohých tvorů se krčí vpravo nahoře od ní.",
+    "Kolem mýtiny stojí velké stromy s tlustými modrošedými kmeny s kroužky a plochými zelenými korunami.",
+    "Světlo je tlumené a modrozelené a místo je tiché."
+  ],
+  "MenuMap_KingOfNomads": [
+    "Malý tábor se stany a ojíněnými hromadami skal na široké bledé rovině mrazivé země.",
+    "Vlevo stojí dva malé tmavě modré stany a vpravo od nich dvě velké hromady modrých skal hustě pokryté jinovatkou.",
+    "Uprostřed se zvedá velký pruhovaný stan držený lany, za ním vpravo je třetí ojíněná hromada a před ní nízká tmavě zelená chýše.",
+    "Nahoře stojí v řadách asi deset tmavě šedých čtyřnohých zvířat a před velkým stanem zvedá obě ruce blok asi dvaceti šedých postav.",
+    "Vpravo drží asi deset tmavých jezdců na koních svisle kopí.",
+    "Kolem tábora stojí velké tmavé balvany s vyrytými kroužícími vzory a úplně vlevo se u břehu setkává tmavě modrozelená voda.",
+    "Světlo je studené a bledé."
+  ],
+  "MenuMap_KingOfNothing": [
+    "Malé království tmavých kamenných budov na zelené louce obklopené borovicemi.",
+    "Vlevo stojí kulatá tmavě modrá věž se zářícími bledě modrými štěrbinami na přední straně.",
+    "Vedle stojí dva tmavě šedé větrné mlýny s překříženými lopatkami na čtvercových oplocených parcelách.",
+    "Uprostřed sedí šedý kamenný hrad s vysokým donžonem a oranžovými dveřmi.",
+    "Vpravo od něj stojí malá věž se špičatou střechou a nízká tmavá chýše.",
+    "Asi deset šedých postav s luky stojí za hradem a před ním stojí blok asi dvaceti postav s kopími.",
+    "Vpravo stojí v řídké skupině asi dvanáct šedozelených postav s oblými zády.",
+    "Přes horní okraj vede tlustá zeď z šedých kamenů a vlevo dole leží modré jezero.",
+    "Světlo je jemné a zelené."
+  ],
+  "MenuMap_KingOfProgress": [
+    "Malé království tmavých strojů na pruhované ploše bledě růžové země, v prašné oranžové rovině.",
+    "Vlevo stojí široká tmavá kulatá nádrž s průhlednými stěnami a černými kabely, které se stáčejí od její základny.",
+    "Dva oranžové kotouče stojí na třech nohách, jeden na tmavé plošině za středem a jeden vpředu.",
+    "Uprostřed se nad svým stínem vznáší malý hranatý stroj se zářícími modrými čarami.",
+    "Vpravo stojí nízká oranžová nádrž s tmavým víkem.",
+    "Tři skupiny asi deseti malých postav stojí kolem nich: jedna drží černé zbraně, jedna je tmavá a vzpřímená, jedna je oranžová a leze po čtyřech.",
+    "Vpředu stojí blok asi dvanácti hranatých oranžových a černých postav.",
+    "V rozích leží hromady hnědých pytlů a beden.",
+    "Světlo je teplé a oranžové."
+  ],
+  "MenuMap_KingOfSpells": [
+    "Malé království z tmavého kamene a hnědého dřeva na ploše bledé fialové dlažby, v tmavě fialovomodré ploše v noci.",
+    "Vlevo stojí roh vysokých hnědých dřevěných polic na růžové podlaze.",
+    "Tři vysoké tmavé stojany drží velké zářící modré koule, jeden za středem a dva před ním.",
+    "Mezi předními dvěma se zvedá tmavě fialový hrad s tenkými špičatými věžemi.",
+    "Vpravo stojí řada hnědých polic kolem malých růžových podlah.",
+    "Asi dvanáct malých tmavě modrých postav stojí vlevo a asi deset bledě modrých postav s kápí stojí za hradem.",
+    "Vpředu nese blok asi dvanácti postav vysoké hole.",
+    "Po celé ploše stojí shluky vysokých jasně modrých krystalů.",
+    "Světlo je tlumené a chladné, v sytě modré a fialové barvě."
+  ],
+  "MenuMap_KingOfStone": [
+    "Malé opevněné království na široké bledě šedé rovině prašné země.",
+    "Nízká zeď z tmavých červenohnědých kamenů ohrazuje kosočtvercový dvůr.",
+    "Na každé straně uvnitř zdi stojí katapult, dřevěný rám s dlouhým ramenem, vedle hromady bledých kulatých kamenů.",
+    "Vlevo od středu stojí tmavá budova se čtvercovou věží a před ní tmavý kotel s růžovou tekutinou.",
+    "Uprostřed stojí kamenná pevnost se zubatými zdmi s krémovým lemováním.",
+    "Před ní stojí vysoká tmavá věž na malých kolech, pravděpodobně obléhací věž.",
+    "Asi deset malých černobílých postav stojí za pevností a asi deset tenkých černých postav stojí před ní.",
+    "Tmavě šedé balvany leží rozseté vně zdi a v rozích jsou hromady tmavých skal.",
+    "Světlo je matné a šedé."
+  ],
+  "MenuMap_KingOfTime": [
+    "Malé království fialových strojů na zvýšené podlaze z bledě fialových dlaždic v jemné mřížce.",
+    "Vlevo spočívá velká bledě fialová koule na nízkém tmavém podstavci a před ní stojí vysoké oválné zrcadlo.",
+    "Uprostřed stojí čtvercová fialová budova s otevřeným vrchem a kulatými bílými ciferníky kolem horního okraje.",
+    "Vpravo stojí mezi dvěma úzkými tmavými sloupky vysoký zakřivený srpek.",
+    "Asi deset malých fialových postav s rozpaženýma rukama stojí vlevo a asi deset tmavých postav s kulatými hlavami stojí před budovou.",
+    "Vpravo stojí v řadách asi dvanáct tenkých fialových postav s vysokými klobouky.",
+    "Velké fialové bloky obrysované bíle stojí kolem podlahy a za jejím vzdáleným okrajem leží tmavě fialová obloha.",
+    "Světlo je tlumené a fialové."
+  ],
+  "MenuMap_MultiplayerEnd": [
+    "Malé království jasně žlutých, zelených, modrých a tmavě červených budov na podlaze z bledě šedého kamene.",
+    "Vlevo se zvedá kulatá věž se žlutozelenými pruhy z tmavé zubaté základny.",
+    "Vedle stojí tři nízké žlutozelené sloupy a žlutá židle s vysokým opěradlem na modré podložce.",
+    "Za nimi se zvedá tmavě červená budova se šikmými stěnami a žlutým vchodem.",
+    "Vpravo stojí žlutomodře pruhovaný buben se zelenou kupolí a před ním sedí na stupňovité základně malá tmavá postava.",
+    "Asi patnáct malých kulatých červených pahorků leží volně vlevo.",
+    "Vpředu stojí asi osmnáct malých tmavě červených postav a vpravo asi deset větších s rohatými hlavami.",
+    "Za nimi leží řady toho, co vypadá jako červená děla.",
+    "Světlo je bledé a studené."
+  ]
+}

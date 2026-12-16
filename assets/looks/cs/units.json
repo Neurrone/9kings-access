@@ -1,0 +1,789 @@
+{
+  "Archer 1": [
+    "Drobný lučištník stojí vlevo, čelem doprava, a drží před sebou malý luk.",
+    "Hlava je hladká, středně tmavá a bez obličeje, nad širším tělem.",
+    "Vlevo nahoře vedle hlavy vyčnívá malá boule, nejspíš napínací loket nebo toulec.",
+    "Dvě tmavé nohy stojí na bledých chodidlech.",
+    "Luk je krátký oblouk vypouklý doprava, jeho konce jsou ohnuté zpět k lučištníkovi.",
+    "Přes jeho střed leží šíp namířený doprava."
+  ],
+  "Archer 2": [
+    "Drobný lučištník stojí vlevo, čelem doprava, a drží před sebou luk.",
+    "Na temeni hlavy je velmi bledý hrot, nejspíš čepice.",
+    "Na přední straně obličeje je tmavá tečka a vlevo od hlavy vyčnívá malá boule, nejspíš napínací loket nebo toulec.",
+    "Pod nimi stojí širší tělo na dvou tmavých nohou s bledými chodidly.",
+    "Luk je oblouk vypouklý doprava se světlými konci nahoře a dole.",
+    "Přes jeho střed leží šíp namířený doprava."
+  ],
+  "Archer 3": [
+    "Drobný lučištník stojí vlevo, čelem doprava, a drží před sebou vysoký luk.",
+    "Tři velmi bledé čtverce tvoří nad hlavou špičatý vrchol, nejspíš kapuci nebo čepici.",
+    "Na přední straně obličeje je tmavá tečka a vlevo od hlavy vyčnívá malá boule.",
+    "Pod nimi stojí širší tělo na dvou tmavých nohou s bledými chodidly.",
+    "Luk je vyšší než lučištník a vypíná se doprava.",
+    "Přes jeho střed leží šíp, jehož velmi bledý hrot je u luku."
+  ],
+  "Ballista 1": [
+    "Malý válečný stroj na podstavci, viděný z boku, nejspíš velká upevněná kuše.",
+    "Jeho hlavní částí je dlouhý bledý trám, který se svažuje z levého horního rohu k pravému okraji a má tmavou spodní stranu.",
+    "Levý horní konec trámu kryje tmavá krytka a pod ní vyčnívá krátký bledý kus.",
+    "Poblíž pravého konce stojí svisle tlustý tmavý sloupek.",
+    "Pod středem vede dolů bledá noha k tmavému podstavci."
+  ],
+  "Ballista 2": [
+    "Malý válečný stroj na podstavci, viděný z boku, nejspíš velká upevněná kuše.",
+    "Jeho hlavní částí je dlouhý bledý trám, který se svažuje z levého horního rohu k pravému okraji a má tmavou spodní stranu.",
+    "Levý horní konec kryje tmavá krytka a pod ní vyčnívá krátký bledý kus.",
+    "Na pravém konci stojí vysoký tmavý sloupek, který sahá přes celou výšku stroje.",
+    "Pod středem vede dolů bledá noha k velmi tmavému podstavci."
+  ],
+  "Ballista 3": [
+    "Mohutný válečný stroj na podstavci, viděný z boku, nejspíš velká upevněná kuše.",
+    "Jeho hlavní částí je dlouhý bledý trám, který se svažuje z levého horního rohu k pravému okraji.",
+    "Tmavé okraje vedou podél jeho horní i spodní strany, takže je silný.",
+    "Vlevo dole vyčnívá krátký bledý kus.",
+    "Na pravém konci stojí vysoký tmavý sloupek, který sahá přes celou výšku stroje.",
+    "Pod středem vede dolů bledá noha k dlouhému, širokému a velmi tmavému podstavci."
+  ],
+  "Boar Enemy 1": [
+    "Statný kanec střední barvy na čtyřech krátkých nohou, viděný z boku, čelem doprava.",
+    "Hřbet stoupá po stupních od nízkého zadku k vysokému ramenu a hlavě.",
+    "Hlava má tmavé oko a pod ním, vpředu na rypáku, je bledý kel.",
+    "Vlevo nahoře na zadku trčí krátký ocas.",
+    "Břicho je bledý pruh podél spodku těla.",
+    "Čtyři nohy jsou nahoře bledé a u chodidel stínované a jsou rozkročené v kroku."
+  ],
+  "Boar Enemy 2": [
+    "Dlouhý nízký kanec střední barvy na čtyřech krátkých nohou, viděný z boku, čelem doprava.",
+    "Hřbet stoupá po stupních od zadku k vysoké hlavě a po jeho horní straně vede světlejší hřeben.",
+    "Hlava má tmavé oko a bledý pruh podél přední části obličeje.",
+    "Z rypáku vyčnívají dva krátké bledé kly, jeden vysoko a jeden nízko.",
+    "Vlevo nahoře ze zadku šikmo vzhůru vede tenký ocas.",
+    "Břicho je bledý pruh a nohy jsou nahoře bledé a u chodidel stínované, rozkročené v kroku."
+  ],
+  "Boar Enemy 3": [
+    "Dlouhý nízký kanec střední barvy na čtyřech krátkých nohou, viděný z boku, čelem doprava.",
+    "Na temeni hlavy stojí dva bledé trny a třetí bledý trn vystupuje nad středem hřbetu.",
+    "Hřbet stoupá po stupních od zadku k hlavě.",
+    "Hlava má tmavé oko a bledý pruh podél přední části obličeje.",
+    "Z rypáku míří dopředu dva dlouhé bledé kly, jeden vysoko a jeden nízko.",
+    "Ze zadku šikmo vzhůru vede tenký ocas a čtyři nohy jsou bledé se stínovanými chodidly."
+  ],
+  "Bomber 1": [
+    "Úzká, velmi tmavá postava stojí zpříma s pažemi rovně nataženými do stran.",
+    "Hlava se zvedá do špičaté kapuce a pod špičkou je vpravo schůdek.",
+    "Tělo je vysoký tmavý sloupec.",
+    "Z pravé ruky stoupá šikmo vzhůru a doprava bledá kudrlinka, nejspíš kouř.",
+    "Dvě krátké tmavé nohy stojí na bledých chodidlech."
+  ],
+  "Bomber 2": [
+    "Úzká, velmi tmavá postava stojí zpříma s pažemi rovně nataženými do stran.",
+    "Hlava se zvedá do špičaté kapuce, pod špičkou je vpravo schůdek a vpravo nahoře ve vzduchu visí malý tmavý čtverec.",
+    "Tělo je vysoký tmavý sloupec.",
+    "U každé ruky stoupá od těla vzhůru bledá zahnutá kudrlinka, nejspíš kouř.",
+    "Dvě krátké tmavé nohy stojí na bledých chodidlech."
+  ],
+  "Bomber 3": [
+    "Úzká, velmi tmavá postava stojí zpříma s pažemi rovně nataženými do stran.",
+    "Hlava má nahoře malou špičku a pod ní se rozevírají široká tmavá ramena.",
+    "Tělo je vysoký tmavý sloupec.",
+    "U každé ruky stoupá od těla vzhůru bledá zahnutá kudrlinka, nejspíš kouř.",
+    "Nad každou kudrlinkou visí ve vzduchu malý bledý čtverec.",
+    "Dvě krátké tmavé nohy stojí na bledých chodidlech."
+  ],
+  "Defender 1": [
+    "Malý, podsaditý rytíř, viděný zepředu, drží po obou stranách vysoký tmavý štít.",
+    "Přilba je tmavá, uvnitř ní je šachovnicově světlý a středně tmavý obličej a pod ním tmavý chránič brady.",
+    "Světlé paže sahají od ramen přes horní okraje štítů.",
+    "Tělo je světlé a hruď stínovaná.",
+    "Dole stojí dvě krátké tmavé nohy.",
+    "Štít vlevo se opírá o tělo a štít vpravo stojí kousek stranou."
+  ],
+  "Defender 2": [
+    "Malý, podsaditý rytíř, viděný zepředu, drží po obou stranách tmavý štít.",
+    "Přilba má tmavé boky, šachovnicově světlý a středně tmavý obličej a pod obličejem tmavý chránič brady.",
+    "Světlé paže sahají od ramen přes horní okraje štítů.",
+    "Tělo je světlé, hruď stínovaná a přes pas vede velmi tmavý opasek.",
+    "Dole stojí dvě krátké tmavé nohy.",
+    "Štít vpravo je širší než štít vlevo."
+  ],
+  "Defender 3": [
+    "Malý, podsaditý rytíř, viděný zepředu, drží po obou stranách vysoký, velmi tmavý štít.",
+    "Přilba má velmi tmavé boky, šachovnicový obličej a pod obličejem velmi tmavý chránič brady.",
+    "Světlé paže sahají od ramen přes horní okraje štítů.",
+    "Tělo je světlé a hruď stínovaná.",
+    "Přes pas vede široký, velmi tmavý opasek, který se napojuje na štít vlevo.",
+    "Dole stojí dvě krátké tmavé nohy a oba štíty sahají až na zem."
+  ],
+  "Demon 1": [
+    "Velmi tmavý démon, viděný zepředu, stojí zpříma a po obou stranách má rozpjatá široká křídla.",
+    "Z temene hlavy vybíhají dva rovné tmavé rohy a mezi nimi je světlý pruh.",
+    "Tělo je úzký tmavý sloupec uprostřed.",
+    "Každé křídlo stoupá po stupních ke zvednuté špičce nahoře a má velmi tmavý okraj a uvnitř stínované a světlé plochy.",
+    "Dole stojí dvě tenké tmavé nohy a vedle levé jsou dvě malé bledé tečky."
+  ],
+  "Dragon 1": [
+    "Letící drak, jeho tělo se svažuje z levého horního rohu k pravému dolnímu.",
+    "Dlouhý krk vede k malé hlavě vpravo dole, která má tmavé oko a za sebou tenký světlý trn.",
+    "Dvě velká křídla střední barvy jsou rozpjatá, jedno stoupá vpravo nahoru a druhé sahá doleva.",
+    "Na přední straně horního křídla je velmi tmavý hák.",
+    "Pod tělem visí tenká noha.",
+    "Tmavý ocas se táhne doleva nahoru a podél jeho horní strany je řada krátkých trnů."
+  ],
+  "Dwarf 1": [
+    "Malý, široký trpaslík, viděný zepředu, stojí s rukama nataženýma do stran.",
+    "Přilba má po každé straně nahoru zahnutý roh a uprostřed světlý chránič mezi dvěma tmavýma očima.",
+    "Krátký vous střední barvy se na hrudi zužuje do špičky.",
+    "Tělo je velmi tmavé, přes ramena má stínované popruhy a na nich tmavé nárameníky.",
+    "Stínované paže končí světlýma rukama.",
+    "Pravá ruka drží velmi tmavé kladivo, jeho násada je vodorovně a hlavice stojí svisle.",
+    "Dole stojí dvě stínované nohy."
+  ],
+  "Dwarf 2": [
+    "Malý, široký trpaslík, viděný zepředu, stojí s rukama nataženýma do stran.",
+    "Přilba má po každé straně nahoru zahnutý roh a uprostřed světlý chránič mezi dvěma tmavýma očima.",
+    "Široký vous střední barvy pokrývá většinu hrudi a u pasu se zužuje do špičky.",
+    "Tělo je velmi tmavé, se stínovanými popruhy a velkými tmavými nárameníky.",
+    "Stínované paže končí světlýma rukama.",
+    "Pravá ruka drží velmi tmavé kladivo, jeho násada je vodorovně a hlavice stojí svisle.",
+    "Dole stojí dvě stínované nohy."
+  ],
+  "Dwarf 3": [
+    "Malý, široký trpaslík, viděný zepředu, stojí s rukama nataženýma do stran.",
+    "Přilba má po každé straně vysoký roh a nahoře světlý hřeben.",
+    "Uprostřed mezi dvěma tmavýma očima vede světlý chránič.",
+    "Velký vous střední barvy pokrývá celou hruď a sahá až k pasu.",
+    "Tělo je velmi tmavé, se stínovanými popruhy a velkými tmavými nárameníky zakončenými malými světlejšími špičkami.",
+    "Stínované paže končí světlýma rukama a pravá ruka drží vysoké, velmi tmavé kladivo.",
+    "Dole stojí dvě stínované nohy."
+  ],
+  "Elf 1": [
+    "Vysoký, hubený lučištník ve střední a světlé barvě stojí zpříma a vpravo drží vysoký tmavý luk.",
+    "Hlava je dlouhá a úzká a nahoře končí jedinou špicí, nejspíš kapucí.",
+    "Na levém boku těla visí krátký tmavý kus, nejspíš toulec.",
+    "Pod tělem stojí rozkročeně dvě tenké nohy.",
+    "Od hrudi k luku vede šíp.",
+    "Luk sahá přes celou výšku lučištníka a jeho tmavé konce jsou nahoře i dole ohnuté zpět k němu."
+  ],
+  "Elf 2": [
+    "Vysoký, hubený lučištník ve střední a světlé barvě stojí zpříma a vpravo drží vysoký tmavý luk.",
+    "Hlava je dlouhá a úzká a nahoře končí jedinou špicí, nejspíš kapucí.",
+    "Pod hlavou se na obě strany rozevírají ramena a na levém boku těla visí krátký tmavý kus, nejspíš toulec.",
+    "Pod tělem stojí rozkročeně dvě tenké nohy.",
+    "Od hrudi k luku vede šíp.",
+    "Luk je tmavý a jeho světlejší konce jsou ohnuté zpět k lučištníkovi."
+  ],
+  "Elf 3": [
+    "Vysoký, hubený lučištník ve světlých a tmavých tónech stojí zpříma a vpravo drží vysoký pruhovaný luk.",
+    "Hlava je dlouhá, úzká a velmi bledá a nahoře končí jedinou špicí, nejspíš kapucí.",
+    "Tmavý kus se ohýbá kolem levé spodní části těla, nejspíš toulec, a přes hruď vedou tmavé čáry.",
+    "Pod tělem stojí rozkročeně dvě tmavé nohy.",
+    "Od hrudi k luku vede šíp.",
+    "Luk má po celé délce tmavé a světlejší pruhy a jeho světlejší konce jsou ohnuté zpět k lučištníkovi."
+  ],
+  "Executioner 1": [
+    "Postava v kapuci, viděná zepředu, drží vodorovně přes pas dlouhou, velmi tmavou zbraň.",
+    "Kapuce je vysoká a světlá a v její spodní části je velmi bledý pruh, kde je vidět obličej.",
+    "Pod ní je hruď tmavá a od ramen se rozevírají světlé paže.",
+    "Levá paže visí dolů při boku.",
+    "Zbraň je dlouhý, těžký pruh sahající doprava, nejspíš čepel, a pod jejím levým koncem je krátká rukojeť.",
+    "Dvě tmavé nohy končí světlými chodidly a pravá je kratší."
+  ],
+  "Executioner 2": [
+    "Postava v kapuci, viděná zepředu, drží vodorovně přes pas dlouhou, velmi tmavou zbraň.",
+    "Kapuce je vysoká a světlá a v její spodní části je velmi bledý pruh, kde je vidět obličej.",
+    "Pod ní je hruď tmavá, se světlými pažemi a tmavými chrániči ramen na obou koncích.",
+    "Levá paže visí dolů při boku a je tmavá.",
+    "Zbraň je velmi dlouhý, těžký pruh sahající daleko doprava, nejspíš čepel, a pod jejím levým koncem je krátká rukojeť.",
+    "Dole stojí rozkročeně dvě dlouhé tmavé nohy."
+  ],
+  "Executioner 3": [
+    "Postava v kapuci, viděná zepředu, drží vodorovně přes hruď dlouhou, velmi tmavou zbraň.",
+    "Vysoká světlá kapuce se dole rozšiřuje a je v ní velmi bledý pruh, kde je vidět obličej.",
+    "Pod ní je hruď tmavá a na obou stranách vyčnívají tmavé chrániče ramen.",
+    "Zbraň je dlouhý pruh sahající daleko doprava, kde její konec ostře stoupá vzhůru, nejspíš hlavice sekery.",
+    "Pod jejím levým koncem visí krátká rukojeť vedle světlé ruky.",
+    "Dole stojí rozkročeně dvě tmavé nohy a levá je delší."
+  ],
+  "Frog 1": [
+    "Drobná nízká žába, viděná zepředu, širší než vysoká.",
+    "Tělo je široký tmavý čtverec uprostřed.",
+    "Z horní strany těla vyčnívají dvě malé bledé oči, každé poblíž jednoho rohu, a mezi nimi je mezera.",
+    "Po obou stranách vede dolů noha střední barvy, která začíná v půli výšky těla a sahá pod něj.",
+    "Prostor pod tělem mezi nohama je volný."
+  ],
+  "Garrison 1": [
+    "Malá podsaditá postava stojí čelem dopředu pod širokou klenutou přilbou.",
+    "Světlá přilba kryje horní polovinu postavy a nejširší je u okraje.",
+    "Podél okraje jsou dva bledé čtverce s tmavším čtvercem mezi nimi a pod nimi je vidět úzký obličej.",
+    "Bledá násada vede šikmo přes tělo od levé spodní části hrudi nahoru za pravé rameno, kde vyčnívá doprava.",
+    "Tělo je středně tmavé, po obou stranách má malou ruku a dole dvě bledá chodidla."
+  ],
+  "Ghost 1": [
+    "Malý, velmi bledý duch, vyšší než široký, se zaoblenou hlavou.",
+    "Vedle sebe poblíž horní části hlavy jsou dvě tmavší čtvercová oči.",
+    "Pod nimi vede tělo rovně dolů a poblíž spodku se rozšiřuje.",
+    "Spodní okraj je roztřepený, rozdělený mezerami na nestejné pásy, které visí dolů.",
+    "Pravá strana těla je slabě stínovaná.",
+    "Nejsou vidět žádné paže ani nohy."
+  ],
+  "Gigafunghi 1": [
+    "Vysoké, tmavé houbové stvoření ve stupních, které se směrem dolů rozšiřují.",
+    "Nahoře sedí špičatý klobouk se dvěma velkými světlými skvrnami a jeho špička se vpravo nahoře stáčí do spirály.",
+    "Pod širokým okrajem klobouku je kulatější stupeň se světlou skvrnou na každé straně.",
+    "Střed se zužuje kolem vysokého, velmi tmavého otvoru s tenkými světlými čárami po okrajích.",
+    "Pod ním se tělo rozšiřuje do široké základny se světlými skvrnami.",
+    "Tenké tmavé kořeny se dole po obou stranách stáčejí do spirál a dolů visí krátké."
+  ],
+  "Golem 1": [
+    "Široká, těžká postava, skoro čtvercová, stojí čelem dopředu na dvou krátkých tmavých nohou.",
+    "Nahoře sedí malá čtvercová hlava střední barvy s tmavým pruhem přes čelo a pod ním dvěma jasnýma očima.",
+    "Z obou stran hlavy se rozevírají široká ramena střední barvy a každé končí tmavým rohem.",
+    "Hruď a břicho jsou velmi tmavé.",
+    "Tlusté tmavé paže visí podél těla až k velkým čtvercovým pěstem střední barvy ve výšce boků."
+  ],
+  "Golem 2": [
+    "Široká, těžká postava, širší než vysoká, stojí čelem dopředu na dvou krátkých tmavých nohou.",
+    "Nahoře sedí malá čtvercová hlava střední barvy s tmavým pruhem přes čelo a pod ním dvěma jasnýma očima.",
+    "Z obou stran hlavy se rozevírají široká ramena a na konci každého z nich trčí šikmo nahoru a ven jasná špička.",
+    "Hruď a břicho jsou velmi tmavé.",
+    "Tlusté tmavé paže visí podél těla až k velkým čtvercovým pěstem střední barvy ve výšce boků."
+  ],
+  "Golem 3": [
+    "Široká, těžká, skoro čtvercová postava stojí čelem dopředu na dvou tenkých tmavých nohou daleko od sebe.",
+    "Nahoře sedí malá čtvercová hlava střední barvy s tmavým pruhem přes čelo a pod ním dvěma jasnýma očima.",
+    "Z obou stran hlavy se rozevírají široká ramena a každé je na vnějším konci zakončené velkou stupňovitou jasnou skvrnou.",
+    "Hruď a břicho jsou velmi tmavé.",
+    "Tlusté tmavé paže visí dolů k velkým čtvercovým pěstem, každá s jasným pruhem po vnější straně."
+  ],
+  "Hound 1": [
+    "Malý tmavý pes stojí bokem, čelem doprava, s vysoko zvednutou hlavou.",
+    "Na hlavě stojí jediné špičaté ucho a pod ním je velmi tmavé oko.",
+    "Čenich vyčnívá doprava a pod ním je světlá skvrna.",
+    "Tělo je krátké a vodorovné a vzadu vlevo trčí krátký ocas.",
+    "Jsou vidět tři nohy střední barvy s tmavými chodidly, dvě pod zadní polovinou těla a jedna pod hrudí."
+  ],
+  "Hound 2": [
+    "Dlouhý nízký tmavý pes stojí bokem, čelem doprava.",
+    "Vzadu na hlavě stojí vysoké špičaté ucho a před ním je velmi tmavé oko.",
+    "Přes přední část hlavy k čenichu vede šikmo světlý pruh a pod okem je světlá skvrna.",
+    "Tělo je dlouhé a vodorovné a vzadu vlevo trčí krátký ocas.",
+    "Pod ním stojí čtyři tenké nohy střední barvy, tři z nich s tmavými chodidly."
+  ],
+  "Hound 3": [
+    "Dlouhý nízký tmavý pes stojí bokem, čelem doprava, a po hřbetě od ocasu ke krku mu vede pruh střední barvy.",
+    "Hlava je většinou světlá, uprostřed s velmi tmavým okem a za ním stojí tmavé ucho.",
+    "Po zadní straně ucha dolů na krk vede okraj střední barvy a vedle něj světlý pruh.",
+    "Vzadu vlevo trčí krátký ocas střední barvy.",
+    "Pod tělem stojí čtyři tenké nohy, tři z nich s tmavými chodidly."
+  ],
+  "Imp 1": [
+    "Malé, velmi tmavé rohaté stvoření stojí zpříma a vpravo svírá vysokou tmavou tyč.",
+    "Čtvercová hlava je vlevo nahoře a z jejího temene vybíhá krátký roh.",
+    "Pod hlavou vede k tyči rovně tmavá paže.",
+    "Tyč sahá až nahoru a poblíž horního konce z ní vpravo vyčnívá krátký hák, nejspíš vidle nebo kopí.",
+    "Pod paží je spodní část těla světlá, se dvěma krátkými tmavými nohami a širokým tmavým chodidlem podél spodního okraje vlevo."
+  ],
+  "Imp 2": [
+    "Malé, velmi tmavé rohaté stvoření stojí zpříma a vpravo svírá vysokou tmavou tyč.",
+    "Čtvercová hlava je vlevo nahoře, podél její levé strany je vysoký světlý roh a vpravo nahoře krátký světlý roh.",
+    "Pod hlavou vede k tyči rovně tmavá paže a tyč má poblíž vrcholu krátký hák, nejspíš vidle nebo kopí.",
+    "Pod paží je spodní část těla světlá, se dvěma krátkými tmavými nohami a širokým tmavým chodidlem podél spodního okraje vlevo."
+  ],
+  "Imp 3": [
+    "Malé, velmi tmavé rohaté stvoření stojí zpříma a vpravo svírá vysokou tmavou tyč.",
+    "Nahoře vybíhají tři vysoké světlé špice.",
+    "První dvě jsou rohy, jeden podél levé strany čtvercové hlavy a druhý vpravo nahoře, a třetí je na konci tyče.",
+    "Pod hlavou vede k tyči rovně tmavá paže a tyč má poblíž vrcholu krátký hák, nejspíš vidle nebo kopí.",
+    "Pod paží je spodní část těla světlá a podél spodního okraje vlevo je široké tmavé chodidlo."
+  ],
+  "Lab Rat 1": [
+    "Malé, dlouhé, nízké světlé zvíře stojí bokem, čelem doprava.",
+    "Hřbet se uprostřed zvedá do mírné vyvýšeniny a k oběma koncům se svažuje.",
+    "Na pravém konci má hlava velmi tmavé oko, nad ním stojící světlé ucho a na nose tmavou špičku.",
+    "Úplně vlevo vyčnívá krátký tmavý konec ocasu.",
+    "Pod tělem stojí dvě krátké tmavé nohy, jedna poblíž středu a jedna blíž k přední části."
+  ],
+  "Leech 1": [
+    "Tlusté stvoření bez nohou s nízkým zaobleným tělem a kulatými ústy směřujícími doprava.",
+    "Tělo je nahoře světlé a dole střední barvy.",
+    "Vlevo se podél zadního konce táhne zakřivený velmi tmavý okraj a podél spodní strany tmavý pruh.",
+    "Na pravém konci jsou ústa velmi tmavá a mají tvar kříže, v každém ze čtyř rohů s bledým zubem."
+  ],
+  "Leech 2": [
+    "Tlusté stvoření bez nohou s dlouhým nízkým zaobleným tělem a kulatými ústy směřujícími doprava.",
+    "Tělo je nahoře světlé a dole střední barvy.",
+    "Vlevo se podél zadního konce táhne zakřivený velmi tmavý okraj a podél spodní strany tmavý pruh.",
+    "Na pravém konci jsou ústa velmi tmavá, ve tvaru kříže, obklopená osmi bledými zuby.",
+    "Jeden zub je v každém rohu kříže a jeden na konci každého ramene."
+  ],
+  "Leech 3": [
+    "Velké tlusté stvoření bez nohou s dlouhým nízkým zaobleným tělem a širokými kulatými ústy směřujícími doprava.",
+    "Tělo je nahoře světlé a dole střední barvy.",
+    "Vlevo se podél zadního konce táhne zakřivený velmi tmavý okraj a podél spodní strany tmavý pruh.",
+    "Na pravém konci jsou ústa široký, velmi tmavý kotouč.",
+    "Po jeho okraji je kruh bledých zubů a další čtyři jsou uvnitř ve čtverci kolem středu."
+  ],
+  "MeatTroll 1": [
+    "Podsadité stvoření z syrového červeného masa stojí čelem dopředu, bez krku a bez zřetelného obličeje.",
+    "Hlava je zaoblená kupole, která plynule přechází do širokých, šikmých ramen.",
+    "Přední strana je skvrnitá, s narůžovělě červenými plochami a tmavě červenými pruhy.",
+    "Z každého ramene visí tenká paže, držená stranou od těla, která končí tmavší špičkou.",
+    "Pod rameny se tělo zužuje do krátkého, tlustého trupu na dvou zavalitých nohách.",
+    "Po vnější straně každé nohy vede světlejší červený pruh."
+  ],
+  "Mercenary 1": [
+    "Malý voják stojí čelem dopředu, vlevo má čtvercový štít a vpravo vysokou, velmi tmavou tyč stojící svisle, nejspíš kopí.",
+    "Hlava má tmavé temeno, obličej střední barvy a velmi tmavou bradu.",
+    "Hruď je světlá a vlevo má tmavý chránič ramene.",
+    "Pravá paže sahá ke kopí a svírá ho.",
+    "Štít je střední barvy s tmavým středem a kryje levou dolní část těla.",
+    "Dvě tmavé nohy končí světlými chodidly."
+  ],
+  "Mercenary 2": [
+    "Malý voják stojí čelem dopředu, vlevo má čtvercový štít a vpravo vysokou, velmi tmavou tyč, nejspíš kopí.",
+    "Hlava má obličej střední barvy, tmavá přilba kryje její temeno a pravou stranu a brada je velmi tmavá.",
+    "Velký tmavý chránič kryje levé rameno a hruď je světlá.",
+    "Pravá paže svírá kopí, které sahá přes celou výšku vojáka.",
+    "Štít má tmavý střed a světlý spodní roh a kryje dolní část těla.",
+    "Dvě tmavé nohy končí tmavými chodidly."
+  ],
+  "Mercenary 3": [
+    "Malý, široký voják stojí čelem dopředu, vlevo má čtvercový štít a vpravo vysokou, velmi tmavou tyč, nejspíš kopí.",
+    "Velmi tmavá přilba kryje temeno a pravou stranu hlavy a vlevo nechává malý obličej střední barvy.",
+    "Doleva se rozevírají široké tmavé chrániče ramen a hruď je světlá.",
+    "Pravá paže svírá kopí, které sahá přes celou výšku vojáka.",
+    "Štít má tmavý střed a kolem něj světlé skvrny.",
+    "Dvě tmavé nohy končí velmi tmavými chodidly."
+  ],
+  "Mob 1": [
+    "Malý člověk světlé barvy stojí čelem dopředu s oběma rukama nataženýma do stran.",
+    "Od temene hlavy po hruď je levá polovina střední barvy a pravá světlá.",
+    "Levá ruka drží svisle krátkou tmavou hůl.",
+    "Pravá ruka svírá vysoký tmavý nástroj, jehož hlavice je kus střední barvy s tmavou špičkou nakloněnou doleva nahoru.",
+    "Přes dolní část těla vede šikmo bledý pás a pod ním stojí rozkročeně dvě nohy."
+  ],
+  "Mob 2": [
+    "Malý člověk světlé barvy stojí čelem dopředu s oběma rukama nataženýma do stran.",
+    "Temeno hlavy kryjí tmavé vlasy nebo tmavá čepice.",
+    "Pod nimi je od hlavy po hruď levá polovina střední barvy a pravá světlá.",
+    "Levá ruka drží svisle krátkou tmavou hůl.",
+    "Pravá ruka svírá vysoké tmavé vidle, které stojí svisle a mají nahoře dva hroty.",
+    "Přes dolní část těla vede šikmo bledý pás a pod ním stojí rozkročeně dvě nohy."
+  ],
+  "Mob 3": [
+    "Malý člověk světlé barvy stojí čelem dopředu a v každé ruce drží svisle vysoký nástroj.",
+    "Temeno hlavy kryjí tmavé vlasy nebo tmavá čepice a pod nimi je levá polovina střední barvy a pravá světlá.",
+    "Levá ruka svírá tmavou hůl zakončenou kusem střední barvy a tmavou špičkou nakloněnou doleva nahoru, nejspíš motyku nebo sekeru.",
+    "Pravá ruka svírá vysoké tmavé vidle se dvěma hroty.",
+    "Přes dolní část těla vede šikmo bledý pás a pod ním stojí rozkročeně dvě nohy."
+  ],
+  "Ogre 1": [
+    "Velký, těžký surovec stojí čelem dopředu, s širokým, velmi tmavým tělem a malou hlavou střední barvy.",
+    "Hlava má dvě tmavé oči, mezi nimi světlý nos, pod ním tmavá ústa a nahoře tmavou skvrnu.",
+    "Na každé straně vyčnívá malé špičaté ucho.",
+    "Tmavá ramena jsou rozpjatá do šířky a krátké tlusté paže míří rovně do stran ve výšce hrudi, nahoře velmi tmavé a dole tmavé.",
+    "Tělo stojí na dvou tenkých tmavých nohou na svých vnějších okrajích."
+  ],
+  "Ogre 2": [
+    "Velký, vysoký surovec stojí čelem dopředu, s širokým, velmi tmavým tělem a malou hlavou střední barvy.",
+    "Hlava má dvě tmavé oči, mezi nimi dlouhý světlý nos, pod ním tmavá ústa a nahoře tmavou skvrnu.",
+    "Na každé straně vyčnívá malé špičaté ucho.",
+    "Tmavá ramena jsou rozpjatá do šířky a tlusté paže míří do stran.",
+    "Každá paže je nahoře velmi tmavá a dole tmavá a na konci jí visí pěst střední barvy.",
+    "Tělo stojí na dvou tenkých tmavých nohou na svých vnějších okrajích."
+  ],
+  "Ogre 3": [
+    "Velký, široký surovec stojí čelem dopředu, s širokým, velmi tmavým tělem a hlavou střední barvy.",
+    "Hlava má dvě tmavé oči, mezi nimi široký světlý nos, pod ním tmavá ústa a širokou čelist.",
+    "Na každé straně vyčnívá malé špičaté ucho.",
+    "Tmavá ramena jsou rozpjatá do šířky a každé končí světlejší špicí.",
+    "Tlusté paže míří do stran, nahoře jsou velmi tmavé a dole tmavé a každá má velkou pěst střední barvy.",
+    "Tělo stojí na dvou tenkých tmavých nohou na svých vnějších okrajích."
+  ],
+  "Orbiter 1": [
+    "Drobná postava stojí zpříma, má obě ruce zvednuté a po každé straně se vznáší krátká tyč.",
+    "Hlava je malý světlý čtverec s tmavým pruhem uprostřed.",
+    "Pod hlavou míří po každé straně nahoru velmi tmavá ruka a mezi nimi je mezera.",
+    "Tělo pod rukama je velmi tmavé, na každé straně se světlým koncem a se světlým spodním okrajem.",
+    "Dole stojí rozkročeně dvě čtvercová tmavá chodidla, která nejsou spojená s tělem.",
+    "Dvě úzké tmavé tyče se vznášejí ve výšce dolní části těla a nedotýkají se ho."
+  ],
+  "Orbiter 2": [
+    "Drobná postava stojí zpříma, má obě ruce zvednuté a po každé straně se vznáší tmavá tyč.",
+    "Hlava je malý světlý čtverec s velmi tmavým pruhem uprostřed.",
+    "Pod hlavou míří po každé straně nahoru velmi tmavá ruka a mezi nimi je mezera.",
+    "Tělo pod rukama je velmi tmavé, na každé straně s tmavým koncem a s tmavým spodním okrajem.",
+    "Dole stojí rozkročeně dvě čtvercová tmavá chodidla.",
+    "Levá tyč je krátká a pravá sahá až k hornímu okraji těla."
+  ],
+  "Orbiter 3": [
+    "Drobná postava v tmavých tónech stojí zpříma, má obě ruce zvednuté a po každé straně se vznáší tyč.",
+    "Hlava je velmi tmavý čtverec s malým zářezem střední barvy uprostřed nahoře.",
+    "Pod hlavou míří po každé straně nahoru velmi tmavá ruka a mezi nimi je mezera.",
+    "Tělo pod rukama je velmi tmavé, s tmavými konci a tmavým spodním okrajem.",
+    "Dole stojí rozkročeně dvě čtvercová chodidla, nahoře tmavá a dole velmi tmavá.",
+    "Levá tyč je krátká a vyšší pravá má velmi tmavý vršek."
+  ],
+  "Paladin 1": [
+    "Malý obrněný rytíř stojí čelem doprava za vysokým štítem.",
+    "Hlava je hladká a světlá, bez obličeje.",
+    "Levé rameno kryje tmavý chránič, který se směrem dozadu snižuje po stupních.",
+    "Tělo je světlé a vlevo má okraj střední barvy.",
+    "Štít kryje pravou stranu, s okrajem střední barvy, světlou plochou a schůdkem vlevo nahoře.",
+    "Dlouhý tmavý meč, držený vodorovně, vede přes dolní část těla od levého okraje ke štítu.",
+    "Dole stojí malé chodidlo a širší chodidlo."
+  ],
+  "Paladin 2": [
+    "Malý obrněný rytíř stojí čelem doprava za vysokým štítem.",
+    "Hlava je tmavá přilba se světlým otvorem vpředu dole.",
+    "Od přilby podél levé strany až k pasu vede tmavý pruh.",
+    "Tělo je světlé a jeho levá strana je střední barvy.",
+    "Štít kryje pravou stranu, s okrajem střední barvy, světlou plochou a schůdkem vlevo nahoře.",
+    "Dlouhý tmavý meč, držený vodorovně, vede přes dolní část těla ke štítu.",
+    "Dole stojí malé chodidlo a širší chodidlo."
+  ],
+  "Paladin 3": [
+    "Malý obrněný rytíř stojí čelem doprava za vysokým štítem.",
+    "Hlava je vysoká tmavá přilba s velmi tmavou čtvercovou štěrbinou blízko přední strany.",
+    "Podél levé strany těla vede tmavý pruh.",
+    "Tělo je světlé a jeho levá strana je střední barvy.",
+    "Štít kryje pravou stranu, s okrajem střední barvy, světlou plochou a schůdkem vlevo nahoře.",
+    "Dlouhý tmavý meč, držený vodorovně, vede přes dolní část těla a vzadu vyčnívá.",
+    "Dole stojí malé chodidlo a širší chodidlo."
+  ],
+  "Raptor 1": [
+    "Malý dvounohý plaz běží doprava a jeho tělo stoupá šikmo od ocasu k hlavě.",
+    "Hlava vpravo nahoře je dlouhá a nízká a poblíž přední části má tmavé oko.",
+    "Po horní straně krku a horní části hřbetu vede tmavý pruh.",
+    "Tělo je střední barvy a pod krkem se dopředu vztahuje malá světlá ruka.",
+    "Dlouhý ocas se zužuje doleva dolů a na konci je bledý.",
+    "Dole vyčnívají dvě tenké tmavé nohy, jedna ohnutá dozadu a jedna vykračující dopředu."
+  ],
+  "Raptor 2": [
+    "Malý dvounohý plaz běží doprava a jeho tělo stoupá šikmo od ocasu k hlavě.",
+    "Hlavu zdobí tmavý hřeben ze dvou bloků a poblíž přední části má tmavé oko.",
+    "Po horní straně krku a hřbetu vede široký tmavý pruh.",
+    "Tělo střední barvy má pod krkem malou světlou ruku a na hrudi tmavou skvrnu.",
+    "Dlouhý ocas se zužuje doleva dolů a na konci je bledý.",
+    "Dvě dlouhé tenké tmavé nohy sahají dozadu a vykračují dopředu."
+  ],
+  "Raptor 3": [
+    "Malý dvounohý plaz běží doprava a jeho tělo stoupá šikmo od ocasu k hlavě.",
+    "Hlavu zdobí tmavý hřeben ze dvou bloků.",
+    "Čenich má tmavou špičku a tmavé oko a tmavá spodní čelist drží jeden bledý blok.",
+    "Přes krk a hřbet vedou šikmo tmavé pruhy.",
+    "Pod krkem se dopředu vztahuje světlá ruka.",
+    "Dlouhý ocas se zužuje doleva dolů a na konci je bledý.",
+    "Dvě silné nohy, vpředu světlé a vzadu tmavé, sahají dozadu a vykračují dopředu."
+  ],
+  "Replicator 1": [
+    "Malá postava čtvercové stavby stojí zpříma s pažemi nataženýma do stran.",
+    "Čtvercová hlava je šachovnicová, se světlými rohy, tmavým čtvercem uprostřed každé strany a světlým středem.",
+    "Tělo má tmavé a velmi tmavé svislé pruhy a dva vnější pruhy pokračují dolů jako nohy.",
+    "Vlevo vyčnívá krátká velmi tmavá paže.",
+    "Vpravo sahá velmi tmavá paže k tmavé ruce na jejím konci.",
+    "Dvě tmavé nohy stojí od sebe."
+  ],
+  "Replicator 2": [
+    "Malá postava čtvercové stavby stojí zpříma s pažemi nataženýma do stran.",
+    "Čtvercová hlava je šachovnicová, se světlými rohy, tmavým čtvercem uprostřed každé strany a světlým středem.",
+    "Široké tělo má tmavé a velmi tmavé svislé pruhy a dva vnější pruhy pokračují dolů jako nohy.",
+    "Vlevo vyčnívá velmi tmavá paže vysoká dva čtverce.",
+    "Vpravo míří ven krátká tmavá paže a pod místem, kde se spojuje s tělem, visí tmavá ruka."
+  ],
+  "Replicator 3": [
+    "Malá postava čtvercové stavby stojí zpříma.",
+    "Čtvercová hlava má světlé rohy a světlý střed, přes které vede tmavé znaménko plus.",
+    "Ramena plus vyčnívají za hlavu, o jeden čtverec nahoru a o jeden čtverec na každou stranu.",
+    "Široké vysoké tělo má tmavé a velmi tmavé svislé pruhy a dva vnější pruhy pokračují dolů jako nohy.",
+    "Vpravo míří ven krátká tmavá paže a pod místem, kde se spojuje s tělem, visí tmavá ruka."
+  ],
+  "Scapegoat 1": [
+    "Malé čtyřnohé zvíře s dlouhým nízkým tělem kráčí doprava.",
+    "Hlava se zvedá na krátkém krku na pravém konci a má tmavé oko a bledou skvrnu vpředu dole na obličeji.",
+    "Od temene hlavy vede rovně dozadu plochý roh.",
+    "Hřbet je střední barvy a břicho bledé.",
+    "Zadní noha je vzadu vykročená a prostřední noha sahá dolů, obě mají tmavá kopyta, a zbylé dvě jsou tmavé pahýly."
+  ],
+  "Scapegoat 2": [
+    "Malé čtyřnohé zvíře s dlouhým nízkým tělem kráčí doprava.",
+    "Hlava se zvedá na krátkém krku na pravém konci a má tmavé oko a bledou skvrnu vpředu dole.",
+    "Od hlavy vede dozadu roh, který končí malou nahoru zahnutou špičkou.",
+    "Hřbet se zvedá do nízké vyvýšeniny, je střední barvy se světlejšími skvrnami a břicho je bledé.",
+    "Zadní noha je vzadu vykročená a prostřední noha sahá dolů, obě mají tmavá kopyta, a zbylé dvě jsou tmavé pahýly."
+  ],
+  "Scapegoat 3": [
+    "Malé čtyřnohé zvíře s dlouhým plochým tělem kráčí doprava.",
+    "Hlava na pravém konci má tmavé oko a pod ním bledou skvrnu.",
+    "Od hlavy vede dozadu dlouhý světlý roh, který se na konci stáčí nahoru.",
+    "Kousek před bradou a pod ní je malý bledý blok.",
+    "Hřbet je střední barvy se světlejšími skvrnami a břicho je bledé.",
+    "Zadní noha je vzadu vykročená a prostřední noha sahá dolů, obě mají tmavá kopyta, a zbylé dvě jsou tmavé pahýly."
+  ],
+  "Shaman 1": [
+    "Malá postava v hábitu s vysokou špičatou kapucí, jedna paže zvednutá doprava.",
+    "Kapuce je bledá, vpředu s úzkým tmavým otvorem a pod ním na hrudi se skvrnou střední barvy.",
+    "Hábit je vpravo světlý a vlevo bledý, kde se po stupních rozšiřuje do širokého lemu.",
+    "Přes spodní část hábitu vede tmavý pruh.",
+    "Z pravé strany sahá ven tmavá paže, která se ohýbá nahoru."
+  ],
+  "Shaman 2": [
+    "Malá postava v hábitu s vysokou špičatou kapucí, jedna paže zvednutá doprava.",
+    "Nad ní se vznášejí dva malé tmavé čtverce, po jednom na každé straně špičky kapuce.",
+    "Kapuce je bledá, vpředu s úzkým tmavým otvorem a pod ním na hrudi se skvrnou střední barvy.",
+    "Hábit je vpravo světlý a vlevo bledý, kde se po stupních rozšiřuje do dlouhého lemu.",
+    "Přes spodní část hábitu vede tmavý pruh.",
+    "Z pravé strany sahá ven tmavá paže, která se ohýbá nahoru."
+  ],
+  "Shaman 3": [
+    "Malá postava v hábitu s vysokou špičatou kapucí, jedna paže zvednutá doprava.",
+    "Po každé straně špičky kapuce stojí malý tmavý kus ve tvaru L, který se jí nedotýká a jehož spodní část je otočená ven.",
+    "Kapuce je bledá, vpředu s úzkým tmavým otvorem a pod ním na hrudi se skvrnou střední barvy.",
+    "Hábit je vpravo světlý a vlevo bledý, kde se po stupních táhne do dlouhého lemu.",
+    "Přes spodní část hábitu vede tmavý pásek.",
+    "Z pravé strany sahá ven tmavá paže, která se ohýbá nahoru."
+  ],
+  "Skeleton 1": [
+    "Drobná kostra, viděná zepředu, sestavená z oddělených světlých a bledých kostí s mezerami mezi nimi.",
+    "Lebka je nahoře široký světlý pruh a pod jeho středem je bledý čtverec, nejspíš čelist.",
+    "Pod ní vedle sebe sedí dva světlé čtverce jako ramena a pod mezerou mezi nimi je jediný čtverec pro páteř.",
+    "Uprostřed vede široký bledý pruh, nejspíš pánev.",
+    "Pod ním visí uprostřed světlý čtverec a po každé straně vyčnívá světlá ruka.",
+    "Dole stojí od sebe dvě bledá chodidla."
+  ],
+  "Slime 1": [
+    "Nízký, hladký sliz se zaoblenou horní stranou a plochým spodkem, širší než vysoký.",
+    "Nemá obličej ani končetiny.",
+    "Tělo je jednotné, střední barvy a po stupních se zužuje od širokého středu k úzkému vrcholu.",
+    "Podél pravé horní strany vede světlý okraj.",
+    "Spodní rohy jsou seříznuté, takže spodek je o něco užší než střed."
+  ],
+  "SmallSlime 1": [
+    "Malý, hladký sliz s klenutou horní stranou a plochým spodkem, širší než vysoký.",
+    "Nemá obličej ani končetiny.",
+    "Tělo je jednotné, střední barvy a po stupních se zužuje ke krátkému, úzkému vrcholu.",
+    "Podél pravé horní strany vede světlý okraj.",
+    "Spodní rohy jsou seříznuté, takže spodek je o něco užší než střed."
+  ],
+  "Soldier 1": [
+    "Drobný voják stojí zpříma a vpravo vedle sebe má dlouhou zbraň, nejspíš kopí.",
+    "Hlava je hladká, středně tmavá a bez obličeje, na širším těle.",
+    "Dvě tmavé nohy stojí na bledých chodidlech.",
+    "Kopí se vojáka nedotýká.",
+    "Dole stojí svisle, pak šikmo stoupá doprava a jeho vršek je ve výšce temene hlavy."
+  ],
+  "Soldier 2": [
+    "Drobný voják stojí zpříma, čelem doprava, a vpravo vedle sebe má dlouhou zbraň, nejspíš kopí.",
+    "Přes temeno hlavy, směrem dozadu, leží bledý hřeben.",
+    "Hlava je středně tmavá a vpředu dole má tmavou tečku.",
+    "Přes horní část těla vede světlý pruh, nejspíš paže.",
+    "Dvě tmavé nohy stojí na bledých chodidlech.",
+    "Kopí stojí dole svisle, pak šikmo stoupá doprava a jeho vršek je ve výšce hlavy."
+  ],
+  "Soldier 3": [
+    "Drobný voják stojí zpříma, čelem doprava, a vpravo vedle sebe má dlouhou zbraň, nejspíš kopí.",
+    "Z temene hlavy vychází bledý chochol, který se klikatě táhne dozadu doleva nahoru.",
+    "Hlava je středně tmavá a vpředu dole má tmavou tečku.",
+    "Přes horní část těla vede světlý pruh, nejspíš paže.",
+    "Dvě tmavé nohy stojí na bledých chodidlech.",
+    "Kopí stojí dole svisle, pak šikmo stoupá doprava a podél šikmé části má bledý okraj."
+  ],
+  "Thief 1": [
+    "Malá skrčená postava s rozkročenýma nohama, v každé ruce má nejspíš bledou dýku.",
+    "Hlava je hladká a světlá, vpravo nahoře, bez obličeje.",
+    "Za hlavou a pod ní je shrbené tmavé tělo.",
+    "Levá paže sahá doleva a její dýka míří rovně nahoru kousek nad rukou a za ní.",
+    "Pravá paže je natažená vodorovně a její dýka visí z ruky rovně dolů.",
+    "Dole stojí rozkročeně dvě tenké nohy s bledými chodidly."
+  ],
+  "Thief 2": [
+    "Malá skrčená postava s rozkročenýma nohama, v každé ruce má nejspíš bledou dýku.",
+    "Hlava je vpravo nahoře, nahoře světlá a její dolní přední část kryje tmavá maska.",
+    "Za hlavou a pod ní je shrbené tmavé tělo.",
+    "Levá paže sahá doleva a její dýka míří rovně nahoru kousek nad rukou a za ní.",
+    "Pravá paže je natažená vodorovně a její dýka visí z ruky rovně dolů.",
+    "Dole stojí rozkročeně dvě tenké tmavé nohy s bledými chodidly."
+  ],
+  "Thief 3": [
+    "Malá vzpřímená postava s rozkročenýma nohama, v každé ruce má nejspíš bledou dýku.",
+    "Hlava má nahoře tmavou čepici, pod ní světlý obličej a přes spodní část obličeje tmavou masku.",
+    "Přes tmavou hruď vede šikmo bledý popruh.",
+    "Levá paže sahá do strany a její dýka míří rovně nahoru kousek nad rukou a za ní.",
+    "Pravá paže je natažená vodorovně a její dýka visí z ruky rovně dolů.",
+    "Dole stojí rozkročeně dvě dlouhé tmavé nohy."
+  ],
+  "Trapper 1": [
+    "Malá stojící postava, viděná zepředu, s rukama nízko nataženýma a nohama daleko od sebe.",
+    "Na hlavě sedí tmavý špičatý klobouk, jehož špička stoupá vlevo.",
+    "Pod kloboukem je světlý obličej, který je na pravé polovině o něco stínovanější.",
+    "Přes ramena vede široký tmavý pruh.",
+    "Pod ním je světlé tělo se světlou rukou po každé straně a mezerou mezi nimi.",
+    "Dvě nohy střední barvy stojí od sebe a sahají až dolů."
+  ],
+  "Trapper 2": [
+    "Malá stojící postava, viděná zepředu, s rukama nízko nataženýma a nohama daleko od sebe.",
+    "Na hlavě sedí tmavý špičatý klobouk, jehož špička stoupá vlevo.",
+    "Klobouk sahá přes levou polovinu obličeje a vidět je jen pravá polovina střední barvy.",
+    "Přes ramena vede široký tmavý pruh.",
+    "Pod ním je světlé tělo s tmavou rukou po každé straně a mezerou mezi nimi.",
+    "Dvě nohy střední barvy končí tmavými botami."
+  ],
+  "Trapper 3": [
+    "Malá stojící postava v tmavých tónech, viděná zepředu, s rukama nízko nataženýma a nohama daleko od sebe.",
+    "Na hlavě sedí velmi tmavý špičatý klobouk, jehož špička stoupá vlevo.",
+    "Pod kloboukem je obličej na levé polovině tmavý a na pravé střední barvy.",
+    "Přes ramena vede široký, velmi tmavý pruh.",
+    "Pod ním je tmavé tělo s tmavou rukou po každé straně a mezerou mezi nimi.",
+    "Dvě nohy střední barvy končí tmavými botami."
+  ],
+  "Walls 1": [
+    "Svislý, velmi tmavý kaštanový předmět ve tvaru vejce se špičatým vrcholem.",
+    "Blízko vrcholu je zaoblená teple šedá skvrna s tmavšími šedými okraji.",
+    "Od spodku té skvrny vede dolů skoro k dolnímu okraji tenký tmavě šedý pruh.",
+    "Vlevo od pruhu se rozprostírá širší tmavě šedá skvrna a podél jejího levého okraje jsou dvě malé světlejší šedé tečky.",
+    "Pravá polovina předmětu je hladká tmavě kaštanová."
+  ],
+  "Walls 2": [
+    "Svislý, velmi tmavý kaštanový předmět, vysoký, s rovnými boky a zaobleným vrcholem i spodkem.",
+    "Blízko vrcholu je teple šedý kříž s rameny lemovanými tmavší šedou.",
+    "Po levé polovině vede sloupec tří tmavě šedých stupňů pod sebou.",
+    "Každý stupeň klesá od své levé horní části k pravé dolní.",
+    "Pravá polovina předmětu je hladká tmavě kaštanová."
+  ],
+  "Walls 3": [
+    "Svislý, velmi tmavý kaštanový předmět, vysoký a úzký, s rovnými boky a zaobleným vrcholem i spodkem.",
+    "Přes vršek se táhne široká teple šedá skvrna s tmavě šedými horními rohy a bledými narůžověle šedými dolními rohy.",
+    "Z jejího spodního okraje visí dva bledé narůžověle šedé čtverce.",
+    "Po levé polovině vede sloupec tří posunutých dvojic čtverců, jeden bledý narůžověle šedý a jeden tmavě šedý, které stupňovitě klesají doprava.",
+    "Pravá polovina předmětu je hladká tmavě kaštanová."
+  ],
+  "Warlock 1": [
+    "Malá stojící postava, viděná zepředu, vpravo drží vysokou hůl střední barvy.",
+    "Na hlavě sedí malá čepice střední barvy a pod ní tmavý pruh.",
+    "Obličej má vlevo tmavou skvrnu a tmavou bradu.",
+    "Jedna paže těla střední barvy sahá vlevo dolů.",
+    "Druhá se natahuje rovně k holi, která stojí od výšky hlavy téměř až k zemi.",
+    "Tmavé nohy se rozbíhají uvnitř světlého lemu, který se dole rozšiřuje."
+  ],
+  "Warlock 2": [
+    "Malá stojící postava, viděná zepředu, vpravo drží vysokou hůl střední barvy.",
+    "Klobouk má široký plochý vršek nad užší špicí.",
+    "Pod ním je obličej tmavý.",
+    "Jedna paže těla střední barvy sahá vlevo dolů a u její ruky svítí malý jasný čtverec.",
+    "Druhá se natahuje rovně k holi, která má jasný konec a sahá téměř až k zemi.",
+    "Tmavé nohy se rozbíhají uvnitř světlého lemu, který se dole rozšiřuje."
+  ],
+  "Warlock 3": [
+    "Malá stojící postava, viděná zepředu, vpravo drží vysokou hůl.",
+    "Nad hlavou střední barvy se klene jasný bledý oblouk, jehož obě strany sahají dolů vedle ní.",
+    "Obličej a brada pod ním jsou tmavé.",
+    "Jedna paže těla sahá vlevo dolů a drží malou jasnou jiskru, tři bledé čtverce v klikatém tvaru.",
+    "Druhá se natahuje rovně k holi, která je nahoře jasná a dole střední barvy.",
+    "Tmavé nohy se rozbíhají uvnitř světlého lemu dole."
+  ],
+  "Warlord 1": [
+    "Jezdec na cválajícím čtyřnohém zvířeti, čelem doprava.",
+    "Jezdec vzadu má plochou, velmi tmavou čapku na hlavě střední barvy.",
+    "Jedna paže stoupá vlevo nahoru a dolů visí tmavá noha.",
+    "Tělo zvířete střední barvy je dlouhé a vodorovné.",
+    "Jeho hlava vpravo nahoře má tmavé okraje vpředu i vzadu a nahoře světlé ucho.",
+    "Bledý ocas klesá šikmo doleva dolů.",
+    "Dole se rozbíhají čtyři tmavé nohy."
+  ],
+  "Warlord 2": [
+    "Jezdec na cválajícím čtyřnohém zvířeti, čelem doprava.",
+    "Jezdec vzadu má velmi tmavou špičatou čapku na hlavě střední barvy.",
+    "Z obličeje přes hruď vede velmi tmavý pruh.",
+    "Jedna paže stoupá vlevo nahoru a dolů visí tmavá noha.",
+    "Tělo zvířete je dlouhé a vodorovné.",
+    "Jeho hlava vpravo nahoře je tmavá, se světlým uchem a nosem střední barvy.",
+    "Bledý ocas klesá šikmo doleva dolů.",
+    "Dole se rozbíhají čtyři tmavé nohy."
+  ],
+  "Warlord 3": [
+    "Jezdec na cválajícím čtyřnohém zvířeti, čelem doprava.",
+    "Jezdec vzadu má na hlavě velmi tmavou špičatou čapku, která kryje levou stranu hlavy a nechává světlý obličej.",
+    "Velmi tmavá paže sahá vlevo nahoru a dolů visí tmavá noha.",
+    "Tělo zvířete je dlouhé a vodorovné.",
+    "Jeho hlava vpravo nahoře je tmavá, se světlým uchem a nosem střední barvy.",
+    "Bledý ocas klesá šikmo doleva dolů.",
+    "Dole se rozbíhají čtyři tmavé nohy."
+  ],
+  "Warlord 4": [
+    "Jezdec na cválajícím čtyřnohém zvířeti, čelem doprava.",
+    "Jezdec vzadu má velmi tmavou přilbu s krátkým hřebenem, jejíž boky rámují malý světlý obličej.",
+    "Velmi tmavá paže je ohnutá a její předloktí míří rovně vzhůru a dolů visí tmavá noha.",
+    "Tělo zvířete je dlouhé a vodorovné.",
+    "Jeho hlava vpravo nahoře je tmavá, s okrajem světlé barvy podél horní strany a přední části.",
+    "Bledý ocas klesá šikmo doleva dolů.",
+    "Dole se rozbíhají čtyři tmavé nohy."
+  ],
+  "Warper 1": [
+    "Hubená stojící postava, viděná zepředu, s tmavým kloboukem, širokými tmavými rameny a dlouhým tělem.",
+    "Klobouk má krátké čtvercové temeno a široké pole.",
+    "Pod ním je světlý obličej s tmavým pruhem přes bradu.",
+    "Široká tmavá ramena se rozevírají po obou stranách hrudi střední barvy.",
+    "Pod každým ramenem visí krátká tmavá paže a na každém okraji dál od těla je malá tmavá ruka.",
+    "Od hrudi dolů vede hladký sloup střední barvy bez samostatných nohou."
+  ],
+  "Warper 2": [
+    "Hubená stojící postava, viděná zepředu, s vysokým tmavým kloboukem, širokými tmavými rameny a dlouhým tělem.",
+    "Klobouk má vysoké čtvercové temeno a široké pole.",
+    "Pod ním je světlý obličej s tmavým pruhem přes bradu.",
+    "Široká tmavá ramena se rozevírají po obou stranách hrudi střední barvy.",
+    "Pod každým ramenem visí krátká tmavá paže a na každém okraji dál od těla visí dlouhá tmavá ruka.",
+    "Od hrudi dolů vede hladký sloup střední barvy bez samostatných nohou."
+  ],
+  "Warper 3": [
+    "Hubená stojící postava, viděná zepředu, s velmi vysokým tmavým kloboukem, širokými tmavými rameny a dlouhým tělem.",
+    "Klobouk má velmi vysoké čtvercové temeno a široké pole.",
+    "Pod ním je světlý obličej s tmavým pruhem přes bradu.",
+    "Ramena se rozevírají kolem malé hrudi střední barvy a přes pas vede tmavý pruh.",
+    "Pod každým ramenem visí krátká tmavá paže a na každém okraji dál od těla visí dlouhá tmavá ruka.",
+    "Od pasu dolů vede hladký sloup střední barvy."
+  ],
+  "WarperMinnion 1": [
+    "Nízké, široké tmavé stvoření, viděné zepředu, s tenkými pažemi a dvěma krátkýma nohama.",
+    "Tělo po obou stranách po stupních stoupá k plochému vrcholu.",
+    "Uprostřed těla je malý čtverec, šachovnicový ve světlé a střední barvě.",
+    "Z boků těla vedou šikmo dolů tenké paže k malé tmavé ruce na každém vzdáleném okraji.",
+    "Pod šachovnicovým čtvercem vede tmavý pruh a dole stojí od sebe dvě krátké tmavé nohy."
+  ],
+  "WarperMinnion 2": [
+    "Malé tmavé stvoření s vysokým čtvercovým tělem a krátkýma nohama, viděné zepředu.",
+    "Přes vršek těla vede úzký tmavý pruh.",
+    "Přední strana těla je velký hladký světlý čtverec s tmavými boky.",
+    "Z každé strany poblíž spodku těla vyčnívá velmi tmavá paže a pod ní a za ní je malá tmavá ruka.",
+    "Pod světlým čtvercem vede tmavý pruh a dole stojí od sebe dvě tmavé nohy."
+  ],
+  "WarperMinnion 3": [
+    "Nízké, široké stvoření, viděné zepředu, s pažemi a dvěma krátkýma nohama.",
+    "Jeho tmavé tělo po obou stranách po stupních stoupá k úzkému plochému vrcholu.",
+    "Střed těla je světlý a protíná ho velmi tmavá lomená čára, která vede od vrcholu dolů a pak se stáčí doprava.",
+    "Tmavé paže se po každé straně svažují dolů k malé tmavé ruce na každém vzdáleném okraji.",
+    "Pod tělem stojí od sebe dvě krátké tmavé nohy."
+  ],
+  "Wizard 1": [
+    "Malá postava v hábitu pod velkým ohnutým kloboukem, vpravo s krátkou holí.",
+    "Klobouk střední barvy je přehnutý, jeho špička míří vlevo nahoru a vpravo od ní stojí druhá krátká špička.",
+    "Jeho krempa sahá doleva.",
+    "Pod krempou je tmavý obličej a pod ním vous střední barvy.",
+    "Tmavý hábit má po obou stranách visící tmavé paže a bledý lem rozdělený tmavými záhyby.",
+    "Nad pravou rukou stoupá krátká tyč s jasným koncem."
+  ],
+  "Wizard 2": [
+    "Malá postava v hábitu pod velkým ohnutým kloboukem, vpravo s dlouhou holí.",
+    "Klobouk střední barvy je přehnutý, jeho špička míří vlevo nahoru a vpravo od ní stojí druhá krátká špička.",
+    "Pod krempou je široký tmavý obličej a pod ním vous střední barvy.",
+    "Tmavý hábit má světlejší ramena, po obou stranách visící tmavé paže a bledý lem rozdělený tmavými záhyby.",
+    "Vedle pravé ruky stojí dlouhá hůl s jasným koncem, která sahá až k zemi."
+  ],
+  "Wizard 3": [
+    "Malá postava v hábitu pod vysokým ohnutým kloboukem, vpravo s dlouhou holí.",
+    "Klobouk střední barvy je po stupních přehnutý, jeho špička sahá do levého horního rohu a vpravo od ní stojí druhá špička.",
+    "Pod krempou je široký tmavý obličej a pod ním vous střední barvy.",
+    "Tmavý hábit má bledá ramena, po obou stranách tmavé paže a bledý lem rozdělený tmavými záhyby.",
+    "Vedle pravé ruky stojí dlouhá hůl zakončená bledou čtyřcípou hvězdou s jasným středem."
+  ]
+}

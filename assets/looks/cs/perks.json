@@ -1,0 +1,572 @@
+{
+  "Admiral": [
+    "Široký béžový klobouk s dlouhým plochým okrajem a špičatým vrchem.",
+    "Přes jeho vršek se klene tenká zakřivená čára.",
+    "Leží na tmavě hnědém osmihranném odznaku s měděným okrajem."
+  ],
+  "Aggressive": [
+    "Dvě světle modré zbraně zkřížené do tvaru X.",
+    "Ta, která míří vpravo nahoru, má široký hrot.",
+    "Leží na ocelově modrém osmihranném odznaku se světle modrým okrajem."
+  ],
+  "Agile": [
+    "Dvě jasně purpurové šipky směřující doprava, jedna za druhou.",
+    "Kolem nich jsou tři malé duté čtverečky.",
+    "Odznak je tmavě fialový, osmihranný, s purpurovým okrajem."
+  ],
+  "Agricultural": [
+    "Azurová šipka mířící přímo nahoru, vystupující ze tří řad plochých bloků na dlouhé základní čáře.",
+    "Odznak je velmi tmavě modrozelený a osmihranný."
+  ],
+  "Ambitious": [
+    "Světle šedozelený pahorek, široký u paty, s malým vyvýšeným blokem na vrcholu.",
+    "Kolem něj jsou drobné tečkované kosočtverce.",
+    "Odznak je tmavě šedozelený se čtyřmi zaoblenými laloky."
+  ],
+  "Arcane": [
+    "Jasně modrá postava v dlouhém rouchu s kulatou hlavou a široce rozpaženýma rukama.",
+    "Z jejího těla do všech stran vybíhají tenké paprsky.",
+    "Odznak je tmavě námořnicky modrý a osmihranný."
+  ],
+  "Armored": [
+    "Zaoblená měděná přilba s mřížkou svislých proužků přes obličej.",
+    "Po její levé straně vede béžový světlý pruh.",
+    "Leží na tmavě hnědém osmihranném odznaku s měděným okrajem."
+  ],
+  "Authoritarian": [
+    "Růžový kosočtverec obklopený drobnými tečkami vlevo nahoře.",
+    "Dole vpravo se v pravém úhlu kříží dvě tenké růžové čáry.",
+    "Odznak je tmavě švestkový a osmihranný."
+  ],
+  "Ballisteer": [
+    "Matný šedý svislý sloupek se zaobleným vrškem a rozšířenou patou.",
+    "Stojí na dvou plochých tyčích.",
+    "Odznak je uhlově šedý a osmihranný, jeho symbol je nevýrazný."
+  ],
+  "Banisher": [
+    "Velké růžové X.",
+    "Kolem něj jsou rozseté drobné růžové kosočtverce.",
+    "Odznak je tmavě švestkový a osmihranný."
+  ],
+  "Benevolent": [
+    "Dva azuroví ptáci stojí proti sobě se zdviženými křídly, každý na krátké bidýlce.",
+    "Nad nimi jsou malé srdce a plochá tyč.",
+    "Odznak je velmi tmavě modrozelený a osmihranný."
+  ],
+  "Blighted": [
+    "Pět jasně červených dutých čtverců různé velikosti, rozmístěných od levého horního rohu k pravému dolnímu.",
+    "Odznak je tmavě červenohnědý a osmihranný."
+  ],
+  "Brewer": [
+    "Široký matný šedý hrnec s dlouhou pádlovitou lopatkou položenou našikmo přes jeho vrch.",
+    "Nad ním se vznášejí dva malé křížky.",
+    "Odznak je uhlově šedý a osmihranný, jeho symbol je nevýrazný."
+  ],
+  "Brutal": [
+    "Co vypadá jako jasně purpurová zaťatá pěst s ohnutými prsty vlevo dole.",
+    "Nahoru z ní vybíhají dva špičatí trny, jeden vlevo nahoru a druhý vpravo nahoru.",
+    "Odznak je tmavě fialový, osmihranný, s purpurovým okrajem."
+  ],
+  "Butcher": [
+    "Jasně červená hranatá runa.",
+    "Z vysoké svislé čáry vybíhají doprava tři tyče a horní dvě se na koncích ohýbají dolů.",
+    "Odznak je tmavě červenohnědý a osmihranný."
+  ],
+  "Castellan": [
+    "Světle modrý hrad se špičatou věží uprostřed a širokými zdmi po obou stranách.",
+    "U země se otevírá klenutý vchod.",
+    "Odznak je tmavě břidlicový a osmihranný."
+  ],
+  "Cold": [
+    "Světle modré vířící pruhy, přerušované a roztřepené, které procházejí plochou úhlopříčně.",
+    "Odznak je ocelově modrý, osmihranný, se světle modrým okrajem."
+  ],
+  "Cultist": [
+    "Jasně červená runa z hranatých tahů nad sebou s malou otevřenou krabicí nahoře a širokou tyčí dole.",
+    "Odznak je tmavě červenohnědý a osmihranný."
+  ],
+  "Defensive": [
+    "Co vypadá jako světle modrý kulatý štít s tmavým kruhem uprostřed.",
+    "Podél jeho horního okraje stojí ostré hroty.",
+    "Odznak je ocelově modrý, osmihranný, se světle modrým okrajem."
+  ],
+  "Destructive": [
+    "Co vypadá jako jasně růžový blesk se zubatými okraji, klikatící se do tvaru písmene Z.",
+    "Vedle něj jsou dva malé duté čtverečky.",
+    "Odznak je tmavě fialový, osmihranný, s purpurovým okrajem."
+  ],
+  "Diabolical": [
+    "Jasně červený čtvercový kroužek s malým čtverečkem uprostřed.",
+    "Z jeho horního okraje vybíhají nahoru dvě svislé čáry spojené u základny.",
+    "Odznak je tmavě červenohnědý a osmihranný."
+  ],
+  "Draculian": [
+    "Jasně červená runa: nahoře otevřená krabice s klikatou čárou uvnitř.",
+    "Nad ní vybíhají tři čáry a pod ní visí dvě krátké čárky.",
+    "Odznak je tmavě červenohnědý a osmihranný."
+  ],
+  "Ecofriendly": [
+    "Světle zelená spirála nad širokým zakřiveným obloukem.",
+    "Pod ní prostor vyplňují řady krátkých svislých zelených čárek.",
+    "Odznak je olivově zelený a osmihranný."
+  ],
+  "Eldritch": [
+    "Nepravidelné jasně modré skvrny rozseté od levého horního rohu k pravému dolnímu.",
+    "Jejich okraje jsou roztřepené.",
+    "Odznak je tmavě námořnicky modrý a osmihranný."
+  ],
+  "Electric": [
+    "Zubatý, rozvětvující se jasně modrý pruh vedoucí shora dolů.",
+    "Kolem něj se rozptylují drobné jiskry.",
+    "Odznak je tmavě námořnicky modrý a osmihranný."
+  ],
+  "Elevated": [
+    "Světle modrý tvar, který stoupá z ploché zakřivené základny ve dva vysoké stočené hroty.",
+    "Na každé straně vyčnívají krátké ploché čárky.",
+    "Odznak je tmavě břidlicový a osmihranný."
+  ],
+  "Elven": [
+    "Světle zelený špičatý oblouk na dvou vysokých nohách.",
+    "V jeho horních rozích jsou malé listnaté uzly.",
+    "Odznak je olivově zelený a osmihranný."
+  ],
+  "EmptyPerk": [
+    "Matný modrošedý otazník.",
+    "Leží na téměř černém osmihranném odznaku se šedým okrajem."
+  ],
+  "Entrepreneur": [
+    "Světle modrá osmihranná mince s tlustým okrajem.",
+    "Na její ploše je šikmý kříž.",
+    "Odznak je tmavě břidlicový a osmihranný."
+  ],
+  "Exiler": [
+    "Jasně růžové čtverečky uspořádané do X s malým dutým kroužkem uprostřed.",
+    "Odznak je tmavě fialový, osmihranný, s purpurovým okrajem."
+  ],
+  "Expander": [
+    "Růžový zaoblený tvar s tmavým klíčovým otvorem uprostřed, uvnitř osmihranného rámu.",
+    "Malé šipky míří doleva a doprava a kolem jsou drobné kosočtverce.",
+    "Odznak je tmavě švestkový a osmihranný."
+  ],
+  "Expansionism": [
+    "Světle modrá vlajka na tenké tyči, vlajka míří doprava.",
+    "Tyč stojí na krátké ploché základně.",
+    "Odznak je tmavě břidlicový a osmihranný."
+  ],
+  "Explosive": [
+    "Jasně červený zaoblený hrnec s dutým čtvercem uprostřed a víkem nahoře.",
+    "Nad jeho vrchem jsou v oblouku tři malé duté čtverečky.",
+    "Odznak je tmavě červenohnědý a osmihranný."
+  ],
+  "Farsighted": [
+    "Azurový zahnutý tvar vlevo a zakřivený oblouk protnutý krátkými čárami vpravo.",
+    "Oba stojí na dvou plochých čárách.",
+    "Odznak je velmi tmavě modrozelený a osmihranný."
+  ],
+  "Fixer": [
+    "Oranžovožlutý tvar ze šikmých žeber.",
+    "Nahoře se dělí do dvou zaoblených špiček a dole do dvou krátkých noh.",
+    "Odznak je tmavě zlatý a osmihranný."
+  ],
+  "Fortifier": [
+    "Světle modrá hradní věž se zubatým vrškem.",
+    "Na její přední straně jsou dvě malá tmavá okna a u země se otevírá klenutý vchod.",
+    "Odznak je tmavě břidlicový a osmihranný."
+  ],
+  "Gardener": [
+    "Mnoho drobných světle zelených výhonků rozseté po celé ploše, ke spodnímu okraji hustší.",
+    "Odznak je olivově zelený a osmihranný."
+  ],
+  "Goon": [
+    "Oranžovožlutá usmívající se tvář se zlými šikmými obočími.",
+    "Přes její dolní polovinu se táhne široká ústa plná zubů.",
+    "Odznak je tmavě zlatý a osmihranný."
+  ],
+  "Healer": [
+    "Světle zelený strom s hranatou zaoblenou korunou.",
+    "Jeho krátký kmen se dole rozděluje do rozbíhavých kořenů.",
+    "Odznak je olivově zelený a osmihranný."
+  ],
+  "Heir": [
+    "Oranžovožlutá koruna s vysokým hrotem uprostřed.",
+    "Pod ní jsou malý čtvereček a značka ve tvaru oka.",
+    "Odznak je tmavě zlatý a osmihranný."
+  ],
+  "Holy": [
+    "Malá světle modrá postava s kulatou hlavou a rozpaženýma rukama.",
+    "Za hlavou stoupá kruh s krátkými paprsky kolem dokola.",
+    "Odznak je tmavě břidlicový a osmihranný."
+  ],
+  "Horologist": [
+    "Jasně růžová značka zaškrtnutí uprostřed.",
+    "Drobné růžové značky kolem ní tvoří kruh.",
+    "Odznak je tmavě fialový, osmihranný, s purpurovým okrajem."
+  ],
+  "Hunter": [
+    "Řada pěti krátkých svislých šedých tyčí nad třemi dlouhými plochými čárami.",
+    "Odznak je uhlově šedý a osmihranný, jeho symbol je nevýrazný."
+  ],
+  "Hurler": [
+    "Tři šedé zaoblené kameny různé velikosti.",
+    "Malý je nahoře, velký ovál vpravo a prostřední vlevo dole.",
+    "Odznak je uhlově šedý a osmihranný."
+  ],
+  "Immigrant": [
+    "Světle modrá sekera se širokou zakřivenou čepelí vlevo nahoře.",
+    "Její topůrko vede dolů doprava.",
+    "Odznak je ocelově modrý, osmihranný, se světle modrým okrajem."
+  ],
+  "Impervious": [
+    "Tři svislé šedé desky, nejvyšší vlevo a nejnižší vpravo.",
+    "Stojí v rohu ve tvaru písmene L.",
+    "Odznak je uhlově šedý a osmihranný."
+  ],
+  "Incendiary": [
+    "Šedý plamen s několika špičatými hroty vystupující ze zaoblené základny.",
+    "Odznak je uhlově šedý a osmihranný, jeho symbol je nevýrazný."
+  ],
+  "Ingenious": [
+    "Čtyři světle modré obrysové panely v mřížce dva krát dva.",
+    "V levém horním panelu je zaškrtnutí a pravý horní má seříznutý roh.",
+    "Odznak je tmavě břidlicový a osmihranný."
+  ],
+  "Innovator": [
+    "Béžová a měděná žárovka s tmavým vláknem uvnitř.",
+    "Pod ní je krátká žebrovaná patice a po jejích stranách jsou zakřivené čáry.",
+    "Leží na tmavě hnědém osmihranném odznaku s měděným okrajem."
+  ],
+  "Invoker": [
+    "Zubatý jasně purpurový tvar rozdělený na bloky, dole širší než nahoře.",
+    "Odznak je tmavě fialový, osmihranný, s purpurovým okrajem."
+  ],
+  "Jurassic": [
+    "Roztřepený světle modrý tvar z přerušených vodorovných pruhů, širší než vysoký.",
+    "Odznak je ocelově modrý, osmihranný, se světle modrým okrajem."
+  ],
+  "Khan": [
+    "Co vypadá jako světle modrá koňská hlava obrácená doleva.",
+    "Nahoře mu trčí uši a krk se zakřivuje dolů doprava.",
+    "Odznak je ocelově modrý, osmihranný, se světle modrým okrajem."
+  ],
+  "Leader": [
+    "Světle modrý prapor visící z vysoké tyče.",
+    "Vpravo dole u tyče je menší zaoblený tvar.",
+    "Odznak je ocelově modrý, osmihranný, se světle modrým okrajem."
+  ],
+  "Leftist": [
+    "Růžový kužel, který se rozšiřuje zleva doprava a končí u vysoké svislé tyče.",
+    "Kolem něj jsou malé růžové tečky.",
+    "Odznak je tmavě švestkový a osmihranný."
+  ],
+  "Lucky": [
+    "Světle modrá obrysová krabice s malou západkou vpředu.",
+    "Nahoře na ní leží širší blok a nad ním trojúhelník špičkou dolů.",
+    "Odznak je tmavě břidlicový a osmihranný."
+  ],
+  "Lunatic": [
+    "Růžový obrys kosočtverce se zaobleným tvarem uprostřed, označeným tmavou křivkou.",
+    "Poblíž jeho rohů jsou drobné kosočtverce.",
+    "Odznak je tmavě švestkový a osmihranný."
+  ],
+  "Mad": [
+    "Béžové a měděné stvoření sedící zpříma na ploché základně, s hlavou zakloněnou dozadu.",
+    "Od jeho hlavy doprava vedou krátké čáry.",
+    "Odznak je tmavě hnědý, osmihranný, s měděným okrajem."
+  ],
+  "Manipulative": [
+    "Jasně purpurový klenutý tvar s dlouhými kapkami visícími z dolního okraje.",
+    "U jeho levé strany jsou dvě tmavé díry.",
+    "Odznak je tmavě fialový, osmihranný, s purpurovým okrajem."
+  ],
+  "Martyr": [
+    "Jasně červená postava ve tvaru písmene T, se čtvercovou hlavou nahoře a plochou základnou dole.",
+    "Vedle jejích paží jsou malé červené tečky.",
+    "Odznak je tmavě červenohnědý a osmihranný."
+  ],
+  "Mauler": [
+    "Azurový kosočtverec z vodorovných pruhů s jasně zeleným pásem přes střed.",
+    "Odznak je velmi tmavě modrozelený a osmihranný."
+  ],
+  "Moderate": [
+    "Co vypadá jako růžové nakloněné rovnoramenné váhy.",
+    "Jejich sloupek stojí na nízkém pahorku a vahadlo se šikmo zvedá doprava nahoru.",
+    "Pod každým koncem visí plochá miska, ta vlevo níž.",
+    "Odznak je tmavě švestkový a osmihranný."
+  ],
+  "MultiplayerAuthoritarian": [
+    "Světle šedozelený kosočtverec vlevo nahoře.",
+    "Dole vpravo se v pravém úhlu kříží dvě čáry.",
+    "Odznak je tmavě šedozelený se čtyřmi zaoblenými laloky."
+  ],
+  "MultiplayerExpander": [
+    "Světle šedozelený zaoblený tvar s tmavým klíčovým otvorem uprostřed, uvnitř osmihranného rámu.",
+    "Odznak je tmavě šedozelený se čtyřmi zaoblenými laloky."
+  ],
+  "MultiplayerHardy": [
+    "Světle šedozelená krabice s tmavým pásem přes střed a vyvýšeným blokem nahoře.",
+    "Odznak je tmavě šedozelený se čtyřmi zaoblenými laloky."
+  ],
+  "MultiplayerLeftist": [
+    "Světle šedozelený kužel, který se rozšiřuje zleva doprava a končí u vysoké svislé tyče.",
+    "Odznak je tmavě šedozelený se čtyřmi zaoblenými laloky."
+  ],
+  "MultiplayerModerate": [
+    "Co vypadá jako světle šedozelené nakloněné rovnoramenné váhy.",
+    "Jejich sloupek stojí na nízkém pahorku a vahadlo se šikmo zvedá doprava nahoru.",
+    "Pod každým koncem visí miska.",
+    "Odznak je tmavě šedozelený se čtyřmi zaoblenými laloky."
+  ],
+  "MultiplayerVerticalist": [
+    "Světle šedozelený kosočtverec rozdělený uprostřed mezerou.",
+    "Jeho horní polovina míří nahoru a dolní polovina dolů.",
+    "Odznak je tmavě šedozelený se čtyřmi zaoblenými laloky."
+  ],
+  "Mystic": [
+    "Jasně modrý krumpáč šikmo od levého dolního rohu k pravému hornímu.",
+    "Kolem jeho hlavice se vinou vlnité čáry.",
+    "Odznak je tmavě námořnicky modrý a osmihranný."
+  ],
+  "Nationalist": [
+    "Růžový obdélník s tmavým obrysem kosočtverce uprostřed a jasnou tečkou uvnitř.",
+    "Kolem něj jsou malé růžové křížky.",
+    "Odznak je tmavě švestkový a osmihranný."
+  ],
+  "Nurturer": [
+    "Světle modrý zaoblený tvar s tečkovaným kruhem uprostřed.",
+    "Z jeho dolního levého okraje visí kapky.",
+    "Odznak je tmavě břidlicový a osmihranný."
+  ],
+  "Oligarch": [
+    "Velká oranžová postava s vysoko zdviženými pažemi.",
+    "Pod ní stojí ve dvou řadách šest malých postaviček z čar.",
+    "Odznak je tmavě zlatý a osmihranný."
+  ],
+  "Opportunist": [
+    "Béžový a měděný obličej orámovaný dlouhými rovnými vlasy.",
+    "Má tmavé přivřené oči a rovná ústa.",
+    "Leží na tmavě hnědém osmihranném odznaku s měděným okrajem."
+  ],
+  "Pagan": [
+    "Jasně červená zdvižená ruka se čtyřmi roztaženými prsty.",
+    "Přes dlaň vede tmavá štěrbina a vpravo od ní je malá tečka.",
+    "Odznak je tmavě červenohnědý a osmihranný."
+  ],
+  "Patron": [
+    "Dvě oranžové ruce složené do misky kolem kulaté mince označené písmenem S.",
+    "Odznak je tmavě zlatý a osmihranný."
+  ],
+  "Peddler": [
+    "Kulatá oranžovožlutá koule s tmavými značkami přes celý povrch.",
+    "Stojí na krátkém stojánku s plochou patou.",
+    "Odznak je tmavě zlatý a osmihranný."
+  ],
+  "Persistent": [
+    "Světle modrá čtvercová smyčka nakreslená jednou čárou.",
+    "V pravém dolním rohu končí šipkou mířící doprava.",
+    "Odznak je tmavě břidlicový a osmihranný."
+  ],
+  "Physicist": [
+    "Pár jasně purpurových brýlí se dvěma čtvercovými skly.",
+    "Přes vršek se klene řemínek.",
+    "Odznak je tmavě fialový, osmihranný, s purpurovým okrajem."
+  ],
+  "Planner": [
+    "Oranžová obrysová mince označená písmenem S.",
+    "Leží na dvou plochých oválech.",
+    "Odznak je tmavě zlatý a osmihranný."
+  ],
+  "Politician": [
+    "Malá světle modrá postava s kulatou hlavou stojící za řečnickým pultem.",
+    "Pult stojí na široké ploché základně.",
+    "Odznak je tmavě břidlicový a osmihranný."
+  ],
+  "Pollinator": [
+    "Tři malé světle zelené postavy s kulatými hlavami a krátkýma nohama.",
+    "Ta vlevo dole je největší.",
+    "Odznak je olivově zelený a osmihranný."
+  ],
+  "Prodigious": [
+    "Světle modrá mělká miska na ploché základně.",
+    "Z ní stoupají tenké svislé pruhy.",
+    "Odznak je tmavě břidlicový a osmihranný."
+  ],
+  "Progressive": [
+    "Tři béžové a měděné trojúhelníky nad sebou, všechny špičkou nahoru.",
+    "Leží na tmavě hnědém osmihranném odznaku s měděným okrajem."
+  ],
+  "Protector": [
+    "Azurový štít se dvěma špičkami podél horního okraje.",
+    "Přes jeho spodní část vedou pruhy.",
+    "Odznak je velmi tmavě modrozelený a osmihranný."
+  ],
+  "Quick": [
+    "Dva světle modré zaoblené tvary šikmo stoupající doprava nahoru.",
+    "Každý za sebou vlevo táhne krátké pruhy.",
+    "Odznak je tmavě břidlicový a osmihranný."
+  ],
+  "Ranger": [
+    "Malá béžová a měděná postava ve špičaté kápi, stojící s nohama od sebe.",
+    "Jejími pažemi vede dlouhá tyč, kterou drží před tělem.",
+    "Odznak je tmavě hnědý, osmihranný, s měděným okrajem."
+  ],
+  "Rebellious": [
+    "Dvě světle modré zakřivené čepele zkřížené do tvaru X, jejich rukojeti dole.",
+    "Odznak je ocelově modrý, osmihranný, se světle modrým okrajem."
+  ],
+  "Recruiter": [
+    "Azurový zahnutý tvar a krátká čepel se setkávají do tvaru V.",
+    "Pod nimi je malá základna z tyčí.",
+    "Odznak je velmi tmavě modrozelený a osmihranný."
+  ],
+  "Reptilian": [
+    "Světle modrá hlava obrácená doleva se špičatým temenem a tmavými značkami očí.",
+    "Po její pravé straně vede řada drobných teček.",
+    "Odznak je ocelově modrý, osmihranný, se světle modrým okrajem."
+  ],
+  "Resilient": [
+    "Světle modrý pohár se zubatým okrajem.",
+    "Stojí na krátké stopce a široké patě.",
+    "Odznak je tmavě břidlicový a osmihranný."
+  ],
+  "Ruthless": [
+    "Zubaté jasně modré úlomky rozprostřené shora dolů a přerušené tmavými mezerami.",
+    "Odznak je tmavě námořnicky modrý a osmihranný."
+  ],
+  "Scavenger": [
+    "Dva světle modré cihlové bloky, ten vlevo vyšší.",
+    "Podél jejich vršků vybíhají nestejné svislé hroty.",
+    "Odznak je tmavě břidlicový a osmihranný."
+  ],
+  "Scholar": [
+    "Jasně modrý tvar, nahoře široký a roztřepený, dole zúžený do dlouhého hrotu.",
+    "Odznak je tmavě námořnicky modrý a osmihranný."
+  ],
+  "Scientific": [
+    "Co vypadá jako béžová a měděná myš obrácená doprava, se dvěma zaoblenýma ušima.",
+    "Tělo se táhne vlevo a končí tenkým ocasem.",
+    "Odznak je tmavě hnědý, osmihranný, s měděným okrajem."
+  ],
+  "Scrollmaster": [
+    "Jasně modrý rozvinutý svitek se zakroucenými okraji.",
+    "Jeho plochu pokrývají tmavé řádky písma.",
+    "Odznak je tmavě námořnicky modrý a osmihranný."
+  ],
+  "Seasoned": [
+    "Dva růžové trojúhelníky nad sebou, každý špičkou nahoru a stojící na ploché tyči.",
+    "Kolem nich jsou drobné kosočtverce.",
+    "Odznak je tmavě švestkový a osmihranný."
+  ],
+  "Seer": [
+    "Jasně modrá kaňka šikmo od levého horního rohu k pravému dolnímu.",
+    "Z jejího dolního okraje se táhnou tenké pruhy.",
+    "Odznak je tmavě námořnicky modrý a osmihranný."
+  ],
+  "Sentinel": [
+    "Azurový ovál obklopený tenkými čárami.",
+    "Uvnitř leží šipka mířící doprava.",
+    "Odznak je velmi tmavě modrozelený a osmihranný."
+  ],
+  "Smuggler": [
+    "Oranžovožlutá postava v klobouku se širokým okrajem a v dlouhém kabátě.",
+    "Stojí za malým štítem označeným dvěma tvary písmene T.",
+    "Odznak je tmavě zlatý a osmihranný."
+  ],
+  "Sorcerous": [
+    "Jasně modré zakřivené tahy vířící v kruhu.",
+    "Nahoře uprostřed je ostrý špičatý tvar.",
+    "Odznak je tmavě námořnicky modrý a osmihranný."
+  ],
+  "Spreader": [
+    "Nepravidelné světle zelené svislé pruhy a skvrny.",
+    "Podél spodního okraje vede řada drobných teček.",
+    "Odznak je olivově zelený a osmihranný."
+  ],
+  "Stubborn": [
+    "Tři azurové tečky v trojúhelníku vlevo.",
+    "Vpravo od nich stojí hranatá číslice 3.",
+    "Odznak je velmi tmavě modrozelený a osmihranný."
+  ],
+  "Sturdy": [
+    "Zeď ze šedých cihel v posunutých řadách.",
+    "Odznak je uhlově šedý a osmihranný, jeho symbol je nevýrazný."
+  ],
+  "Summoner": [
+    "Jasně červený čtvercový rám se dvěma malými dutými čtverečky uvnitř.",
+    "Z jeho spodního okraje stékají kapky.",
+    "Odznak je tmavě červenohnědý a osmihranný."
+  ],
+  "Swift": [
+    "Světle modrý kulatý tvar uprostřed s tmavým háčkem uvnitř.",
+    "Obkružují ho přerušené zakřivené oblouky.",
+    "Odznak je tmavě břidlicový a osmihranný."
+  ],
+  "Tactician": [
+    "Šedé kruhy kolem malé spirály uprostřed.",
+    "Vnější kruhy jsou rozdělené na oblouky.",
+    "Odznak je uhlově šedý a osmihranný, jeho symbol je nevýrazný."
+  ],
+  "Tamer": [
+    "Světle zelené skvrny rozprostřené kolem malého kroužku uprostřed.",
+    "Jejich okraje jsou roztřepené.",
+    "Odznak je olivově zelený a osmihranný."
+  ],
+  "Tenacious": [
+    "Světle zelené hranaté tvary ve dvou řadách.",
+    "Vlevo nahoře je malá značka ve tvaru šálku.",
+    "Odznak je olivově zelený a osmihranný."
+  ],
+  "Thorough": [
+    "Co vypadá jako světle modré kladivo, nakloněné.",
+    "Jeho hlava vede přes vršek od levého horního rohu doprava a topůrko se šikmo svažuje vlevo dolů.",
+    "Odznak je tmavě břidlicový a osmihranný."
+  ],
+  "Toxic": [
+    "Světle zelená žába viděná zepředu, její kulaté tělo pokryté tmavými skvrnami.",
+    "Z temene hlavy vyčnívají dvě velké oči ve tvaru kroužků.",
+    "Odznak je olivově zelený a osmihranný."
+  ],
+  "Trashy": [
+    "Hrbolatá béžová a měděná hromada s několika tmavými skvrnami.",
+    "Kolem ní jsou rozseté drobné tečky.",
+    "Odznak je tmavě hnědý, osmihranný, s měděným okrajem."
+  ],
+  "Tycoon": [
+    "Co vypadá jako tvář bohatého muže: nakloněný žlutý klobouk na širokém okraji, pod ním čtvercový monokl a stočený oranžový knír.",
+    "Vpravo od něj stojí tenká hůl.",
+    "Odznak je tmavě zlatý a osmihranný."
+  ],
+  "Vain": [
+    "Světle šedozelený oválný rám s obličejem s tmavýma očima a otevřenými ústy.",
+    "Kolem něj jsou drobné tečkované kosočtverce.",
+    "Odznak je tmavě šedozelený se čtyřmi zaoblenými laloky."
+  ],
+  "Valiant": [
+    "Co vypadá jako azurová bota stojící zpříma, špičkou doleva.",
+    "Vpravo od ní a pod ní se táhnou krátké vodorovné čáry.",
+    "Odznak je velmi tmavě modrozelený a osmihranný."
+  ],
+  "Verticalist": [
+    "Růžový kosočtverec rozdělený uprostřed mezerou.",
+    "Jeho horní polovina míří nahoru a dolní dolů, kolem jsou malé tečky.",
+    "Odznak je tmavě švestkový a osmihranný."
+  ],
+  "Vigilant": [
+    "Velký světle šedozelený zaoblený štít obkreslený tmavšími tečkami.",
+    "Kolem něj jsou drobné tečkované kosočtverce.",
+    "Odznak je tmavě šedozelený se čtyřmi zaoblenými laloky."
+  ],
+  "Warden": [
+    "Šedá věž se zubatým vrškem, stojící na široké ploché základně.",
+    "Odznak je uhlově šedý a osmihranný, jeho symbol je nevýrazný."
+  ],
+  "Wise": [
+    "Zaoblený jasně purpurový tvar s klenutým vrškem.",
+    "Jsou do něj vyříznuté malé čtvercové otvory, dva nahoře a dva pod nimi.",
+    "Odznak je tmavě fialový, osmihranný, s purpurovým okrajem."
+  ],
+  "Wrathful": [
+    "Světle modrý pták s oběma křídly vysoko zdviženými.",
+    "Stojí na krátké ploché základně.",
+    "Odznak je tmavě břidlicový a osmihranný."
+  ]
+}

@@ -1,0 +1,629 @@
+{
+  "Abrakadabra": [
+    "Tmavě fialový kulatý odznak s bledě fialovým obrysem symbolu uprostřed.",
+    "Symbol je zaoblený rámeček s malou smyčkou nahoře, krátkými hroty po stranách a dutým středem."
+  ],
+  "Agronomy": [
+    "Velmi tmavě modrozelený kulatý odznak s jasně tyrkysovým výhonkem uprostřed.",
+    "Dva listy vybíhají z vršku krátkého stonku, který stojí nad dvěma vodorovnými čarami."
+  ],
+  "ArcanePinnacle": [
+    "Tmavě fialový kulatý odznak s obrysem bledě fialové čtyřcípé hvězdy uprostřed.",
+    "Její levá horní část je vyplněná světlejší fialovou."
+  ],
+  "Archaeology": [
+    "Tmavě břidlicově modrý kulatý odznak se širokým špičatým oválem v bledě modrém obrysu uprostřed.",
+    "Uvnitř oválu jsou tmavé tvary a nad ním se vznášejí tři malé čtyřcípé jiskry."
+  ],
+  "Armory": [
+    "Velmi tmavě modrozelený kulatý odznak s tyrkysovou rytířskou helmou otočenou doleva.",
+    "Helma má mřížované hledí a stočené péro vzadu a pod ní vedou dvě vodorovné čáry."
+  ],
+  "Athenaeum": [
+    "Tmavě fialový kulatý odznak se symbolem ve světlejším fialovém obrysu.",
+    "Podél spodku se šikmo táhne široký zakřivený pás a nad ním stojí tenké svislé tvary."
+  ],
+  "Augur": [
+    "Tmavě břidlicově modrý kulatý odznak s bledě modrou šipkou mířící přímo nahoru.",
+    "Pod dříkem šipky je krátká vodorovná čára."
+  ],
+  "BabyBoom": [
+    "Tmavě zelený kulatý odznak se dvěma jasně zelenými svislými tvary vedle sebe.",
+    "Nad nimi jsou tři malé špičaté tvary, jeden nad každým a jeden mezi nimi."
+  ],
+  "Bargain": [
+    "Tmavě břidlicově modrý kulatý odznak s obdélníkem v bledě modrém obrysu uprostřed.",
+    "V jeho horní polovině je klikatý tvar a dolní polovinu vyplňují dva dlouhé vodorovné pruhy."
+  ],
+  "Barricade": [
+    "Uhlově šedý kulatý odznak s bledě šedým symbolem.",
+    "Pět kosočtvercových bloků je ve dvou posunutých řadách přes střed, tři dole a dva nahoře."
+  ],
+  "BigBang": [
+    "Tmavě fialový kulatý odznak s jasně purpurovým okrajem a purpurovým výbuchem uprostřed.",
+    "Ve středu je malý čtvercový kroužek a z něj se rozbíhá osm paprsků, každý zakončený krátkými rozdvojenými konci."
+  ],
+  "BlackMarket": [
+    "Černý odznak s rozedranými, roztřepenými okraji a tím, co vypadá jako obličej s maskou.",
+    "Bílý kruh obrysuje hlavu.",
+    "Tmavá maska se dvěma bílými štěrbinami pro oči zakrývá horní polovinu a dolní část obličeje je bílá a šedá."
+  ],
+  "Blight": [
+    "Tmavě zelený kulatý odznak s jasně zelenou povislou rostlinou, pravděpodobně uschlým stromem.",
+    "Z příčné tyče nahoře uprostřed vybíhají krátké stonky a z ní visí dolů mnoho tenkých pramenů."
+  ],
+  "Blitzhaste": [
+    "Tmavě břidlicově modrý kulatý odznak s bledě modrou botou, jejíž špička míří doleva.",
+    "Za patou vpravo se táhnou dva malé čtvercové tvary."
+  ],
+  "Bloodbath": [
+    "Tmavě červený kulatý odznak s nepravidelnou červenou a růžovou skvrnou přes střed.",
+    "Kolem jejích okrajů trčí malé špičaté úlomky."
+  ],
+  "Bootcamp": [
+    "Švestkově fialový kulatý odznak s tím, co vypadá jako růžová pokrčená paže.",
+    "Vypouklý sval vyplňuje levou stranu, pěst se zvedá nahoře a pod paží vede krátká růžová čára."
+  ],
+  "Bounty": [
+    "Tmavě zlatý kulatý odznak s bledě zlatými vahami.",
+    "Dvě misky visí z konců příčné tyče, která spočívá na svislém sloupku se širokou základnou."
+  ],
+  "Brickmaster": [
+    "Uhlově šedý kulatý odznak se dvěma bledě šedými cihlami vedle sebe uprostřed.",
+    "Kolem cihel jsou rozeseté malé šedé tečky."
+  ],
+  "BrokenEnrage": [
+    "Rozbitý tmavě fialový odznak s ulomenými boky, jasně purpurovým horním okrajem a zubatým spodním okrajem.",
+    "Růžový meč míří doprava nahoru, jeho rukojeť a krátká záštita jsou vlevo dole."
+  ],
+  "BrokenFastforward": [
+    "Rozbitý tmavě fialový odznak s ulomenými boky, jasně purpurovým horním okrajem a zubatým spodním okrajem.",
+    "Dva růžové šípy vedle sebe uprostřed, oba míří doprava."
+  ],
+  "BrokenInterest": [
+    "Rozbitý tmavě fialový odznak s ulomenými boky, jasně purpurovým horním okrajem a zubatým spodním okrajem.",
+    "Uprostřed je růžový znak dolaru."
+  ],
+  "BrokenLoot": [
+    "Rozbitý tmavě fialový odznak s ulomenými boky, jasně purpurovým horním okrajem a zubatým spodním okrajem.",
+    "Tři růžové kusy leží uprostřed ve šikmém shluku."
+  ],
+  "BrokenNullify": [
+    "Rozbitý tmavě fialový odznak s ulomenými boky, jasně purpurovým horním okrajem a zubatým spodním okrajem.",
+    "Uprostřed je tenký růžový oválný kruh a přes něj vede rovná čára zleva dole doprava nahoru."
+  ],
+  "BrokenProvisions": [
+    "Rozbitý tmavě fialový odznak s ulomenými boky, jasně purpurovým horním okrajem a zubatým spodním okrajem.",
+    "Uprostřed je široký plochý růžový tvar ve dvou vrstvách a nad ním stoupá několik tenkých čar."
+  ],
+  "BrokenPunctuality": [
+    "Rozbitý tmavě fialový odznak s ulomenými boky, jasně purpurovým horním okrajem a zubatým spodním okrajem.",
+    "Střed vyplňuje tenký růžový kruh a uvnitř něj je tlustá fajfka."
+  ],
+  "BrokenRecovery": [
+    "Rozbitý tmavě fialový odznak s ulomenými boky, jasně purpurovým horním okrajem a zubatým spodním okrajem.",
+    "Uprostřed je tlustý růžový tvar plus uvnitř tenkého růžového kruhu."
+  ],
+  "BrokenRedo": [
+    "Rozbitý tmavě fialový odznak s ulomenými boky, jasně purpurovým horním okrajem a zubatým spodním okrajem.",
+    "Tlustá růžová zakřivená šipka obíhá střed, vlevo nahoře otevřená, s hrotem vpravo."
+  ],
+  "Bulldozers": [
+    "Uhlově šedý kulatý odznak s tím, co vypadá jako bledě šedé tornádo.",
+    "Skládá se z vodorovných pruhů nad sebou, nahoře širokých a dole zužujících se do špičky."
+  ],
+  "Burglary": [
+    "Tmavě zlatý kulatý odznak s tenkými bledě zlatými čarami, které tvoří svislý tvar s obrysem.",
+    "Přes jeho dolní polovinu vede krátký vodorovný pruh a po pravé straně dolů vede vysoká čára."
+  ],
+  "CatchUp": [
+    "Černý odznak s rozedranými, roztřepenými okraji a tím, co vypadá jako bílý a šedý pták nebo netopýr s rozepjatými křídly.",
+    "Dvě široká křídla sahají nahoru a do stran a mezi nimi míří dolů úzké tělo."
+  ],
+  "Catharsis": [
+    "Tmavě břidlicově modrý kulatý odznak s tím, co vypadá jako bledě modrý pavouk nebo brouk vidět shora.",
+    "Malá kulatá hlava sedí na širším těle a tenké zakřivené nohy se klenou do stran a dolů na obou stranách."
+  ],
+  "Conscription": [
+    "Tmavě břidlicově modrý kulatý odznak s bledě modrým symbolem.",
+    "Středem vede dlouhý vodorovný pruh.",
+    "Nad ním je blok s tenkou tyčí, která se šikmo zvedá doprava, a pod ním visí zaoblené tvary."
+  ],
+  "Covenant": [
+    "Tmavě červený kulatý odznak se symbolem ve tvaru V v červené a růžové barvě.",
+    "Dvě široká ramena se nahoře rozbíhají do stran a tvar se dole zužuje do špičky."
+  ],
+  "Darkness": [
+    "Černý odznak s rozedranými, roztřepenými okraji a tím, co vypadá jako vyděšený bílý obličej uprostřed.",
+    "Nahoře jsou vedle sebe dvě vysoké oči a pod nimi zeje dokořán otevřená ústa."
+  ],
+  "DeathPool": [
+    "Tmavě červený kulatý odznak se širokým oválným obrysem v červené a růžové barvě uprostřed.",
+    "Z jeho dolního okraje visí mnoho kapek."
+  ],
+  "Debris": [
+    "Tmavě fialový kulatý odznak s jasně purpurovým okrajem.",
+    "Pět jasně růžových čtvercových obrysů různých velikostí je namačkáno uprostřed, některé s tečkou nebo vyplněným středem."
+  ],
+  "DemolitionCrew": [
+    "Tmavě břidlicově modrý kulatý odznak s velkým tvarem džbánu v bledě modrém obrysu, se širokým okrajem nahoře.",
+    "Vedle něj vpravo stojí menší úzký tvar se šrafovaným vzorem."
+  ],
+  "Development": [
+    "Velmi tmavě modrozelený kulatý odznak s jasně tyrkysovou šipkou mířící doprava nahoru.",
+    "Kolem ní jsou rozeseté krátké tyrkysové čárky."
+  ],
+  "Devolve": [
+    "Tmavě fialový kulatý odznak s jasně purpurovým okrajem a jasně růžovým zaobleným svislým tvarem.",
+    "Nahoře je do něj vyříznutý malý kříž, poblíž spodku jsou tmavé značky a po jeho pravé straně stojí tenký pruh."
+  ],
+  "Dismantling": [
+    "Středně modrý kulatý odznak s bledým okrajem.",
+    "Bledě modré úlomky jsou rozeseté přes střed a poblíž spodku je malý obdélník s obrysem."
+  ],
+  "Distillery": [
+    "Uhlově šedý kulatý odznak s hrubým zaobleným bledě šedým tvarem uprostřed.",
+    "V rozích kolem něj leží hranaté bledě šedé kusy."
+  ],
+  "Diversification": [
+    "Švestkově fialový kulatý odznak se dvěma překrývajícími se růžovými čtvercovými listy, zadní je vyšší.",
+    "Podél spodku vedou krátké pruhy a vpravo nahoře a vlevo dole je malá kosočtvercová jiskra."
+  ],
+  "Dragonborn": [
+    "Středně modrý kulatý odznak s bledým okrajem a bledě modrým ostnatým tvorem, pravděpodobně drakem.",
+    "Jeho široké tělo vyplňuje střed, na hřbetě má malé ostny a vpravo špičatou hlavu."
+  ],
+  "Dynamites": [
+    "Uhlově šedý kulatý odznak s bledě šedým hranatým tvarem rozděleným na části.",
+    "Z jeho horního okraje trčí malé kousky."
+  ],
+  "Embalming": [
+    "Tmavě červený kulatý odznak s tlustým zakřiveným tvarem v červené a růžové barvě.",
+    "Šikmo vede od pravého horního rohu dolů ke středu dole a poblíž vršku má kulatý otvor."
+  ],
+  "Empower": [
+    "Tmavě břidlicově modrý kulatý odznak s bledě modrým mečem mířícím přímo nahoru.",
+    "Poblíž spodku čepele je krátká záštita."
+  ],
+  "Engineering": [
+    "Uhlově šedý kulatý odznak s tím, co vypadá jako bledě šedý jeřáb.",
+    "Svislá příhradová věž stojí na široké patce a poblíž jejího vrcholu vybíhá doprava rameno."
+  ],
+  "Enrichment": [
+    "Tmavě fialový kulatý odznak se světlejším fialovým nakloněným obdélníkem.",
+    "Vede šikmo od levého horního rohu k pravému dolnímu a je rozdělený na dvě čtvercové části."
+  ],
+  "Exploration": [
+    "Tmavě břidlicově modrý kulatý odznak s bledě modrým kompasem.",
+    "Nahoře, dole a po stranách jeho kruhu jsou krátké značky a zleva dole doprava nahoru ho kříží tenká špičatá střelka."
+  ],
+  "Eyeglass": [
+    "Tmavě břidlicově modrý kulatý odznak s velkým bledě modrým kruhem.",
+    "Uvnitř kruhu je to, co vypadá jako oko: špičatá smyčka kolem tmavé tečky."
+  ],
+  "Fireball": [
+    "Velmi tmavě modrozelený kulatý odznak s kulatým tyrkysovým tvarem v dolní polovině.",
+    "Nad tvarem jsou nad sebou naskládané řady krátkých tyrkysových čárek."
+  ],
+  "Fireworks": [
+    "Tmavě červený kulatý odznak.",
+    "Tenké růžové a červené čáry se kříží v několika malých hvězdicových tvarech rozesetých po něm."
+  ],
+  "Foreclosure": [
+    "Tmavě zlatý kulatý odznak s bledě zlatým tvarem, který vede šikmo od levého horního rohu k pravému dolnímu.",
+    "Nahoře je úzký a dole širší a hrbolatý."
+  ],
+  "Fracture": [
+    "Tmavě fialový kulatý odznak s jasně purpurovým okrajem.",
+    "Střed vyplňuje jasně růžový kosočtvercový rámeček a uvnitř něj menší, světlejší růžový kosočtverec."
+  ],
+  "Freshmen": [
+    "Velmi tmavě modrozelený kulatý odznak se šesti malými tyrkysovými tvary rozesetými uprostřed.",
+    "Každý má široký vroubkovaný vršek na úzkém stonku."
+  ],
+  "Frostbite": [
+    "Středně modrý kulatý odznak s bledým okrajem.",
+    "Bledě modré a bílé skvrny jsou po něm rozeseté ve šikmých pruzích."
+  ],
+  "Futurism": [
+    "Tmavě hnědý kulatý odznak s rezavě oranžovým okrajem.",
+    "Béžový a oranžový pás vede šikmo od středu nahoře k pravému dolnímu rohu a vlevo od něj jsou dva krátké svislé pruhy."
+  ],
+  "Gambling": [
+    "Švestkově fialový kulatý odznak se třemi růžovými kostkami.",
+    "Vpravo dole je velká kostka s tmavými tečkami a nad ní vlevo dvě menší kostky s tečkami."
+  ],
+  "Gigafunghi": [
+    "Tmavě zelený kulatý odznak s tím, co vypadá jako velká jasně zelená houba.",
+    "Její široký hrbolatý klobouk s tmavými skvrnami je nahoře a tlustý stonek se ohýbá dolů doprava."
+  ],
+  "Gigasaur": [
+    "Středně modrý kulatý odznak s bledým okrajem.",
+    "Velký bledě modrý a bílý tvar vyplňuje většinu odznaku a protínají ho tmavě modré skvrny."
+  ],
+  "GoldenHour": [
+    "Tmavě zlatý kulatý odznak.",
+    "Mnoho krátkých bledě zlatých svislých pruhů a teček je po něm rozeseto."
+  ],
+  "Grace": [
+    "Tmavě břidlicově modrý kulatý odznak.",
+    "Středem dolů vedou dva bledě modré vlnité pruhy a kolem nich jsou rozeseté malé tečky a skvrny."
+  ],
+  "Gunpowder": [
+    "Tmavě břidlicově modrý kulatý odznak s bledě modrou kulatou nádobou uprostřed.",
+    "Přes její vrch vede široký pás víka a nad ním jsou malé tečky a drobný tvar V."
+  ],
+  "Havoc": [
+    "Švestkově fialový kulatý odznak s rozedranou růžovou skvrnou uprostřed.",
+    "Kolem ní jsou rozeseté růžové kusy."
+  ],
+  "Heartvine": [
+    "Tmavě zelený kulatý odznak.",
+    "Většinu jeho plochy vyplňuje to, co vypadá jako jasně zelená změť křížících se šlahounů."
+  ],
+  "Homeschooling": [
+    "Tmavě hnědý kulatý odznak s rezavě oranžovým okrajem a skupinou béžových a oranžových budov.",
+    "Řady tmavých oken pokrývají jejich průčelí.",
+    "Budova vlevo má zaoblený vršek a nejvyšší stojí vpravo."
+  ],
+  "Horticulture": [
+    "Tmavě zelený kulatý odznak s jasně zeleným obrysem květu.",
+    "Čtyři zaoblené okvětní lístky obklopují plný střed."
+  ],
+  "Imperialism": [
+    "Černý odznak s rozedranými, roztřepenými okraji.",
+    "Střed vyplňuje bílý a šedý tvar se třemi hroty nahoře, zaoblenou základnou a tmavou dutinou uvnitř."
+  ],
+  "Implication": [
+    "Tmavě červený kulatý odznak s třízubou vidlicí v červené a růžové barvě.",
+    "Zuby míří nahoru, vnější dva se ohýbají do stran, a dolů vede dlouhá rukojeť."
+  ],
+  "Imports": [
+    "Tmavě břidlicově modrý kulatý odznak s bledě modrým obrysem, nahoře zaobleným a dole špičatým.",
+    "Přes jeho horní část vede přehnutá klopa."
+  ],
+  "Invisibility": [
+    "Švestkově fialový kulatý odznak.",
+    "Malé růžové tečky a čtverečky jsou rozeseté uprostřed, volně uspořádané do kříže."
+  ],
+  "IronFist": [
+    "Tmavě břidlicově modrý kulatý odznak s tím, co vypadá jako zaťatá pěst, nakreslená bledě modrým obrysem.",
+    "Podél jejího vrchu vedou hrbolaté kotníky a přes přední stranu se šikmo od levého horního rohu k pravému dolnímu táhne tlustý palec."
+  ],
+  "Jumpstart": [
+    "Tmavě hnědý kulatý odznak s rezavě oranžovým okrajem.",
+    "Béžové a oranžové zubaté tvary jsou namačkané uprostřed a nad nimi jsou rozeseté malé tečky."
+  ],
+  "Junkyard": [
+    "Tmavě hnědý kulatý odznak s měděným okrajem.",
+    "Uprostřed tvoří čtyři zubaté oranžové a bledě žluté kusy hrubý čtverec, rozdělený tmavými trhlinami."
+  ],
+  "Khanate": [
+    "Světle modrozelený kulatý odznak s bledým okrajem.",
+    "Na jeho ploše stojí v trojúhelníku to, co vypadá jako tři malí bílí koně, každý se zvednutou hlavou."
+  ],
+  "Kintsugi": [
+    "Tmavě fialový kulatý odznak s jasně fialovým okrajem.",
+    "Uprostřed je zaoblená jasně purpurová hrouda, šikmo rozdělená tenkou tmavou prasklinou.",
+    "Doleva nahoru od ní vede krátká tečkovaná purpurová stopa."
+  ],
+  "Loan": [
+    "Tmavě břidlicově šedý kulatý odznak.",
+    "Uprostřed je velká bledě modrá mince s tenkým tmavým kruhem uvnitř okraje.",
+    "Na její ploše je tmavý znak dolaru."
+  ],
+  "Longtermism": [
+    "Tmavě vínový kulatý odznak se zaprášeně růžovým okrajem.",
+    "Uprostřed je růžový kalendář: široký obdélník s malými výstupky podél horního okraje a řadami malých růžových čtverečků na tmavé ploše."
+  ],
+  "Loophole": [
+    "Tmavě fialový kulatý odznak s jasně fialovým okrajem.",
+    "Střed vyplňuje jasně purpurová mašle se dvěma smyčkami rozbíhajícími se doleva a doprava od kostkovaného uzlu a s krátkým koncem visícím dole."
+  ],
+  "MagicBricks": [
+    "Tmavě vínový kulatý odznak se zaprášeně růžovým okrajem.",
+    "V dolní polovině leží růžový kostkovaný blok na dvou plochých růžových pruzích.",
+    "Nad ním stoupají čtyři tenké vlnité růžové čáry."
+  ],
+  "Mecenate": [
+    "Tmavě zlatý kulatý odznak.",
+    "Řady zaoblených kosočtvercových zlatých kusů v bledém a sytém zlatém odstínu jsou nakupené v hrubém trojúhelníku přes střed."
+  ],
+  "Megaminion": [
+    "Tmavě fialový kulatý odznak s jasně fialovým okrajem.",
+    "Střed vyplňuje velký hrbolatý jasně purpurový tvar.",
+    "Nahoře je úzký a zaoblený a dole se rozšiřuje ve dva široké laloky."
+  ],
+  "MenAtArms": [
+    "Tmavě modrozelený kulatý odznak.",
+    "Uprostřed se kříží dva zakřivené tvary v azurové a mátově zelené barvě.",
+    "Každý se dole zahýbá do háku a nahoře končí rozdvojenou špičkou."
+  ],
+  "MinimumWage": [
+    "Tmavě břidlicově šedý kulatý odznak.",
+    "Dvě nestejné hromádky bledě modrých plochých pruhů stojí uprostřed vedle sebe, levá hromádka má uprostřed bledě azurový pruh."
+  ],
+  "Monopoly": [
+    "Uhlově šedý kulatý odznak.",
+    "Střed vyplňuje bledě šedý hranatý tvar se zvednutým hrotem vlevo nahoře a dalším vpravo nahoře.",
+    "Stojí na krátké ploché základně."
+  ],
+  "Multiculturalism": [
+    "Tmavě vínový kulatý odznak se zaprášeně růžovým okrajem.",
+    "Čtyři růžové šipky míří ven do čtyř rohů od malého růžového čtverce uprostřed."
+  ],
+  "Nativism": [
+    "Tmavě modrozelený kulatý odznak.",
+    "Široká šipka v azurové a mátově zelené barvě míří přímo dolů.",
+    "Na ní sedí prázdný čtvercový obrys se dvěma malými zářezy v horním okraji."
+  ],
+  "Necromancy": [
+    "Tmavě červený kulatý odznak.",
+    "Bledě červená ruka s roztaženými prsty vyrůstá ze širokého svažitého pahorku, který vyplňuje dolní polovinu."
+  ],
+  "Oddity": [
+    "Tmavě vínový kulatý odznak se zaprášeně růžovým okrajem.",
+    "Střed vyplňuje růžová hlava se dvěma velkými čtvercovými brýlemi přes oči.",
+    "Pod nimi se obličej zužuje do brady vlevo dole."
+  ],
+  "Outsourcing": [
+    "Tmavě břidlicově šedý kulatý odznak.",
+    "Vlevo nahoře leží nakloněný bledě modrý obdélníkový blok.",
+    "Vpravo dole od něj je kostkovaný shluk malých bledě modrých čtverečků."
+  ],
+  "Overgrowth": [
+    "Tmavě zelený kulatý odznak s jasně zeleným okrajem.",
+    "Jasně zelené stočené prameny se uprostřed obtáčejí kolem sebe a vinou se do volné spirály."
+  ],
+  "Payroll": [
+    "Tmavě vínový kulatý odznak se zaprášeně růžovým okrajem.",
+    "Dvě nestejné hromádky krátkých růžových vodorovných pruhů stojí uprostřed vedle sebe."
+  ],
+  "Perforation": [
+    "Uhlově šedý kulatý odznak s malými bílými odlesky na okraji.",
+    "Uprostřed stojí bledě šedý špičatý kužel s tenkým hrotem na špičce a několika tenkými plochými čarami u základny."
+  ],
+  "Pillage": [
+    "Světle modrozelený kulatý odznak s bledým okrajem.",
+    "Horní polovinu plochy vyplňuje změť smyček s bílým obrysem.",
+    "Pod nimi leží plný bledě modrý tvar."
+  ],
+  "Polemology": [
+    "Sytě fialový kulatý odznak.",
+    "Uprostřed je nakloněný levandulový obdélník s šikmými pruhy.",
+    "Z jeho vrchu vyrůstá vysoký tenký hrot a vpravo od něj trčí špičatý klín."
+  ],
+  "Populate": [
+    "Tmavě zelený kulatý odznak s jasně zeleným okrajem.",
+    "Plochu vyplňuje dav malých jasně zelených stojících postav, větší jsou vpředu dole a menší za nimi."
+  ],
+  "PowerGrid": [
+    "Tmavě fialový kulatý odznak s jasně fialovým okrajem.",
+    "Uprostřed stojí jasně purpurový rám ve tvaru A s malým kruhem nahoře a dvěma nohama rozbíhajícími se dolů."
+  ],
+  "PrimeMeat": [
+    "Tmavě červený kulatý odznak.",
+    "Uprostřed jsou dvě zaoblené bledě červené hrudky, jedna vlevo nahoře a jedna vpravo dole.",
+    "Nad nimi jsou rozeseté drobné tečky."
+  ],
+  "Proliferation": [
+    "Tmavě hnědý kulatý odznak s měděným okrajem.",
+    "Střed vyplňuje bledě žlutý a oranžový tvar, uprostřed úzký a nahoře i dole u základny široký.",
+    "Vpravo od něj trčí malý hák."
+  ],
+  "Purification": [
+    "Sytě fialový kulatý odznak.",
+    "Po středu jeho plochy jsou rozeseté levandulové křížky a krátké větvící se čáry."
+  ],
+  "Rambo": [
+    "Tmavě hnědý kulatý odznak s měděným okrajem.",
+    "Uprostřed stojí malá žlutá a oranžová postava s rozkročenýma nohama a doširoka rozpaženýma rukama.",
+    "Přes horní část její hranaté hlavy vede plochý pás."
+  ],
+  "Rapine": [
+    "Tmavě břidlicově šedý kulatý odznak.",
+    "Bledě modrá zakřivená čepel se klene dolů podél pravé strany plochy.",
+    "Vlevo od ní je rozesetých několik malých bledě modrých kroužků."
+  ],
+  "RareGoods": [
+    "Tmavě vínový kulatý odznak se zaprášeně růžovým okrajem.",
+    "Růžové šikmé pruhy stoupají doprava nahoru nad plochým růžovým blokem.",
+    "Kolem nich jsou roztroušené malé růžové kosočtverce."
+  ],
+  "Rebirth": [
+    "Tmavě břidlicově šedý kulatý odznak.",
+    "Bledě modrý pták roztahuje uprostřed doširoka svá tečkovaná křídla.",
+    "Pod jeho tělem se dolů rozbíhají rovné bledě modré čáry."
+  ],
+  "Rebound": [
+    "Tmavě vínový kulatý odznak se zaprášeně růžovým okrajem.",
+    "Růžový pruh se naklání doleva nahoru od ploché růžové základny.",
+    "Vpravo nahoře je kostkovaný růžový shluk a kolem něj jsou rozeseté malé růžové čtverečky."
+  ],
+  "Refraction": [
+    "Tmavě vínový kulatý odznak se zaprášeně růžovým okrajem.",
+    "Tenké růžové čáry se větví z bodu blízko levého dolního rohu.",
+    "Rozbíhají se jako několik paprsků doprava nahoru a u jejich základny je široký růžový klín."
+  ],
+  "Reinforce": [
+    "Malý tmavý obdélníkový výjev, ne kulatý odznak.",
+    "Po stranách stojí dva hnědé sloupy zakončené oranžovými hroty a mezi nimi je tenká tyč.",
+    "Bledě zelené čáry vedou od jejich vršků k malé oranžové postavě dole."
+  ],
+  "Relics": [
+    "Tmavě vínový kulatý odznak se zaprášeně růžovým okrajem.",
+    "Uprostřed stojí růžová truhla s víkem a malou západkou.",
+    "Malé růžové kosočtverce se vznášejí nad ní, vlevo od ní a pod ní."
+  ],
+  "Repurpose": [
+    "Tmavě hnědý kulatý odznak s měděným okrajem.",
+    "Oranžové a bledě žluté zakřivené kusy krouží kolem kostkovaného žlutého kosočtverce uprostřed."
+  ],
+  "Resilience": [
+    "Tmavě břidlicově šedý kulatý odznak.",
+    "Střed vyplňuje bledě modrý kříž, jehož čtyři ramena se k okrajům rozšiřují.",
+    "Jeho střed je malý tmavý kostkovaný čtverec."
+  ],
+  "Revitalize": [
+    "Tmavě zelený kulatý odznak s jasně zeleným okrajem.",
+    "Uprostřed je velké jasně zelené znaménko plus.",
+    "Kolem něj jsou rozeseté menší zelené plusy."
+  ],
+  "Ritual": [
+    "Černý kulatý odznak s rozedranými zářezy v okraji.",
+    "Po středu jeho plochy stojí ve volných sloupcích zubaté bílé a šedé střepy."
+  ],
+  "Sabotage": [
+    "Černý kulatý odznak s rozedranými zářezy v okraji a tím, co vypadá jako bílé a šedé kladivo.",
+    "Jeho krátká hlava leží přes levý horní roh a delší násada vede dolů k pravému dolnímu."
+  ],
+  "Salvage": [
+    "Tmavě zlatý kulatý odznak.",
+    "Uprostřed stojí vysoký bledě zlatý obloukový rám se štěrbinou podél středu.",
+    "Vlevo od něj je malý kruh a krátký pruh a vpravo krátký vrubovaný sloupek."
+  ],
+  "Scimitar": [
+    "Tmavě zlatý kulatý odznak.",
+    "Střed vyplňuje velký zakřivený bledě zlatý tvar.",
+    "Vpravo nahoře je široký a k levému dolnímu rohu se zužuje do špičky, s malým zahnutým obloukem uvnitř levého okraje."
+  ],
+  "Sectarism": [
+    "Tmavě vínový kulatý odznak se zaprášeně růžovým okrajem.",
+    "Uprostřed je růžový zaoblený tvar: kupole s obrysem, široký pás přes její střed a plná miska dole.",
+    "Kolem něj jsou malé růžové kosočtverce."
+  ],
+  "Servitude": [
+    "Tmavě zlatý kulatý odznak.",
+    "Uprostřed se krčí malá bledě zlatá postava, předkloněná se zvednutým jedním kolenem.",
+    "Nad ní vpravo nahoře se zakřivuje tenký zlatý oblouk."
+  ],
+  "Settlement": [
+    "Světle modrozelený kulatý odznak s bledým okrajem.",
+    "Na jeho ploše jsou dva bledě modré hranaté tvary, jeden vlevo nahoře a jeden vpravo dole.",
+    "Každý má nahoře vyčnívající špičaté rohy."
+  ],
+  "Shuffle": [
+    "Černý kulatý odznak s rozedranými zářezy v okraji.",
+    "Tenké bílé a šedé čáry se uprostřed stáčejí a obtáčejí kolem sebe."
+  ],
+  "SmithTower": [
+    "Tmavě modrozelený kulatý odznak.",
+    "Vysoký azurový blok, rozdělený uprostřed úzkou mezerou, stojí na třech čarách nad sebou v azurové a mátově zelené barvě.",
+    "Po obou stranách jsou malé azurové tečky."
+  ],
+  "Smithy": [
+    "Světle modrozelený kulatý odznak s bledým okrajem.",
+    "Přes střed leží bledě modré kladivo, jeho široká hlava vlevo nahoře a násada vede dolů k pravému dolnímu rohu."
+  ],
+  "Speculation": [
+    "Tmavě zlatý kulatý odznak.",
+    "Bledě zlatá čára stoupá od levého dolního rohu do špičky vpravo nahoře.",
+    "Pod ní jsou řady krátkých zlatých vodorovných pruhů."
+  ],
+  "Spikes": [
+    "Tmavě břidlicově šedý kulatý odznak.",
+    "Tenké bledě modré zubaté čáry tvoří přes střed řadu vysokých ostrých vrcholů.",
+    "Uprostřed visí dolů delší hrot."
+  ],
+  "Spiremania": [
+    "Sytě fialový kulatý odznak.",
+    "Tři levandulové kruhy leží uprostřed jeden v druhém, s malým tmavým oválem úplně ve středu."
+  ],
+  "Splicing": [
+    "Tmavě hnědý kulatý odznak s měděným okrajem.",
+    "Přes střed leží šikmo oranžová a bledě žlutá injekční stříkačka, její jehla míří doleva dolů.",
+    "Od jejího horního konce se stáčí tenká zahnutá čára."
+  ],
+  "Splurge": [
+    "Tmavě vínový kulatý odznak se zaprášeně růžovým okrajem.",
+    "Nahoře jsou tři růžové čtvercové dlaždice, každá s malou tmavou značkou v jednom rohu.",
+    "Pod nimi leží tři ploché růžové pruhy."
+  ],
+  "Supplies": [
+    "Tmavě břidlicově šedý kulatý odznak.",
+    "Uprostřed je bledě modrý tvar s plochým vrchem a nahoře na něm obrys malé čtvercové krabice.",
+    "Vlevo od něj visí otevřený rám a vpravo dole zaoblený kus."
+  ],
+  "Swiftfire": [
+    "Tmavě břidlicově šedý kulatý odznak.",
+    "Střed vyplňuje bledě modrý štít s plochým vrškem a špičatým spodkem, lemovaný bledě azurovou."
+  ],
+  "Tempest": [
+    "Sytě fialový kulatý odznak.",
+    "Levandulový blesk se klikatí dolů středem od pravého horního rohu k levému dolnímu."
+  ],
+  "Towerdome": [
+    "Uhlově šedý kulatý odznak s malými bílými odlesky na okraji.",
+    "Uprostřed stojí vedle sebe dva bledě šedé bloky, pravý je vyšší.",
+    "Oba jsou pokryté malými tmavými čtvercovými otvory."
+  ],
+  "Transcendence": [
+    "Černý kulatý odznak s rozedranými zářezy v okraji.",
+    "Uprostřed je rozbitý bílý a šedý kruh s rozedranými okraji kolem tmavého středu."
+  ],
+  "Transmutation": [
+    "Tmavě červený kulatý odznak.",
+    "Bledě červený obrys stoupá od kulaté základny do vysokého úzkého hrotu uprostřed.",
+    "Uvnitř jeho kulaté dolní části se stáčí malá spirála."
+  ],
+  "TravelBoots": [
+    "Světle modrozelený kulatý odznak s bledým okrajem.",
+    "Na jeho ploše jsou tři bledě modré zaoblené hrudky, jedna vpravo nahoře a dvě vedle sebe pod ní."
+  ],
+  "Twinshot": [
+    "Tmavě modrozelený kulatý odznak.",
+    "Uprostřed stojí vedle sebe dva vysoké dříky v azurové a mátově zelené barvě.",
+    "Každý má poblíž vršku malý zářez a dole rozšířenou patku."
+  ],
+  "Ultragravity": [
+    "Tmavě hnědý kulatý odznak s měděným okrajem.",
+    "Horní polovinu kříží několik zakřivených pruhů nad sebou v oranžové a bledě žluté barvě.",
+    "Každý se uprostřed klene nahoru a po stranách klesá dolů."
+  ],
+  "Upcycling": [
+    "Tmavě břidlicově šedý kulatý odznak.",
+    "Uprostřed stojí tři vysoké bledě modré krystaly se špičatými konci.",
+    "Prostřední je nižší než dva vedle něj."
+  ],
+  "Venom": [
+    "Tmavě břidlicově šedý kulatý odznak.",
+    "Uprostřed je bledě modrá láhev s kulatým tělem, krátkým úzkým hrdlem a zátkou nahoře.",
+    "Její tělo značí krátké tmavé svislé pruhy."
+  ],
+  "WarHorns": [
+    "Tmavě břidlicově šedý kulatý odznak.",
+    "Střed vyplňuje bledě modrý zakřivený roh, jehož široký otevřený konec je vpravo nahoře.",
+    "Stáčí se do úzké špičky vlevo dole, s malým kruhem uprostřed."
+  ],
+  "Weakspot": [
+    "Tmavě břidlicově šedý kulatý odznak.",
+    "Uprostřed je bledě azurový zaměřovač: kruh se čtyřmi krátkými značkami vyčnívajícími z jeho okraje a tenkým křížem uvnitř."
+  ],
+  "Wilderness": [
+    "Tmavě zelený kulatý odznak s jasně zeleným okrajem a tím, co vypadá jako tenké borovice.",
+    "Jejich rozvětvené větve se rozbíhají po ploše a dole uprostřed se zvedá jasnější špičatý strom."
+  ],
+  "WishingWell": [
+    "Tmavě vínový kulatý odznak se zaprášeně růžovým okrajem.",
+    "Široká růžová bedna s tmavou štěrbinou přes ni stojí na plochém růžovém pruhu.",
+    "Z jejího vršku se nahoru rozbíhají tři tenké růžové paprsky."
+  ],
+  "Witchcraft": [
+    "Černý kulatý odznak s rozedranými zářezy v okraji.",
+    "Uprostřed je bílý a šedý trojúhelník s tmavým okem ve středu."
+  ],
+  "Witchdoctor": [
+    "Sytě fialový kulatý odznak.",
+    "Uprostřed stojí levandulová postava se dvěma končetinami zvednutými a dvěma rozpaženými dole.",
+    "Po obou stranách má malé levandulové křížky."
+  ],
+  "Wormhole": [
+    "Tmavě fialový kulatý odznak s jasně fialovým okrajem.",
+    "Uprostřed se dovnitř vine jasně purpurová spirála, jejíž vnější závity mají tvar zaobleného čtverce."
+  ],
+  "Yield": [
+    "Tmavě vínový kulatý odznak se zaprášeně růžovým okrajem.",
+    "Tlustá růžová šipka míří doprava nahoru.",
+    "Její konec se vlevo dole rozpadá na malé růžové čtverečky."
+  ]
+}

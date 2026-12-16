@@ -1,0 +1,375 @@
+{
+ "Blood backdrop": [
+  "Pustá červená rovina pod červenou oblohou.",
+  "Zkroucené černé stromy bez listí s tmavě červenými pruhy stojí rozeseté po červenohnědé zemi, největší vpředu vlevo a vpravo.",
+  "Za nimi vede po celé šířce výjevu nízký pás tmavých křovitých keřů.",
+  "Nahoře je obloha složená z vlnitých pruhů mraků, jasně červených a oranžových blízko obzoru a výš tmavěji červených.",
+  "Úplně nahoře přechází v tmavou červenohnědou, s malými tmavě červenými mraky podél horního okraje.",
+  "Světlo je žhavé a červené a místo je suché a bez života."
+ ],
+ "Blood card": [
+  "Červená hrací karta s černým K a černým kárem v levém horním a pravém dolním rohu.",
+  "Uprostřed stojí hubený červený král, předkloněný a otočený doleva.",
+  "Jeho obličej je úzký a kostnatý, s kulatými černými důlky očí, v každém je malá oranžová tečka.",
+  "Na hlavě má černou korunu s hroty a dlouhé červené a oranžové vlasy mu vlají od ní doprava.",
+  "Jeho tenké paže mají hřebeny kolem dokola a nohy má černé.",
+  "Oběma rukama svírá dlouhou tyč, která vede šikmo od levého horního rohu dolů ke spodku karty.",
+  "Na jejím spodním konci je velká srpovitá čepel s bílým obrysem, jeden hrot se zahýbá nahoru doleva.",
+  "Pozadí je červené s tmavšími červenými skvrnami."
+ ],
+ "Blood face": [
+  "Kulatý portrét v červené a černé barvě, zblízka na krále s lebkou místo obličeje.",
+  "Přes horní část kruhu vede černá koruna s hroty, nakloněná doleva.",
+  "Pod ní je obličej tmavě červený a silně obtažený černou.",
+  "Dva kulaté černé důlky očí mají každý malou oranžovou tečku a na levé straně obličeje je jasně oranžová skvrna.",
+  "Na pravém okraji jsou vidět oranžové prameny vlasů.",
+  "Pozadí je jasně červené."
+ ],
+ "Blood rebellion": [
+  "Poškozená tmavě červená hrací karta s kulatými zářezy v horním okraji a na obou stranách a s kulatým otvorem blízko pravého dolního rohu.",
+  "Levý horní roh je rozmazaný do tmava a jeho K a káro jsou skoro pryč.",
+  "V pravém dolním rohu zůstává černé K a káro.",
+  "Uprostřed stojí hubený červený král, předkloněný a otočený doleva.",
+  "Černé svislé škrábance vedou přes jeho černou korunu s hroty a přes obličej a skrývají většinu z něj.",
+  "Dlouhé červené a oranžové vlasy mu vlají doprava.",
+  "Oběma rukama svírá dlouhou tyč, která vede šikmo dolů ke spodku karty.",
+  "Na jejím spodním konci je velká srpovitá čepel s bledě šedým obrysem.",
+  "Tmavé šmouhy špiní okraj a rohy."
+ ],
+ "Greed backdrop": [
+  "Široký pás zvlněné jasně žluté a hnědé země pod jantarovou oblohou.",
+  "Podél obzoru vede dlouhá řada oranžových kamenných sloupů s plochými střechami, ve čtyřech úsecích s mezerami mezi nimi.",
+  "Z poloviny obzoru stoupá jasně žlutá záře a nad ní se rozbíhají bledé paprsky.",
+  "Husté jantarové mraky vyplňují horní rohy oblohy.",
+  "Blíž leží za hladkými vlnami jasně žluté barvy hnědé duny.",
+  "Zlaté truhly s pokladem jsou napůl zapadlé do žluté, dvě vlevo a jedna vpravo.",
+  "Ze žluté vyčnívají dvě otevřené ruce, jedna vlevo a jedna kousek vpravo od středu.",
+  "Vpravo dole je po hruď zapadlý mohutný usměvavý muž ve vysoké špičaté koruně.",
+  "Světlo je teplé a zlaté."
+ ],
+ "Greed card": [
+  "Zlatooranžová hrací karta s tmavě hnědým K a kárem v levém horním a pravém dolním rohu.",
+  "Uprostřed sedí velký, mohutný král se širokým kulatým obličejem a úsměvem.",
+  "Na hlavě má vysokou špičatou korunu s kulatým znakem vpředu.",
+  "Tmavá látka mu obepíná krk a ramena a přes hruď mu visí jasně zlatý náhrdelník.",
+  "Pod ním je jeho tělo široké zaoblené roucho.",
+  "Po svém boku, na pravé straně karty, drží zlatou truhlu s pokladem s bílým obrysem a malým zámkem vpředu.",
+  "Sedí na hromadě tmavých truhel s pokladem, která vyplňuje spodek karty.",
+  "Na pozadí jsou nevýrazné oranžové kroužky."
+ ],
+ "Greed face": [
+  "Kulatý portrét v oranžové a tmavě hnědé barvě, zblízka na obličej mohutného krále.",
+  "Široce se usmívá, má plné tváře a široký nos.",
+  "Nad obočím sedí spodní část koruny s prstencovým znakem nahoře uprostřed.",
+  "Tmavé záhyby rámují obličej po obou stranách a tmavá látka mu pod bradou zakrývá krk.",
+  "Vlevo je vidět jednolité oranžové pozadí."
+ ],
+ "Greed rebellion": [
+  "Poškozená zlatooranžová hrací karta s rozervanými zářezy v horním okraji a na obou stranách.",
+  "Tmavě červené skvrny se rozlévají kolem okraje a šplhají po pravém dolním rohu.",
+  "Levé horní K a káro jsou pryč a v pravém dolním rohu zůstává tmavě hnědé K a káro.",
+  "Uprostřed sedí velký, mohutný král ve vysoké špičaté koruně s kulatým znakem vpředu.",
+  "Tmavé svislé čáry vedou dolů přes jeho obličej, který skrývají, a dál po jeho rouchu.",
+  "Tmavá látka mu obepíná ramena a přes hruď mu vede zlatý náhrdelník.",
+  "Po svém boku drží zlatou truhlu s pokladem s bledě šedým obrysem a pod ní stéká tmavě červená.",
+  "Sedí na hromadě tmavých truhel s pokladem.",
+  "Barvy jsou matné a vybledlé."
+ ],
+ "Joker backdrop": [
+  "Mlhavá šedá pustina plná trosek pod bledě šedou oblohou.",
+  "V dálce stojí v mlze rozbité věže a kamenné oblouky a uprostřed obzoru nízko září jasné světlo.",
+  "Ve vzduchu se vznášejí hrací karty: velká nakloněná karta s K vlevo, vzpřímená vpravo a menší rozeseté po obloze.",
+  "V popředí leží hromada sutin a šachovnicových dlaždic.",
+  "Vlevo od ní vzadu stojí nízký kamenný sloup za koulí s usměvavým obličejem.",
+  "Uprostřed leží nakloněný tmavý rám a velký ciferník hodin.",
+  "Vpravo od nich jsou druhá usměvavá koule, další nízký sloup a koruna s hroty zakončenými kuličkami, která spočívá na kamenném bloku.",
+  "Vpravo dole leží dlouhá tyč vedle ozubeného kola v rohu."
+ ],
+ "Joker card": [
+  "Bledě šedá hrací karta se slovem JOKER šedými písmeny podél jejího levého a pravého okraje shora dolů.",
+  "Nemá K ani znak barvy.",
+  "Uprostřed sedí šašek s oběma rukama zvednutými doširoka.",
+  "Jeho klobouk má na každé straně zakroucený hrot zakončený malou kuličkou.",
+  "Obličej má bledý, s širokými, vlnitými ústy, a kolem krku mu sahá velký nabíraný límec.",
+  "Nad ním se v oblouku vznáší devět malých čtvercových bledě modrých karet, každá s tečkou uprostřed.",
+  "Pod jeho pasem leží tmavá hromada předmětů: velký kulatý kotouč, plochá krabice, vlevo dole ciferník hodin, vpravo lebka a malý srpek měsíce.",
+  "Tmavé zakřivené čáry obkružují hromadu."
+ ],
+ "Joker face": [
+  "Kulatý portrét v bledě šedé, světle modré a tmavě námořnicky modré barvě, zblízka na šaška.",
+  "Jeho klobouk má zakroucené hroty visící doleva a doprava, každý zakončený malou kuličkou, přičemž pravá strana je v tmavém stínu.",
+  "Obličej má bledý, se širokými vlnitými ústy ve světle modré barvě.",
+  "Pod ním vyplňuje spodek kruhu tlustý nabíraný límec z bledých a šedých záhybů."
+ ],
+ "Joker rebellion": [
+  "Poškozená, ztmavlá šedá hrací karta s kulatými zářezy v levém horním rohu, v horním okraji a na pravé straně.",
+  "Slovo JOKER podél levého a pravého okraje shora dolů je vybledlé a částečně pryč.",
+  "Uprostřed sedí šašek s oběma rukama zvednutými doširoka.",
+  "Má klobouk se zakroucenými hroty zakončenými kuličkami, bledý obličej a velký nabíraný límec.",
+  "Nad ním se v oblouku vznáší devět malých čtvercových modrošedých karet, každá s tečkou uprostřed.",
+  "Vysoká jednolitá šedá plocha se špičatým vrchem pokrývá střed spodní karty a skrývá většinu tmavé hromady předmětů pod šaškem.",
+  "Vpravo od ní je vidět lebka a vlevo část ploché krabice.",
+  "Tmavé šmouhy zakalují okraj."
+ ],
+ "Nature backdrop": [
+  "Temný les v noci, vidět od okraje travnaté mýtiny.",
+  "Přes střed stojí řada šesti kulatých olistěných stromů, osvětlených zeleně na pozadí hlubokého stínu.",
+  "Za nimi a mezi nimi mizí v temnotě tenké černé kmeny pod černozelenou korunou lesa.",
+  "Mezi kmeny září ve tmě dvojice malých bílých očí.",
+  "U paty čtyř stromů stojí u kmenů malé zelené postavy, každá s kulatou zářící hlavou a tenkýma pažema jako větvičky.",
+  "Vpředu se až ke spodnímu okraji táhne mýtina z mechu a trávy v zelených a olivových skvrnách, posetá bledými modrozelenými chomáčky.",
+  "Výjev je tlumený a tichý."
+ ],
+ "Nature card": [
+  "Zelená hrací karta s černým K a kárem v levém horním a pravém dolním rohu.",
+  "Uprostřed sedí král z tmavě zeleného dřeva, se zkříženýma nohama na změti zkroucených kořenů.",
+  "Jeho hlava je kmen stromu s obličejem: široké civící oči se světle zelenými středy, plochý nos a dokořán otevřená ústa.",
+  "Z temene hlavy trčí tenké větvičky a za ní se na obě strany rozbíhají tlusté větve, které tvoří korunu přes horní část karty.",
+  "Jeho tělo je kmen s hřebeny kolem dokola.",
+  "Jeho paže sahají do stran a končí zakřivenými drápy.",
+  "Po obou stranách jeho zkřížených kořenů stoupá bílý stočený pramínek.",
+  "Pozadí je zelené s olivovými skvrnami."
+ ],
+ "Nature face": [
+  "Kulatý portrét v zelené a černé barvě, zblízka na obličej ze dřeva.",
+  "Dvě široké oči s jasně zelenými středy hledí přímo ven pod těžkým, žebrovaným obočím.",
+  "Nos je široký a plochý a pod ním zeje otevřená ústa, široká a tmavá.",
+  "Hluboké černé rýhy protínají tváře a obepínají obličej a tmavě zelené větve vyplňují horní část a boky."
+ ],
+ "Nature rebellion": [
+  "Poškozená zelená hrací karta s malými zářezy v horním okraji a na obou stranách.",
+  "Tmavé červenohnědé skvrny pokrývají okraj a šíří se od pravého dolního rohu nahoru.",
+  "Levé horní K a káro jsou pryč a v pravém dolním rohu zůstává černé K a káro.",
+  "Uprostřed sedí král z tmavě zeleného dřeva, se zkříženýma nohama na zkroucených kořenech.",
+  "Tlusté větve se rozbíhají od jeho hlavy na obě strany přes horní část.",
+  "Černé svislé pruhy vedou dolů přes jeho obličej a skrývají většinu z něj a červenohnědá šmouha špiní levou stranu jeho hlavy.",
+  "Jeho tělo je kmen s hřebeny a paže sahají do stran a končí zakřivenými drápy.",
+  "Po obou stranách jeho kořenů stoupají dva bledě šedé stočené pramínky."
+ ],
+ "Nomads backdrop": [
+  "Tábor na bledé otevřené mýtině v noci.",
+  "Stojí na ní tři pruhované stany, jeden vlevo a dva vpravo, vzdálenější menší.",
+  "Každý stan má tmavé a bledé svislé pruhy, špičatou střechu s tyčí na vrcholu a pod střechou bílý zubatý lem.",
+  "Poblíž stanů trčí v zemi zapíchnuté meče.",
+  "Za mýtinou se zvedá dlouhé pohoří tmavých zubatých hor.",
+  "Nad nimi svítí uprostřed modré noční oblohy mezi tmavými mraky úplněk.",
+  "Malí bledí okřídlení draci létají po obloze, dva vlevo a jeden vpravo.",
+  "Světlo je studené a modré."
+ ],
+ "Nomads card": [
+  "Modrá hrací karta s tmavě námořnicky modrým K a kárem v levém horním a pravém dolním rohu.",
+  "Uprostřed stojí vousatý muž se zkříženýma rukama na prsou.",
+  "Má oblou helmu s bledým pásem přes čelo a dlouhý bledý vous mu padá na hruď.",
+  "Řada krátkých bledých pruhů vede přes jeho střed nad opaskem s přezkou.",
+  "Dlouhý plášť v záhybech padá až ke spodku karty.",
+  "Za ním vlevo nahoře se kolem jeho hlavy ovíjí tmavý drak s otevřenou tlamou s bílým okrajem.",
+  "Vpravo nahoře sahá dolů tmavá ruka s drápy.",
+  "Tmavé spirály s bílým okrajem se vinou světle modrým pozadím vlevo a v dolních rozích."
+ ],
+ "Nomads face": [
+  "Kulatý portrét v odstínech modré, zblízka na mužský obličej.",
+  "Má oblou helmu s bílou skvrnou nahoře a bledým pásem přes čelo, jehož dolní okraj je zubatý.",
+  "Pod pásem je obličej ve stínu, s malým jasným odleskem vpravo.",
+  "Dlouhý bledý vous s tmavými prameny vyplňuje spodek kruhu."
+ ],
+ "Nomads rebellion": [
+  "Poškozená hrací karta v matné šedomodré barvě s malými zářezy v horním okraji a na obou stranách.",
+  "Tmavě červené skvrny se šíří přes rohy a přes postavu.",
+  "Levý horní roh je ztmavlý a jeho K je skoro pryč, zatímco v pravém dolním rohu zůstává tmavé K a káro.",
+  "Uprostřed stojí vousatý muž se zkříženýma rukama na prsou, s oblou helmou na hlavě a dlouhým pláštěm padajícím v záhybech až dolů.",
+  "Tmavé svislé pruhy vedou dolů přes jeho obličej a skrývají většinu z něj.",
+  "Řada krátkých bledých pruhů vede přes jeho střed nad opaskem.",
+  "Za ním vlevo nahoře se kolem jeho hlavy ovíjí tmavý drak s otevřenou tlamou a vpravo nahoře sahá dolů tmavá ruka s drápy."
+ ],
+ "Nothing backdrop": [
+  "Zelené údolí u paty tří zasněžených hor.",
+  "Borovice stojí na trávě podél levého a pravého okraje, vpředu velké a dál vzadu menší.",
+  "Uprostřed údolí leží malé modré jezero a od něj vede dopředu tenký potok.",
+  "Poblíž jeho břehu stojí několik malých borovic.",
+  "Za jezerem se přes celou šířku táhne tmavý borovicový les.",
+  "Nad lesem se zvedají tři šedé hory s bílými vrcholy, jedna vlevo, jedna uprostřed a jedna vpravo.",
+  "Kolem jejich vrcholů se shromažďují bledé mraky.",
+  "Obloha nahoře je jednolitá, tlumeně zelená.",
+  "Místo je klidné a tiché, celé v jemné zelené a modrozelené barvě."
+ ],
+ "Nothing card": [
+  "Bledě zelená hrací karta s tmavě šedým K a kárem v levém horním a pravém dolním rohu.",
+  "Uprostřed stojí král v dlouhém tmavě modrozeleném plášti, který sahá až k zemi.",
+  "Jeho koruna je vysoký pás s hranatými zářezy podél horního okraje a bledě modrým obrysem.",
+  "Tmavé vlasy mu padají na ramena po obou stranách obličeje.",
+  "Na rameni vpravo je světle modrá spona.",
+  "V ohbí paže vlevo drží otevřenou knihu s bledě modrými stránkami a bíle obtaženými okraji.",
+  "Za jeho hlavou a rameny pokrývá zelené pozadí velká šedá spirála s ostrými hroty po obvodu.",
+  "Okraj karty je skvrnitý, se světlejšími zelenými skvrnami."
+ ],
+ "Nothing face": [
+  "Kulatý portrét hlavy a ramen krále.",
+  "Jeho koruna je vysoký pás s hranatými zářezy podél horního okraje a bledě modrým obrysem.",
+  "Tmavé vlasy visí po obou stranách obličeje zastíněného zelenou.",
+  "Dole mu ramena kryje tmavě modrozelený plášť se světle modrou sponou na pravé straně.",
+  "Šedé a zelené spirály vyplňují pozadí kolem něj."
+ ],
+ "Nothing rebellion": [
+  "Potrhaná bledě zelená hrací karta, postříkaná tmavě červenými skvrnami, s tmavě šedým K a kárem v pravém dolním rohu.",
+  "Červené skvrny pokrývají levý horní roh.",
+  "Okraje jsou rozedrané, s mezerami vyříznutými v horní, levé a pravé straně.",
+  "Uprostřed stojí král v dlouhém tmavě modrozeleném plášti, který sahá až k zemi.",
+  "Jeho koruna je vysoký pás s hranatými zářezy podél horního okraje a bledě modrým obrysem.",
+  "Tmavé pruhy vedou dolů přes jeho obličej a vedle něj je kulatá červená kaňka.",
+  "V ohbí paže vlevo drží otevřenou knihu s bledě modrými stránkami.",
+  "Šedá spirála s ostrými hroty vyplňuje prostor za ním.",
+  "Kulaté červené kapky jsou rozstříknuté po jeho plášti a podél dolního okraje se šíří husté červené skvrny."
+ ],
+ "Progress backdrop": [
+  "Prašná oranžová rovina před dlouhou hromadou naskládaných pneumatik.",
+  "Pneumatiky jsou tmavě hnědé, naskládané do nízké zdi, která vede přes celou šířku.",
+  "V popředí leží na suché skvrnité zemi roztroušené jednotlivé pneumatiky.",
+  "Vlevo leží to, co vypadá jako kulatá hromada kamení: velký bledě šedý kámen obklopený menšími oranžovohnědými kameny.",
+  "Na pravém okraji zvedá malý tmavý kopací stroj na pásech před hromadou pneumatik dlouhé ohnuté rameno.",
+  "Obloha je bledě oranžová, s jemnými mraky podél horního okraje.",
+  "Světlo je teplé a zamlžené a vše je v odstínech oranžové a hnědé."
+ ],
+ "Progress card": [
+  "Oranžovohnědá hrací karta s černým K a kárem v levém horním a pravém dolním rohu.",
+  "Uprostřed stojí svalnatý muž s odhalenou hrudí v tmavé kápi a masce.",
+  "Maska má jedno kulaté mátově zelené oko a dlouhý špičatý zobák, který se šikmo sklání doprava dolů.",
+  "Hruď a břicho má světle béžové, s velkými, zřetelně vyznačenými svaly.",
+  "Kolem pasu má tlustý tmavý opasek.",
+  "Paže vlevo je ohnutá, s kulatou podložkou na rameni.",
+  "Druhá paže mu visí dolů vpravo, s mátově zeleným světlem podél předloktí a na pěsti.",
+  "Zpoza jeho ramen stoupají až k hornímu okraji karty dvě vlnité trubice, tmavě hnědé s mátově zeleným okrajem.",
+  "Vlevo dole leží tmavá pneumatika.",
+  "Pozadí za ním je tmavě hnědé."
+ ],
+ "Progress face": [
+  "Kulatý portrét hlavy v kápi a masce na oranžovém pozadí.",
+  "Kápě je tmavě hnědá a zakrývá celou hlavu.",
+  "Uprostřed masky je jedno kulaté mátově zelené oko.",
+  "Pod okem míří dlouhý bledě béžový zobák šikmo doprava dolů, s mátově zeleným okrajem podél horní strany.",
+  "Tmavá trubice s mátově zeleným okrajem se zakřivuje dolů po pravé straně.",
+  "Tmavá ramena vyplňují spodek kruhu."
+ ],
+ "Progress rebellion": [
+  "Potrhaná oranžovohnědá hrací karta, potřísněná tmavě červenou, s černým K a kárem v pravém dolním rohu.",
+  "Červené skvrny pokrývají levý horní roh a okraje jsou rozedrané, s mezerami vyříznutými v horní, levé a pravé straně.",
+  "Uprostřed stojí svalnatý muž s odhalenou hrudí v tmavé kápi a masce.",
+  "Maska má jedno kulaté mátově zelené oko a dlouhý špičatý zobák, který se šikmo sklání doprava dolů.",
+  "Tmavě červené kapky stékají přes jeho kápi a světle béžovou hruď.",
+  "Kolem pasu má tlustý tmavý opasek.",
+  "Jedna paže je ohnutá a druhá visí dolů vpravo, s mátově zeleným světlem podél předloktí.",
+  "Dvě vlnité trubice s mátově zeleným okrajem stoupají za jeho rameny.",
+  "Vlevo dole leží tmavá pneumatika a podél dolních okrajů se šíří červené skvrny."
+ ],
+ "Spells backdrop": [
+  "Travnaté pole v noci pod velkým úplňkem.",
+  "Měsíc stojí vysoko uprostřed oblohy, bledě fialový a poznamenaný krátery.",
+  "V levém horním a pravém horním rohu visí tmavé mraky a níž jemnější fialové mraky.",
+  "Přes střed pole vede dlouhý nízký skalnatý hřbet.",
+  "Velké bledé krystaly trčí šikmo zpoza něj, některé samotné a některé ve shlucích.",
+  "U jejich paty rostou ostnaté tmavé rostliny.",
+  "V popředí vyčnívají z tmavé trávy vlevo a vpravo malé modré krystaly.",
+  "Vše je v sytě modré a fialové barvě a světlo je chladné a tiché."
+ ],
+ "Spells card": [
+  "Modrofialová hrací karta s tmavě námořnicky modrým K a kárem v levém horním a pravém dolním rohu.",
+  "Uprostřed sedí starý král, otočený dopředu.",
+  "Na hlavě má vysokou korunu s plochým vrchem a malým knoflíkem nahoře.",
+  "Oči má malé a jasně modré a dlouhý bledý vous mu padá přes hruď.",
+  "Za jeho rameny se zvedá něco, co vypadá jako dvě velká péřová křídla.",
+  "Má tmavé, těžké roucho.",
+  "Jedna ruka u pasu svírá dlouhou hůl s bílým obrysem.",
+  "Hůl vede přes jeho tělo od levého dolního rohu k pravému hornímu a její vršek je hrbolatý zaoblený knoflík."
+ ],
+ "Spells face": [
+  "Kulatý portrét starého krále s tmavě červeným obrysem.",
+  "Na hlavě má korunu s malým hrotem nahoře.",
+  "Zpod koruny hledí dvě malé jasně modré oči.",
+  "Dlouhý bledě fialový vous mu pokrývá spodní polovinu obličeje, prokládaný světlejšími čarami.",
+  "Kápě s tmavě červeným lemem rámuje jeho hlavu po obou stranách.",
+  "Pozadí je modrofialové."
+ ],
+ "Spells rebellion": [
+  "Potrhaná modrofialová hrací karta, potřísněná tmavě červenou, s tmavě námořnicky modrým K a kárem v pravém dolním rohu.",
+  "Červené skvrny pokrývají levý horní roh a okraje jsou rozedrané, s mezerami vyříznutými v horní, levé a pravé straně.",
+  "Uprostřed sedí starý král ve vysoké koruně s plochým vrchem a tmavém těžkém rouchu.",
+  "Tmavě červené kapky stékají od jeho koruny přes obličej a vous a skrývají je.",
+  "Kulaté červené kaňky špiní prostor vedle jeho hlavy a levou stranu jeho hrudi.",
+  "Za jeho rameny se zvedá něco, co vypadá jako dvě velká péřová křídla.",
+  "Jedna ruka svírá dlouhou hůl s bílým obrysem, která vede od levého dolního rohu k hrbolatému knoflíku vpravo nahoře.",
+  "Podél dolního okraje se šíří červené skvrny."
+ ],
+ "Stone backdrop": [
+  "Pustá šedá rovina před řadou vysokých skalních pilířů s plochým vrchem.",
+  "Pilíře jsou tmavě šedé, s tmavě červenými pruhy, které stékají po jejich bocích.",
+  "Nižší rozbité skály vyplňují mezery mezi nimi.",
+  "Před pilíři vede po zemi z jedné strany na druhou tmavě červená čára.",
+  "Kulaté šedé kamenné kupole vyčnívají ze země vlevo a vpravo, s mělkými tmavě červenými jámami vedle nich.",
+  "Dole uprostřed se po šedé zemi šíří tmavá plocha trhlin.",
+  "Obloha je jednolitě bledě šedá, s tenkými cáry mraků podél horního okraje.",
+  "Světlo je matné a místo je prázdné."
+ ],
+ "Stone card": [
+  "Šedá hrací karta s tmavě šedým K a kárem v levém horním a pravém dolním rohu.",
+  "Uprostřed se hrbí obrovský tmavě šedý kamenný obr, nakloněný dopředu, s velmi dlouhými pažemi.",
+  "Z jeho vrchu vyrůstá koruna z hrubých kamenů: vysoká zaoblená deska s bílou prasklinou, malé hrbolky a ostré hroty.",
+  "Pod korunou označuje střed jeho hlavy malá bílá prasklina ve tvaru Y.",
+  "Ramena má široká a těžká.",
+  "Paže vlevo se ohýbá dolů k velké pěsti poblíž spodku karty.",
+  "Druhá paže sahá dolů po pravé straně k ruce poblíž spodku.",
+  "Tenká bílá čára obrysuje vnější okraje obou paží.",
+  "Tmavé špičaté skály se zvedají mezi jeho nohama v pozadí."
+ ],
+ "Stone face": [
+  "Kulatý detail tmavě šedé kamenné hlavy.",
+  "Nahoře stojí vysoký tmavý kámen s bílou zubatou prasklinou přes přední stranu.",
+  "Vlevo od něj stojí menší zaoblený kámen a vpravo hranatý kámen.",
+  "Pod nimi je hlava z hrubých, šikmých desek, s bílou prasklinou ve tvaru Y uprostřed.",
+  "Dole vlevo je to, co vypadá jako kulaté vytesané oko.",
+  "Nahoře je vidět bledě šedé pozadí."
+ ],
+ "Stone rebellion": [
+  "Potrhaná šedá hrací karta, potřísněná tmavě červenou, s nevýrazným šedým K v pravém dolním rohu.",
+  "Červené skvrny pokrývají levý horní roh a okraje jsou rozedrané, s mezerami vyříznutými v horní, levé a pravé straně.",
+  "Uprostřed se hrbí obrovský tmavě šedý kamenný obr, nakloněný dopředu, s velmi dlouhými pažemi.",
+  "Z jeho vrchu vyrůstá koruna z hrubých kamenů a hrotů.",
+  "Tmavě červené kapky stékají přes jeho hlavu a kulaté červené kaňky špiní jeho hlavu a hruď.",
+  "Paže vlevo se ohýbá dolů k velké pěsti a druhá sahá dolů po pravé straně k ruce.",
+  "Tenká bledá čára obrysuje vnější okraje obou paží.",
+  "Husté červené skvrny se šíří podél dolního a pravého okraje."
+ ],
+ "Time backdrop": [
+  "Plochá bledě fialová mřížková podlaha, která se táhne do dálky pod tmavou noční oblohou.",
+  "Na podlaze stojí růžové a fialové krabice s bílými obrysy a malými jiskrami, dvě velké vpředu vlevo a vpravo a menší za nimi.",
+  "Za podlahou leží pás fialových mraků.",
+  "Nad mraky se vznášejí tři malé tmavé přesýpací hodiny v nakloněných rámech, písek v každých zářivě bílý.",
+  "Na tmavé obloze nahoře jsou rozesety nevýrazné kruhy s ručičkami hodin, malé kosočtverce a drobné růžové hvězdy.",
+  "Světlo je tlumené a fialové."
+ ],
+ "Time card": [
+  "Fialová hrací karta s tmavým K a kárem v levém horním a pravém dolním rohu.",
+  "Uprostřed stojí vysoká postava v cylindru a dlouhém kabátě, s hodinami místo hlavy.",
+  "Cylindr je tmavě fialový, s bledě růžovým pásem a malým tvarem koruny vpředu.",
+  "Pod krempou je hlava kulatý růžový ciferník se dvěma ručičkami, jedna míří nahoru a jedna doleva.",
+  "Ze spodního okraje ciferníku visí růžové kapky.",
+  "Tmavý kabát má jediný knoflík a rozedraný, potrhaný lem.",
+  "V ruce vlevo drží hůl s bílým obrysem, zakončenou malým ciferníkem.",
+  "Druhá ruka spočívá poblíž boku a na tom rukávu je upevněn kulatý kus."
+ ],
+ "Time face": [
+  "Kulatý detail hlavy s ciferníkem pod cylindrem.",
+  "Cylindr je tmavě fialový se širokým bledě růžovým pásem.",
+  "Jeho široká krempa vede přes střed kruhu.",
+  "Pod ní je kulatý růžový ciferník s tmavě fialovým kruhem kolem a dvěma černými ručičkami, jedna míří nahoru a jedna doleva.",
+  "Po pravé straně dolů padá tmavý stín."
+ ],
+ "Time rebellion": [
+  "Potrhaná fialová hrací karta s tmavým K a kárem v pravém dolním rohu.",
+  "Tmavě fialové skvrny pokrývají rohy a v horním, levém a pravém okraji jsou vyříznuté velké mezery.",
+  "Uprostřed stojí vysoká postava v cylindru a dlouhém kabátě, s hodinami místo hlavy.",
+  "Cylindr je tmavě fialový s bledě růžovým pásem a přes jeho přední stranu se táhnou tmavé škrábance od drápů.",
+  "Pod krempou je kulatý růžový ciferník rozříznutý tmavými svislými škrábanci a ze spodního okraje visí kapky.",
+  "Tmavý kabát má jediný knoflík a rozedraný lem.",
+  "V ruce vlevo drží hůl zakončenou malým poškrábaným ciferníkem.",
+  "Druhá ruka spočívá poblíž boku."
+ ]
+}
