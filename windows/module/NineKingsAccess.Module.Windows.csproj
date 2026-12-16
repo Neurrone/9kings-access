@@ -15,7 +15,7 @@
   </ItemGroup>
 
   <ItemGroup>
-    <ProjectReference Include="../host/NineKingsAccess.csproj"><Private>false</Private></ProjectReference>
+    <ProjectReference Include="../host/NineKingsAccess.Windows.csproj"><Private>false</Private></ProjectReference>
 
     <!-- The game, Unity and the Il2Cpp corlib, as Il2CppInterop generated them. Every member,
          private ones included, is public in these. Not the game's Newtonsoft.Json: as an interop

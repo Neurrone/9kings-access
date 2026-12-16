@@ -53,7 +53,7 @@ Screen-reader mod for 9 Kings. A BepInEx plugin in C#.
 
 From the repo root:
 
-- `dotnet build` builds both targets: host, module and tests for the Mac, and `windows/host` and `windows/module` for Windows. A change that does not compile for Windows fails it. `dotnet build module/NineKingsAccess.Module.csproj` builds the Mac module alone, `dotnet build windows/module/NineKingsAccess.Module.csproj` the Windows module.
+- `dotnet build` builds both targets: host, module and tests for the Mac, and `windows/host` and `windows/module` for Windows. A change that does not compile for Windows fails it. `dotnet build module/NineKingsAccess.Module.csproj` builds the Mac module alone, `dotnet build windows/module/NineKingsAccess.Module.Windows.csproj` the Windows module.
 - `dotnet test` runs the unit tests.
 - Output is staged in `build/<Configuration>/` for the Mac and `build/windows/<Configuration>/` for Windows.
 - The Mac projects compile against the rig's game (`Paths.props`), or a `GameDir` set in a gitignored `Directory.Build.props`.

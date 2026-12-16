@@ -16,7 +16,7 @@ function Invoke-Dotnet {
 }
 
 # The module's project reference builds the host too.
-Invoke-Dotnet build (Join-Path $repo 'windows\module\NineKingsAccess.Module.csproj') -c $config -nologo -v q
+Invoke-Dotnet build (Join-Path $repo 'windows\module\NineKingsAccess.Module.Windows.csproj') -c $config -nologo -v q
 
 if ($Mac) {
     $rig = '\\Mac\Home\9kings-rig.noindex'
