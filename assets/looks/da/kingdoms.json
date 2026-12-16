@@ -1,0 +1,100 @@
+{
+  "Map_KingOfNothing": [
+    "En bred grøn eng set fra oven, omkranset af fyrretræer.",
+    "Græsset er blødt grønt med svage mørkere pletter, og midten er åben.",
+    "Langs toppen løber en tyk mur af grå sten.",
+    "Den stiger fra venstre kant op til toppen, falder ned til en spids øverst til højre og stiger derefter op til højre kant.",
+    "Mørkegrønne fyrretræer står tæt langs venstre side og hele vejen henover bunden.",
+    "Flere fyrretræer står i en løs gruppe til højre og langs murens fod, med nogle få lave, runde buske mellem træerne.",
+    "Nederst til venstre ligger en blå sø med en rødbrun bred, og en grå kampesten står yderst ved venstre kant.",
+    "Lyset er blødt og grønt, og små gule prikker svæver i luften."
+  ],
+  "Map_KingOfSpells": [
+    "En mørk lilla-blå flade om natten med en bred plet af bleg brolægning i midten.",
+    "Brolægningen er af lillagrå sten, revnet og itu langs kanterne, med små totter af græs mellem fliserne.",
+    "Rundt om den er jorden dækket af mørkt blå-lilla græs.",
+    "Klaser af høje, klare blå krystaller står rundt langs fladens kanter: flere til venstre, en række langs toppen, tre store til højre og nogle få langs bunden.",
+    "Små krøllede planter vokser i græsset, de fleste blågrønne og nogle få mørkerøde.",
+    "I øverste venstre og øverste højre hjørne løber mørke stenmure med tynde blå revner langs kanterne, og bagved ligger flad gråbrun jord.",
+    "Lyset er svagt og køligt, i dybblåt og lilla."
+  ],
+  "Map_KingOfGreed": [
+    "En bred, åben strækning af gylden sand med rækker af bølgede orange linjer.",
+    "To lange, lave mure af lysebrun sten løber langs øverste venstre og øverste højre kant.",
+    "Hver har en række buede åbninger og en flad gangbro øverst med olivengrøn kant.",
+    "Et hjørne af en tredje mur stikker ind fra venstre kant, længere nede.",
+    "Nogle få brune sten ligger halvt begravet i sandet.",
+    "Til venstre er en stor, tung figur i sandets farve sunket ned til brystet, med et rundt ansigt og en åben hånd løftet op af sandet på hver side.",
+    "Nær bunden stikker en enkelt hånd op af sandet, og nederst til højre ligger endnu en halvt begravet figur på skrå på siden.",
+    "Lyset er varmt og gyldent, stærkest i midten."
+  ],
+  "Map_KingOfBlood": [
+    "En nøgen slette af rødbrun jord med en stor plet af itubrudte stenfliser i midten.",
+    "Fliserne er mørkt rødbrune, revnede og ujævne i kanterne, med små tørre orange totter af græs imellem.",
+    "Nogle få revner nederst til venstre lyser orangerødt.",
+    "Rundt om står vridne, bladløse træer med mørke stammer med klare røde striber.",
+    "Der er fire langs venstre side, en række henover toppen, to øverst til højre og en gruppe langs bunden.",
+    "Mørkerøde pletter med orange stænk ligger på jorden nær toppen og ved højre kant, og et lille rundt hul ligger til venstre.",
+    "I øverste venstre og øverste højre hjørne løber mørkerøde stenmure med små kranier mellem stenene.",
+    "Lyset er svagt og rødt, og stedet er tørt og dødt."
+  ],
+  "Map_KingOfNature": [
+    "En tåget lysning i en gammel skov, med en bred strækning af bleg blågrøn mos i midten.",
+    "Mørkere grønt græs vokser i lysningens kant.",
+    "Store træer står rundt om den, med tykke blågrå stammer med bånd om og rødder, der breder sig ud over jorden.",
+    "Små blege runde ansigter med mørke øjne sidder i barken på mange af stammerne.",
+    "Hvert træ har en flad, bred krone af klare grønne blade.",
+    "Træerne står tæt langs toppen og ned langs venstre side, med ét højt, tyndt træ lidt foran dem.",
+    "Flere står øverst til højre, og en række af dem løber langs bunden.",
+    "Lyset er svagt og blågrønt, og stedet er stille."
+  ],
+  "Map_KingOfNomads": [
+    "En bred, bleg slette af frostklar jord med spredte store mørke kampesten.",
+    "Jorden er bleg grå-blå, med svage driver og striber.",
+    "Kampestenene er mørk grå-grønne med snoede mønstre hugget ind og et lag frost øverst.",
+    "Store står øverst til venstre, foroven, øverst til højre og ved højre kant.",
+    "Mindre, afrundede sten ligger til venstre for midten, nederst til venstre og langs bunden, med en stor flad sten midt forneden.",
+    "En tynd, spids sten står til højre for midten, mod toppen.",
+    "Ved venstre kant når mørkt blågrønt vand ind to steder, med blege bånd langs bredden.",
+    "Lyset er koldt og blegt, stærkest i midten, og små klare prikker svæver i luften."
+  ],
+  "Map_KingOfStone": [
+    "En bred, bleg grå slette af støvet jord, åben i midten.",
+    "Mørkegrå kampesten ligger spredt udover den, afrundede og flade foroven, de fleste mod kanterne.",
+    "Pletter af tørt, spidst gråbrunt græs ligger hist og her, nogle af dem rundt om en kampesten.",
+    "Nær toppen, lidt til højre for midten, ligger en lav, rund kuppel af mørk sten med ringe i trin.",
+    "Ved højre kant sidder tre runde sten med flad top sammen i en klynge.",
+    "Bag sletten, i øverste venstre og øverste højre hjørne og nederst til venstre, ligger dynger af store, mørke, afrundede sten, udflydende og dunkle.",
+    "Lyset er mat og gråt, og stedet er nøgent og stille."
+  ],
+  "Map_KingOfProgress": [
+    "En støvet orange slette med en stor rudeformet plet af bleg lyserød jord i midten.",
+    "Pletten er stribet med tynde lyserøde og cremefarvede linjer.",
+    "Rundt om den ligger små brune sten og blege småsten.",
+    "Dynger af brune sække og kasser står i begge øverste hjørner, nederst til venstre og langs bunden.",
+    "Stakke af det, der ligner store brune metalmøtrikker, ligger øverst til venstre og til højre.",
+    "Øverst til højre ligger det, der ligner en rund dynge sten: en stor bleggrå sten omkranset af mindre orangebrune sten.",
+    "Bøjede maskinarme med kløer rækker ind øverst til venstre, ved siden af dyngen og ved venstre kant.",
+    "Nederst til venstre står en hel mørk gravemaskine på en stribet platform.",
+    "Lyset er varmt og diset orange."
+  ],
+  "Map_KingOfTime": [
+    "Et hævet gulv af bleg lilla fliser i et fint gitter, åbent i midten.",
+    "Dets nærmeste kant løber henover nederste venstre side, hvor en væg af mørke gitterfirkanter falder bort i sort.",
+    "Dets fjerneste kant løber langs øverste højre side, og bagved ligger en mørklilla himmel med svage skyer.",
+    "Store lilla blokke står rundt om den åbne midte, hver med hvid kant og prikket med små gnister.",
+    "Flere står langs toppen, én til højre, nogle få til venstre og to nær den forreste kant.",
+    "Ved venstre kant og langs forkanten læner høje, smalle, mørklilla kasser med spidse toppe sig på skrå.",
+    "Hver har et lysende hvidt felt på forsiden med en lyserød glød omkring.",
+    "Lyset er svagt og lilla, stærkest i midten."
+  ],
+  "Map_MultiplayerEnd": [
+    "Et fladt gulv af glat, bleg grå sten, hævet over et sort tomrum.",
+    "Langs øverste venstre side stiger et langt trin op til et højere niveau, med siden beklædt med grå mursten.",
+    "Langs øverste højre side løber en lav hævet kant langs hele den fjerneste kant, med sort bagved.",
+    "Den nærmeste kant løber henover nederste venstre side, hvor gulvet ender i et mørkt bånd over det sorte.",
+    "Nær kanterne ligger tynde firkantede fliser hævet på gulvet, nogle med små revner, og firkantede huller er sunket ned i det, ofte side om side.",
+    "Den åbne midte er bar og glat.",
+    "Lyset er blegt og koldt, stærkest i midten og aftagende til mørkegråt ved kanterne."
+  ]
+}

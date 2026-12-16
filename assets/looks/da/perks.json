@@ -1,0 +1,572 @@
+{
+  "Admiral": [
+    "En bred lysebrun hat med en lang flad skygge og en spids kasket.",
+    "En tynd buet streg går over toppen.",
+    "Den sidder på et mørkebrunt ottekantet mærke med kobberfarvet kant."
+  ],
+  "Aggressive": [
+    "To lyseblå våben krydset som et X.",
+    "Det, der peger mod øverste højre hjørne, har et bredt hoved.",
+    "De ligger på et stålblåt ottekantet mærke med lyseblå kant."
+  ],
+  "Agile": [
+    "To skarpe magentafarvede vinkler, der peger mod højre, den ene bag den anden.",
+    "Tre små hule firkanter sidder rundt om dem.",
+    "Mærket er mørkt lilla og ottekantet med magentafarvet kant."
+  ],
+  "Agricultural": [
+    "En cyanfarvet pil, der peger lige op og rejser sig fra tre rækker flade blokke på en lang grundlinje.",
+    "Mærket er meget mørkt blågrønt og ottekantet."
+  ],
+  "Ambitious": [
+    "En bleg grågrøn høj, bred ved foden, med en lille hævet blok øverst.",
+    "Små prikkede ruder er spredt rundt om den.",
+    "Mærket er mørkt grågrønt med fire runde flige."
+  ],
+  "Arcane": [
+    "En skarp blå skikkelse i en lang kappe med rundt hoved og vidt udstrakte arme.",
+    "Tynde stråler skyder ud fra kroppen i alle retninger.",
+    "Mærket er mørkt marineblåt og ottekantet."
+  ],
+  "Armored": [
+    "En rund kobberfarvet hjelm med et gitter af lodrette stænger henover forsiden.",
+    "En lysebrun lysning løber ned langs venstre side.",
+    "Den sidder på et mørkebrunt ottekantet mærke med kobberfarvet kant."
+  ],
+  "Authoritarian": [
+    "En pink rude omgivet af små prikker oppe til venstre.",
+    "Nedenunder og til højre krydser to tynde pink streger hinanden i en ret vinkel.",
+    "Mærket er mørkt blommefarvet og ottekantet."
+  ],
+  "Ballisteer": [
+    "En mat grå opretstående stolpe med rund top og udvidet fod.",
+    "Den står på to flade stænger.",
+    "Mærket er trækulsgråt og ottekantet, og symbolet er svagt."
+  ],
+  "Banisher": [
+    "Et stort pink X.",
+    "Små pink ruder er spredt rundt om det.",
+    "Mærket er mørkt blommefarvet og ottekantet."
+  ],
+  "Benevolent": [
+    "To cyanfarvede fugle vender mod hinanden med løftede vinger, hver stående på en kort siddepind.",
+    "Et lille hjerte og en flad stang sidder over dem.",
+    "Mærket er meget mørkt blågrønt og ottekantet."
+  ],
+  "Blighted": [
+    "Fem skarpt røde hule firkanter i forskellige størrelser, spredt fra øverst til venstre til nederst til højre.",
+    "Mærket er mørkt rødbrunt og ottekantet."
+  ],
+  "Brewer": [
+    "En bred mat grå gryde med en lang paddel, der ligger på skrå hen over toppen.",
+    "To små kors svæver over den.",
+    "Mærket er trækulsgråt og ottekantet, og symbolet er svagt."
+  ],
+  "Brutal": [
+    "Det ser ud til at være en skarp magentafarvet knyttet næve med de krummede fingre nederst til venstre.",
+    "To spidse pigge rejser sig fra den mod øverste venstre og øverste højre hjørne.",
+    "Mærket er mørkt lilla og ottekantet med magentafarvet kant."
+  ],
+  "Butcher": [
+    "En skarpt rød kantet rune.",
+    "Tre stænger går mod højre fra en høj lodret streg, og de to øverste bøjer nedad i enden.",
+    "Mærket er mørkt rødbrunt og ottekantet."
+  ],
+  "Castellan": [
+    "Et lyseblåt slot med et spidst tårn i midten og brede mure på hver side.",
+    "En buet dør åbner sig i bunden.",
+    "Mærket er mørkt skifergråt og ottekantet."
+  ],
+  "Cold": [
+    "Lyseblå hvirvlende striber, brudte og pjaltede, der krydser fladen på skrå.",
+    "Mærket er stålblåt og ottekantet med lyseblå kant."
+  ],
+  "Cultist": [
+    "En skarpt rød rune af stablede kantede streger med en lille åben kasse øverst og en bred stang nederst.",
+    "Mærket er mørkt rødbrunt og ottekantet."
+  ],
+  "Defensive": [
+    "Det ser ud til at være et lyseblåt rundt skjold med en mørk ring i midten.",
+    "Takkede pigge står langs den øverste kant.",
+    "Mærket er stålblåt og ottekantet med lyseblå kant."
+  ],
+  "Destructive": [
+    "Det ser ud til at være et skarpt pink lyn med takkede kanter, der slår zigzag i form af et Z.",
+    "To små hule firkanter sidder ved siden af.",
+    "Mærket er mørkt lilla og ottekantet med magentafarvet kant."
+  ],
+  "Diabolical": [
+    "En skarpt rød firkantet ring med en lille firkant i midten.",
+    "To lodrette streger rejser sig fra toppen, forbundet ved foden.",
+    "Mærket er mørkt rødbrunt og ottekantet."
+  ],
+  "Draculian": [
+    "En skarpt rød rune: en kasse uden låg foroven med en zigzag indeni.",
+    "Tre streger rejser sig over den, og to korte streger hænger under.",
+    "Mærket er mørkt rødbrunt og ottekantet."
+  ],
+  "Ecofriendly": [
+    "En lysegrøn spiral over en bred buet bue.",
+    "Rækker af korte lodrette grønne streger fylder pladsen nedenunder.",
+    "Mærket er olivengrønt og ottekantet."
+  ],
+  "Eldritch": [
+    "Uregelmæssige skarpt blå klatter spredt fra øverst til venstre til nederst til højre.",
+    "Deres kanter er pjaltede.",
+    "Mærket er mørkt marineblåt og ottekantet."
+  ],
+  "Electric": [
+    "En takket, forgrenet skarpt blå stribe, der løber fra top til bund.",
+    "Små gnister er spredt rundt om den.",
+    "Mærket er mørkt marineblåt og ottekantet."
+  ],
+  "Elevated": [
+    "En lyseblå figur, der rejser sig fra en flad buet fod til to høje krøllede spidser.",
+    "Korte flade streger stikker ud på hver side.",
+    "Mærket er mørkt skifergråt og ottekantet."
+  ],
+  "Elven": [
+    "En lysegrøn spids bue på to høje ben.",
+    "Små bladagtige knuder sidder i de øverste hjørner.",
+    "Mærket er olivengrønt og ottekantet."
+  ],
+  "EmptyPerk": [
+    "Et svagt blågråt spørgsmålstegn.",
+    "Det sidder på et næsten sort ottekantet mærke med grå kant."
+  ],
+  "Entrepreneur": [
+    "En lyseblå ottekantet mønt med tyk kant.",
+    "Et skråt kryds er på dens flade.",
+    "Mærket er mørkt skifergråt og ottekantet."
+  ],
+  "Exiler": [
+    "Skarpt pink firkanter sat op som et X med en lille hul ring i midten.",
+    "Mærket er mørkt lilla og ottekantet med magentafarvet kant."
+  ],
+  "Expander": [
+    "En pink rund figur med et mørkt nøglehul i midten, inde i en ottekantet ramme.",
+    "Små pile peger mod venstre og højre, og bittesmå ruder omgiver den.",
+    "Mærket er mørkt blommefarvet og ottekantet."
+  ],
+  "Expansionism": [
+    "Et lyseblåt flag på en tynd stang, og flaget peger mod højre.",
+    "Stangen står på en kort flad fod.",
+    "Mærket er mørkt skifergråt og ottekantet."
+  ],
+  "Explosive": [
+    "En skarpt rød rund gryde med en hul firkant i midten og et låg over.",
+    "Tre små hule firkanter sidder i en bue over toppen.",
+    "Mærket er mørkt rødbrunt og ottekantet."
+  ],
+  "Farsighted": [
+    "En cyanfarvet krum figur til venstre og en buet bue med korte streger henover til højre.",
+    "Begge står på to flade streger.",
+    "Mærket er meget mørkt blågrønt og ottekantet."
+  ],
+  "Fixer": [
+    "En orange og gul figur af skrå ribber.",
+    "Øverst deler den sig i to afrundede spidser og nederst i to korte fødder.",
+    "Mærket er mørkt guldfarvet og ottekantet."
+  ],
+  "Fortifier": [
+    "Et lyseblåt slotstårn med takket top.",
+    "To små mørke vinduer sidder på forsiden, og en buet dør åbner sig i bunden.",
+    "Mærket er mørkt skifergråt og ottekantet."
+  ],
+  "Gardener": [
+    "Mange små lysegrønne spirer spredt over hele fladen, tættest mod bunden.",
+    "Mærket er olivengrønt og ottekantet."
+  ],
+  "Goon": [
+    "Et orange og gult grinende ansigt med vrede skrå bryn.",
+    "En bred mund fuld af tænder strækker sig over den nederste halvdel.",
+    "Mærket er mørkt guldfarvet og ottekantet."
+  ],
+  "Healer": [
+    "Et lysegrønt træ med en firkantet, afrundet krone.",
+    "Den korte stamme deler sig i udbredte rødder nederst.",
+    "Mærket er olivengrønt og ottekantet."
+  ],
+  "Heir": [
+    "En orange og gul krone med en høj spids i midten.",
+    "En lille firkant og et øjeformet mærke sidder under den.",
+    "Mærket er mørkt guldfarvet og ottekantet."
+  ],
+  "Holy": [
+    "En lille lyseblå skikkelse med rundt hoved og udstrakte arme.",
+    "En ring med korte stråler rundt om rejser sig bag hovedet.",
+    "Mærket er mørkt skifergråt og ottekantet."
+  ],
+  "Horologist": [
+    "Et skarpt pink flueben i midten.",
+    "Små pink mærker danner en ring rundt om det.",
+    "Mærket er mørkt lilla og ottekantet med magentafarvet kant."
+  ],
+  "Hunter": [
+    "En række af fem korte lodrette grå stænger over tre lange flade streger.",
+    "Mærket er trækulsgråt og ottekantet, og symbolet er svagt."
+  ],
+  "Hurler": [
+    "Tre grå runde sten i forskellige størrelser.",
+    "En lille sidder øverst, en stor oval til højre og en mellemstor nederst til venstre.",
+    "Mærket er trækulsgråt og ottekantet."
+  ],
+  "Immigrant": [
+    "En lyseblå økse med et bredt buet hoved oppe til venstre.",
+    "Skaftet løber ned mod nederste højre hjørne.",
+    "Mærket er stålblåt og ottekantet med lyseblå kant."
+  ],
+  "Impervious": [
+    "Tre lodrette grå plader, den højeste til venstre og den korteste til højre.",
+    "De står i et L-formet hjørne.",
+    "Mærket er trækulsgråt og ottekantet."
+  ],
+  "Incendiary": [
+    "En grå flamme med nogle få spidse tipper, der rejser sig fra en rund bund.",
+    "Mærket er trækulsgråt og ottekantet, og symbolet er svagt."
+  ],
+  "Ingenious": [
+    "Fire lyseblå paneler med omrids i et to gange to-gitter.",
+    "Panelet øverst til venstre har et flueben, og panelet øverst til højre har et afskåret hjørne.",
+    "Mærket er mørkt skifergråt og ottekantet."
+  ],
+  "Innovator": [
+    "En lysebrun og kobberfarvet pære med en mørk glødetråd indeni.",
+    "En kort ribbet sokkel sidder under den, og buede streger indrammer siderne.",
+    "Mærket er mørkebrunt og ottekantet med kobberfarvet kant."
+  ],
+  "Invoker": [
+    "En takket skarpt magentafarvet figur brudt op i blokke, bredere nederst end øverst.",
+    "Mærket er mørkt lilla og ottekantet med magentafarvet kant."
+  ],
+  "Jurassic": [
+    "En pjaltet lyseblå figur af brudte vandrette bånd, bredere end den er høj.",
+    "Mærket er stålblåt og ottekantet med lyseblå kant."
+  ],
+  "Khan": [
+    "Det ser ud til at være et lyseblåt hestehoved, der vender mod venstre.",
+    "Ørerne peger op øverst, og halsen krummer nedad mod nederste højre hjørne.",
+    "Mærket er stålblåt og ottekantet med lyseblå kant."
+  ],
+  "Leader": [
+    "Et lyseblåt banner, der hænger fra en høj stang.",
+    "En mindre rund figur sidder nederst til højre ved stangen.",
+    "Mærket er stålblåt og ottekantet med lyseblå kant."
+  ],
+  "Leftist": [
+    "En pink kegle, der bliver bredere fra venstre mod højre og ender ved en høj lodret stang.",
+    "Små pink prikker omgiver den.",
+    "Mærket er mørkt blommefarvet og ottekantet."
+  ],
+  "Lucky": [
+    "En lyseblå kasse med omrids og en lille lås på forsiden.",
+    "En bredere blok sidder ovenpå, og en trekant, der peger nedad, hviler over den.",
+    "Mærket er mørkt skifergråt og ottekantet."
+  ],
+  "Lunatic": [
+    "Et pink rudeomrids med en rund figur i midten, mærket af en mørk kurve.",
+    "Bittesmå ruder sidder nær hjørnerne.",
+    "Mærket er mørkt blommefarvet og ottekantet."
+  ],
+  "Mad": [
+    "En lysebrun og kobberfarvet skabning, der sidder oprejst på en flad fod med hovedet bagover.",
+    "Korte streger strømmer fra hovedet mod højre.",
+    "Mærket er mørkebrunt og ottekantet med kobberfarvet kant."
+  ],
+  "Manipulative": [
+    "En skarpt magentafarvet buet figur med lange dryp, der hænger fra den nederste kant.",
+    "To mørke huller sidder nær venstre side.",
+    "Mærket er mørkt lilla og ottekantet med magentafarvet kant."
+  ],
+  "Martyr": [
+    "En skarpt rød figur formet som et T med et firkantet hoved over og en flad fod under.",
+    "Små røde prikker sidder ved siden af armene.",
+    "Mærket er mørkt rødbrunt og ottekantet."
+  ],
+  "Mauler": [
+    "En cyanfarvet rude af vandrette striber med et skarpt grønt bånd henover midten.",
+    "Mærket er meget mørkt blågrønt og ottekantet."
+  ],
+  "Moderate": [
+    "Det ser ud til at være en pink vægt med to skåle, og den hælder.",
+    "Dens stolpe står på en lav høj, og bjælken peger på skrå op mod højre.",
+    "En flad skål hænger under hver ende, og den venstre er lavest.",
+    "Mærket er mørkt blommefarvet og ottekantet."
+  ],
+  "MultiplayerAuthoritarian": [
+    "En bleg grågrøn rude oppe til venstre.",
+    "Nedenunder og til højre krydser to streger hinanden i en ret vinkel.",
+    "Mærket er mørkt grågrønt med fire runde flige."
+  ],
+  "MultiplayerExpander": [
+    "En bleg grågrøn rund figur med et mørkt nøglehul i midten, inde i en ottekantet ramme.",
+    "Mærket er mørkt grågrønt med fire runde flige."
+  ],
+  "MultiplayerHardy": [
+    "En bleg grågrøn kasse med et mørkt bånd henover midten og en hævet blok øverst.",
+    "Mærket er mørkt grågrønt med fire runde flige."
+  ],
+  "MultiplayerLeftist": [
+    "En bleg grågrøn kegle, der bliver bredere fra venstre mod højre og ender ved en høj lodret stang.",
+    "Mærket er mørkt grågrønt med fire runde flige."
+  ],
+  "MultiplayerModerate": [
+    "Det ser ud til at være en bleg grågrøn vægt med to skåle, og den hælder.",
+    "Dens stolpe står på en lav høj, og bjælken peger på skrå op mod højre.",
+    "En skål hænger under hver ende.",
+    "Mærket er mørkt grågrønt med fire runde flige."
+  ],
+  "MultiplayerVerticalist": [
+    "En bleg grågrøn rude delt på tværs af midten af et mellemrum.",
+    "Den øverste halvdel peger op, og den nederste halvdel peger ned.",
+    "Mærket er mørkt grågrønt med fire runde flige."
+  ],
+  "Mystic": [
+    "En skarpt blå hakke, der går på skrå fra nederst til venstre til øverst til højre.",
+    "Bølgede snirkler krøller sig rundt om hovedet.",
+    "Mærket er mørkt marineblåt og ottekantet."
+  ],
+  "Nationalist": [
+    "Et pink rektangel med et mørkt rudeomrids i midten og en lys prik inden i.",
+    "Små pink kors omgiver det.",
+    "Mærket er mørkt blommefarvet og ottekantet."
+  ],
+  "Nurturer": [
+    "En lyseblå rund figur med en prikket ring i midten.",
+    "Dryp hænger fra den nederste venstre kant.",
+    "Mærket er mørkt skifergråt og ottekantet."
+  ],
+  "Oligarch": [
+    "En stor orange skikkelse med armene højt løftet.",
+    "Seks små stregmænd står i to rækker under den.",
+    "Mærket er mørkt guldfarvet og ottekantet."
+  ],
+  "Opportunist": [
+    "Et lysebrunt og kobberfarvet ansigt indrammet af langt glat hår.",
+    "Det har mørke sammenknebne øjne og en lige mund.",
+    "Mærket er mørkebrunt og ottekantet med kobberfarvet kant."
+  ],
+  "Pagan": [
+    "En skarpt rød løftet hånd med fire spredte fingre.",
+    "En mørk sprække går over håndfladen, og en lille prik sidder til højre for den.",
+    "Mærket er mørkt rødbrunt og ottekantet."
+  ],
+  "Patron": [
+    "To orange hænder samlet om en rund mønt med et S.",
+    "Mærket er mørkt guldfarvet og ottekantet."
+  ],
+  "Peddler": [
+    "En rund orange og gul klode med mørke mærker henover.",
+    "Den står på en kort fod med en flad bund.",
+    "Mærket er mørkt guldfarvet og ottekantet."
+  ],
+  "Persistent": [
+    "En lyseblå firkantet løkke tegnet som én enkelt streg.",
+    "Den ender i en pilespids, der peger mod højre i nederste højre hjørne.",
+    "Mærket er mørkt skifergråt og ottekantet."
+  ],
+  "Physicist": [
+    "Et par skarpt magentafarvede beskyttelsesbriller med to firkantede glas.",
+    "En rem buer over toppen.",
+    "Mærket er mørkt lilla og ottekantet med magentafarvet kant."
+  ],
+  "Planner": [
+    "En orange mønt med omrids og et S.",
+    "Den hviler oven på to flade ovaler.",
+    "Mærket er mørkt guldfarvet og ottekantet."
+  ],
+  "Politician": [
+    "En lille lyseblå skikkelse med rundt hoved, der står bag en talerstol.",
+    "Talerstolen hviler på en bred flad fod.",
+    "Mærket er mørkt skifergråt og ottekantet."
+  ],
+  "Pollinator": [
+    "Tre små lysegrønne skikkelser med runde hoveder og korte ben.",
+    "Den nederst til venstre er den største.",
+    "Mærket er olivengrønt og ottekantet."
+  ],
+  "Prodigious": [
+    "En lyseblå lav skål på en flad fod.",
+    "Tynde lodrette striber rejser sig fra den.",
+    "Mærket er mørkt skifergråt og ottekantet."
+  ],
+  "Progressive": [
+    "Tre lysebrune og kobberfarvede trekanter stablet over hinanden, alle med spidsen opad.",
+    "Mærket er mørkebrunt og ottekantet med kobberfarvet kant."
+  ],
+  "Protector": [
+    "Et cyanfarvet skjold med to spidser langs den øverste kant.",
+    "Striber løber henover den nederste del.",
+    "Mærket er meget mørkt blågrønt og ottekantet."
+  ],
+  "Quick": [
+    "To lyseblå runde figurer, der går på skrå opad mod højre.",
+    "Hver efterlader korte striber til venstre.",
+    "Mærket er mørkt skifergråt og ottekantet."
+  ],
+  "Ranger": [
+    "En lille lysebrun og kobberfarvet skikkelse i en spids hætte, der står med benene fra hinanden.",
+    "Armene rækker ud og holder en lang stang på tværs af kroppen.",
+    "Mærket er mørkebrunt og ottekantet med kobberfarvet kant."
+  ],
+  "Rebellious": [
+    "To lyseblå buede klinger krydset som et X, med skafterne nederst.",
+    "Mærket er stålblåt og ottekantet med lyseblå kant."
+  ],
+  "Recruiter": [
+    "En cyanfarvet krum figur og en kort klinge mødes i et V.",
+    "Under dem sidder en lille fod af stænger.",
+    "Mærket er meget mørkt blågrønt og ottekantet."
+  ],
+  "Reptilian": [
+    "Et lyseblåt hoved, der vender mod venstre, med spids top og mørke øjenmærker.",
+    "Små pletter løber ned langs højre side.",
+    "Mærket er stålblåt og ottekantet med lyseblå kant."
+  ],
+  "Resilient": [
+    "Et lyseblåt bæger med takket rand.",
+    "Det står på en kort stilk og en bred fod.",
+    "Mærket er mørkt skifergråt og ottekantet."
+  ],
+  "Ruthless": [
+    "Takkede skarpt blå stykker spredt fra top til bund, brudt af mørke mellemrum.",
+    "Mærket er mørkt marineblåt og ottekantet."
+  ],
+  "Scavenger": [
+    "To lyseblå murstensblokke, den venstre er højest.",
+    "Ujævne lodrette pigge rejser sig langs toppen af dem.",
+    "Mærket er mørkt skifergråt og ottekantet."
+  ],
+  "Scholar": [
+    "En skarpt blå figur, bred og pjaltet foroven, der smalner ind til en lang spids forneden.",
+    "Mærket er mørkt marineblåt og ottekantet."
+  ],
+  "Scientific": [
+    "Det ser ud til at være en lysebrun og kobberfarvet mus, der vender mod højre, med to runde ører.",
+    "Kroppen strækker sig mod venstre og ender i en tynd hale.",
+    "Mærket er mørkebrunt og ottekantet med kobberfarvet kant."
+  ],
+  "Scrollmaster": [
+    "En skarpt blå udrullet skriftrulle med krøllede kanter.",
+    "Mørke skrifttegn dækker forsiden.",
+    "Mærket er mørkt marineblåt og ottekantet."
+  ],
+  "Seasoned": [
+    "To pink trekanter stablet over hinanden, hver med spidsen opad og hvilende på en flad stang.",
+    "Små ruder omgiver dem.",
+    "Mærket er mørkt blommefarvet og ottekantet."
+  ],
+  "Seer": [
+    "En skarpt blå klat, der går på skrå fra øverst til venstre til nederst til højre.",
+    "Tynde striber trækker efter fra den nederste kant.",
+    "Mærket er mørkt marineblåt og ottekantet."
+  ],
+  "Sentinel": [
+    "En cyanfarvet oval omgivet af tynde streger.",
+    "En pil, der peger mod højre, ligger inden i den.",
+    "Mærket er meget mørkt blågrønt og ottekantet."
+  ],
+  "Smuggler": [
+    "En orange og gul skikkelse i bredskygget hat og lang frakke.",
+    "Den står bag et lille skjold mærket med to T-figurer.",
+    "Mærket er mørkt guldfarvet og ottekantet."
+  ],
+  "Sorcerous": [
+    "Skarpt blå buede streger, der hvirvler i en ring.",
+    "En spids figur sidder øverst i midten.",
+    "Mærket er mørkt marineblåt og ottekantet."
+  ],
+  "Spreader": [
+    "Uregelmæssige lysegrønne lodrette striber og pletter.",
+    "En række små prikker løber langs bunden.",
+    "Mærket er olivengrønt og ottekantet."
+  ],
+  "Stubborn": [
+    "Tre cyanfarvede prikker i en trekant til venstre.",
+    "Et firkantet tal 3 står til højre for dem.",
+    "Mærket er meget mørkt blågrønt og ottekantet."
+  ],
+  "Sturdy": [
+    "En mur af grå mursten i forskudte rækker.",
+    "Mærket er trækulsgråt og ottekantet, og symbolet er svagt."
+  ],
+  "Summoner": [
+    "En skarpt rød firkantet ramme med to små hule firkanter indeni.",
+    "Dryp løber ned fra den nederste kant.",
+    "Mærket er mørkt rødbrunt og ottekantet."
+  ],
+  "Swift": [
+    "En lyseblå rund figur i midten med en mørk krog indeni.",
+    "Brudte buede buer cirkler rundt om den.",
+    "Mærket er mørkt skifergråt og ottekantet."
+  ],
+  "Tactician": [
+    "Grå ringe omkring en lille spiral i midten.",
+    "De ydre ringe er brudt op i buer.",
+    "Mærket er trækulsgråt og ottekantet, og symbolet er svagt."
+  ],
+  "Tamer": [
+    "Lysegrønne klatter spredt rundt om en lille ring i midten.",
+    "Deres kanter er pjaltede.",
+    "Mærket er olivengrønt og ottekantet."
+  ],
+  "Tenacious": [
+    "Lysegrønne kantede figurer i to rækker.",
+    "Et lille bægerformet mærke sidder oppe til venstre.",
+    "Mærket er olivengrønt og ottekantet."
+  ],
+  "Thorough": [
+    "Det ser ud til at være en lyseblå hammer, der hælder.",
+    "Hovedet går hen over toppen fra øverst til venstre mod højre, og skaftet går på skrå ned mod nederste venstre hjørne.",
+    "Mærket er mørkt skifergråt og ottekantet."
+  ],
+  "Toxic": [
+    "En lysegrøn frø set forfra, med en rund krop dækket af mørke pletter.",
+    "To store ringformede øjne buler ud fra toppen af hovedet.",
+    "Mærket er olivengrønt og ottekantet."
+  ],
+  "Trashy": [
+    "En klumpet lysebrun og kobberfarvet bunke med nogle få mørke pletter.",
+    "Små prikker er spredt rundt om den.",
+    "Mærket er mørkebrunt og ottekantet med kobberfarvet kant."
+  ],
+  "Tycoon": [
+    "Det ser ud til at være en rig mands ansigt: en skrå gul hat på en bred skygge, et firkantet monokel under den og et krøllet orange overskæg.",
+    "En tynd stok står til højre for det.",
+    "Mærket er mørkt guldfarvet og ottekantet."
+  ],
+  "Vain": [
+    "En bleg grågrøn oval ramme med et ansigt med mørke øjne og åben mund.",
+    "Små prikkede ruder omgiver den.",
+    "Mærket er mørkt grågrønt med fire runde flige."
+  ],
+  "Valiant": [
+    "Det ser ud til at være en cyanfarvet støvle, der står oprejst, med tåen mod venstre.",
+    "Korte vandrette streger trækker ud til højre for den og under den.",
+    "Mærket er meget mørkt blågrønt og ottekantet."
+  ],
+  "Verticalist": [
+    "En pink rude delt på tværs af midten af et mellemrum.",
+    "Den øverste halvdel peger op og den nederste halvdel peger ned, og små prikker omgiver den.",
+    "Mærket er mørkt blommefarvet og ottekantet."
+  ],
+  "Vigilant": [
+    "Et stort blegt grågrønt rundt skjold med omrids af mørkere prikker.",
+    "Små prikkede ruder sidder rundt om det.",
+    "Mærket er mørkt grågrønt med fire runde flige."
+  ],
+  "Warden": [
+    "Et gråt tårn med takket top, der står på en bred flad fod.",
+    "Mærket er trækulsgråt og ottekantet, og symbolet er svagt."
+  ],
+  "Wise": [
+    "En rund skarpt magentafarvet figur med en buet top.",
+    "Små firkantede huller er skåret ind i den, to nær toppen og to under.",
+    "Mærket er mørkt lilla og ottekantet med magentafarvet kant."
+  ],
+  "Wrathful": [
+    "En lyseblå fugl med begge vinger højt løftet.",
+    "Den står på en kort flad fod.",
+    "Mærket er mørkt skifergråt og ottekantet."
+  ]
+}

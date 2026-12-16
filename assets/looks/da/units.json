@@ -1,0 +1,789 @@
+{
+  "Archer 1": [
+    "En lille bueskytte, der står til venstre og vender mod højre, med en lille bue holdt frem foran sig.",
+    "Hovedet er almindeligt og mellemtonet, uden ansigt, over en bredere krop.",
+    "En lille knop stikker ud øverst til venstre ved siden af hovedet, sandsynligvis albuen på trækkeren eller et kogger.",
+    "To mørke ben står på blege fødder.",
+    "Buen er en kort kurve, der buler ud mod højre, med spidserne bøjet tilbage mod bueskytten.",
+    "En pil ligger på tværs over midten og peger mod højre."
+  ],
+  "Archer 2": [
+    "En lille bueskytte, der står til venstre og vender mod højre, med en bue holdt frem foran sig.",
+    "En meget bleg spids sidder oven på hovedet, sandsynligvis en hue.",
+    "En mørk plet sidder foran på ansigtet, og en lille knop stikker ud til venstre på hovedet, sandsynligvis albuen på trækkeren eller et kogger.",
+    "Under hovedet står en bredere krop på to mørke ben med blege fødder.",
+    "Buen er en kurve, der buler ud mod højre, med lyse spidser foroven og forneden.",
+    "En pil ligger på tværs over midten og peger mod højre."
+  ],
+  "Archer 3": [
+    "En lille bueskytte, der står til venstre og vender mod højre, med en høj bue holdt frem foran sig.",
+    "Tre meget blege firkanter danner en spids top over hovedet, sandsynligvis en hætte eller en hue.",
+    "En mørk plet sidder foran på ansigtet, og en lille knop stikker ud til venstre på hovedet.",
+    "Under hovedet står en bredere krop på to mørke ben med blege fødder.",
+    "Buen er højere end bueskytten og buler ud mod højre.",
+    "En pil ligger på tværs over midten, og dens meget bleg spids sidder ved buen."
+  ],
+  "Ballista 1": [
+    "En lille krigsmaskine på et stativ, set fra siden, sandsynligvis en stor, monteret armbrøst.",
+    "Hoveddelen er en lang bleg bjælke, der skråner ned fra øverste venstre hjørne til højre kant, med en mørk underside.",
+    "En mørk hætte dækker bjælkens øverste venstre ende, og et kort blegt stykke stikker ud under den.",
+    "En tyk mørk stolpe står oprejst nær højre ende.",
+    "Under midten fører et blegt ben ned til en mørk fod."
+  ],
+  "Ballista 2": [
+    "En lille krigsmaskine på et stativ, set fra siden, sandsynligvis en stor, monteret armbrøst.",
+    "Hoveddelen er en lang bleg bjælke, der skråner ned fra øverste venstre hjørne til højre kant, med en mørk underside.",
+    "En mørk hætte dækker den øverste venstre ende, og et kort blegt stykke stikker ud under den.",
+    "En høj mørk stolpe rejser sig i maskinens fulde højde yderst til højre.",
+    "Under midten fører et blegt ben ned til en meget mørk fod."
+  ],
+  "Ballista 3": [
+    "En tung krigsmaskine på et stativ, set fra siden, sandsynligvis en stor, monteret armbrøst.",
+    "Hoveddelen er en lang bleg bjælke, der skråner ned fra øverste venstre hjørne til højre kant.",
+    "Mørke kanter løber langs oversiden og undersiden og gør den tyk.",
+    "Et kort blegt stykke stikker ud nederst til venstre.",
+    "En høj mørk stolpe rejser sig i maskinens fulde højde yderst til højre.",
+    "Under midten fører et blegt ben ned til en lang, bred, meget mørk fod."
+  ],
+  "Boar Enemy 1": [
+    "Et kraftigt vildsvin i en mellemtone på fire korte ben, set fra siden og vendt mod højre.",
+    "Ryggen stiger i trin fra en lav bagdel til en høj skulder og et højt hoved.",
+    "Hovedet har et mørkt øje, og en bleg stødtand sidder forrest på tryn under det.",
+    "En kort hale rager op fra bagdelen øverst til venstre.",
+    "Maven er et blegt bånd langs bunden af kroppen.",
+    "De fire ben er blege foroven og skygget ved fødderne, og de står spredt midt i et skridt."
+  ],
+  "Boar Enemy 2": [
+    "Et langt, lavt vildsvin i en mellemtone på fire korte ben, set fra siden og vendt mod højre.",
+    "Ryggen stiger i trin fra bagdelen til et højt hoved, med en lysere kam langs toppen.",
+    "Hovedet har et mørkt øje og et blegt bånd ned langs forsiden af ansigtet.",
+    "To korte blege stødtænder stikker ud fra trynet, en høj og en lav.",
+    "En tynd hale skråner op fra bagdelen øverst til venstre.",
+    "Maven er et blegt bånd, og benene er blege foroven og skyggede ved fødderne, spredt midt i et skridt."
+  ],
+  "Boar Enemy 3": [
+    "Et langt, lavt vildsvin i en mellemtone på fire korte ben, set fra siden og vendt mod højre.",
+    "To blege pigge står oven på hovedet, og en tredje bleg pig rejser sig over midten af ryggen.",
+    "Ryggen stiger i trin fra bagdelen til hovedet.",
+    "Hovedet har et mørkt øje og et blegt bånd ned langs forsiden af ansigtet.",
+    "To lange blege stødtænder peger fremad fra trynet, en høj og en lav.",
+    "En tynd hale skråner op fra bagdelen, og de fire ben er blege med skyggede fødder."
+  ],
+  "Bomber 1": [
+    "En smal, meget mørk skikkelse, der står oprejst med armene strakt lige ud til siderne.",
+    "Hovedet løber op i en spids hætte, med et trin ud til højre under spidsen.",
+    "Kroppen er en høj, mørk søjle.",
+    "Fra den højre hånd stiger en bleg krølle op og ud mod højre, sandsynligvis røg.",
+    "To korte mørke ben står på blege fødder."
+  ],
+  "Bomber 2": [
+    "En smal, meget mørk skikkelse, der står oprejst med armene strakt lige ud til siderne.",
+    "Hovedet løber op i en spids hætte, med et trin ud til højre under spidsen, og en lille mørk firkant hænger i luften øverst til højre.",
+    "Kroppen er en høj, mørk søjle.",
+    "Ved hver hånd stiger en bleg, krogformet krølle op og væk fra kroppen, sandsynligvis røg.",
+    "To korte mørke ben står på blege fødder."
+  ],
+  "Bomber 3": [
+    "En smal, meget mørk skikkelse, der står oprejst med armene strakt lige ud til siderne.",
+    "Hovedet har en lille spids foroven, og brede mørke skuldre breder sig ud under det.",
+    "Kroppen er en høj, mørk søjle.",
+    "Ved hver hånd stiger en bleg, krogformet krølle op og væk fra kroppen, sandsynligvis røg.",
+    "En lille bleg firkant hænger i luften over hver krølle.",
+    "To korte mørke ben står på blege fødder."
+  ],
+  "Defender 1": [
+    "En lav, bred ridder set forfra, der holder et højt mørkt skjold i hver side.",
+    "Hjelmen er mørk, med et ternet ansigt i lys og mellemtone indeni og et mørkt hagestykke nedenunder.",
+    "Lyse arme rækker ud ved skuldrene over skjoldenes top.",
+    "Kroppen er lys, med et skygget bryst.",
+    "To korte mørke ben står nedenunder.",
+    "Skjoldet til venstre hviler mod kroppen, og skjoldet til højre står lidt for sig selv."
+  ],
+  "Defender 2": [
+    "En lav, bred ridder set forfra, der holder et mørkt skjold i hver side.",
+    "Hjelmen har mørke sider, et ternet ansigt i lys og mellemtone og et mørkt hagestykke under ansigtet.",
+    "Lyse arme rækker ud ved skuldrene over skjoldenes top.",
+    "Kroppen er lys, med et skygget bryst og et meget mørkt bælte over taljen.",
+    "To korte mørke ben står nedenunder.",
+    "Skjoldet til højre er bredere end skjoldet til venstre."
+  ],
+  "Defender 3": [
+    "En lav, bred ridder set forfra, der holder et højt, meget mørkt skjold i hver side.",
+    "Hjelmen har meget mørke sider, et ternet ansigt og et meget mørkt hagestykke under ansigtet.",
+    "Lyse arme rækker ud ved skuldrene over skjoldenes top.",
+    "Kroppen er lys, med et skygget bryst.",
+    "Et bredt, meget mørkt bælte går over taljen og støder til skjoldet til venstre.",
+    "To korte mørke ben står nedenunder, og begge skjolde når ned til jorden."
+  ],
+  "Demon 1": [
+    "En meget mørk dæmon set forfra, der står oprejst med brede vinger bredt ud til begge sider.",
+    "To lige mørke horn rejser sig fra toppen af hovedet, med et lyst bånd imellem.",
+    "Kroppen er en smal mørk søjle ned gennem midten.",
+    "Hver vinge stiger i trin op til en løftet spids foroven og har en meget mørk kant, med skyggede og lyse felter indeni.",
+    "To tynde mørke ben står nedenunder, med et par små blege pletter ved siden af benet til venstre."
+  ],
+  "Dragon 1": [
+    "En drage under flugt, hvis krop skråner fra øverste venstre hjørne ned mod nederste højre.",
+    "En lang hals fører til det lille hoved nederst til højre, som har et mørkt øje og en tynd lys pig, der rejser sig bag det.",
+    "To store vinger i en mellemtone breder sig ud, en der stiger mod øverste højre hjørne og en der rækker ud mod venstre.",
+    "En meget mørk krog sidder forrest på den øverste vinge.",
+    "Et tyndt ben hænger under kroppen.",
+    "Den mørke hale trækker sig væk mod øverste venstre hjørne, med en række korte pigge langs oversiden."
+  ],
+  "Dwarf 1": [
+    "En lav, bred dværg set forfra, der står med armene ud til siderne.",
+    "Hjelmen har et horn, der bukker opad på hver side, og et lyst næsestykke midt imellem to mørke øjne.",
+    "Et kort skæg i en mellemtone løber ud i en spids på brystet.",
+    "Kroppen er meget mørk, med skyggede stropper over skuldrene og mørke skulderstykker oven på dem.",
+    "Skyggede arme ender i lyse hænder.",
+    "Den højre hånd holder en meget mørk hammer, hvis skaft er vandret og hvis hoved står oprejst.",
+    "To skyggede ben står nedenunder."
+  ],
+  "Dwarf 2": [
+    "En lav, bred dværg set forfra, der står med armene ud til siderne.",
+    "Hjelmen har et horn, der bukker opad på hver side, og et lyst næsestykke midt imellem to mørke øjne.",
+    "Et bredt skæg i en mellemtone dækker det meste af brystet og løber ud i en spids nær taljen.",
+    "Kroppen er meget mørk, med skyggede stropper og store mørke skulderstykker.",
+    "Skyggede arme ender i lyse hænder.",
+    "Den højre hånd holder en meget mørk hammer, hvis skaft er vandret og hvis hoved står oprejst.",
+    "To skyggede ben står nedenunder."
+  ],
+  "Dwarf 3": [
+    "En lav, bred dværg set forfra, der står med armene ud til siderne.",
+    "Hjelmen har et højt horn, der rejser sig på hver side, og en lys kam foroven.",
+    "Et lyst næsestykke løber ned midt imellem to mørke øjne.",
+    "Et stort skæg i en mellemtone dækker hele brystet og når ned til taljen.",
+    "Kroppen er meget mørk, med skyggede stropper og store mørke skulderstykker, der ender i små lysere spidser.",
+    "Skyggede arme ender i lyse hænder, og den højre hånd holder en høj, meget mørk hammer.",
+    "To skyggede ben står nedenunder."
+  ],
+  "Elf 1": [
+    "En høj, tynd bueskytte i mellemtoner og lyse toner, der står oprejst og holder en høj mørk bue til højre.",
+    "Hovedet er langt og smalt og løber op i en enkelt spids foroven, sandsynligvis en hætte.",
+    "Et kort mørkt stykke hænger ved kroppens venstre side, sandsynligvis et kogger.",
+    "To tynde ben står fra hinanden under kroppen.",
+    "En pil går fra brystet på tværs over til buen.",
+    "Buen når bueskyttens fulde højde, og dens mørke spidser bukker tilbage mod ham foroven og forneden."
+  ],
+  "Elf 2": [
+    "En høj, tynd bueskytte i mellemtoner og lyse toner, der står oprejst og holder en høj mørk bue til højre.",
+    "Hovedet er langt og smalt og løber op i en enkelt spids foroven, sandsynligvis en hætte.",
+    "Skuldrene breder sig ud til begge sider under hovedet, og et kort mørkt stykke hænger ved kroppens venstre side, sandsynligvis et kogger.",
+    "To tynde ben står fra hinanden under kroppen.",
+    "En pil går fra brystet på tværs over til buen.",
+    "Buen er mørk, med lysere spidser, der bukker tilbage mod bueskytten."
+  ],
+  "Elf 3": [
+    "En høj, tynd bueskytte i lyse og mørke toner, der står oprejst og holder en høj stribet bue til højre.",
+    "Hovedet er langt, smalt og meget bleg og løber op i en enkelt spids foroven, sandsynligvis en hætte.",
+    "Et mørkt stykke bøjer sig omkring kroppens nederste venstre side, sandsynligvis et kogger, og mørke streger går på tværs over brystet.",
+    "To mørke ben står fra hinanden under kroppen.",
+    "En pil går fra brystet på tværs over til buen.",
+    "Buen har mørke og lysere striber langs hele længden, med lysere spidser, der bukker tilbage mod bueskytten."
+  ],
+  "Executioner 1": [
+    "En skikkelse med hætte set forfra, der holder et langt, meget mørkt våben vandret over taljen.",
+    "Hætten er høj og lys, med en meget bleg stribe tværs over den nederste del, hvor ansigtet er synligt.",
+    "Under den er brystet mørkt, og lyse arme breder sig ud fra skuldrene.",
+    "Armen til venstre hænger ned langs siden.",
+    "Våbnet er en lang, tung stang, der rækker ud mod højre, sandsynligvis en klinge, med et kort skaft under den venstre ende.",
+    "To mørke ben ender i lyse fødder, og benet til højre er kortere."
+  ],
+  "Executioner 2": [
+    "En skikkelse med hætte set forfra, der holder et langt, meget mørkt våben vandret over taljen.",
+    "Hætten er høj og lys, med en meget bleg stribe tværs over den nederste del, hvor ansigtet er synligt.",
+    "Under den er brystet mørkt, med lyse arme og mørke skulderbeskyttere i hver ende.",
+    "Armen til venstre hænger mørk ned langs siden.",
+    "Våbnet er en meget lang, tung stang, der rækker langt ud mod højre, sandsynligvis en klinge, med et kort skaft under den venstre ende.",
+    "To lange mørke ben står fra hinanden nedenunder."
+  ],
+  "Executioner 3": [
+    "En skikkelse med hætte set forfra, der holder et langt, meget mørkt våben vandret over brystet.",
+    "Den høje, lyse hætte bliver bredere nederst, med en meget bleg stribe tværs over, hvor ansigtet er synligt.",
+    "Under den er brystet mørkt, med mørke skulderbeskyttere, der stikker ud til begge sider.",
+    "Våbnet er en lang stang, der rækker langt ud mod højre, hvor enden bukker lige op, sandsynligvis hovedet på en økse.",
+    "Et kort skaft hænger under den venstre ende ved siden af en lys hånd.",
+    "To mørke ben står fra hinanden nedenunder, og benet til venstre er længere."
+  ],
+  "Frog 1": [
+    "En lille, lav frø set forfra, bredere end den er høj.",
+    "Kroppen er en bred, mørk firkant i midten.",
+    "To små blege øjne stikker op fra toppen af kroppen, et nær hvert hjørne, med en åbning imellem.",
+    "Et mellemtonet ben løber ned langs hver side, fra midten af kroppen og ned under den.",
+    "Rummet under kroppen, mellem benene, er åbent."
+  ],
+  "Garrison 1": [
+    "En lille, kraftig skikkelse, der vender fremad under en bred, rundet hjelm.",
+    "Den lyse hjelm dækker figurens øverste halvdel og er bredest ved kanten.",
+    "To blege firkanter sidder langs kanten med en mørkere firkant imellem, og et smalt ansigt ses nedenunder.",
+    "En bleg stang går på skrå over kroppen, fra brystets nederste venstre side op forbi højre skulder, hvor den stikker ud mod højre.",
+    "Kroppen er mellemtonet, med en lille hånd i hver side og to blege fødder nedenunder."
+  ],
+  "Ghost 1": [
+    "Et lille, meget blegt spøgelse, højere end det er bredt, med en rundet top.",
+    "To mørkere firkantede øjne sidder side om side nær toppen af hovedet.",
+    "Under dem løber kroppen lige ned og bliver så bredere nær bunden.",
+    "Den nederste kant er ujævn og brudt af huller i ujævne strimler, der hænger ned.",
+    "Kroppens højre side er svagt skygget.",
+    "Der ses hverken arme eller ben."
+  ],
+  "Gigafunghi 1": [
+    "En høj, mørk svampefigur i lag, der bliver bredere nedefter.",
+    "Øverst sidder en spids hat med to store lyse pletter, og dens spids krøller sig til en spiral øverst til højre.",
+    "Under hattens brede rand er et rundere lag med en lys plet i hver side.",
+    "Midten bliver smallere omkring en høj, meget mørk åbning med tynde lyse linjer langs kanten.",
+    "Under den udvider kroppen sig til en bred fod med lyse pletter.",
+    "Tynde mørke rødder krøller sig til spiraler på begge sider nederst, og korte rødder hænger ned."
+  ],
+  "Golem 1": [
+    "En bred, tung skikkelse, næsten kvadratisk, der vender fremad på to korte mørke ben.",
+    "Et lille firkantet mellemtonet hoved sidder øverst, med et mørkt bånd over panden og to skarpe øjne under det.",
+    "Brede mellemtonede skuldre breder sig ud fra begge sider af hovedet, hver med et mørkt hjørne for enden.",
+    "Brystet og maven er meget mørke.",
+    "Tykke mørke arme hænger ned langs kroppen til store, firkantede, mellemtonede næver i hofthøjde."
+  ],
+  "Golem 2": [
+    "En bred, tung skikkelse, bredere end den er høj, der vender fremad på to korte mørke ben.",
+    "Et lille firkantet mellemtonet hoved sidder øverst, med et mørkt bånd over panden og to skarpe øjne under det.",
+    "Brede skuldre breder sig ud fra begge sider af hovedet, hver med en lys spids, der stikker op og ud for enden.",
+    "Brystet og maven er meget mørke.",
+    "Tykke mørke arme hænger ned langs kroppen til store, firkantede, mellemtonede næver i hofthøjde."
+  ],
+  "Golem 3": [
+    "En bred, tung, næsten kvadratisk skikkelse, der vender fremad på to tynde mørke ben, sat langt fra hinanden.",
+    "Et lille firkantet mellemtonet hoved sidder øverst, med et mørkt bånd over panden og to skarpe øjne under det.",
+    "Brede skuldre breder sig ud fra begge sider af hovedet, hver dækket yderst af en stor, trinvis lys plet.",
+    "Brystet og maven er meget mørke.",
+    "Tykke mørke arme hænger ned til store, firkantede næver, hver med en lys stribe langs ydersiden."
+  ],
+  "Hound 1": [
+    "En lille, mørk hund, der står set fra siden og vender mod højre med hovedet højt løftet.",
+    "Et enkelt spidst øre rejser sig oven på hovedet, og et meget mørkt øje sidder under det.",
+    "Snuden stikker ud mod højre, med en lys plet under.",
+    "Kroppen er kort og vandret, og en kort hale rager op bagtil, til venstre.",
+    "Tre ben ses, mellemtonede med mørke fødder: to under den bageste halvdel og et under brystet."
+  ],
+  "Hound 2": [
+    "En lang, lav, mørk hund, der står set fra siden og vender mod højre.",
+    "Et højt spidst øre rejser sig bagest på hovedet, med et meget mørkt øje foran det.",
+    "En lys stribe løber på skrå ned over forsiden af hovedet til snuden, og en lys plet sidder under øjet.",
+    "Kroppen er lang og vandret, med en kort hale, der rager op bagtil, til venstre.",
+    "Fire tynde mellemtonede ben står under den, tre af dem med mørke fødder."
+  ],
+  "Hound 3": [
+    "En lang, lav, mørk hund, der står set fra siden og vender mod højre, med en mellemtonet stribe langs ryggen fra hale til nakke.",
+    "Hovedet er mest lyst, med et meget mørkt øje i midten og et mørkt øre, der rejser sig bag det.",
+    "En mellemtonet kant løber ned langs ørets bagside og ind på halsen, med en lys stribe ved siden af.",
+    "En kort mellemtonet hale rager op bagtil, til venstre.",
+    "Fire tynde ben står under kroppen, tre af dem med mørke fødder."
+  ],
+  "Imp 1": [
+    "En lille, meget mørk skabning med horn, der står oprejst og griber en høj mørk stang til højre.",
+    "Det firkantede hoved sidder øverst til venstre, med et kort horn, der rejser sig fra toppen.",
+    "En mørk arm løber lige hen under hovedet mod stangen.",
+    "Stangen rejser sig til toppen, med en kort krog, der stikker ud mod højre nær den øvre ende, sandsynligvis en høtyv eller et spyd.",
+    "Under armen er den nederste del af kroppen lys, med to korte mørke ben og en bred mørk fod langs bunden til venstre."
+  ],
+  "Imp 2": [
+    "En lille, meget mørk skabning med horn, der står oprejst og griber en høj mørk stang til højre.",
+    "Det firkantede hoved sidder øverst til venstre, med et højt lyst horn langs venstre side og et kort lyst horn øverst til højre.",
+    "En mørk arm løber lige hen under hovedet til stangen, som har en kort krog nær toppen, sandsynligvis en høtyv eller et spyd.",
+    "Under armen er den nederste del af kroppen lys, med to korte mørke ben og en bred mørk fod langs bunden til venstre."
+  ],
+  "Imp 3": [
+    "En lille, meget mørk skabning med horn, der står oprejst og griber en høj mørk stang til højre.",
+    "Tre høje lyse spidser rejser sig langs toppen.",
+    "De to første er horn, et langs venstre side af det firkantede hoved og et øverst til højre, og den tredje sidder øverst på stangen.",
+    "En mørk arm løber lige hen under hovedet til stangen, som har en kort krog nær toppen, sandsynligvis en høtyv eller et spyd.",
+    "Under armen er den nederste del af kroppen lys, med en bred mørk fod langs bunden til venstre."
+  ],
+  "Lab Rat 1": [
+    "Et lille, langt, lavt dyr i lys tone, der står set fra siden og vender mod højre.",
+    "Ryggen hæver sig i en svag pukkel i midten og skråner ned mod begge ender.",
+    "I højre ende har hovedet et meget mørkt øje, et lyst øre, der rejser sig over det, og en mørk snudespids.",
+    "En kort mørk halespids stikker ud yderst til venstre.",
+    "To korte mørke ben står under kroppen, et nær midten og et nær forenden."
+  ],
+  "Leech 1": [
+    "En tyk, benløs skabning med en lav, rund krop og en rund mund, der vender mod højre.",
+    "Kroppen er lys langs oversiden og mellemtonet nedenunder.",
+    "En meget mørk kant bøjer sig langs bagenden til venstre, og en mørk stribe løber langs undersiden.",
+    "I højre ende er munden et meget mørkt kryds med en bleg tand i hvert af de fire hjørner."
+  ],
+  "Leech 2": [
+    "En tyk, benløs skabning med en lang, lav, rund krop og en rund mund, der vender mod højre.",
+    "Kroppen er lys langs oversiden og mellemtonet nedenunder.",
+    "En meget mørk kant bøjer sig langs bagenden til venstre, og en mørk stribe løber langs undersiden.",
+    "I højre ende er munden et meget mørkt kryds, omkranset af otte blege tænder.",
+    "En tand sidder i hvert hjørne af krydset og en for enden af hver arm."
+  ],
+  "Leech 3": [
+    "En stor, tyk, benløs skabning med en lang, lav, rund krop og en bred, rund mund, der vender mod højre.",
+    "Kroppen er lys langs oversiden og mellemtonet nedenunder.",
+    "En meget mørk kant bøjer sig langs bagenden til venstre, og en mørk stribe løber langs undersiden.",
+    "I højre ende er munden en bred, meget mørk skive.",
+    "Blege tænder danner en ring langs kanten, og fire andre sidder i en firkant indeni, rundt om midten."
+  ],
+  "MeatTroll 1": [
+    "En kraftig skabning af råt rødt kød, der vender fremad, uden hals og uden tydeligt ansigt.",
+    "Hovedet er en rundet kuppel, der går direkte over i brede, skrånende skuldre.",
+    "Forsiden er plettet med lyserøde pletter og mørkerøde striber.",
+    "En tynd arm hænger ned fra hver skulder, holdt væk fra kroppen og endende i en mørkere spids.",
+    "Under skuldrene bliver kroppen smallere til en kort, tyk krop på to korte stumpede ben.",
+    "En lysere rød stribe løber ned langs ydersiden af hvert ben."
+  ],
+  "Mercenary 1": [
+    "En lille soldat, der vender fremad, med et firkantet skjold til venstre og en høj, meget mørk stang, der står oprejst til højre, sandsynligvis et spyd.",
+    "Hovedet har en mørk top, et mellemtonet ansigt og en meget mørk hage.",
+    "Brystet er lyst, med en mørk skulderbeskytter til venstre.",
+    "Armen til højre rækker ud og griber spyddet.",
+    "Skjoldet er mellemtonet med et mørkt midtpunkt og dækker den nederste del af kroppen til venstre.",
+    "To mørke ben ender i lyse fødder."
+  ],
+  "Mercenary 2": [
+    "En lille soldat, der vender fremad, med et firkantet skjold til venstre og en høj, meget mørk stang til højre, sandsynligvis et spyd.",
+    "Hovedet har et mellemtonet ansigt, med en mørk hjelm over toppen og højre side og en meget mørk hage.",
+    "En stor mørk skulderbeskytter dækker skulderen til venstre, og brystet er lyst.",
+    "Armen til højre griber spyddet, som rejser sig i soldatens fulde højde.",
+    "Skjoldet har et mørkt midtpunkt og et lyst hjørne forneden og dækker den nederste del af kroppen.",
+    "To mørke ben ender i mørke fødder."
+  ],
+  "Mercenary 3": [
+    "En lille, bred soldat, der vender fremad, med et firkantet skjold til venstre og en høj, meget mørk stang til højre, sandsynligvis et spyd.",
+    "En meget mørk hjelm dækker toppen og højre side af hovedet og efterlader et lille mellemtonet ansigt til venstre.",
+    "Brede mørke skulderbeskyttere breder sig ud mod venstre, og brystet er lyst.",
+    "Armen til højre griber spyddet, som rejser sig i soldatens fulde højde.",
+    "Skjoldet har et mørkt midtpunkt med lyse pletter rundt om.",
+    "To mørke ben ender i meget mørke fødder."
+  ],
+  "Mob 1": [
+    "Et lille menneske i lys tone, der står vendt fremad med begge arme holdt ud.",
+    "Fra toppen af hovedet og ned til brystet er den venstre halvdel mellemtonet og den højre halvdel lys.",
+    "Hånden til venstre holder en kort mørk pind oprejst.",
+    "Hånden til højre griber et højt mørkt redskab, hvis hoved er et mellemtonet stykke med en mørk spids, der peger mod øverste venstre hjørne.",
+    "Et blegt bælte går på skrå over den nederste del af kroppen, og to ben står fra hinanden nedenunder."
+  ],
+  "Mob 2": [
+    "Et lille menneske i lys tone, der står vendt fremad med begge arme holdt ud.",
+    "Mørkt hår eller en mørk hue dækker toppen af hovedet.",
+    "Under det er den venstre halvdel mellemtonet og den højre halvdel lys, ned til brystet.",
+    "Hånden til venstre holder en kort mørk pind oprejst.",
+    "Hånden til højre griber en høj mørk høtyv, der står oprejst, med to pigge foroven.",
+    "Et blegt bælte går på skrå over den nederste del af kroppen, og to ben står fra hinanden nedenunder."
+  ],
+  "Mob 3": [
+    "Et lille menneske i lys tone, der står vendt fremad og holder et højt redskab oprejst i hver hånd.",
+    "Mørkt hår eller en mørk hue dækker toppen af hovedet, og under det er den venstre halvdel mellemtonet og den højre halvdel lys.",
+    "Hånden til venstre griber en mørk stok med et mellemtonet stykke og en mørk spids øverst, der peger mod øverste venstre hjørne, sandsynligvis en hakke eller en økse.",
+    "Hånden til højre griber en høj mørk høtyv med to pigge.",
+    "Et blegt bælte går på skrå over den nederste del af kroppen, og to ben står fra hinanden nedenunder."
+  ],
+  "Ogre 1": [
+    "Et stort, tungt uhyre med en bred, meget mørk krop og et lille mellemtonet hoved, der vender fremad.",
+    "Hovedet har to mørke øjne, en lys næse imellem dem, en mørk mund under og en mørk plet foroven.",
+    "Et lille spidst øre stikker ud på hver side.",
+    "Mørke skuldre breder sig bredt, og korte, tykke arme stikker lige ud i brysthøjde, meget mørke oven på og mørke nedenunder.",
+    "Kroppen står på to tynde mørke ben yderst i hver side."
+  ],
+  "Ogre 2": [
+    "Et stort, højt uhyre med en bred, meget mørk krop og et lille mellemtonet hoved, der vender fremad.",
+    "Hovedet har to mørke øjne, en lang lys næse imellem dem, en mørk mund under og en mørk plet foroven.",
+    "Et lille spidst øre stikker ud på hver side.",
+    "Mørke skuldre breder sig bredt, og tykke arme stikker ud til siderne.",
+    "Hver arm er meget mørk foroven og mørk nedenunder, med en mellemtonet næve, der hænger for enden.",
+    "Kroppen står på to tynde mørke ben yderst i hver side."
+  ],
+  "Ogre 3": [
+    "Et stort, bredt uhyre med en bred, meget mørk krop og et mellemtonet hoved, der vender fremad.",
+    "Hovedet har to mørke øjne, en bred lys næse imellem dem, en mørk mund under og en bred kæbe.",
+    "Et lille spidst øre stikker ud på hver side.",
+    "Mørke skuldre breder sig bredt, hver med en lysere spids for enden.",
+    "Tykke arme stikker ud til siderne, meget mørke foroven og mørke nedenunder, hver med en stor mellemtonet næve.",
+    "Kroppen står på to tynde mørke ben yderst i hver side."
+  ],
+  "Orbiter 1": [
+    "En lille oprejst skikkelse med begge hænder løftet og en kort stang, der svæver i hver side.",
+    "Hovedet er en lille lys firkant med en mørk stribe ned gennem midten.",
+    "Under hovedet peger en meget mørk hånd opad i hver side, med en åbning imellem dem.",
+    "Kroppen under hænderne er meget mørk, med en lys ende i hver side og en lys nederste kant.",
+    "To firkantede mørke fødder står fra hinanden nedenunder, uden forbindelse til kroppen.",
+    "De to smalle mørke stænger svæver i højde med den nederste del af kroppen uden at røre den."
+  ],
+  "Orbiter 2": [
+    "En lille oprejst skikkelse med begge hænder løftet og en mørk stang, der svæver i hver side.",
+    "Hovedet er en lille lys firkant med en meget mørk stribe ned gennem midten.",
+    "Under hovedet peger en meget mørk hånd opad i hver side, med en åbning imellem dem.",
+    "Kroppen under hænderne er meget mørk, med en mørk ende i hver side og en mørk nederste kant.",
+    "To firkantede mørke fødder står fra hinanden nedenunder.",
+    "Stangen til venstre er kort, og stangen til højre når op til kroppens top."
+  ],
+  "Orbiter 3": [
+    "En lille oprejst skikkelse i mørke toner med begge hænder løftet og en stang, der svæver i hver side.",
+    "Hovedet er en meget mørk firkant med et lille mellemtonet hak øverst på midten.",
+    "Under hovedet peger en meget mørk hånd opad i hver side, med en åbning imellem dem.",
+    "Kroppen under hænderne er meget mørk, med mørke ender og en mørk nederste kant.",
+    "To firkantede fødder står fra hinanden nedenunder, mørke foroven og meget mørke nedenunder.",
+    "Stangen til venstre er kort, og den højere stang til højre har en meget mørk top."
+  ],
+  "Paladin 1": [
+    "En lille ridder i rustning, der vender mod højre bag et højt skjold.",
+    "Hovedet er almindeligt og lyst, uden ansigt.",
+    "En mørk skulderbeskytter dækker skulderen til venstre og trapper ned mod ryggen.",
+    "Kroppen er lys, med en mellemtonet kant til venstre.",
+    "Skjoldet dækker højre side, med en mellemtonet rand, en lys flade og et trin øverst til venstre.",
+    "Et langt mørkt sværd, holdt vandret, går på tværs over den nederste del af kroppen fra venstre kant til skjoldet.",
+    "Nedenunder står en lille fod og en bredere."
+  ],
+  "Paladin 2": [
+    "En lille ridder i rustning, der vender mod højre bag et højt skjold.",
+    "Hovedet er en mørk hjelm med en lys åbning nederst foran.",
+    "En mørk stribe løber fra hjelmen ned langs venstre side til taljen.",
+    "Kroppen er lys, med en mellemtonet venstre side.",
+    "Skjoldet dækker højre side, med en mellemtonet rand, en lys flade og et trin øverst til venstre.",
+    "Et langt mørkt sværd, holdt vandret, går på tværs over den nederste del af kroppen til skjoldet.",
+    "Nedenunder står en lille fod og en bredere."
+  ],
+  "Paladin 3": [
+    "En lille ridder i rustning, der vender mod højre bag et højt skjold.",
+    "Hovedet er en høj mørk hjelm med en meget mørk firkantet sprække nær forsiden.",
+    "En mørk stribe løber ned langs kroppens venstre side.",
+    "Kroppen er lys, med en mellemtonet venstre side.",
+    "Skjoldet dækker højre side, med en mellemtonet rand, en lys flade og et trin øverst til venstre.",
+    "Et langt mørkt sværd, holdt vandret, går på tværs over den nederste del af kroppen og stikker ud forbi bagsiden.",
+    "Nedenunder står en lille fod og en bredere."
+  ],
+  "Raptor 1": [
+    "Et lille krybdyr på to ben, der løber mod højre, med kroppen skrånende op fra hale til hoved.",
+    "Hovedet, øverst til højre, er langt og lavt, med et mørkt øje nær forenden.",
+    "En mørk stribe løber langs toppen af halsen og den øvre del af ryggen.",
+    "Kroppen er mellemtonet, med en lille lys arm, der rækker frem under halsen.",
+    "En lang hale bliver smallere ned mod venstre og er bleg i spidsen.",
+    "To tynde mørke ben stikker ud nedenunder, et bøjet bagud og et, der træder fremad."
+  ],
+  "Raptor 2": [
+    "Et lille krybdyr på to ben, der løber mod højre, med kroppen skrånende op fra hale til hoved.",
+    "En mørk kam af to blokke sidder øverst på hovedet, som har et mørkt øje nær forenden.",
+    "En bred mørk stribe løber langs toppen af halsen og ryggen.",
+    "Den mellemtonede krop har en lille lys arm under halsen og en mørk plet på brystet.",
+    "En lang hale bliver smallere ned mod venstre og er bleg i spidsen.",
+    "To lange, tynde mørke ben rækker bagud og træder fremad."
+  ],
+  "Raptor 3": [
+    "Et lille krybdyr på to ben, der løber mod højre, med kroppen skrånende op fra hale til hoved.",
+    "En mørk kam af to blokke sidder øverst på hovedet.",
+    "Snuden har en mørk spids og et mørkt øje, og den mørke underkæbe rummer en bleg blok.",
+    "Mørke striber går på skrå over halsen og ryggen.",
+    "En lys arm rækker frem under halsen.",
+    "En lang hale bliver smallere ned mod venstre og er bleg i spidsen.",
+    "To tykke ben, lyse foran og mørke bagved, rækker bagud og træder fremad."
+  ],
+  "Replicator 1": [
+    "En lille, firkantet skikkelse, der står oprejst med armene holdt ud til siderne.",
+    "Det firkantede hoved er ternet, med lyse hjørner, en mørk firkant midt på hver side og et lyst midtpunkt.",
+    "Kroppen har mørke og meget mørke lodrette striber, og de to yderste striber fortsætter ned som benene.",
+    "En kort, meget mørk arm stikker ud mod venstre.",
+    "Til højre rækker en meget mørk arm ud til en mørk hånd for enden.",
+    "De to mørke ben står fra hinanden."
+  ],
+  "Replicator 2": [
+    "En lille, firkantet skikkelse, der står oprejst med armene holdt ud til siderne.",
+    "Det firkantede hoved er ternet, med lyse hjørner, en mørk firkant midt på hver side og et lyst midtpunkt.",
+    "Den brede krop har mørke og meget mørke lodrette striber, og de to yderste striber fortsætter ned som benene.",
+    "En meget mørk arm, to firkanter høj, stikker ud mod venstre.",
+    "Til højre peger en kort mørk arm udad, med en mørk hånd, der hænger ned, hvor den møder kroppen."
+  ],
+  "Replicator 3": [
+    "En lille, firkantet skikkelse, der står oprejst.",
+    "Det firkantede hoved har lyse hjørner og et lyst midtpunkt, krydset af et mørkt plustegn.",
+    "Plustegnets arme stikker ud forbi hovedet, en firkant op og en firkant ud til hver side.",
+    "Den brede, høje krop har mørke og meget mørke lodrette striber, og de to yderste striber fortsætter ned som benene.",
+    "Til højre peger en kort mørk arm udad, med en mørk hånd, der hænger ned, hvor den møder kroppen."
+  ],
+  "Scapegoat 1": [
+    "Et lille firbenet dyr med en lang, lav krop, der går mod højre.",
+    "Hovedet rejser sig på en kort hals i højre ende, med et mørkt øje og en bleg plet nederst foran på ansigtet.",
+    "Et fladt horn løber lige bagud fra toppen af hovedet.",
+    "Ryggen er mellemtonet og maven bleg.",
+    "Bagbenet skråner ud bagtil, og et mellemste ben rækker ned, begge med mørke hove, og de to andre er mørke stumper."
+  ],
+  "Scapegoat 2": [
+    "Et lille firbenet dyr med en lang, lav krop, der går mod højre.",
+    "Hovedet rejser sig på en kort hals i højre ende, med et mørkt øje og en bleg plet nederst foran.",
+    "Et horn løber bagud fra hovedet og ender i en lille opadvendt spids.",
+    "Ryggen hæver sig i en lav pukkel, mellemtonet med lysere pletter, og maven er bleg.",
+    "Bagbenet skråner ud bagtil, og et mellemste ben rækker ned, begge med mørke hove, og de to andre er mørke stumper."
+  ],
+  "Scapegoat 3": [
+    "Et lille firbenet dyr med en lang, flad krop, der går mod højre.",
+    "Hovedet i højre ende har et mørkt øje og en bleg plet under det.",
+    "Et langt lyst horn løber bagud fra hovedet og vender opad yderst.",
+    "En lille bleg blok sidder lige foran og under hagen.",
+    "Ryggen er mellemtonet med lysere pletter, og maven er bleg.",
+    "Bagbenet skråner ud bagtil, og et mellemste ben rækker ned, begge med mørke hove, og de to andre er mørke stumper."
+  ],
+  "Shaman 1": [
+    "En lille skikkelse i kappe med en høj, spids hætte og den ene arm løftet mod højre.",
+    "Hætten er bleg, med en smal mørk åbning ned over forsiden og en mellemtonet plet på brystet under den.",
+    "Kappen er lys til højre og bleg til venstre, hvor den breder sig ud i trin til en bred kant forneden.",
+    "Et mørkt bånd går på tværs over den nederste del af kappen.",
+    "En mørk arm rækker ud fra højre side og bøjer opad."
+  ],
+  "Shaman 2": [
+    "En lille skikkelse i kappe med en høj, spids hætte og den ene arm løftet mod højre.",
+    "To små mørke firkanter svæver over hætten, en på hver side af spidsen.",
+    "Hætten er bleg, med en smal mørk åbning ned over forsiden og en mellemtonet plet på brystet.",
+    "Kappen er lys til højre og bleg til venstre, hvor den breder sig ud i trin til en lang kant forneden.",
+    "Et mørkt bånd går på tværs over den nederste del af kappen.",
+    "En mørk arm rækker ud fra højre side og bøjer opad."
+  ],
+  "Shaman 3": [
+    "En lille skikkelse i kappe med en høj, spids hætte og den ene arm løftet mod højre.",
+    "Et lille mørkt stykke formet som et L står på hver side af hættens spids uden at røre den, med foden vendt udad.",
+    "Hætten er bleg, med en smal mørk åbning ned over forsiden og en mellemtonet plet på brystet.",
+    "Kappen er lys til højre og bleg til venstre, hvor den løber ud i trin til en lang kant forneden.",
+    "Et mørkt bælte går på tværs over den nederste del af kappen.",
+    "En mørk arm rækker ud fra højre side og bøjer opad."
+  ],
+  "Skeleton 1": [
+    "Hvad der ligner et lille skelet, der står vendt fremad, lavet af adskilte lyse og blege knogler med mellemrum imellem.",
+    "Kraniet er en bred lys stang øverst, med en bleg firkant under midten, sandsynligvis kæben.",
+    "Nedenunder sidder to lyse firkanter side om side som skuldre, med en enkelt firkant under mellemrummet til rygsøjlen.",
+    "En bred bleg stang går på tværs over midten, sandsynligvis hofterne.",
+    "Under den hænger en lys firkant i midten, med en lys hånd ude i hver side.",
+    "To blege fødder står fra hinanden nederst."
+  ],
+  "Slime 1": [
+    "En lav, almindelig slim med en rundet top og en flad underside, bredere end den er høj.",
+    "Den har hverken ansigt eller lemmer.",
+    "Kroppen er i én enkelt mellemtone og stiger i trin fra en bred midte til en smal top.",
+    "En lys kant løber ned langs øverste højre side.",
+    "De nederste hjørner er skåret af, så bunden er lidt smallere end midten."
+  ],
+  "SmallSlime 1": [
+    "En lille, almindelig slim med en kuppelformet top og en flad underside, bredere end den er høj.",
+    "Den har hverken ansigt eller lemmer.",
+    "Kroppen er i én enkelt mellemtone og bliver smallere i trin til en kort, smal top.",
+    "En lys kant løber ned langs øverste højre side.",
+    "De nederste hjørner er skåret af, så bunden er lidt smallere end midten."
+  ],
+  "Soldier 1": [
+    "En lille soldat, der står oprejst, med et langt våben ved siden af sig til højre, sandsynligvis et spyd.",
+    "Hovedet er almindeligt og mellemtonet, uden ansigt, oven på en bredere krop.",
+    "To mørke ben står på blege fødder.",
+    "Spyddet rører ikke soldaten.",
+    "Det står oprejst i den nederste ende og skråner så op mod højre, så toppen er i højde med toppen af hovedet."
+  ],
+  "Soldier 2": [
+    "En lille soldat, der står oprejst og vender mod højre, med et langt våben ved siden af sig til højre, sandsynligvis et spyd.",
+    "En bleg kam ligger over toppen af hovedet, mod bagsiden.",
+    "Hovedet er mellemtonet, med en mørk plet nederst foran.",
+    "En lys stribe går på tværs over overkroppen, sandsynligvis en arm.",
+    "To mørke ben står på blege fødder.",
+    "Spyddet står oprejst i den nederste ende og skråner så op mod højre, så toppen er i højde med hovedet."
+  ],
+  "Soldier 3": [
+    "En lille soldat, der står oprejst og vender mod højre, med et langt våben ved siden af sig til højre, sandsynligvis et spyd.",
+    "En bleg fjerbusk rejser sig fra toppen af hovedet og løber bagud mod øverste venstre hjørne i zigzag.",
+    "Hovedet er mellemtonet, med en mørk plet nederst foran.",
+    "En lys stribe går på tværs over overkroppen, sandsynligvis en arm.",
+    "To mørke ben står på blege fødder.",
+    "Spyddet står oprejst i den nederste ende og skråner så op mod højre, med en bleg kant langs den skrå del."
+  ],
+  "Thief 1": [
+    "En lille, sammenkrøben skikkelse med benene fra hinanden og det, der ligner to blege dolke, en i hver hånd.",
+    "Hovedet er almindeligt og lyst, øverst til højre, uden ansigt.",
+    "En mørk krop er krummet sammen bag og under hovedet.",
+    "Armen til venstre rækker ud mod venstre, og dens dolk peger lige op lidt over og forbi hånden.",
+    "Armen til højre strækker sig vandret ud, og dens dolk hænger lige ned fra hånden.",
+    "To tynde ben står fra hinanden nedenunder, med blege fødder."
+  ],
+  "Thief 2": [
+    "En lille, sammenkrøben skikkelse med benene fra hinanden og det, der ligner to blege dolke, en i hver hånd.",
+    "Hovedet sidder øverst til højre, lyst foroven, med en mørk maske, der dækker den nederste del af forsiden.",
+    "En mørk krop er krummet sammen bag og under hovedet.",
+    "Armen til venstre rækker ud mod venstre, og dens dolk peger lige op lidt over og forbi hånden.",
+    "Armen til højre strækker sig vandret ud, og dens dolk hænger lige ned fra hånden.",
+    "To tynde mørke ben står fra hinanden nedenunder, med blege fødder."
+  ],
+  "Thief 3": [
+    "En lille skikkelse, der står oprejst med benene fra hinanden og det, der ligner to blege dolke, en i hver hånd.",
+    "Hovedet har en mørk hue foroven, et lyst ansigt under den og en mørk maske over ansigtets nederste del.",
+    "En bleg rem går på skrå over det mørke bryst.",
+    "Armen til venstre rækker ud, og dens dolk peger lige op lidt over og forbi hånden.",
+    "Armen til højre strækker sig vandret ud, og dens dolk hænger lige ned fra hånden.",
+    "To lange mørke ben står fra hinanden nedenunder."
+  ],
+  "Trapper 1": [
+    "En lille skikkelse, der står set forfra, med hænderne holdt lavt ude og benene sat vidt fra hinanden.",
+    "En mørk spids hat sidder på hovedet, og dens spids rejser sig til venstre.",
+    "Under hatten er et lyst ansigt, lidt mere skygget i højre halvdel.",
+    "Et bredt mørkt bånd går på tværs over skuldrene.",
+    "Under det har den lyse krop en lys hånd i hver side, med et mellemrum imellem.",
+    "To mellemtonede ben står fra hinanden og rækker ned til bunden."
+  ],
+  "Trapper 2": [
+    "En lille skikkelse, der står set forfra, med hænderne holdt lavt ude og benene sat vidt fra hinanden.",
+    "En mørk spids hat sidder på hovedet, og dens spids rejser sig til venstre.",
+    "Hatten kommer ned over ansigtets venstre halvdel, og kun den mellemtonede højre halvdel er synlig.",
+    "Et bredt mørkt bånd går på tværs over skuldrene.",
+    "Under det har den lyse krop en mørk hånd i hver side, med et mellemrum imellem.",
+    "To mellemtonede ben ender i mørke støvler."
+  ],
+  "Trapper 3": [
+    "En lille skikkelse i dybe, mørke toner, der står set forfra, med hænderne holdt lavt ude og benene sat vidt fra hinanden.",
+    "En meget mørk spids hat sidder på hovedet, og dens spids rejser sig til venstre.",
+    "Under hatten er ansigtet mørkt i venstre halvdel og mellemtonet i højre.",
+    "Et bredt, meget mørkt bånd går på tværs over skuldrene.",
+    "Under det har den mørke krop en mørk hånd i hver side, med et mellemrum imellem.",
+    "To mellemtonede ben ender i mørke støvler."
+  ],
+  "Walls 1": [
+    "En opretstående, meget mørk rødbrun genstand, æggeformet med en spids top.",
+    "Nær toppen sidder en rundet varm grå plet med mørkere grå kanter.",
+    "Fra bunden af den plet løber en tynd mørkegrå stribe ned næsten til den nederste kant.",
+    "En bredere mørkegrå plet breder sig ved siden af striben til venstre, med to små lysere grå pletter langs venstre side.",
+    "Genstandens højre halvdel er ensartet mørk rødbrun."
+  ],
+  "Walls 2": [
+    "En opretstående, meget mørk rødbrun genstand, høj med lige sider og en rundet top og bund.",
+    "Nær toppen sidder et varmt gråt kors, hvis arme har mørkere grå kanter.",
+    "Ned langs venstre halvdel løber en række af tre mørkegrå trin, et under det andet.",
+    "Hvert trin falder fra sin øverste venstre del til sin nederste højre del.",
+    "Genstandens højre halvdel er ensartet mørk rødbrun."
+  ],
+  "Walls 3": [
+    "En opretstående, meget mørk rødbrun genstand, høj og smal med lige sider og en rundet top og bund.",
+    "Hen over toppen sidder en bred varm grå plet, med mørkegrå øvre hjørner og blege lyserødlige grå nedre hjørner.",
+    "To blege lyserødlige grå firkanter hænger fra dens nederste kant.",
+    "Ned langs venstre halvdel løber en række af tre forskudte par firkanter, en bleg lyserødlig grå og en mørkegrå, der trapper ned mod højre.",
+    "Genstandens højre halvdel er ensartet mørk rødbrun."
+  ],
+  "Warlock 1": [
+    "En lille skikkelse, der står set forfra og holder en høj mellemtonet stav til højre.",
+    "En lille mellemtonet hue sidder på hovedet, med et mørkt bånd under den.",
+    "Ansigtet har en mørk plet i venstre side og en mørk hage.",
+    "Den ene arm på den mellemtonede krop rækker ned til venstre.",
+    "Den anden strækker sig lige ud til staven, som står fra hovedets højde næsten ned til jorden.",
+    "Mørke ben skilles ad inde i en lys kant, der breder sig ud forneden."
+  ],
+  "Warlock 2": [
+    "En lille skikkelse, der står set forfra og holder en høj mellemtonet stav til højre.",
+    "Hatten har en bred flad top over en smallere del.",
+    "Under den er ansigtet mørkt.",
+    "Den ene arm på den mellemtonede krop rækker ned til venstre, og en lille klar firkant lyser ved dens hånd.",
+    "Den anden strækker sig lige ud til staven, som har en klar spids og rækker næsten ned til jorden.",
+    "Mørke ben skilles ad inde i en lys kant, der breder sig ud forneden."
+  ],
+  "Warlock 3": [
+    "En lille skikkelse, der står set forfra og holder en høj stav til højre.",
+    "En klar bleg bue buer sig over det mellemtonede hoved, og dens to sider kommer ned ved siden af det.",
+    "Ansigtet og hagen nedenunder er mørke.",
+    "Den ene arm på kroppen rækker ned til venstre og holder en lille klar gnist, tre blege firkanter sat i zigzag.",
+    "Den anden strækker sig lige ud til staven, som er klar i den øvre ende og mellemtonet nedenunder.",
+    "Mørke ben skilles ad inde i en lys kant forneden."
+  ],
+  "Warlord 1": [
+    "En rytter på et galoperende firbenet dyr, vendt mod højre.",
+    "Rytteren, mod bagsiden, har en flad, meget mørk hue på et mellemtonet hoved.",
+    "En arm rejser sig mod øverste venstre hjørne, og et mørkt ben hænger ned.",
+    "Dyrets mellemtonede krop er lang og vandret.",
+    "Dets hoved rejser sig øverst til højre, med mørke kanter foran og bagtil og et lyst øre foroven.",
+    "En bleg hale peger skråt ned mod nederste venstre hjørne.",
+    "Fire mørke ben spreder sig nedenunder."
+  ],
+  "Warlord 2": [
+    "En rytter på et galoperende firbenet dyr, vendt mod højre.",
+    "Rytteren, mod bagsiden, har en meget mørk spids hue på et mellemtonet hoved.",
+    "En meget mørk stribe løber fra ansigtet ned over brystet.",
+    "En arm rejser sig mod øverste venstre hjørne, og et mørkt ben hænger ned.",
+    "Dyrets krop er lang og vandret.",
+    "Dets hoved øverst til højre er mørkt, med et lyst øre og en mellemtonet mule.",
+    "En bleg hale peger skråt ned mod nederste venstre hjørne.",
+    "Fire mørke ben spreder sig nedenunder."
+  ],
+  "Warlord 3": [
+    "En rytter på et galoperende firbenet dyr, vendt mod højre.",
+    "Rytteren, mod bagsiden, bærer en meget mørk spids hue, der dækker hovedets venstre side og efterlader et lyst ansigt.",
+    "En meget mørk arm rækker op mod øverste venstre hjørne, og et mørkt ben hænger ned.",
+    "Dyrets krop er lang og vandret.",
+    "Dets hoved øverst til højre er mørkt, med et lyst øre og en mellemtonet mule.",
+    "En bleg hale peger skråt ned mod nederste venstre hjørne.",
+    "Fire mørke ben spreder sig nedenunder."
+  ],
+  "Warlord 4": [
+    "En rytter på et galoperende firbenet dyr, vendt mod højre.",
+    "Rytteren, mod bagsiden, bærer en meget mørk hjelm med en kort kam, hvis sider omslutter et lille lyst ansigt.",
+    "En meget mørk arm er bøjet, så underarmen peger lige op, og et mørkt ben hænger ned.",
+    "Dyrets krop er lang og vandret.",
+    "Dets hoved øverst til højre er mørkt, med en lys kant langs toppen og forsiden.",
+    "En bleg hale peger skråt ned mod nederste venstre hjørne.",
+    "Fire mørke ben spreder sig nedenunder."
+  ],
+  "Warper 1": [
+    "En tynd skikkelse, der står set forfra, med en mørk hat, brede mørke skuldre og en lang krop.",
+    "Hatten har en kort firkantet top og en bred rand.",
+    "Under den er et lyst ansigt, med et mørkt bånd tværs over hagen.",
+    "Brede mørke skuldre breder sig på begge sider af et mellemtonet bryst.",
+    "En kort mørk arm hænger under hver skulder, og en lille mørk hånd sidder længere ude i hver side.",
+    "En almindelig mellemtonet søjle løber fra brystet til bunden uden særskilte ben."
+  ],
+  "Warper 2": [
+    "En tynd skikkelse, der står set forfra, med en høj mørk hat, brede mørke skuldre og en lang krop.",
+    "Hatten har en høj firkantet top og en bred rand.",
+    "Under den er et lyst ansigt, med et mørkt bånd tværs over hagen.",
+    "Brede mørke skuldre breder sig på begge sider af et mellemtonet bryst.",
+    "En kort mørk arm hænger under hver skulder, og en lang mørk hånd hænger længere ude i hver side.",
+    "En almindelig mellemtonet søjle løber fra brystet til bunden uden særskilte ben."
+  ],
+  "Warper 3": [
+    "En tynd skikkelse, der står set forfra, med en meget høj mørk hat, brede mørke skuldre og en lang krop.",
+    "Hatten har en meget høj firkantet top og en bred rand.",
+    "Under den er et lyst ansigt, med et mørkt bånd tværs over hagen.",
+    "Skuldrene breder sig omkring et lille mellemtonet bryst, og et mørkt bånd går tværs over taljen.",
+    "En kort mørk arm hænger under hver skulder, og en lang mørk hånd hænger længere ude i hver side.",
+    "En almindelig mellemtonet søjle løber fra taljen til bunden."
+  ],
+  "WarperMinnion 1": [
+    "En lav, bred, mørk skabning set forfra, med tynde arme og to korte ben.",
+    "Kroppen trapper op på begge sider til en flad top.",
+    "Midt på kroppen sidder en lille firkant, ternet i lyse og mellemtoner.",
+    "Tynde arme skråner ned fra kroppens sider til en lille mørk hånd yderst i hver side.",
+    "En mørk stribe løber under den ternede firkant, og to korte mørke ben står fra hinanden nedenunder."
+  ],
+  "WarperMinnion 2": [
+    "En lille mørk skabning med en høj, firkantet krop og korte ben, set forfra.",
+    "En smal mørk stribe løber tværs over kroppens top.",
+    "Kroppens forside er en stor, ensartet lys firkant, med mørke sider.",
+    "En meget mørk arm stikker ud fra hver side nær kroppens bund, med en lille mørk hånd under og forbi den.",
+    "En mørk stribe løber under den lyse firkant, og to mørke ben står fra hinanden nedenunder."
+  ],
+  "WarperMinnion 3": [
+    "En lav, bred skabning set forfra, med arme og to korte ben.",
+    "Den mørke krop trapper op på begge sider til en smal flad top.",
+    "Kroppens midte er lys, krydset af en meget mørk knækket linje, der løber ned fra toppen og så drejer mod højre.",
+    "Mørke arme skråner ned på hver side til en lille mørk hånd yderst i hver side.",
+    "Under kroppen står to korte mørke ben fra hinanden."
+  ],
+  "Wizard 1": [
+    "En lille skikkelse i kappe under en stor, skæv hat, med en kort stav til højre.",
+    "Den mellemtonede hat bøjer over, med spidsen pegende mod øverste venstre hjørne og en anden kort spids, der står op til højre.",
+    "Dens rand rækker ud mod venstre.",
+    "Under randen sidder et mørkt ansigt, med et mellemtonet skæg nedenunder.",
+    "Den mørke kappe har mørke arme, der hænger i begge sider, og en bleg kant delt af mørke folder.",
+    "Over hånden til højre rejser sig en kort stang med en klar spids."
+  ],
+  "Wizard 2": [
+    "En lille skikkelse i kappe under en stor, skæv hat, med en lang stav til højre.",
+    "Den mellemtonede hat bøjer over, med spidsen pegende mod øverste venstre hjørne og en anden kort spids, der står op til højre.",
+    "Under randen er et bredt mørkt ansigt, med et mellemtonet skæg nedenunder.",
+    "Den mørke kappe har lysere skuldre, mørke arme, der hænger i begge sider, og en bleg kant delt af mørke folder.",
+    "Ved siden af hånden til højre står en lang stav med en klar spids, der rækker ned til jorden."
+  ],
+  "Wizard 3": [
+    "En lille skikkelse i kappe under en høj, skæv hat, med en lang stav til højre.",
+    "Den mellemtonede hat bøjer over i trin, med spidsen nået til øverste venstre hjørne og en anden spids, der står til højre.",
+    "Under randen er et bredt mørkt ansigt, med et mellemtonet skæg nedenunder.",
+    "Den mørke kappe har blege skuldre, mørke arme i begge sider og en bleg kant delt af mørke folder.",
+    "En lang stav står ved siden af hånden til højre, toppet af en bleg firetakket stjerne med et skarpt midtpunkt."
+  ]
+}
