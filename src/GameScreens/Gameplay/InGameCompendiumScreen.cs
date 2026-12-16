@@ -24,10 +24,10 @@ namespace NineKingsAccess.GameScreens.Gameplay
             if (panel == null || panel._faces == null) return;
             CompendiumGraph.Build(b, new CompendiumGraph.View
             {
-                Faces = panel._faces,
+                Faces = panel._faces.ToManaged(),
                 SelectedKing = () => panel._selectedKing,
                 KingTitle = panel._kingTitle,
-                Cards = panel.m_MiniCards,
+                Cards = panel.m_MiniCards.ToManaged(),
                 Preview = panel.PreviewMiniCard,
                 Popup = panel._largeCard.m_CardPopup,
                 Back = panel._backBtn,

@@ -58,6 +58,34 @@ namespace NineKingsAccess
             Apply();
         }
 
+#if IL2CPP
+        // IL2CPP: the game's build stripped Unity's binding-override methods (ApplyBindingOverride,
+        // RemoveAllBindingOverrides, ListEnabledActions), so the Input System's keyboard device is
+        // switched off instead. The game's actions then see no key, as with the overrides; the mod reads
+        // keys through Unity's legacy input, which the device does not feed. Mouse and gamepad stay.
+        private static Keyboard _keyboard;
+
+        private static void Apply()
+        {
+            var keyboard = Keyboard.current ?? _keyboard;
+            if (keyboard == null) return;
+            if (_keyboard != null && _keyboard.Pointer != keyboard.Pointer) Release(); // a new keyboard device
+            _keyboard = keyboard;
+            if (!keyboard.enabled)
+                return;
+            InputSystem.DisableDevice(keyboard);
+            Main.Log?.Log("FocusMode: disabled the game's keyboard device " + keyboard.name);
+        }
+
+        private static void Release()
+        {
+            var keyboard = _keyboard;
+            _keyboard = null;
+            if (keyboard == null || keyboard.enabled) return;
+            try { InputSystem.EnableDevice(keyboard); }
+            catch (Exception e) { Main.Log?.Error("FocusMode: could not enable the keyboard: " + e.Message); }
+        }
+#else
         private static void Apply()
         {
             CollectGameAssets();
@@ -129,6 +157,7 @@ namespace NineKingsAccess
             }
             return count;
         }
+#endif
     }
 
     // The game's "press any key" checks (end screens, quest completion, the intro) read Unity's legacy

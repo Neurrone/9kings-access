@@ -20,14 +20,14 @@ namespace NineKingsAccess.GameScreens.FrontEnd
 
         protected override MainMenuUI_UpdateAvailable Find() => GameUi.MainMenuSub<MainMenuUI_UpdateAvailable>();
 
-        protected override Button BackButton(MainMenuUI_UpdateAvailable panel) => panel.Q<Button>("ReallyWantToExit_NoBtn");
+        protected override Button BackButton(MainMenuUI_UpdateAvailable panel) => panel.Q("ReallyWantToExit_NoBtn").Get<Button>();
 
         public override string ScreenName
         {
             get
             {
                 var panel = Panel();
-                return panel != null ? GameUi.Text(panel.Q<TMPro.TMP_Text>("Title")) : null;
+                return panel != null ? GameUi.Text(panel.Q("Title").Get<TMPro.TMP_Text>()) : null;
             }
         }
 
@@ -35,10 +35,10 @@ namespace NineKingsAccess.GameScreens.FrontEnd
         {
             var panel = Panel();
             if (panel == null) return;
-            var yes = panel.Q<Button>("ReallyWantToExit_YesBtn");
-            var no = panel.Q<Button>("ReallyWantToExit_NoBtn");
+            var yes = panel.Q("ReallyWantToExit_YesBtn").Get<Button>();
+            var no = panel.Q("ReallyWantToExit_NoBtn").Get<Button>();
             b.BeginStop("confirm");
-            b.AddItem(ControlId.Structural(P + ":subtitle"), GraphNodes.Text(() => GameUi.Text(panel.Q<TMPro.TMP_Text>("Subtitle"))));
+            b.AddItem(ControlId.Structural(P + ":subtitle"), GraphNodes.Text(() => GameUi.Text(panel.Q("Subtitle").Get<TMPro.TMP_Text>())));
             if (yes != null) b.AddItem(GameUi.Id(yes, P), GameUi.ButtonNode(yes));
             if (no != null)
             {

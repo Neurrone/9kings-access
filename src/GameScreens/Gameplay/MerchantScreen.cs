@@ -49,7 +49,7 @@ namespace NineKingsAccess.GameScreens.Gameplay
 
         public override string ScreenName => OfferView.Title(Open()?.m_Title);
 
-        private static TMP_Text StoreTitle(GameplayUI_MerchantView merchant) => merchant.Q<TMP_Text>("StoreTitle");
+        private static TMP_Text StoreTitle(GameplayUI_MerchantView merchant) => merchant.Q("StoreTitle").Get<TMP_Text>();
 
         public override void Build(GraphBuilder b)
         {

@@ -2,4 +2,6 @@
   <Project Path="host/NineKingsAccess.csproj" />
   <Project Path="module/NineKingsAccess.Module.csproj" />
   <Project Path="tests/NineKingsAccess.Tests.csproj" />
+  <Project Path="windows/host/NineKingsAccess.csproj" />
+  <Project Path="windows/module/NineKingsAccess.Module.csproj" />
 </Solution>

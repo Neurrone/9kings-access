@@ -75,7 +75,7 @@ namespace NineKingsAccess.GameScreens.Gameplay
         // The game deals the new cards at once; say them, or say why nothing happened.
         private static void Reroll(GameplayUI_ShopView shop)
         {
-            var before = new List<HandCard>(shop.m_Cards);
+            var before = new List<HandCard>(shop.m_Cards.ToManaged());
             GameUi.Press(shop.m_RerollButton);
             if (shop.m_Cards.Count > 0 && before.Count > 0 && shop.m_Cards[0] == before[0])
             {

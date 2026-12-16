@@ -35,7 +35,7 @@ namespace NineKingsAccess.GameScreens.Gameplay
         public static void Open()
         {
             var castle = CastleBase.Instance;
-            if (castle is Stronghold || castle is Pagoda) return;
+            if (castle.Is<Stronghold>() || castle.Is<Pagoda>()) return;
             _open = true;
             _hit.Clear();
             _openedAt = Time.time;

@@ -49,16 +49,31 @@ namespace NineKingsAccess
     /// folder), which swaps with POST /reload. Changing host code needs a game restart: keep it minimal.
     /// </summary>
     [BepInPlugin(Main.Guid, Main.Name, Main.Version)]
+#if IL2CPP
+    // BepInEx 6 on IL2CPP: the plugin is a plain object, not a component, and starts in Load.
+    public sealed class Plugin : BepInEx.Unity.IL2CPP.BasePlugin
+    {
+        public override void Load()
+        {
+            var log = new ModLogger(Log);
+            string modDir = Path.GetDirectoryName(typeof(Plugin).Assembly.Location);
+#else
     public sealed class Plugin : BaseUnityPlugin
     {
         private void Awake()
         {
             var log = new ModLogger(Logger);
             string modDir = Path.GetDirectoryName(Info.Location);
+#endif
             Main.Init(modDir, log);
 
             try
             {
+#if DEBUG && IL2CPP
+                // Roslyn, behind the dev server's /eval, sits in the plugin's dev folder. Hooked before
+                // the dev server's first use loads the evaluator.
+                AppDomain.CurrentDomain.AssemblyResolve += ResolveDevLibrary;
+#endif
 #if DEBUG
                 // Read before anything can speak or play: a test rig must be silent from the first frame.
                 if (File.Exists(Path.Combine(modDir, Dev.DevServer.MuteMarker)))
@@ -72,9 +87,13 @@ namespace NineKingsAccess
 
                 // BepInEx's own manager object can be destroyed by a game; drive the frame loop from an
                 // object of our own that survives scene loads.
+#if IL2CPP
+                // A managed component exists to IL2CPP only once its class is injected.
+                Il2CppInterop.Runtime.Injection.ClassInjector.RegisterTypeInIl2Cpp<Ticker>();
+#endif
                 var ticker = new GameObject("NineKingsAccess.Ticker");
                 ticker.hideFlags = HideFlags.HideAndDontSave;
-                DontDestroyOnLoad(ticker);
+                UnityEngine.Object.DontDestroyOnLoad(ticker);
                 ticker.AddComponent<Ticker>();
 
 #if DEBUG
@@ -90,11 +109,26 @@ namespace NineKingsAccess
             }
         }
 
+#if DEBUG && IL2CPP
+        private static System.Reflection.Assembly ResolveDevLibrary(object sender, ResolveEventArgs args)
+        {
+            string file = Path.Combine(Main.ModDir, "dev", new System.Reflection.AssemblyName(args.Name).Name + ".dll");
+            return File.Exists(file) ? System.Reflection.Assembly.LoadFrom(file) : null;
+        }
+#endif
+
         /// <summary>The per-frame driver. The negative execution order runs it before the game's scripts
-        /// each frame, so a key the mod consumes is consumed before the game looks.</summary>
+        /// each frame, so a key the mod consumes is consumed before the game looks. IL2CPP ignores the
+        /// attribute on an injected class, so there the tick runs among the game's own Updates.</summary>
+#if IL2CPP
+        private sealed class Ticker : MonoBehaviour
+        {
+            public Ticker(IntPtr pointer) : base(pointer) { }
+#else
         [DefaultExecutionOrder(-10000)]
         private sealed class Ticker : MonoBehaviour
         {
+#endif
 #if DEBUG
             private float _volumeBeforeMute = -1f;
 #endif

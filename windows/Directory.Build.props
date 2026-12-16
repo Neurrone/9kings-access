@@ -1,0 +1,37 @@
+<Project>
+  <!-- The Windows build: the same src/ as host/ and module/, compiled for BepInEx 6 on IL2CPP.
+       BepInEx 6 runs plugins on its own .NET 6 runtime, so the target is net6.0. The game is reached
+       through the Il2CppInterop assemblies, which tools/windows-refs.ps1 copies from the game into
+       refs/windows/ (gitignored). Code that differs between the two builds is under #if IL2CPP. -->
+  <PropertyGroup>
+    <!-- The Mac and the Windows VM build in the same shared folder. Each keeps its own restore and
+         build state, which hold machine paths, so neither rebuilds or re-restores after the other. -->
+    <BaseIntermediateOutputPath Condition="'$(OS)' == 'Windows_NT'">obj\win\</BaseIntermediateOutputPath>
+    <BaseOutputPath Condition="'$(OS)' == 'Windows_NT'">bin\win\</BaseOutputPath>
+    <RepoRoot>$([System.IO.Path]::GetFullPath('$(MSBuildThisFileDirectory)..'))/</RepoRoot>
+    <WindowsRefsDir Condition="'$(WindowsRefsDir)' == ''">$(RepoRoot)refs/windows/</WindowsRefsDir>
+    <InteropDir>$(WindowsRefsDir)interop/</InteropDir>
+    <BepInExCoreDir>$(WindowsRefsDir)core/</BepInExCoreDir>
+    <!-- Staged output the Windows install script copies from: build/windows/<Configuration>/ -->
+    <StageDir>$(RepoRoot)build/windows/$(Configuration)/</StageDir>
+
+    <TargetFramework>net6.0</TargetFramework>
+    <!-- BepInEx 6 ships the .NET 6 runtime; the SDK's end-of-life warning is expected. -->
+    <CheckEolTargetFramework>false</CheckEolTargetFramework>
+    <DefineConstants>$(DefineConstants);IL2CPP</DefineConstants>
+    <LangVersion>latest</LangVersion>
+    <Nullable>disable</Nullable>
+    <ImplicitUsings>disable</ImplicitUsings>
+    <RootNamespace>NineKingsAccess</RootNamespace>
+    <AppendTargetFrameworkToOutputPath>false</AppendTargetFrameworkToOutputPath>
+    <EnableDefaultCompileItems>false</EnableDefaultCompileItems>
+    <GenerateDocumentationFile>false</GenerateDocumentationFile>
+    <GenerateDependencyFile>false</GenerateDependencyFile>
+  </PropertyGroup>
+
+  <!-- Fail at once, with the fix, when the references were never copied (a fresh clone). -->
+  <Target Name="CheckWindowsRefs" BeforeTargets="ResolveAssemblyReferences">
+    <Error Condition="!Exists('$(InteropDir)Assembly-CSharp.dll')"
+           Text="The Windows reference assemblies are missing from $(WindowsRefsDir). In the Windows VM, start the game once with BepInEx 6 installed, then run tools/windows-refs.ps1." />
+  </Target>
+</Project>

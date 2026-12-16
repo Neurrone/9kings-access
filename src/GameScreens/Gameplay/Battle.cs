@@ -125,7 +125,7 @@ namespace NineKingsAccess.GameScreens.Gameplay
             var data = Wave.Data;
             return pb != null && data != null && data.Running && data.CombatOn && data.EntitiesCanAct
                 && pb._attackFunction != null && pb._getAttackCircleRadius != null && pb._canAttack != null
-                && Wave.EnemiesAlive > 0 && pb._canAttack();
+                && Wave.EnemiesAlive > 0 && pb._canAttack.Invoke();
         }
 
         // The game's own test for a shot (time past the next attack time). AttackRechargePercentage is
@@ -234,7 +234,7 @@ namespace NineKingsAccess.GameScreens.Gameplay
             var clusters = new List<Cluster>();
             var rest = LiveEnemies();
             if (rest.Count == 0) return clusters;
-            float radius = Mathf.Max(0.1f, pb._getAttackCircleRadius().x);
+            float radius = Mathf.Max(0.1f, pb._getAttackCircleRadius.Invoke().x);
             float r2 = radius * radius;
             while (rest.Count > 0)
             {
@@ -355,7 +355,7 @@ namespace NineKingsAccess.GameScreens.Gameplay
             if (troops == null) return roster;
             foreach (var t in troops)
             {
-                if (!IsAlive(t) || t is Sporeling || t is PlayerBaseTarget) continue;
+                if (!IsAlive(t) || t.Is<Sporeling>() || t.Is<PlayerBaseTarget>()) continue;
                 if ((t._data.flags & (TroopJobFlags.IgnoredByEnemies | TroopJobFlags.InvisibleForEnemies)) != 0) continue;
                 var name = UnitName(t);
                 long n;
@@ -379,8 +379,8 @@ namespace NineKingsAccess.GameScreens.Gameplay
                 Tts.Speak(LocalizationManager.GetTermTranslation("UI_BattleStart"));
                 _allySpoken = _allySeen = Alive(bar.m_AllySliderFGTxt);
                 _enemySpoken = _enemySeen = Alive(bar.m_EnemySliderFGTxt);
-                _allyRoster = Roster(Wave.Allies, true);
-                _enemyRoster = Roster(Wave.Enemies, false);
+                _allyRoster = Roster(Wave.Allies.ToManaged(), true);
+                _enemyRoster = Roster(Wave.Enemies.ToManaged(), false);
                 _armyPending = true;
                 _focusAt = Time.unscaledTime + FocusWait;
                 _batchAt = -1f;
@@ -408,7 +408,7 @@ namespace NineKingsAccess.GameScreens.Gameplay
                 if (_armyPending && Wave.Data != null && !Wave.Data.SpawningEnemies && Wave.EnemiesAlive > 0)
                 {
                     _armyPending = false;
-                    _enemyRoster = Roster(Wave.Enemies, false);
+                    _enemyRoster = Roster(Wave.Enemies.ToManaged(), false);
                     _enemySpoken = _enemySeen = enemy;
                     Tts.Speak(Loc.T("battle.enemy_army", new { king = GameUi.Text(bar.m_EnemySliderKingName), units = Counts(_enemyRoster) }));
                 }
@@ -422,9 +422,9 @@ namespace NineKingsAccess.GameScreens.Gameplay
                 if (_batchAt >= 0f && Time.unscaledTime >= _batchAt)
                 {
                     _batchAt = -1f;
-                    SpeakChange(Loc.T("battle.side_you"), ref _allySpoken, ally, ref _allyRoster, Roster(Wave.Allies, true));
+                    SpeakChange(Loc.T("battle.side_you"), ref _allySpoken, ally, ref _allyRoster, Roster(Wave.Allies.ToManaged(), true));
                     if (!_armyPending)
-                        SpeakChange(Loc.T("battle.side_enemy"), ref _enemySpoken, enemy, ref _enemyRoster, Roster(Wave.Enemies, false));
+                        SpeakChange(Loc.T("battle.side_enemy"), ref _enemySpoken, enemy, ref _enemyRoster, Roster(Wave.Enemies.ToManaged(), false));
                 }
             }
             else if (!up && _wasUp)

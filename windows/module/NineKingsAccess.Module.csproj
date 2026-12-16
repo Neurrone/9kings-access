@@ -1,0 +1,38 @@
+<Project Sdk="Microsoft.NET.Sdk">
+
+  <!-- The Windows MODULE: the same src/ as module/, for BepInEx 6 on IL2CPP. See ../Directory.Build.props.
+       The Debug assembly name carries a timestamp as on the Mac. .NET 6 would load rebuilt bytes
+       under an unchanged name, but the host's reload refuses a file whose name it already loaded,
+       and the stamp keeps that check meaningful. -->
+
+  <PropertyGroup>
+    <AssemblyName>NineKingsAccess.Module</AssemblyName>
+    <AssemblyName Condition="'$(Configuration)' == 'Debug'">NineKingsAccess.Module_$([System.DateTime]::UtcNow.ToString(yyyyMMddHHmmss))</AssemblyName>
+  </PropertyGroup>
+
+  <ItemGroup>
+    <Compile Include="../../src/**/*.cs" Exclude="../../src/Host/**/*.cs" />
+  </ItemGroup>
+
+  <ItemGroup>
+    <ProjectReference Include="../host/NineKingsAccess.csproj"><Private>false</Private></ProjectReference>
+
+    <!-- The game, Unity and the Il2Cpp corlib, as Il2CppInterop generated them. Every member,
+         private ones included, is public in these. Not the game's Newtonsoft.Json: as an interop
+         wrapper it is unusable from managed code, and src/Il2Cpp/NewtonsoftShim.cs stands in. -->
+    <Reference Include="$(InteropDir)*.dll" Exclude="$(InteropDir)Newtonsoft.Json.dll"><Private>false</Private></Reference>
+    <Reference Include="$(BepInExCoreDir)*.dll"><Private>false</Private></Reference>
+  </ItemGroup>
+
+  <Target Name="StageModule" AfterTargets="Build">
+    <MakeDir Directories="$(StageDir)module" />
+    <Copy SourceFiles="$(OutputPath)$(AssemblyName).dll" DestinationFiles="$(StageDir)module/NineKingsAccess.Module.dll" />
+    <Copy SourceFiles="$(OutputPath)$(AssemblyName).pdb" DestinationFiles="$(StageDir)module/NineKingsAccess.Module.pdb" Condition="Exists('$(OutputPath)$(AssemblyName).pdb')" />
+    <ItemGroup>
+      <StaleModule Include="$(OutputPath)NineKingsAccess.Module_*.*" Exclude="$(OutputPath)$(AssemblyName).*" />
+    </ItemGroup>
+    <Delete Files="@(StaleModule)" ContinueOnError="true" />
+    <Message Text="Staged Windows module $(AssemblyName) to $(StageDir)module" Importance="high" />
+  </Target>
+
+</Project>

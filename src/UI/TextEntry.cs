@@ -41,8 +41,14 @@ namespace NineKingsAccess.UI
             _last = field.text ?? "";
             Active = true;
 
+#if IL2CPP
+            // An IL2CPP UnityAction wraps a managed Action; RemoveListener in End needs these same wrappers.
+            _onChanged = new System.Action<string>(OnChanged);
+            _onEnd = new System.Action<string>(OnEnd);
+#else
             _onChanged = OnChanged;
             _onEnd = OnEnd;
+#endif
             field.onValueChanged.AddListener(_onChanged);
             field.onEndEdit.AddListener(_onEnd);
 

@@ -130,8 +130,14 @@ namespace NineKingsAccess.GameScreens.Challenges
         private static void FocusCamera(ChallengeCastle castle)
         {
             var controller = ChallengeCameraController.instance;
+#if IL2CPP
+            // IL2CPP: the interop assemblies are all referenced, and a field is a property there.
+            if (controller == null || ChallengeCameraController.FocusingOnFarCamera) return;
+            Component camera = controller.mainCinemachine;
+#else
             if (controller == null || MainCamera == null || ChallengeCameraController.FocusingOnFarCamera) return;
             var camera = MainCamera.GetValue(controller) as Component;
+#endif
             if (camera == null) return;
             var position = castle.transform.position;
             position.z = camera.transform.position.z;

@@ -44,12 +44,12 @@ namespace NineKingsAccess.Looks
             if (card == null) return null;
             var name = "/" + card.name.Replace("(Clone)", "").Trim() + " ";
             int level = card.TooltipLevel;
-            if (card is Core.Itens.BuildSo build)
+            if (card.As<Core.Itens.BuildSo>() is Core.Itens.BuildSo build)
             {
                 int top = System.Math.Max(System.Math.Max(build.BuildSprites?.Length ?? 0, build.FrontBuildSprites?.Length ?? 0), 1);
                 return "buildings" + name + System.Math.Min(System.Math.Max(level, 1), top);
             }
-            if (card is Core.Itens.TroopSo)
+            if (card.Is<Core.Itens.TroopSo>())
             {
                 for (int lv = System.Math.Min(System.Math.Max(level, 1), 4); lv >= 1; lv--)
                     if (LookBook.Get("units" + name + lv) != null) return "units" + name + lv;

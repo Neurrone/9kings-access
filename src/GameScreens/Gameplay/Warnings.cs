@@ -53,7 +53,7 @@ namespace NineKingsAccess.GameScreens.Gameplay
                 return;
             }
             if (_cataclysmSpoken) return;
-            if (_cataclysmTitle == null) _cataclysmTitle = ui.Q<TMP_Text>("Title");
+            if (_cataclysmTitle == null) _cataclysmTitle = ui.Q("Title").Get<TMP_Text>();
             var title = GameUi.Text(_cataclysmTitle);
             if (string.IsNullOrWhiteSpace(title)) return;
             Tts.Speak(title);

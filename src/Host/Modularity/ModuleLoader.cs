@@ -18,6 +18,9 @@ namespace NineKingsAccess.Modularity
     public static class ModuleLoader
     {
         public static Assembly CurrentAssembly { get; private set; }
+        /// <summary>The bytes <see cref="CurrentAssembly"/> was loaded from. A byte-loaded assembly has
+        /// no file, and Roslyn (the IL2CPP dev evaluator) can reference it only by its image.</summary>
+        public static byte[] CurrentImage { get; private set; }
         public static int Generation { get; private set; }
 
         private static IModModule _module;
@@ -100,6 +103,7 @@ namespace NineKingsAccess.Modularity
                 var module = (IModModule)Activator.CreateInstance(impl);
                 Generation++;
                 CurrentAssembly = asm;
+                CurrentImage = bytes;
                 _module = module;
                 module.Load();
                 Main.Log?.Log("[module] gen " + Generation + " loaded: " + asm.GetName().Name);

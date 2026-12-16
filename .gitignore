@@ -15,4 +15,9 @@ game-source/
 build/
 external/
 Directory.Build.props
+# ...except the Windows build's, which is part of the build
+!windows/Directory.Build.props
 videos/
+
+# Windows reference assemblies, copied from the game by tools/windows-refs.ps1 (do not redistribute)
+refs/

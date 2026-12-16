@@ -34,6 +34,7 @@ namespace NineKingsAccess
                 _bootFocusPending = true;
                 Localization.LocalizationManager.Initialize(); // wire Message's resolver early
                 MacNative.Preload(); // macOS: Loadstar by absolute path, before settings open speech
+                WindowsNative.Preload(); // the same on Windows
                 // Per-GENERATION Harmony id: Dispose unpatches by id, and a fixed id would strip a newer
                 // generation's patches if an old Dispose ever ran late.
                 _harmony = new Harmony("NineKingsAccess.gen" + Modularity.ModuleLoader.Generation);

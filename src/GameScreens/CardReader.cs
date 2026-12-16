@@ -60,16 +60,29 @@ namespace NineKingsAccess.GameScreens
             lines.Add(LocalizationManager.GetTermTranslation(term).Replace("{VAR1}", TextUtil.StripRichText(text.text)));
         }
 
+#if IL2CPP
+        // IL2CPP: the interface's Description getter was stripped from the build, and an interop class
+        // does not implement its interfaces, so each result type the mod reads gets its own overload.
+        public static List<DetailsScreen.Link> Mentions(Policies.PolicyDescriptionResult result)
+            => result == null ? new List<DetailsScreen.Link>() : Mentions(result.Description, id => result.TryGetMentionedCard(id, out var c) ? c : null);
+
+        public static List<DetailsScreen.Link> Mentions(Achievements.AchievementDescriptionResult result)
+            => result == null ? new List<DetailsScreen.Link>() : Mentions(result.Description, id => result.TryGetMentionedCard(id, out var c) ? c : null);
+#else
         /// <summary>The cards a described text mentions, in order, each once, as links to their pages.</summary>
         public static List<DetailsScreen.Link> Mentions(ICardMentionDescriptionResult result)
+            => result == null ? new List<DetailsScreen.Link>() : Mentions(result.Description, id => result.TryGetMentionedCard(id, out var c) ? c : null);
+#endif
+
+        private static List<DetailsScreen.Link> Mentions(string description, System.Func<string, CardSo> mentioned)
         {
             var links = new List<DetailsScreen.Link>();
-            if (result == null || string.IsNullOrEmpty(result.Description)) return links;
+            if (string.IsNullOrEmpty(description)) return links;
             var seen = new HashSet<CardSo>();
-            foreach (Match m in LinkTag.Matches(result.Description))
+            foreach (Match m in LinkTag.Matches(description))
             {
-                CardSo card;
-                if (!result.TryGetMentionedCard(m.Groups[1].Value, out card) || card == null || !seen.Add(card)) continue;
+                var card = mentioned(m.Groups[1].Value);
+                if (card == null || !seen.Add(card)) continue;
                 var c = card;
                 links.Add(new DetailsScreen.Link { Label = c.ItemName, Open = () => OpenCard(c) });
             }

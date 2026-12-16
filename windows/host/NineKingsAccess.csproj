@@ -1,0 +1,37 @@
+<Project Sdk="Microsoft.NET.Sdk">
+
+  <!-- The Windows HOST: the same src/Host as host/, for BepInEx 6 on IL2CPP. See ../Directory.Build.props. -->
+
+  <PropertyGroup>
+    <AssemblyName>NineKingsAccess</AssemblyName>
+    <!-- Puts Roslyn in the output for staging (Debug only; Release has no package references). -->
+    <CopyLocalLockFileAssemblies>true</CopyLocalLockFileAssemblies>
+  </PropertyGroup>
+
+  <ItemGroup>
+    <Compile Include="../../src/Host/**/*.cs" />
+  </ItemGroup>
+
+  <ItemGroup>
+    <Reference Include="$(BepInExCoreDir)BepInEx.Core.dll;$(BepInExCoreDir)BepInEx.Unity.IL2CPP.dll;$(BepInExCoreDir)Il2CppInterop.Runtime.dll;$(BepInExCoreDir)Il2CppInterop.Common.dll"><Private>false</Private></Reference>
+    <Reference Include="$(InteropDir)Il2Cppmscorlib.dll;$(InteropDir)UnityEngine.dll;$(InteropDir)UnityEngine.CoreModule.dll;$(InteropDir)UnityEngine.AudioModule.dll"><Private>false</Private></Reference>
+  </ItemGroup>
+
+  <!-- Dev server only: Roslyn scripting behind /eval (Mono.CSharp needs APIs .NET 6 lacks), and the
+       screenshot route. Debug builds. Roslyn 4.4 is the newest that runs on the .NET 6 runtime
+       BepInEx ships (later ones need System.Collections.Immutable 7). -->
+  <ItemGroup Condition="'$(Configuration)' == 'Debug'">
+    <PackageReference Include="Microsoft.CodeAnalysis.CSharp.Scripting" Version="4.4.0" />
+    <Reference Include="$(InteropDir)UnityEngine.ScreenCaptureModule.dll"><Private>false</Private></Reference>
+  </ItemGroup>
+
+  <Target Name="StageHost" AfterTargets="Build">
+    <Copy SourceFiles="$(OutputPath)$(AssemblyName).dll" DestinationFolder="$(StageDir)" />
+    <!-- Roslyn, for a Debug install's dev server. -->
+    <ItemGroup>
+      <DevServerLib Include="$(OutputPath)Microsoft.CodeAnalysis*.dll" />
+    </ItemGroup>
+    <Copy SourceFiles="@(DevServerLib)" DestinationFolder="$(StageDir)dev" Condition="'$(Configuration)' == 'Debug'" />
+  </Target>
+
+</Project>

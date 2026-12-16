@@ -19,7 +19,21 @@ namespace NineKingsAccess.GameScreens
         /// <summary>A sub-panel of a game UI controller (MainMenuUI, GameplayUI, KingSelection…), or
         /// null before the controller exists.</summary>
         public static TPanel Sub<TUI, TPanel>(TUI ui) where TUI : UIController<TUI> where TPanel : UISubController<TUI>
-            => ui != null && ui.m_SubControllers != null ? ui.GetSubController<TPanel>() : null;
+        {
+            if (ui == null || ui.m_SubControllers == null) return null;
+#if IL2CPP
+            // IL2CPP builds a generic method only for the type arguments the game itself uses, so the
+            // game's GetSubController<T> does not exist for most panels. This is its lookup.
+            foreach (var sub in ui.m_SubControllers)
+            {
+                var panel = sub.As<TPanel>();
+                if (panel != null) return panel;
+            }
+            return null;
+#else
+            return ui.GetSubController<TPanel>();
+#endif
+        }
 
         /// <summary>A main menu sub-panel, or null before the menu exists.</summary>
         public static TPanel MainMenuSub<TPanel>() where TPanel : UISubController<MainMenuUI.MainMenuUI>
@@ -180,7 +194,7 @@ namespace NineKingsAccess.GameScreens
         public static NodeVtable SliderNode(Slider slider, Func<string> label, NodeAnnouncement position = null)
         {
             Func<string> value;
-            if (slider is UserInterface.GFrameSlider frames && frames.m_FpsLabel != null)
+            if (slider.As<UserInterface.GFrameSlider>() is UserInterface.GFrameSlider frames && frames.m_FpsLabel != null)
                 value = () => Text(frames.m_FpsLabel)?.Trim('[', ']');
             else
                 value = () => slider.value.ToString(slider.wholeNumbers ? "0" : "0.##");

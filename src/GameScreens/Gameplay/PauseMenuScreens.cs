@@ -85,10 +85,10 @@ namespace NineKingsAccess.GameScreens.Gameplay
         protected override RectTransform Find()
         {
             var menu = PauseMenuScreens.Menu();
-            return menu != null && menu.m_MainPanel != null ? menu.m_MainPanel.transform as RectTransform : null;
+            return menu != null && menu.m_MainPanel != null ? menu.m_MainPanel.transform.As<RectTransform>() : null;
         }
 
-        protected override Button BackButton(RectTransform panel) => PauseMenuScreens.Menu()?.Q<Button>("ResumeBtn");
+        protected override Button BackButton(RectTransform panel) => PauseMenuScreens.Menu()?.Q("ResumeBtn").Get<Button>();
 
         public override string ScreenName
         {
@@ -115,7 +115,7 @@ namespace NineKingsAccess.GameScreens.Gameplay
             var buttons = new List<Button>();
             foreach (var name in Buttons)
             {
-                var button = menu.Q<Button>(name);
+                var button = menu.Q(name).Get<Button>();
                 if (GameUi.Shown(button) != null) buttons.Add(button);
             }
             var mission = GameUi.Shown(menu.m_MissionButton);
@@ -140,10 +140,10 @@ namespace NineKingsAccess.GameScreens.Gameplay
         // The faces are made in the order of the run's enemy kings.
         private static void BuildEnemies(GraphBuilder b, GameplayUI_PauseMenu menu)
         {
-            var holder = menu.Q<Transform>("EnemyFacesHolder");
+            var holder = menu.Q("EnemyFacesHolder").Get<Transform>();
             var kings = Wave.Data?.EnemyKings;
             if (holder == null || kings == null || holder.childCount == 0) return;
-            b.BeginStop("enemies").PushContext(GameUi.Text(menu.Q<TMPro.TMP_Text>("EnemiesTitle")));
+            b.BeginStop("enemies").PushContext(GameUi.Text(menu.Q("EnemiesTitle").Get<TMPro.TMP_Text>()));
             int count = Mathf.Min(holder.childCount, kings.Count);
             for (int i = 0; i < count; i++)
             {

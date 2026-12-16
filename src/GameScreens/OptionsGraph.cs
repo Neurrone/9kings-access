@@ -31,7 +31,7 @@ namespace NineKingsAccess.GameScreens
                 if (items == null) { Unreadable(t); continue; }
                 var title = FindText(t.Find("Category Title Holder"));
                 var rows = new List<Transform>();
-                foreach (Transform row in items) if (row.gameObject.activeInHierarchy) rows.Add(row);
+                foreach (Transform row in items.Children()) if (row.gameObject.activeInHierarchy) rows.Add(row);
                 if (rows.Count == 0) continue;
 
                 if (title != null)
@@ -56,8 +56,8 @@ namespace NineKingsAccess.GameScreens
 
         private static IEnumerable<Transform> CategoriesUnder(Transform content)
         {
-            foreach (Transform holder in content)
-                foreach (Transform category in holder)
+            foreach (Transform holder in content.Children())
+                foreach (Transform category in holder.Children())
                     yield return category;
         }
 
@@ -75,10 +75,10 @@ namespace NineKingsAccess.GameScreens
                 if (labelText == null || right == null) return null;
                 System.Func<string> label = () => TextUtil.StripRichText(labelText.text);
                 control = right.GetComponentInChildren<Selectable>(false);
-                if (control is Slider slider) node = GameUi.SliderNode(slider, label, position);
-                else if (control is Toggle toggle) node = GameUi.ToggleNode(toggle, label, position);
-                else if (control is TMP_Dropdown dropdown) node = GameUi.DropdownNode(dropdown, label, position);
-                else if (control is Button button) node = GameUi.ButtonNode(button, label, position: position);
+                if (control.As<Slider>() is Slider slider) node = GameUi.SliderNode(slider, label, position);
+                else if (control.As<Toggle>() is Toggle toggle) node = GameUi.ToggleNode(toggle, label, position);
+                else if (control.As<TMP_Dropdown>() is TMP_Dropdown dropdown) node = GameUi.DropdownNode(dropdown, label, position);
+                else if (control.As<Button>() is Button button) node = GameUi.ButtonNode(button, label, position: position);
             }
             if (node == null) return null;
             var select = node.OnFocus;

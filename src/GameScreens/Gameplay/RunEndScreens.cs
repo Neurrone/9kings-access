@@ -22,7 +22,7 @@ namespace NineKingsAccess.GameScreens.Gameplay
         internal static GameplayUI_EndUI EndUI()
             => GameplayUI.Instance != null ? GameUi.Shown(GameUi.Sub<GameplayUI, GameplayUI_EndUI>(GameplayUI.Instance)) : null;
 
-        private static RectTransform Page(GameObject page) => page != null ? page.transform as RectTransform : null;
+        private static RectTransform Page(GameObject page) => page != null ? page.transform.As<RectTransform>() : null;
 
         public static void Register()
         {
