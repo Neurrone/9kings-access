@@ -263,14 +263,31 @@ namespace NineKingsAccess.GameScreens.Gameplay
                 details: () => PlotStats.Open(area),
                 state: () => PlacementReport.Holds(area) ? PlacementReport.FrozenState : PlotState(area),
                 position: GraphNodes.GridPosition(g.x + GridOffset, g.y + GridOffset),
-                look: () => area.Placed != null ? NineKingsAccess.Looks.Looks.Placed(area.Placed) : Ground());
+                look: () => area.Placed != null ? NineKingsAccess.Looks.Looks.Placed(area.Placed) : Ground())
+                // Not live: the game hides and shows the number as a battle ends, which is no news.
+                .With(new NodeAnnouncement(() => DamageDealt(area), kind: AnnouncementKinds.Value));
+        }
+
+        // The damage the plot dealt in the last battle, the number the game shows over it.
+        private static string DamageDealt(KingdomArea area)
+            => area.m_DamageTxt != null && area.m_DamageTxt.gameObject.activeInHierarchy && !string.IsNullOrWhiteSpace(area.m_DamageTxt.text)
+                ? Loc.T("plot.damage", new { value = GameUi.Text(area.m_DamageTxt) }) : null;
+
+        /// <summary>As a battle ends: put focus back on the plot last visited, or the first one, without
+        /// reading it, since the loot or the next view is about to be said.</summary>
+        internal static void ReturnToGridQuietly()
+        {
+            var areas = ShownAreas();
+            if (areas.Count == 0) return;
+            var land = _lastPlot != null && areas.Contains(_lastPlot) ? _lastPlot : areas[0];
+            NineKingsAccess.UI.Navigation.FocusNode(PlotId(land), announce: false);
         }
 
         private static string Ground() => NineKingsAccess.Looks.Looks.Kingdom(Wave.PlayerKing?.Scriptable);
 
         public override string Scene => Ground();
 
-        // The card's level and unit count, as the plot's popup shows them, the damage it dealt last battle, and while a card is held, whether it can go here.
+        // The card's level and unit count, as the plot's popup shows them, and while a card is held, whether it can go here.
         private static string PlotState(KingdomArea area)
         {
             if (Construction.ShowsLocked(area) && area.Placed == null) return Construction.LockedState(area);
@@ -280,9 +297,6 @@ namespace NineKingsAccess.GameScreens.Gameplay
                     .Replace("{VAR1}", area.Placed.TooltipLevel.ToString()));
             long units = PlotStats.Units(area);
             if (units >= 0) parts.Add(Plural.T("count.units", units, new { count = units }));
-            // The damage the plot dealt in the last battle, the number the game shows over it.
-            if (area.m_DamageTxt != null && area.m_DamageTxt.gameObject.activeInHierarchy && !string.IsNullOrWhiteSpace(area.m_DamageTxt.text))
-                parts.Add(Loc.T("plot.damage", new { value = GameUi.Text(area.m_DamageTxt) }));
             var view = CardDrag.View();
             if (view != null && view.IsDragging && !area.CanPlace(view.SelectedCard))
                 parts.Add(Loc.T("drag.cant_place"));

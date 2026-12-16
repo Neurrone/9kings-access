@@ -429,6 +429,8 @@ namespace NineKingsAccess.GameScreens.Gameplay
             }
             else if (!up && _wasUp)
             {
+                // The battle's stop is gone; land back on the kingdom without reading it out.
+                if (Equals(NineKingsAccess.UI.Navigation.FocusedStopKey, Stop)) KingdomScreen.ReturnToGridQuietly();
                 Tts.Speak(LocalizationManager.GetTermTranslation("AfterGame_Multiplayer"));
                 if (_endTally != null) Tts.Speak(_endTally);
                 _target = null;
