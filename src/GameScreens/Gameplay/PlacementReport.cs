@@ -1,6 +1,5 @@
 using System.Collections.Generic;
 using Core;
-using Core.Effects;
 using Core.Kingdoms;
 using UnityEngine;
 
@@ -24,8 +23,6 @@ namespace NineKingsAccess.GameScreens.Gameplay
         private const float Settle = 0.5f;  // seconds before the report may end
         private const float Quiet = 0.8f;   // seconds without a new text before it ends
         private const float Longest = 4f;
-        // KingdomArea puts its floating texts this far above the plot's position.
-        private const float TextHeight = 1.591f;
 
         private static KingdomArea _area;
         private static bool _wasEmpty, _textOnArea;
@@ -33,8 +30,6 @@ namespace NineKingsAccess.GameScreens.Gameplay
         private static float _startGame, _startReal, _lastReal;
         private static List<string> _linesBefore;
         private static Dictionary<string, int> _spellsBefore;
-        private static readonly Dictionary<int, float> _seen = new Dictionary<int, float>();
-        private static readonly GameUi.SceneLookup<HitEffect> _texts = new GameUi.SceneLookup<HitEffect>();
 
         /// <summary>Start a report for a card the game is about to drop on <paramref name="area"/>.
         /// <paramref name="state"/> is the plot's reading now, kept while the report runs.</summary>
@@ -48,10 +43,14 @@ namespace NineKingsAccess.GameScreens.Gameplay
             _startReal = _lastReal = Time.unscaledTime;
             _linesBefore = PlotStats.DataLines(area) ?? new List<string>();
             _spellsBefore = Spells(area);
-            _seen.Clear();
         }
 
         /// <summary>The plot's reading is held at what it was before the drop while its report runs.</summary>
+        public static bool Active => _area != null;
+
+        /// <summary>When the report began, in game time: texts older than that aren't its.</summary>
+        public static float Started => _startGame;
+
         public static bool Holds(KingdomArea area) => _area != null && area == _area && !_wasEmpty;
 
         public static string FrozenState => _frozenState;
@@ -60,41 +59,26 @@ namespace NineKingsAccess.GameScreens.Gameplay
         {
             _area = null;
             _frozenState = null;
-            _seen.Clear();
         }
 
         public static void Tick()
         {
             if (_area == null) return;
-            SpeakNewTexts();
             float now = Time.unscaledTime;
             bool settled = now - _startReal >= Settle && now - _lastReal >= Quiet && !KingdomAreaManager.LevelingUpTerrains;
             if (settled || now - _startReal >= Longest) Finish();
         }
 
-        private static void SpeakNewTexts()
+        /// <summary>A text the game floated over a plot while this report runs (<see cref="PlotTexts"/>).</summary>
+        public static void OnText(KingdomArea plot, string words)
         {
-            var effect = _texts.Get();
-            if (effect == null) return;
-            foreach (var child in effect.transform.Children())
+            _lastReal = Time.unscaledTime;
+            if (plot == _area)
             {
-                var text = child.gameObject.Get<HitIndicator>();
-                if (text == null || !text.enabled || text.m_StartTime < _startGame || text.m_Text == null) continue;
-                int id = child.GetInstanceID();
-                float seen;
-                if (_seen.TryGetValue(id, out seen) && seen == text.m_StartTime) continue;
-                _seen[id] = text.m_StartTime;
-                var plot = PlotAt(text.m_StartPosition);
-                var words = TextUtil.StripRichText(text.m_Text.text);
-                if (plot == null || string.IsNullOrWhiteSpace(words)) continue;
-                _lastReal = Time.unscaledTime;
-                if (plot == _area)
-                {
-                    _textOnArea = true;
-                    Tts.Speak(words);
-                }
-                else Tts.Speak(Loc.T("plot.change", new { plot = Name(plot), change = words }));
+                _textOnArea = true;
+                Tts.Speak(words);
             }
+            else Tts.Speak(Loc.T("plot.change", new { plot = PlotTexts.Name(plot), change = words }));
         }
 
         private static void Finish()
@@ -140,21 +124,5 @@ namespace NineKingsAccess.GameScreens.Gameplay
             }
             return spells;
         }
-
-        private static KingdomArea PlotAt(Vector2 position)
-        {
-            var areas = KingdomAreaManager.areas;
-            if (areas == null) return null;
-            foreach (var area in areas)
-            {
-                if (area == null) continue;
-                var p = area.transform.position;
-                if (Mathf.Abs(p.x - position.x) < 0.05f && Mathf.Abs(p.y + TextHeight - position.y) < 0.05f) return area;
-            }
-            return null;
-        }
-
-        private static string Name(KingdomArea area)
-            => area.Placed != null ? area.Placed.ItemName : Loc.T("game.plot_empty");
     }
 }

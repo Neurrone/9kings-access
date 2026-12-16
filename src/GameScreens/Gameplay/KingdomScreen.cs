@@ -91,6 +91,8 @@ namespace NineKingsAccess.GameScreens.Gameplay
             Warnings.Reset();
             MultiplayerFaces.Reset();
             PlacementReport.Reset();
+            PlotTexts.Reset();
+            YearEffects.Reset();
             _hp = -1;
             _goldSpoken = _goldSeen = -1;
             _goldAt = -1f;
@@ -411,7 +413,9 @@ namespace NineKingsAccess.GameScreens.Gameplay
             Construction.Tick();
             Warnings.Tick();
             MultiplayerFaces.Tick();
+            PlotTexts.Tick();
             PlacementReport.Tick();
+            YearEffects.Tick();
 
             // The game ended the drag by itself (a battle began, the card was used up).
             if (CardDrag.Holding && !CardDrag.Dragging)

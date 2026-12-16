@@ -36,6 +36,10 @@ When you drop a card on an empty plot, the plot is read with its new card, level
 
 When you drop a card on a plot that already has one, such as an upgrade, an enchantment or a boost, you hear only what changed. First come the changes the game shows floating over the plots, such as "+20% Damage". A change on another plot, such as a boost to an adjacent troop, starts with that plot's card. Then comes any enchantment the plot gains, with how many it now has when that is more than one. When the game shows nothing over the plot, you hear the lines of its details that changed instead, such as "Level 2".
 
+## Effects at the start and end of a year
+
+Many cards act on their own as a battle begins or a year ends: a Farm adds units, a Temple boosts its neighbours. When they have finished, you hear one line, plot by plot, such as "Soldier: +6 Units, +10% Damage, 2. Castle: Level 4." Numbers of the same kind on one plot are added up. Any other change heard more than once on a plot is followed by how many times it happened.
+
 ## How a battle works
 
 A battle is an automatic fight between your troops and one enemy king's army. During it you control only your base's attack and the game's speed. Everything else comes from what you built beforehand.
