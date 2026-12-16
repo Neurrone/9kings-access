@@ -1,0 +1,629 @@
+{
+  "Abrakadabra": [
+    "Tmavofialový okrúhly odznak s bledofialovým obrysovým symbolom v strede.",
+    "Symbol je zaoblený rám s malou slučkou navrchu, krátkymi hrotmi po oboch stranách a prázdnym stredom."
+  ],
+  "Agronomy": [
+    "Veľmi tmavý modrozelený okrúhly odznak s jasným akvamarínovým výhonkom v strede.",
+    "Dva listy vyrastajú z vrcholu krátkej stopky, ktorá stojí nad dvoma vodorovnými čiarami."
+  ],
+  "ArcanePinnacle": [
+    "Tmavofialový okrúhly odznak s bledofialovou štvorcípou hviezdou, naznačenou obrysom, v strede.",
+    "Jej ľavá horná časť je vyplnená svetlejšou fialovou."
+  ],
+  "Archaeology": [
+    "Tmavý bridlicovomodrý okrúhly odznak so širokým, špicatým oválnym obrysom v bledomodrej farbe cez stred.",
+    "Vnútri oválu sú tmavé tvary a nad ním sa vznášajú tri malé štvorcípe iskry."
+  ],
+  "Armory": [
+    "Veľmi tmavý modrozelený okrúhly odznak s akvamarínovou rytierskou prilbou otočenou doľava.",
+    "Prilba má mriežkované hľadí a zvinuté pero vzadu a pod ňou vedú dve vodorovné čiary."
+  ],
+  "Athenaeum": [
+    "Tmavofialový okrúhly odznak so svetlejším fialovým obrysovým symbolom.",
+    "Pozdĺž spodku sa šikmo tiahne široký zakrivený pás a nad ním stoja tenké zvislé tvary."
+  ],
+  "Augur": [
+    "Tmavý bridlicovomodrý okrúhly odznak s bledomodrou šípkou smerujúcou priamo hore.",
+    "Pod drieskom šípky je krátka vodorovná čiara."
+  ],
+  "BabyBoom": [
+    "Tmavozelený okrúhly odznak s dvoma jasnozelenými zvislými tvarmi vedľa seba.",
+    "Nad nimi sú tri malé špicaté tvary, jeden nad každým a jeden medzi nimi."
+  ],
+  "Bargain": [
+    "Tmavý bridlicovomodrý okrúhly odznak s bledomodrým obdĺžnikom s obrysom v strede.",
+    "Jeho horná polovica obsahuje cikcakový tvar a dolnú polovicu vypĺňajú dva dlhé vodorovné pásy."
+  ],
+  "Barricade": [
+    "Uhľovosivý okrúhly odznak s bledosivým symbolom.",
+    "Päť kosoštvorcových blokov je uložených v dvoch posunutých radoch naprieč stredom, tri dolu a dva hore."
+  ],
+  "BigBang": [
+    "Tmavofialový okrúhly odznak s jasným purpurovým lemom a purpurovým výbuchom v strede.",
+    "V strede je malý štvorcový prstenec a z neho sa rozbieha osem lúčov, každý zakončený krátkymi rozdvojenými hrotmi."
+  ],
+  "BlackMarket": [
+    "Čierny odznak s rozstrapkanými, ošúchanými okrajmi a tým, čo vyzerá ako tvár s maskou.",
+    "Hlavu obrysuje biely prstenec.",
+    "Tmavá maska s dvoma bielymi štrbinami na oči zakrýva jej hornú polovicu a spodná časť tváre je biela a sivá."
+  ],
+  "Blight": [
+    "Tmavozelený okrúhly odznak s jasnozelenou povislou rastlinou, pravdepodobne uschnutým stromom.",
+    "Krátke stonky vyrastajú z priečky hore uprostred a z nej visí dolu veľa tenkých pramienkov."
+  ],
+  "Blitzhaste": [
+    "Tmavý bridlicovomodrý okrúhly odznak s bledomodrou čižmou, ktorej špička smeruje doľava.",
+    "Dva malé štvorcové tvary sa ťahajú za pätou vpravo."
+  ],
+  "Bloodbath": [
+    "Tmavočervený okrúhly odznak s nepravidelnou červenou a ružovou škvrnou cez stred.",
+    "Z jej okrajov trčia malé špicaté kúsky."
+  ],
+  "Bootcamp": [
+    "Tmavý slivkový okrúhly odznak s tým, čo vyzerá ako ružová pokrčená ruka.",
+    "Vypuklý sval vypĺňa ľavú stranu, päsť stúpa hore a pod rukou vedie krátka ružová čiara."
+  ],
+  "Bounty": [
+    "Tmavozlatý okrúhly odznak s bledozlatými rovnoramennými váhami.",
+    "Z koncov priečky visia dve misky a priečka spočíva na zvislom stĺpiku so širokou základňou."
+  ],
+  "Brickmaster": [
+    "Uhľovosivý okrúhly odznak s dvoma bledosivými tehlami vedľa seba v strede.",
+    "Okolo tehál sú roztrúsené malé sivé bodky."
+  ],
+  "BrokenEnrage": [
+    "Rozbitý tmavofialový odznak s odlomenými bokmi, jasným purpurovým horným lemom a zubatým dolným okrajom.",
+    "Ružový meč smeruje doprava hore, jeho rukoväť s krátkou záštitou je vľavo dole."
+  ],
+  "BrokenFastforward": [
+    "Rozbitý tmavofialový odznak s odlomenými bokmi, jasným purpurovým horným lemom a zubatým dolným okrajom.",
+    "Dve ružové šípky v tvare V sú v strede vedľa seba, obe smerujú doprava."
+  ],
+  "BrokenInterest": [
+    "Rozbitý tmavofialový odznak s odlomenými bokmi, jasným purpurovým horným lemom a zubatým dolným okrajom.",
+    "V strede je ružový znak dolára."
+  ],
+  "BrokenLoot": [
+    "Rozbitý tmavofialový odznak s odlomenými bokmi, jasným purpurovým horným lemom a zubatým dolným okrajom.",
+    "Tri ružové kúsky sú uložené uprostred v zhluku po uhlopriečke."
+  ],
+  "BrokenNullify": [
+    "Rozbitý tmavofialový odznak s odlomenými bokmi, jasným purpurovým horným lemom a zubatým dolným okrajom.",
+    "V strede je tenký ružový oválny prstenec a cez neho vedie rovná čiara zľava dole napravo hore."
+  ],
+  "BrokenProvisions": [
+    "Rozbitý tmavofialový odznak s odlomenými bokmi, jasným purpurovým horným lemom a zubatým dolným okrajom.",
+    "V strede je široký, plochý ružový tvar v dvoch vrstvách a nad ním stúpa niekoľko tenkých čiar."
+  ],
+  "BrokenPunctuality": [
+    "Rozbitý tmavofialový odznak s odlomenými bokmi, jasným purpurovým horným lemom a zubatým dolným okrajom.",
+    "Stred vypĺňa tenký ružový prstenec s hrubým znakom zaškrtnutia vo vnútri."
+  ],
+  "BrokenRecovery": [
+    "Rozbitý tmavofialový odznak s odlomenými bokmi, jasným purpurovým horným lemom a zubatým dolným okrajom.",
+    "V strede je hrubý ružový znak plus vo vnútri tenkého ružového prstenca."
+  ],
+  "BrokenRedo": [
+    "Rozbitý tmavofialový odznak s odlomenými bokmi, jasným purpurovým horným lemom a zubatým dolným okrajom.",
+    "Hrubá ružová zakrivená šípka sa slučkou ovíja okolo stredu, vľavo hore je otvorená a jej hrot je vpravo."
+  ],
+  "Bulldozers": [
+    "Uhľovosivý okrúhly odznak s tým, čo vyzerá ako bledosivé tornádo.",
+    "Skladá sa z naskladaných vodorovných pásov, hore širokých a dole zužujúcich sa do špičky."
+  ],
+  "Burglary": [
+    "Tmavozlatý okrúhly odznak s tenkými bledozlatými čiarami, ktoré tvoria zvislý tvar s obrysom.",
+    "Cez jeho dolnú časť uprostred vedie krátky vodorovný pás a po pravej strane dolu vedie vysoká čiara."
+  ],
+  "CatchUp": [
+    "Čierny odznak s rozstrapkanými, ošúchanými okrajmi a tým, čo vyzerá ako biely a sivý vták alebo netopier s rozpätými krídlami.",
+    "Dve široké krídla siahajú nahor a von a medzi nimi smeruje dolu úzke telo."
+  ],
+  "Catharsis": [
+    "Tmavý bridlicovomodrý okrúhly odznak s tým, čo vyzerá ako bledomodrý pavúk alebo chrobák zhora.",
+    "Malá okrúhla hlava sedí na širšom tele a po oboch stranách sa oblúkom von a dolu ohýbajú tenké zakrivené nohy."
+  ],
+  "Conscription": [
+    "Tmavý bridlicovomodrý okrúhly odznak s bledomodrým symbolom.",
+    "Cez stred vedie dlhý vodorovný pás.",
+    "Nad ním je blok s tenkou tyčou šikmo nahor doprava a pod ním visia zaoblené tvary."
+  ],
+  "Covenant": [
+    "Tmavočervený okrúhly odznak s červeným a ružovým symbolom v tvare V.",
+    "Dve široké ramená sa hore rozbiehajú von a tvar sa dolu zužuje do špičky."
+  ],
+  "Darkness": [
+    "Čierny odznak s rozstrapkanými, ošúchanými okrajmi a tým, čo vyzerá ako vyľakaná biela tvár uprostred.",
+    "Hore sú vedľa seba dve vysoké oči a pod nimi zíva dokorán otvorené ústa."
+  ],
+  "DeathPool": [
+    "Tmavočervený okrúhly odznak so širokým červeným a ružovým oválnym obrysom v strede.",
+    "Z jeho dolného okraja visí veľa kvapiek."
+  ],
+  "Debris": [
+    "Tmavofialový okrúhly odznak s jasným purpurovým lemom.",
+    "V strede je zhluk piatich jasnoružových štvorcových obrysov rôznej veľkosti, niektoré s bodkou alebo vyplneným stredom."
+  ],
+  "DemolitionCrew": [
+    "Tmavý bridlicovomodrý okrúhly odznak s veľkým bledomodrým tvarom džbánu s obrysom, hore so širokým okrajom.",
+    "Vedľa neho vpravo stojí menší úzky tvar so šrafovaným vzorom."
+  ],
+  "Development": [
+    "Veľmi tmavý modrozelený okrúhly odznak s jasnou akvamarínovou šípkou smerujúcou doprava hore.",
+    "Okolo nej sú roztrúsené krátke akvamarínové čiarky."
+  ],
+  "Devolve": [
+    "Tmavofialový okrúhly odznak s jasným purpurovým lemom a jasnoružovým zaobleným zvislým tvarom.",
+    "Do jeho vrchu je vyrezaný malý kríž, pri spodku sú tmavé znaky a po pravej strane stojí tenký pás."
+  ],
+  "Dismantling": [
+    "Stredne modrý okrúhly odznak s bledomodrým okrajom.",
+    "Bledomodré úlomky sú roztrúsené cez stred, s malým obdĺžnikom s obrysom blízko spodku."
+  ],
+  "Distillery": [
+    "Uhľovosivý okrúhly odznak s hrubým, zaobleným bledosivým tvarom v strede.",
+    "V rohoch okolo neho sú hranaté bledosivé kúsky."
+  ],
+  "Diversification": [
+    "Tmavý slivkový okrúhly odznak s dvoma prekrývajúcimi sa ružovými štvorcovými listami, zadný je vyšší.",
+    "Pozdĺž spodku vedú krátke pásy a vpravo hore a vľavo dole je malá kosoštvorcová iskra."
+  ],
+  "Dragonborn": [
+    "Stredne modrý okrúhly odznak s bledým okrajom a bledomodrým ostnatým tvorom, pravdepodobne drakom.",
+    "Jeho široké telo vypĺňa stred, po chrbte má malé ostne a vpravo špicatú hlavu."
+  ],
+  "Dynamites": [
+    "Uhľovosivý okrúhly odznak s bledosivým hranatým tvarom rozdeleným na úseky.",
+    "Z jeho horného okraja trčia malé kúsky."
+  ],
+  "Embalming": [
+    "Tmavočervený okrúhly odznak s hrubým červeným a ružovým zakriveným tvarom.",
+    "Šikmo vedie od pravého horného rohu dolu do stredu naspodku, s okrúhlou dierou blízko vrcholu."
+  ],
+  "Empower": [
+    "Tmavý bridlicovomodrý okrúhly odznak s bledomodrým mečom smerujúcim priamo hore.",
+    "Blízko spodku čepele je krátka záštita."
+  ],
+  "Engineering": [
+    "Uhľovosivý okrúhly odznak s tým, čo vyzerá ako bledosivý žeriav.",
+    "Zvislá mriežková veža stojí na širokej päte a od jej vrchu vedie doprava vodorovné rameno."
+  ],
+  "Enrichment": [
+    "Tmavofialový okrúhly odznak s nakloneným obdĺžnikom svetlejšej fialovej farby.",
+    "Vedie šikmo zľava hore doprava dole a je rozdelený na dva štvorcové úseky."
+  ],
+  "Exploration": [
+    "Tmavý bridlicovomodrý okrúhly odznak s bledomodrým kompasom.",
+    "Hore, dole a po stranách jeho prstenca sú krátke vrypy a cez neho vedie zľava dole napravo hore tenká špicatá ihla."
+  ],
+  "Eyeglass": [
+    "Tmavý bridlicovomodrý okrúhly odznak s veľkým bledomodrým prstencom.",
+    "Vo vnútri prstenca je to, čo vyzerá ako oko: špicatá slučka okolo tmavej bodky."
+  ],
+  "Fireball": [
+    "Veľmi tmavý modrozelený okrúhly odznak s okrúhlym akvamarínovým tvarom v dolnej polovici.",
+    "Nad tvarom sú naskladané rady krátkych akvamarínových čiarok."
+  ],
+  "Fireworks": [
+    "Tmavočervený okrúhly odznak.",
+    "Tenké ružové a červené čiary sa križujú v niekoľkých malých hviezdach rozložených po jeho ploche."
+  ],
+  "Foreclosure": [
+    "Tmavozlatý okrúhly odznak s bledozlatým tvarom vedúcim šikmo zľava hore doprava dole.",
+    "Hore je úzky a dole širší a hrboľatý."
+  ],
+  "Fracture": [
+    "Tmavofialový okrúhly odznak s jasným purpurovým lemom.",
+    "Stred vypĺňa jasnoružový rám v tvare kosoštvorca a vo vnútri je menší, svetlejší ružový kosoštvorec."
+  ],
+  "Freshmen": [
+    "Veľmi tmavý modrozelený okrúhly odznak so šiestimi malými akvamarínovými tvarmi roztrúsenými v strede.",
+    "Každý je široký vrch so zárezmi na úzkej stopke."
+  ],
+  "Frostbite": [
+    "Stredne modrý okrúhly odznak s bledým okrajom.",
+    "Bledomodré a biele škvrny sú po ňom roztrúsené v šikmých pruhoch."
+  ],
+  "Futurism": [
+    "Tmavohnedý okrúhly odznak s hrdzavooranžovým lemom.",
+    "Béžový a oranžový pás vedie šikmo od stredu hore dolu doprava, s dvoma krátkymi zvislými pásmi vľavo od neho."
+  ],
+  "Gambling": [
+    "Tmavý slivkový okrúhly odznak s tromi ružovými kockami.",
+    "Veľká kocka s tmavými bodkami je vpravo dole a dve menšie kocky s bodkami sú nad ňou vľavo."
+  ],
+  "Gigafunghi": [
+    "Tmavozelený okrúhly odznak s tým, čo vyzerá ako veľká jasnozelená huba.",
+    "Jej široký, hrboľatý klobúk s tmavými škvrnami je hore a hrubá stopka sa zakrivuje dolu doprava."
+  ],
+  "Gigasaur": [
+    "Stredne modrý okrúhly odznak s bledým okrajom.",
+    "Veľký bledomodrý a biely tvar vypĺňa väčšinu plochy, prerušený tmavomodrými škvrnami."
+  ],
+  "GoldenHour": [
+    "Tmavozlatý okrúhly odznak.",
+    "Je po ňom roztrúsených veľa krátkych bledozlatých zvislých pásikov a škvŕn."
+  ],
+  "Grace": [
+    "Tmavý bridlicovomodrý okrúhly odznak.",
+    "Dve bledomodré vlnité pruhy vedú dolu stredom a okolo nich sú roztrúsené malé bodky a škvrny."
+  ],
+  "Gunpowder": [
+    "Tmavý bridlicovomodrý okrúhly odznak s bledomodrou okrúhlou nádobou v strede.",
+    "Cez jej vrch vedie široký pás veka a nad ním sú malé bodky a drobný tvar V."
+  ],
+  "Havoc": [
+    "Tmavý slivkový okrúhly odznak s rozstrapkanou ružovou škvrnou v strede.",
+    "Okolo nej sú roztrúsené ružové kúsky."
+  ],
+  "Heartvine": [
+    "Tmavozelený okrúhly odznak.",
+    "Väčšinu jeho plochy vypĺňa to, čo vyzerá ako jasnozelená spleť krížiacich sa viniču."
+  ],
+  "Homeschooling": [
+    "Tmavohnedý okrúhly odznak s hrdzavooranžovým lemom a skupinou béžových a oranžových budov.",
+    "Rady tmavých okien pokrývajú ich priečelia.",
+    "Budova vľavo má zaoblený vrch a najvyššia stojí vpravo."
+  ],
+  "Horticulture": [
+    "Tmavozelený okrúhly odznak s jasnozeleným obrysom kvetu.",
+    "Štyri zaoblené lupienky obkolesujú plný stred."
+  ],
+  "Imperialism": [
+    "Čierny odznak s rozstrapkanými, ošúchanými okrajmi.",
+    "Stred vypĺňa bielosivý tvar s tromi hrotmi po vrchu, zaobleným spodkom a tmavou dutinou vo vnútri."
+  ],
+  "Implication": [
+    "Tmavočervený okrúhly odznak s červenými a ružovými vidlami s tromi hrotmi.",
+    "Hroty smerujú hore, vonkajšie dva sa zakrivujú von, a dolu vedie dlhá rukoväť."
+  ],
+  "Imports": [
+    "Tmavý bridlicovomodrý okrúhly odznak s bledomodrým obrysom, hore zaobleným a dole zahroteným.",
+    "Cez jeho hornú časť vedie preložená chlopňa."
+  ],
+  "Invisibility": [
+    "Tmavý slivkový okrúhly odznak.",
+    "Malé ružové bodky a štvorčeky sú roztrúsené po strede, voľne usporiadané do kríža."
+  ],
+  "IronFist": [
+    "Tmavý bridlicovomodrý okrúhly odznak s tým, čo vyzerá ako zovretá päsť, nakreslená bledomodrým obrysom.",
+    "Po jej vrchu vedú hrbolaté kĺby prstov a cez prednú stranu vedie šikmo zľava hore doprava dole hrubý palec."
+  ],
+  "Jumpstart": [
+    "Tmavohnedý okrúhly odznak s hrdzavooranžovým lemom.",
+    "Béžové a oranžové zubaté tvary sú zhlukom v strede a nad nimi sú roztrúsené malé škvrny."
+  ],
+  "Junkyard": [
+    "Tmavohnedý okrúhly odznak s medeným lemom.",
+    "V strede tvoria štyri zubaté oranžové a bledožlté kúsky hrubý štvorec, rozdelený tmavými trhlinami."
+  ],
+  "Khanate": [
+    "Svetlý modrozelený okrúhly odznak s bledým lemom.",
+    "To, čo vyzerá ako tri malé biele kone, stojí po jeho ploche v trojuholníku, každý so zdvihnutou hlavou."
+  ],
+  "Kintsugi": [
+    "Tmavofialový okrúhly odznak s jasným fialovým lemom.",
+    "V strede je zaoblená jasnopurpurová hrudka, rozdelená šikmo tenkou tmavou trhlinou.",
+    "Vľavo hore z nej vedie krátka bodkovaná purpurová stopa."
+  ],
+  "Loan": [
+    "Tmavý bridlicovosivý okrúhly odznak.",
+    "V strede je veľká bledomodrá minca s tenkým tmavým prstencom vo vnútri okraja.",
+    "Na jej líci je tmavý znak dolára."
+  ],
+  "Longtermism": [
+    "Tmavý gaštanový okrúhly odznak s tlmeným ružovým lemom.",
+    "V strede je ružový kalendár: široký obdĺžnik s malými výčnelkami pozdĺž horného okraja a radmi malých ružových štvorčekov na tmavej ploche."
+  ],
+  "Loophole": [
+    "Tmavofialový okrúhly odznak s jasným fialovým lemom.",
+    "Stred vypĺňa jasnopurpurová mašľa s dvoma slučkami, ktoré sa rozbiehajú vľavo a vpravo od šachovnicového uzla, a pod ním visí krátky koniec."
+  ],
+  "MagicBricks": [
+    "Tmavý gaštanový okrúhly odznak s tlmeným ružovým lemom.",
+    "V dolnej polovici sedí ružový šachovnicový blok na dvoch plochých ružových pásoch.",
+    "Nad ním stúpajú štyri tenké vlnité ružové čiary."
+  ],
+  "Mecenate": [
+    "Tmavozlatý okrúhly odznak.",
+    "Rady zaoblených zlatých kúskov v tvare kosoštvorca, v bledej a sýtej zlatej, sú naložené do hrubého trojuholníka cez stred."
+  ],
+  "Megaminion": [
+    "Tmavofialový okrúhly odznak s jasným fialovým lemom.",
+    "Stred vypĺňa veľký hrboľatý jasnopurpurový tvar.",
+    "Hore je úzky a zaoblený a dolu sa rozširuje do dvoch širokých lalokov."
+  ],
+  "MenAtArms": [
+    "Tmavý modrozelený okrúhly odznak.",
+    "Dva zakrivené azúrové a mätovozelené tvary sa v strede križujú.",
+    "Každý sa dolu zakrivuje do háku a hore končí rozdvojeným hrotom."
+  ],
+  "MinimumWage": [
+    "Tmavý bridlicovosivý okrúhly odznak.",
+    "V strede stoja vedľa seba dva nerovnaké stohy bledomodrých plochých pásov, ľavý stoh má cez stred bledý azúrový pruh."
+  ],
+  "Monopoly": [
+    "Uhľovosivý okrúhly odznak.",
+    "Stred vypĺňa bledosivý hranatý tvar so vztýčeným hrotom vľavo hore a ďalším vpravo hore.",
+    "Stojí na nízkej plochej základni."
+  ],
+  "Multiculturalism": [
+    "Tmavý gaštanový okrúhly odznak s tlmeným ružovým lemom.",
+    "Štyri ružové šípky smerujú z malého ružového štvorčeka v strede von do štyroch rohov."
+  ],
+  "Nativism": [
+    "Tmavý modrozelený okrúhly odznak.",
+    "Široká azúrová a mätovozelená šípka smeruje priamo dolu.",
+    "Na nej sedí prázdny štvorcový obrys s dvoma malými zárezmi v hornom okraji."
+  ],
+  "Necromancy": [
+    "Tmavočervený okrúhly odznak.",
+    "Bledočervená ruka s roztiahnutými prstami vyrastá zo širokého svahovitého kopca, ktorý vypĺňa dolnú polovicu."
+  ],
+  "Oddity": [
+    "Tmavý gaštanový okrúhly odznak s tlmeným ružovým lemom.",
+    "Stred vypĺňa ružová hlava s dvoma veľkými štvorcovými okuliarmi cez oči.",
+    "Pod nimi sa tvár zužuje do brady vľavo dole."
+  ],
+  "Outsourcing": [
+    "Tmavý bridlicovosivý okrúhly odznak.",
+    "Vľavo hore leží naklonený bledomodrý obdĺžnikový blok.",
+    "Vpravo dole od neho je šachovnicový zhluk malých bledomodrých štvorčekov."
+  ],
+  "Overgrowth": [
+    "Tmavozelený okrúhly odznak s jasnozeleným lemom.",
+    "Jasnozelené zvinuté pramene sa v strede ovíjajú jeden okolo druhého a vinú sa do voľnej špirály."
+  ],
+  "Payroll": [
+    "Tmavý gaštanový okrúhly odznak s tlmeným ružovým lemom.",
+    "V strede stoja vedľa seba dva nerovnaké stohy krátkych ružových vodorovných pásov."
+  ],
+  "Perforation": [
+    "Uhľovosivý okrúhly odznak s malými bielymi odleskami na leme.",
+    "V strede stojí bledosivý špicatý kužeľ s tenkým hrotom na vrchole a niekoľkými tenkými plochými čiarami pri základni."
+  ],
+  "Pillage": [
+    "Svetlý modrozelený okrúhly odznak s bledým lemom.",
+    "Spleť bielych slučiek s obrysom vypĺňa hornú polovicu plochy.",
+    "Pod nimi leží plná bledomodrá masa."
+  ],
+  "Polemology": [
+    "Sýty fialový okrúhly odznak.",
+    "V strede je naklonený levanduľový obdĺžnik so šikmými pruhmi.",
+    "Z jeho vrchu stúpa vysoký tenký hrot a vpravo od neho vyčnieva špicatý klin."
+  ],
+  "Populate": [
+    "Tmavozelený okrúhly odznak s jasnozeleným lemom.",
+    "Plochu vypĺňa zástup malých jasnozelených stojacich postáv, väčšie sú vpredu dolu a menšie za nimi."
+  ],
+  "PowerGrid": [
+    "Tmavofialový okrúhly odznak s jasným fialovým lemom.",
+    "V strede stojí jasnopurpurový rám v tvare A s malým prstencom na vrchole a dvoma nohami rozbiehajúcimi sa k spodku."
+  ],
+  "PrimeMeat": [
+    "Tmavočervený okrúhly odznak.",
+    "V strede sú dve zaoblené bledočervené hrudky, jedna vľavo hore a jedna vpravo dole.",
+    "Nad nimi sú roztrúsené malé bodky."
+  ],
+  "Proliferation": [
+    "Tmavohnedý okrúhly odznak s medeným lemom.",
+    "Stred vypĺňa bledožltý a oranžový tvar, v strede úzky a hore aj pri základni široký.",
+    "Vpravo z neho vyčnieva malý hák."
+  ],
+  "Purification": [
+    "Sýty fialový okrúhly odznak.",
+    "Po strede jeho plochy sú roztrúsené levanduľové krížiky a krátke rozvetvené čiary."
+  ],
+  "Rambo": [
+    "Tmavohnedý okrúhly odznak s medeným lemom.",
+    "V strede stojí malá žltá a oranžová postava s rozkročenými nohami a široko rozpaženými rukami.",
+    "Cez vrch jej štvorcovej hlavy vedie plochý pás."
+  ],
+  "Rapine": [
+    "Tmavý bridlicovosivý okrúhly odznak.",
+    "Bledomodrá zakrivená čepeľ vedie oblúkom dolu po pravej strane plochy.",
+    "Vľavo od nej je roztrúsených niekoľko malých bledomodrých prstencov."
+  ],
+  "RareGoods": [
+    "Tmavý gaštanový okrúhly odznak s tlmeným ružovým lemom.",
+    "Ružové šikmé pásy stúpajú doprava hore nad plochým ružovým blokom.",
+    "Okolo nich sú rozmiestnené malé ružové kosoštvorce."
+  ],
+  "Rebirth": [
+    "Tmavý bridlicovosivý okrúhly odznak.",
+    "Bledomodrý vták rozpína široko cez stred svoje bodkované krídla.",
+    "Pod jeho telom sa dolu rozbiehajú rovné bledomodré čiary."
+  ],
+  "Rebound": [
+    "Tmavý gaštanový okrúhly odznak s tlmeným ružovým lemom.",
+    "Ružový pás sa od plochej ružovej základne nakláňa doľava hore.",
+    "Vpravo hore je šachovnicový ružový zhluk a okolo sú roztrúsené malé ružové štvorčeky."
+  ],
+  "Refraction": [
+    "Tmavý gaštanový okrúhly odznak s tlmeným ružovým lemom.",
+    "Tenké ružové čiary sa rozvetvujú z bodu blízko ľavého dolného rohu.",
+    "Rozbiehajú sa ako niekoľko lúčov doprava hore, so širokým ružovým klinom pri ich začiatku."
+  ],
+  "Reinforce": [
+    "Malá tmavá obdĺžniková scéna, nie okrúhly odznak.",
+    "Po stranách stoja dva hnedé stĺpy zakončené oranžovými hrotmi a medzi nimi je tenká tyč.",
+    "Bledozelené čiary vedú z ich vrchov k malej oranžovej postave dole."
+  ],
+  "Relics": [
+    "Tmavý gaštanový okrúhly odznak s tlmeným ružovým lemom.",
+    "V strede stojí ružová truhlica s vekom a malou západkou.",
+    "Nad ňou, vľavo od nej a pod ňou sa vznášajú malé ružové kosoštvorce."
+  ],
+  "Repurpose": [
+    "Tmavohnedý okrúhly odznak s medeným lemom.",
+    "Oranžové a bledožlté zakrivené kúsky krúžia okolo šachovnicového žltého kosoštvorca v strede."
+  ],
+  "Resilience": [
+    "Tmavý bridlicovosivý okrúhly odznak.",
+    "Stred vypĺňa bledomodrý kríž, ktorého štyri ramená sa smerom ku koncom rozširujú.",
+    "Jeho stred tvorí malý tmavý šachovnicový štvorec."
+  ],
+  "Revitalize": [
+    "Tmavozelený okrúhly odznak s jasnozeleným lemom.",
+    "V strede je veľký jasnozelený znak plus.",
+    "Okolo neho sú roztrúsené menšie zelené znaky plus."
+  ],
+  "Ritual": [
+    "Čierny okrúhly odznak so zubatými zárezmi v okraji.",
+    "Zubaté biele a sivé črepy stoja vo voľných stĺpcoch cez stred jeho plochy."
+  ],
+  "Sabotage": [
+    "Čierny okrúhly odznak so zubatými zárezmi v okraji a tým, čo vyzerá ako bielosivé kladivo.",
+    "Jeho krátka hlava leží vľavo hore a dlhšia rukoväť vedie dolu doprava."
+  ],
+  "Salvage": [
+    "Tmavozlatý okrúhly odznak.",
+    "V strede stojí vysoký bledozlatý klenutý rám so štrbinou uprostred.",
+    "Vľavo od neho je malý prstenec a krátky pás a vpravo krátky zárezový stĺpik."
+  ],
+  "Scimitar": [
+    "Tmavozlatý okrúhly odznak.",
+    "Stred vypĺňa veľký zakrivený bledozlatý tvar.",
+    "Vpravo hore je široký a k ľavému dolnému rohu sa zužuje do špičky, s malým zahnutým oblúkom vo vnútri jeho ľavého okraja."
+  ],
+  "Sectarism": [
+    "Tmavý gaštanový okrúhly odznak s tlmeným ružovým lemom.",
+    "V strede je ružový zaoblený tvar: kupola s obrysom, široký pás cez jej stred a plná miska naspodku.",
+    "Okolo neho sú malé ružové kosoštvorce."
+  ],
+  "Servitude": [
+    "Tmavozlatý okrúhly odznak.",
+    "V strede čupí malá bledozlatá postava, predklonená so zdvihnutým jedným kolenom.",
+    "Nad ňou vpravo hore sa zakrivuje tenký zlatý oblúk."
+  ],
+  "Settlement": [
+    "Svetlý modrozelený okrúhly odznak s bledým lemom.",
+    "Na jeho ploche sú dva bledomodré hranaté tvary, jeden vľavo hore a jeden vpravo dole.",
+    "Z každého trčia špicaté rohy."
+  ],
+  "Shuffle": [
+    "Čierny okrúhly odznak so zubatými zárezmi v okraji.",
+    "Tenké biele a sivé čiary sa v strede zvíjajú a slučkujú okolo seba."
+  ],
+  "SmithTower": [
+    "Tmavý modrozelený okrúhly odznak.",
+    "Vysoký azúrový blok, rozdelený cez stred úzkou medzerou, stojí na troch naskladaných azúrových a mätovozelených čiarach.",
+    "Po oboch stranách sú malé azúrové bodky."
+  ],
+  "Smithy": [
+    "Svetlý modrozelený okrúhly odznak s bledým lemom.",
+    "Cez stred leží bledomodré kladivo, jeho široká hlava je vľavo hore a rukoväť vedie dolu doprava."
+  ],
+  "Speculation": [
+    "Tmavozlatý okrúhly odznak.",
+    "Bledozlatá čiara stúpa zľava dole do bodu vpravo hore.",
+    "Pod ňou sú rady krátkych zlatých vodorovných pásov."
+  ],
+  "Spikes": [
+    "Tmavý bridlicovosivý okrúhly odznak.",
+    "Tenké bledomodré zubaté čiary tvoria cez stred rad vysokých ostrých vrcholov.",
+    "V strede visí dolu dlhší hrot."
+  ],
+  "Spiremania": [
+    "Sýty fialový okrúhly odznak.",
+    "V strede sú tri levanduľové prstence jeden v druhom a úplne v strede malý tmavý ovál."
+  ],
+  "Splicing": [
+    "Tmavohnedý okrúhly odznak s medeným lemom.",
+    "Oranžová a bledožltá striekačka leží šikmo cez stred, jej ihla smeruje doľava dole.",
+    "Z jej horného konca sa zvíja tenká zahnutá čiara."
+  ],
+  "Splurge": [
+    "Tmavý gaštanový okrúhly odznak s tlmeným ružovým lemom.",
+    "Hore sú tri ružové štvorcové dlaždice, každá s malou tmavou značkou v jednom rohu.",
+    "Pod nimi ležia tri ploché ružové pásy."
+  ],
+  "Supplies": [
+    "Tmavý bridlicovosivý okrúhly odznak.",
+    "V strede je bledomodrý tvar s plochým vrchom a malým obrysom štvorcovej škatule navrchu.",
+    "Vľavo visí otvorený rám a vpravo dole zaoblený kus."
+  ],
+  "Swiftfire": [
+    "Tmavý bridlicovosivý okrúhly odznak.",
+    "Stred vypĺňa bledomodrý štít s plochým vrchom a špicatým spodkom, lemovaný bledým azúrovým okrajom."
+  ],
+  "Tempest": [
+    "Sýty fialový okrúhly odznak.",
+    "Levanduľový blesk sa cikcakovito spúšťa stredom z pravého horného rohu do ľavého dolného."
+  ],
+  "Towerdome": [
+    "Uhľovosivý okrúhly odznak s malými bielymi odleskami na leme.",
+    "V strede stoja vedľa seba dva bledosivé bloky, pravý je vyšší.",
+    "Obidva sú pokryté malými tmavými štvorcovými dierami."
+  ],
+  "Transcendence": [
+    "Čierny okrúhly odznak so zubatými zárezmi v okraji.",
+    "V strede okolo tmavého stredu je prerušený biely a sivý prstenec so zubatými okrajmi."
+  ],
+  "Transmutation": [
+    "Tmavočervený okrúhly odznak.",
+    "Bledočervený obrys stúpa od okrúhlej základne k vysokej úzkej špičke v strede.",
+    "Vo vnútri jeho okrúhlej dolnej časti sa zvíja malá špirála."
+  ],
+  "TravelBoots": [
+    "Svetlý modrozelený okrúhly odznak s bledým lemom.",
+    "Na jeho ploche sú tri bledomodré zaoblené hrudky, jedna vpravo hore a dve vedľa seba pod ňou."
+  ],
+  "Twinshot": [
+    "Tmavý modrozelený okrúhly odznak.",
+    "V strede stoja vedľa seba dva vysoké azúrové a mätovozelené driesky.",
+    "Každý má blízko vrcholu malý zárez a dole rozšírenú pätu."
+  ],
+  "Ultragravity": [
+    "Tmavohnedý okrúhly odznak s medeným lemom.",
+    "Horná polovica je preťatá niekoľkými naskladanými zakrivenými oranžovými a bledožltými pruhmi.",
+    "Každý sa v strede vyklenuje nahor a po stranách klesá."
+  ],
+  "Upcycling": [
+    "Tmavý bridlicovosivý okrúhly odznak.",
+    "V strede stoja tri vysoké bledomodré kryštály so špicatými koncami.",
+    "Prostredný je nižší ako tie dva vedľa neho."
+  ],
+  "Venom": [
+    "Tmavý bridlicovosivý okrúhly odznak.",
+    "V strede je bledomodrá fľaša s okrúhlym telom, krátkym úzkym hrdlom a zátkou navrchu.",
+    "Krátke tmavé zvislé pruhy označujú jej telo."
+  ],
+  "WarHorns": [
+    "Tmavý bridlicovosivý okrúhly odznak.",
+    "Stred vypĺňa bledomodrý zakrivený roh, jeho široký otvorený koniec je vpravo hore.",
+    "Stáča sa až do úzkeho hrotu vľavo dole, s malým prstencom v strede."
+  ],
+  "Weakspot": [
+    "Tmavý bridlicovosivý okrúhly odznak.",
+    "V strede je bledý azúrový zameriavač: prstenec so štyrmi krátkymi značkami vyčnievajúcimi z jeho okraja a tenkým krížom vo vnútri."
+  ],
+  "Wilderness": [
+    "Tmavozelený okrúhly odznak s jasnozeleným lemom a tým, čo vyzerá ako tenké borovice.",
+    "Ich rozvetvené konáre sa rozprestierajú po jeho ploche a v dolnej časti uprostred stúpa jasnejší špicatý strom."
+  ],
+  "WishingWell": [
+    "Tmavý gaštanový okrúhly odznak s tlmeným ružovým lemom.",
+    "Široká ružová škatuľa s tmavou štrbinou naprieč stojí na plochom ružovom páse.",
+    "Z jej vrchu sa nahor rozbiehajú tri tenké ružové lúče."
+  ],
+  "Witchcraft": [
+    "Čierny okrúhly odznak so zubatými zárezmi v okraji.",
+    "V strede je bielosivý trojuholník s tmavým okom uprostred."
+  ],
+  "Witchdoctor": [
+    "Sýty fialový okrúhly odznak.",
+    "V strede stojí levanduľová postava s dvoma zdvihnutými údmi a dvoma rozloženými dolu.",
+    "Po oboch stranách sú malé levanduľové krížiky."
+  ],
+  "Wormhole": [
+    "Tmavofialový okrúhly odznak s jasným fialovým lemom.",
+    "V strede sa dovnútra vinie jasnopurpurová špirála, jej vonkajšie závity majú tvar zaobleného štvorca."
+  ],
+  "Yield": [
+    "Tmavý gaštanový okrúhly odznak s tlmeným ružovým lemom.",
+    "Hrubá ružová šípka smeruje doprava hore.",
+    "Jej chvost sa vľavo dole rozpadá na malé ružové štvorčeky."
+  ]
+}

@@ -1,0 +1,671 @@
+{
+  "Challenge_AgainstTheVoid": [
+    "Dve armády proti sebe na otvorenom oranžovom piesku, pohľad zhora zo šikmého uhla.",
+    "Vľavo hore stojí tmavohnedý palác so stupňovitou ihlanovou strechou, bielym zábradlím okolo stredu a okrúhlou vežou v každom rohu.",
+    "Okolo neho v rozvoľnených radoch stojí asi sedemdesiat malých béžových vojakov, mnohí držia čierne štíty.",
+    "Vpravo dole sa v šikmých radoch tlačí vyše sto malých tyrkysových tvorov.",
+    "Pruh bledoružovej pruhovanej dlažby prechádza cez ľavý horný roh a hŕba krátkych okrúhlych hnedých rúr leží vpravo hore.",
+    "Svetlo je teplé a oranžové."
+  ],
+  "Challenge_Arboretum": [
+    "Veľká mriežka kosoštvorcových políčok na modrosivej dláždenej zemi, pohľad zhora zo šikmého uhla, s tenkými bielymi obrysmi.",
+    "Na takmer každom políčku, spolu na asi osemnástich, rastie bezlistý strom so skrúteným tmavozeleným kmeňom.",
+    "Vedľa niekoľkých z nich žiaria bielozelené pruhy.",
+    "Na strednom políčku sedí tmavozelený tvor s okrúhlou hlavou zo žiariacich zelených lalokov a so zauzlenými koreňmi dole.",
+    "Pozdĺž hornej strany stúpa tmavá tyrkysová tráva k hrubým modrosivým kmeňom stromov, jeden je posiaty malými bielymi lebkami.",
+    "V dolných rohoch je plno listnatých zelených kríkov.",
+    "Svetlo je tlmené a chladné."
+  ],
+  "Challenge_Battlecamp": [
+    "Vojenský tábor na bledomodrom ľade, pohľad zhora zo šikmého uhla, na mriežke kosoštvorcových políčok s bielymi a tmavozelenými obrysmi.",
+    "Šestnásť modrých stanov so špicatými štvorbokými strechami stojí v pároch, osem vľavo od mriežky a osem vpravo.",
+    "Ich strechy sú tmavomodré s bledomodrými okrajmi.",
+    "Uprostred na voľnom priestore stojí v rozvoľnenej skupine asi sedem malých modrých jazdcov na koňoch.",
+    "Biele bodky snehu sú rozsypané po ľade.",
+    "Pri hornom okraji vyčnieva tmavá modrozelená skala so zakrivenými značkami.",
+    "Svetlo je studené a bledé."
+  ],
+  "Challenge_BeaconValley": [
+    "Skupina kosoštvorcových políčok v tvare kríža na zlatom piesku, pohľad zhora zo šikmého uhla, s tmavými tyrkysovými obrysmi.",
+    "V strede stojí nízka tmavohnedá budova so zlatým lemovaním a klenutými zlatými dverami.",
+    "Okolo nej je šesť tmavohnedých veží: dve hore, dve dole, jedna celkom vľavo a jedna celkom vpravo.",
+    "Každá má hranatú základňu a dva vysoké špicaté vrcholy so žiariacim žltým svetlom medzi nimi.",
+    "Nízke kamenné múry s oblúkmi a zeleným machom navrchu vedú pozdĺž horných rohov.",
+    "Vľavo hore leží machom obrastená skala a dole je polozasypaná machom obrastená mohyla.",
+    "Svetlo je teplé a zlaté."
+  ],
+  "Challenge_Blitz": [
+    "Veľmi tmavofialová obrazovka, smerom nadol takmer čierna, so slabým obrysom kráľovstva za ňou.",
+    "Vpravo hore sú biele digitálne číslice 00:09:00.",
+    "Za tmou je kráľovstvo viditeľné len ako matné tmavočervené obrysy.",
+    "Po oboch stranách stojí vysoká drevená veža so stupienkami rebríka.",
+    "V strede stojí na plochej doske veľký rám v tvare U a vedľa neho dve malé šípky mieria nahor a doprava.",
+    "Spodnou polovicou prechádzajú tenké uhlopriečne čiary mriežky políčok.",
+    "Pozdĺž horného okraja vedie tmavočervený pruh.",
+    "Nálada je tmavá a tichá."
+  ],
+  "Challenge_BloodMoney": [
+    "Dve veľké armády na otvorenom zlatom piesku, pohľad zhora zo šikmého uhla, bez políčok v zábere.",
+    "Vľavo hore stojí asi dvesto malých béžových vojakov natlačených v bloku v tvare kosoštvorca.",
+    "Väčší, hustejší blok tmavočervených postáv s malými rohmi vypĺňa pravú stranu a pred ním je tenký rad čiernych postáv.",
+    "Medzi oboma armádami leží machom obrastená zelená skala.",
+    "Vľavo dole sa dvíhajú dva stĺpce naskladaných hnedých skál.",
+    "Cez pravý horný roh vedie kamenný múr s oblúkmi a zeleným machom navrchu.",
+    "Svetlo je teplé a zlaté."
+  ],
+  "Challenge_BloodRevolt": [
+    "Armáda oproti veľkému tmavému davu na červenohnedej zemi, pohľad zhora zo šikmého uhla.",
+    "Vľavo hore stojí v šikmých radoch asi sto malých čiernych postáv s červenými okrajmi a medzi nimi je šesť väčších tmavočervených okrídlených tvorov.",
+    "Hustý dav stoviek čiernych a tmavosivých postáv vypĺňa pravú stranu.",
+    "Na jeho čele stojí veľká sivá postava, ktorá drží čiernu zbraň so zlatým lemom vystretú nabok.",
+    "Skrútené bezlisté stromy s tmavými kmeňmi s jasnočervenými pruhmi stoja vľavo hore a dole.",
+    "Vpravo hore leží rozlomená tmavočervená doska.",
+    "Svetlo je teplé a červené."
+  ],
+  "Challenge_BloodTotalWar": [
+    "Dve armády na červenohnedej zemi, pohľad zhora zo šikmého uhla.",
+    "Vľavo hore stojí v šikmých radoch asi sto malých čiernych postáv s červenými okrajmi a medzi nimi je šesť väčších tmavočervených okrídlených tvorov.",
+    "Cez pravú a dolnú stranu sa rozprestiera obrovská armáda v dlhých šikmých farebných pásoch.",
+    "Zhora vpravo nadol vľavo idú pásy sivé, tmavočervené, zlaté, zelené, tyrkysové, modré, tmavomodré a fialové, každý so stovkami malých postáv.",
+    "Skrútené bezlisté stromy s tmavými kmeňmi s jasnočervenými pruhmi stoja vľavo hore a dole.",
+    "Svetlo je teplé a červené."
+  ],
+  "Challenge_Boarnanza": [
+    "Malá mriežka kosoštvorcových políčok na modrosivej dláždenej zemi, pohľad zhora zo šikmého uhla, s tenkými bielymi obrysmi.",
+    "Na celkom ľavom políčku sedí tmavozelený tvor s okrúhlou hlavou zo žiariacich zelených lalokov a so zauzlenými koreňmi dole.",
+    "Susedné políčko je pokryté hustými radmi tmavozelených listnatých rastlín.",
+    "Tri políčka sú vyvýšené trávnaté plochy obklopené machom obrastenými balvanmi, jedna s malými žltými kvetmi.",
+    "Ostatné políčka sú prázdne.",
+    "Pozdĺž hornej strany stúpa tmavá tyrkysová tráva k hrubým modrosivým kmeňom stromov posiatym malými bielymi lebkami a v dolných rohoch sú listnaté kríky.",
+    "Svetlo je tlmené a chladné."
+  ],
+  "Challenge_Bombermen": [
+    "Malá mriežka kosoštvorcových políčok na lososovočervenej dláždenej zemi, pohľad zhora zo šikmého uhla, s bielymi a tmavozelenými obrysmi.",
+    "Na ľavom políčku stojí tmavočervená pagoda s tromi naskladanými strechami zakrivenými nahor v rohoch, s jasnočervenými pruhmi.",
+    "Tri ďalšie políčka, vpravo od nej a pod ňou, sú vyplnené hustými radmi vysokých tenkých čiernych kolov s krátkymi bočnými hrotmi, pri základni tmavočervenými.",
+    "Zvyšok mriežky je prázdny.",
+    "Nad mriežkou a pod ňou stoja skrútené bezlisté stromy s tmavými kmeňmi s jasnočervenými pruhmi.",
+    "Svetlo je teplé a červené."
+  ],
+  "Challenge_BreakEven": [
+    "Mriežka kosoštvorcových políčok na zlatom piesku, pohľad zhora zo šikmého uhla, s tmavými tyrkysovými obrysmi.",
+    "Pri ľavej strane stojí tmavohnedá budova so zlatým lemovaním a klenutými zlatými dverami.",
+    "Sedem nízkych budov zo zelených a modrých debien so žltými vekami stojí na ďalších políčkach, každá je zakončená tým, čo vyzerá ako biely lievik s tmavým okrajom.",
+    "Asi šesť ďalších políčok zaplňujú husté davy malých béžových vojakov, na každom asi päťdesiat.",
+    "Pozdĺž horných rohov vedú kamenné múry s oblúkmi a zeleným machom navrchu.",
+    "Dole je polozasypaná machom obrastená mohyla.",
+    "Svetlo je teplé a zlaté."
+  ],
+  "Challenge_BrokeAsHell": [
+    "Malé kráľovstvo v tmavozelenom borovicovom lese, pohľad zhora zo šikmého uhla, na mriežke kosoštvorcových políčok s tenkými bielymi obrysmi.",
+    "V ľavom rohu mriežky stojí sivý kamenný hrad s tmavomodrosivými strechami, malou zástavou a červenými dverami.",
+    "Dve malé oranžové pevnosti s cimburím a žltými plameňmi v rohoch stoja na políčkach vpravo od neho.",
+    "Zvyšok mriežky je prázdna tráva.",
+    "Tmavozelené borovice sú natlačené všade okolo, najhustejšie dole.",
+    "Pozdĺž ľavého horného okraja vedie sivý kamenný múr vedľa dvoch malých žiariacich tyrkysových kryštálov.",
+    "Svetlo je chladné a zelené."
+  ],
+  "Challenge_Caravan": [
+    "Modré jednotky na mriežke siedmich kosoštvorcových políčok na bledomodrom ľade, pohľad zhora zo šikmého uhla, s bielymi a tmavozelenými obrysmi.",
+    "Horné a dolné políčko zapĺňajú tri šikmé rady modrých štvornohých zvierat.",
+    "Ľavé a ľavé dolné políčko majú každé dav asi dvadsiatich malých modrých postáv.",
+    "Pravé a pravé dolné políčko majú rady vysokých tenkých modrých postáv s dlhými kopijami.",
+    "Na strednom políčku stojí v rozvoľnenej skupine asi sedem modrých jazdcov na koňoch.",
+    "Vľavo vyčnievajú tmavé sivozelené skaly a po scéne sa unášajú snehové vločky.",
+    "Svetlo je studené a bledé."
+  ],
+  "Challenge_Chasm": [
+    "Mriežka kosoštvorcových políčok na bledosivej kamenitej zemi, pohľad zhora zo šikmého uhla, väčšina z nich sa prepadla do hlbokých jám.",
+    "Sedem políčok sú štvorcové diery s tmavohnedými stenami, ktoré sa zvažujú do špičky.",
+    "Vpravo zostávajú dve políčka na pevnej zemi, s bielymi a tmavozelenými obrysmi.",
+    "Na prvej stojí malá tmavočervená kamenná budova s bielym cimburím a bledožltými obláčikmi vedľa nej.",
+    "Druhá, čiastočne odrezaná okrajom, nesie to, čo vyzerá ako drevený katapult nad bledým okrúhlym kameňom.",
+    "Tmavé okrúhle kamene ležia v hnedých popraskaných kráteroch hore a dole.",
+    "Svetlo je ploché a sivé."
+  ],
+  "Challenge_CoinAge": [
+    "Dve armády na levanduľovej dlaždicovej podlahe s jemným kosoštvorcovým vzorom, pohľad zhora zo šikmého uhla.",
+    "Vľavo hore stojí v bloku v tvare kosoštvorca asi sto malých fialových postáv, zmes vysokých purpurových so špicatými klobúkmi a nízkych okrúhlych tmavých.",
+    "Vpravo dole je v ďalšom bloku natlačených asi sto päťdesiat malých zlatohnedých postáv.",
+    "Veľké žiariace purpurové kocky s bielym lemom a tenkými azúrovými čiarami visia tesne nad podlahou vpravo hore a vľavo dole.",
+    "Pravý horný roh sa stráca v tme.",
+    "Svetlo je chladné a fialové."
+  ],
+  "Challenge_Colorfoe": [
+    "Jednoduché, škvrnité tmavozelené pozadie s malým okrúhlym portrétom v dolnej polovici.",
+    "Portrét je fialový kruh s hlavou korunovaného tvora, pravdepodobne žaby, v oranžovej, zelenej, tmavomodrej a tmavočervenej.",
+    "Na jeho hlave je bledožltá koruna s tromi hrotmi.",
+    "Pod korunou vystupujú dve veľké okrúhle oči, alebo okuliare, každé je oranžový kruh so zeleným stredom.",
+    "Pod nimi sú zakrivené oranžové ústa v úsmeve vedľa bledozeleného líca, nad golierom z bledozelených a tyrkysových listov.",
+    "Malá bledožltá iskra svieti vľavo hore na kruhu a bledý tyrkysový trojuholník leží mimo neho vpravo dole."
+  ],
+  "Challenge_Crossroads": [
+    "Veľká mriežka kosoštvorcových políčok na lososovočervenej dláždenej zemi, pohľad zhora zo šikmého uhla, väčšina z nich sa prepadla do hlbokých čiernych jám.",
+    "Dve línie pevných políčok sa križujú v tvare X cez stred, jedna zľava hore doprava dole a druhá sprava hore doľava dole.",
+    "Tam, kde sa stretávajú, stojí malá tmavočervená pagoda s naskladanými strechami zakrivenými nahor v rohoch, na políčku s bielymi a tmavozelenými obrysmi.",
+    "Každé ďalšie políčko je štvorcová diera s tmavými zošikmenými stenami.",
+    "Pod mriežkou a v rohoch stoja skrútené bezlisté stromy s jasnočervenými pruhmi.",
+    "Svetlo je teplé a červené."
+  ],
+  "Challenge_Deforestation": [
+    "Veľký kosoštvorec políčok pokrytých hustým zeleným lesom, na zlatom piesku, pohľad zhora zo šikmého uhla.",
+    "V strede je malá plocha holého piesku s tmavohnedou budovou so zlatým lemovaním a klenutými zlatými dverami a s krátkym pruhovaným zlatým stĺpikom v každom prednom rohu.",
+    "Okolo nej husté koruny stromov obkolesujú malé trávnaté čistinky posiate drobnými žltými iskričkami.",
+    "Štyri čistinky blízko budovy majú malé hŕbky žiariacich jasnoazúrových kryštálov.",
+    "Pozdĺž horných rohov vedú kamenné múry s oblúkmi a zeleným machom navrchu a vľavo hore leží machom obrastená skala.",
+    "Svetlo je teplé a zlaté."
+  ],
+  "Challenge_Elftopia": [
+    "Mriežka kosoštvorcových políčok na modrosivej dláždenej zemi, pohľad zhora zo šikmého uhla, s tenkými bielymi obrysmi.",
+    "Tri políčka v dolnom strede nesú malých zelených lukostrelcov, každý drží luk pri boku.",
+    "Na ľavom dolnom políčku stojí asi sedem, na strednom asi dvanásť a na pravom asi osem.",
+    "Parcely nad nimi sú prázdne.",
+    "Pozdĺž horného okraja rastú rady mäkkých tyrkysových listnatých rastlín a pri pravom hornom rohu je odrezaný zhluk tmavších tyrkysových listov.",
+    "Zvyšok zeme je otvorená dlažba v modrej a tyrkysovej.",
+    "Svetlo je chladné a pokojné."
+  ],
+  "Challenge_Farmlands": [
+    "Poľnohospodárske kráľovstvo v borovicovom lese, pohľad zhora zo šikmého uhla, na mriežke kosoštvorcových políčok s bielymi obrysmi.",
+    "V ľavom rohu stojí malý sivý kamenný hrad so zástavou a bledomodrými vrcholmi veží.",
+    "Päť políčok sú farmy usporiadané do kríža: jedna hore, tri naprieč stredom a jedna dole.",
+    "Každá je tmavosivomodré pole s radmi zelených plodín, krátkymi tmavými vežami s bledomodrými strechami v rohoch a tmavou kôlňou vzadu.",
+    "Všade okolo stoja tmavozelené borovice.",
+    "Svetlo je chladné a zelené."
+  ],
+  "Challenge_FeebleArmy": [
+    "Mriežka kosoštvorcových políčok na ploche bledofialovej kamennej dlažby, pohľad zhora zo šikmého uhla, s fialovou trávou všade okolo.",
+    "V strede stojí malý tmavofialový hrad s tromi vežami zakončenými tmavými cibuľovými kupolami.",
+    "Na štyroch políčkach v jeho rohoch stoja davy malých tmavomodrých postáv, na každom asi dvadsaťpäť.",
+    "Ostatné políčka sú prázdne a dlažba je na okrajoch popraskaná a rozbitá.",
+    "V horných rohoch rastú dva zhluky modrých listov s bledoružovými kvetmi a trávu posypávajú malé zvinuté výhonky v tyrkysovej a červenej.",
+    "Svetlo je jemné a fialové."
+  ],
+  "Challenge_Fugitive": [
+    "Detailný pohľad na zlatý piesok s dlhým kamenným múrom a dvoma hernými počítadlami vľavo hore.",
+    "Vľavo hore leží malý oranžový drahokam v tvare kosoštvorca vedľa bieleho čísla 930.",
+    "Pod ním je okrúhla tyrkysová minca so znakom dolára a malým čiernym štítkom s nápisom 9x.",
+    "Cez dolnú polovicu vedie od ľavého dolného rohu k pravému okraju kamenný múr s tmavými klenutými otvormi a machom obrasteným chodníkom navrchu.",
+    "Pod múrom vpravo dole trčí z piesku hnedá ruka so zelenými pruhmi.",
+    "Svetlo je teplé a súmračné."
+  ],
+  "Challenge_Furnaces": [
+    "Preplnené kráľovstvo v borovicovom lese, pohľad zhora zo šikmého uhla, vo vnútri plota v tvare kosoštvorca z tmavočervených drevených kolov.",
+    "Malý sivý kamenný hrad so zástavou stojí blízko stredu jeho deviatich políčok.",
+    "Okolo neho stoja dve nízke zavalité tmavotyrkysové budovy s bielou lebkou na prednej strane, vysoká tmavomodrá veža so žiariacimi modrými oknami, dve tmavomodré chatrče so špicatými strechami a tmavá klenutá budova.",
+    "Vpravo a dole stoja dve malé tmavočervené chatrče, každá vedľa hŕby polien a bledých drevených hrotov.",
+    "Borovice stoja vo vnútri plota aj mimo neho.",
+    "Svetlo je chladné a zelené."
+  ],
+  "Challenge_Futurists": [
+    "Malé kráľovstvo na širokej plošine z bledoružových pruhovaných dosiek, v oranžovej púšti, pohľad zhora zo šikmého uhla.",
+    "Mriežka deviatich kosoštvorcových políčok s tmavými tyrkysovými obrysmi pokrýva plošinu.",
+    "Na strednom políčku stojí okrúhla tmavohnedá budova so špicatým vrchom, krátkou okrúhlou vežou na každej strane a žiariacimi krémovými čiarami naprieč prednou stranou.",
+    "Horné, dolné, ľavé a pravé políčko majú každé dve zelené debny so žltými vekami vedľa toho, čo vyzerá ako biely lievik s tmavým okrajom.",
+    "Rohové políčka sú prázdne.",
+    "Hnedé skaly sú rozhádzané po piesku.",
+    "Svetlo je teplé a oranžové."
+  ],
+  "Challenge_Gigantafield": [
+    "Mriežka deviatich kosoštvorcových políčok na bledofialovej kamennej dlažbe, pohľad zhora zo šikmého uhla, s fialovou trávou okolo.",
+    "Vľavo stojí malý tmavofialový hrad s tenkými vežami zakončenými tmavými cibuľovými kupolami.",
+    "Vedľa neho sa tlačí asi päťdesiat malých tmavomodrých postáv.",
+    "Stredné políčko nesie širokú červenú mohylu so šachovnicovým vzorom z jasnočervenej a tmavočervenej, ktorá siaha za okraje políčka, s čiernymi otvormi a tmavočervenými rebrami okolo základne.",
+    "Vpravo od neho drží tmavofialový stojan okrúhlu tmavomodrú guľu.",
+    "V tráve hore rastú zhluky modrých listov s ružovými kvetmi.",
+    "Svetlo je jemné a fialové."
+  ],
+  "Challenge_Goats": [
+    "Mriežka deviatich kosoštvorcových políčok na zlatom piesku, pohľad zhora zo šikmého uhla, s tenkými tmavými tyrkysovými obrysmi.",
+    "Na ľavom políčku stojí tmavohnedá budova so zlatým lemovaním a klenutými zlatými dverami.",
+    "Tri ďalšie políčka, vpravo hore, vľavo dole a vpravo dole, nesú každé asi dvanásť malých červených štvornohých zvierat stojacich v radoch.",
+    "Zvyšok mriežky je prázdny piesok.",
+    "Piesok je všade okolo poznačený vlnitými oranžovými čiarami.",
+    "Vľavo hore leží machom obrastená hnedá skala a pri ľavom hornom okraji je roh tmavohnedej stavby.",
+    "Svetlo je teplé a zlaté."
+  ],
+  "Challenge_GreatLibrary": [
+    "Mriežka deviatich kosoštvorcových políčok na bledofialovej kamennej dlažbe, pohľad zhora zo šikmého uhla, s fialovou trávou okolo.",
+    "Na ľavom políčku stojí malý tmavofialový hrad s tromi vežami zakončenými tmavými cibuľovými kupolami.",
+    "Tri ďalšie políčka majú vysoké tmavočervené drevené knižnice na ružových podlahách.",
+    "Vpravo hore sa dva múry políc stretávajú v rohu okolo vzorovaného ružového koberca.",
+    "Vľavo dole tvoria dve police tvar L a vpravo dole stoja v kruhu štyri nízke police.",
+    "V tráve hore sú rozosiate zvinuté tyrkysové a červené výhonky a veľké tyrkysové kryštály.",
+    "Svetlo je jemné a fialové."
+  ],
+  "Challenge_GreedRevolt": [
+    "Dve armády proti sebe na zlatom piesku, pohľad zhora zo šikmého uhla.",
+    "Vľavo stojí blok niekoľkých stoviek malých hnedých vojakov v tesných radoch.",
+    "Vpravo sa z čiernej mláky dvíha veľký sivý obor s plešatou hlavou a holou hruďou, s doširoka rozpaženými rukami.",
+    "Pod ním sa v radoch tlačí asi dvesto malých tmavosivých vojakov.",
+    "Medzi armádami leží machom obrastená hnedá skala.",
+    "Piesok je poznačený vlnitými oranžovými čiarami, vpravo hore stojí časť béžového múru s klenutým otvorom a vľavo dole trčí hnedá ruka.",
+    "Svetlo je teplé a zlaté."
+  ],
+  "Challenge_GreedTotalWar": [
+    "Dve armády proti sebe na zlatom piesku, pohľad zhora zo šikmého uhla.",
+    "Vľavo hore stojí blok niekoľkých stoviek malých hnedých vojakov v tesných radoch.",
+    "Dole a vpravo leží oveľa väčšia armáda v dlhých uhlopriečnych pásoch vojakov, jazdcov a zvierat, každý pás má jednu farbu.",
+    "Zhora vpravo nadol vľavo idú pásy sivé, tmavočervené, hnedé, žlté, zelené, tyrkysové, modré, tmavomodré, fialové a purpurové.",
+    "Medzi armádami leží machom obrastená hnedá skala.",
+    "Piesok je poznačený vlnitými oranžovými čiarami a vpravo hore stojí časť béžového múru.",
+    "Svetlo je teplé a zlaté."
+  ],
+  "Challenge_HuntingGame": [
+    "Malé kráľovstvo na zelenej lesnej čistinke, pohľad zhora zo šikmého uhla, na kosoštvorcovej mriežke políčok vyznačenej tenkými bielymi čiarami.",
+    "Blízko ľavej strany nesie jedno políčko malý modrosivý kamenný hrad so žiariacimi modrými oknami a tenkým stožiarom navrchu.",
+    "Asi osem políčok pokrývajú vyvýšené záhony zelených kríkov.",
+    "Dve vpravo majú žlté kvety a jedna vľavo dole má v strede azúrové žiarenie.",
+    "Ostatné sú holá tráva.",
+    "Okolo mriežky stoja tmavozelené borovice a navrchu vedie sivý kamenný múr.",
+    "Svetlo je chladné a zelené."
+  ],
+  "Challenge_Imperium": [
+    "Veľké kráľovstvo na červenohnedej zemi, pohľad zhora zo šikmého uhla, s kosoštvorcovou mriežkou asi dvoch desiatok políčok, ktorá siaha za oba okraje.",
+    "Každé políčko je natlačené malými čiernymi vojakmi s červeným označením, v tesných radoch.",
+    "Horné a dolné políčko majú vyššie tmavočervené postavy so špicatými vrchmi.",
+    "Na strednom políčku stojí tmavočervená veža s dvoma poschodiami zakrivených striech.",
+    "Skrútené tmavé stromy s jasnočervenými pruhmi stoja hore a v dolných rohoch.",
+    "Vpravo hore sa zo zeme dvíhajú zakrivené červené hroty.",
+    "Svetlo je tlmené a červené."
+  ],
+  "Challenge_Incantation": [
+    "Malé kráľovstvo na kosoštvorcovej mriežke políčok vydláždených bledofialovým kameňom, pohľad zhora zo šikmého uhla, obklopené fialovomodrou trávou.",
+    "Vľavo hore stojí tmavofialový hrad so špicatými vežami medzi dvoma červenohnedými drevenými rohovými múrmi.",
+    "Vpravo od neho nesie jedno políčko asi štyridsať modrých kopijníkov a predné políčko asi dvadsať ďalších.",
+    "Pozdĺž spodku vedie rad štyroch odrezaných kariet.",
+    "Modrá nesie nápis Fros, s bledým polmesiacom, a červená nápis Carna, s červenou tvárou.",
+    "Hnedá nesie nápis Precis, s okom v kruhu, a fialová ukazuje časť bielej postavy."
+  ],
+  "Challenge_Infertility": [
+    "Malé kráľovstvo v oranžovej púšti, pohľad zhora zo šikmého uhla, s kosoštvorcovou mriežkou políčok na ploche pruhovanej ružovohnedej zeme.",
+    "Na strednom políčku stojí tmavohnedá okrúhla budova so žiariacim krémovým vrchom a malými nádržami po oboch stranách.",
+    "Asi desať políčok pozdĺž okraja mriežky nesie každé okrúhlu oranžovú kapsulu na troch tenkých čiernych nohách.",
+    "Parcely medzi nimi sú holé.",
+    "Po piesku sú rozosiate hnedé skaly a vpravo hore leží hŕba balvanov.",
+    "Svetlo je teplé a zahmlené."
+  ],
+  "Challenge_Landfill": [
+    "Malé kráľovstvo v oranžovej púšti, pohľad zhora zo šikmého uhla, s kosoštvorcovou mriežkou políčok na ploche pruhovanej ružovohnedej zeme.",
+    "Vľavo od stredu stojí vysoká tmavohnedá budova s dvoma poschodiami a krémovým lemovaním.",
+    "Navrchu jej sedí sklenená nádoba s tmavým viečkom, v ktorej sú hnedé kusy.",
+    "Sedem ďalších takých nádob stojí na políčkach okolo, tri z nich odrezané ľavým okrajom, každá na tmavej podstave so zvinutými rúčkami.",
+    "Po piesku sú rozosiate hnedé skaly a vpravo hore leží hŕba balvanov.",
+    "Svetlo je teplé a zahmlené."
+  ],
+  "Challenge_LastStand": [
+    "Fialová podlaha s kosoštvorcovým vzorom, pohľad zhora zo šikmého uhla, so stĺpcom okrúhlych farebných odznakov pozdĺž ľavej strany.",
+    "Každý odznak má čierny štítok s nápisom 2x.",
+    "Zhora nadol sú fialový, zlatý so zvlnením, červený s bledou lebkou, zelený s radmi drobných postáv, tmavosivý s bledou vežou, svetlomodrý a oranžový.",
+    "Za nimi stojí tmavofialová škatuľa s žiariacim ružovým a tyrkysovým obrysom.",
+    "Na podlahe stoja dva úzke tmavofialové kamene, každý s ružovo lemovaným výrezom na prednej strane.",
+    "Vľavo dole klesá tmavý múr a svetlo je tlmené a fialové."
+  ],
+  "Challenge_Minefield": [
+    "Malé kráľovstvo na rovnej sivej zemi, pohľad zhora zo šikmého uhla, s časťou kosoštvorcovej mriežky políčok vľavo hore.",
+    "Dve políčka nesú každé asi dvadsať malých čiernych vojakov s rozpaženými rukami.",
+    "Ostatné políčka sú holé.",
+    "Široká stopa asi sedemdesiatich malých bielych kotúčov s tmavými stredmi, pravdepodobne mín, vedie z ľavého dolného rohu k pravému okraju, v strede hustá a na koncoch rozptýlená.",
+    "Vľavo dole leží spálený kráter s tmavým balvanom v ňom a niekoľko tmavých skál leží vpravo hore a dole.",
+    "Svetlo je ploché a sivé."
+  ],
+  "Challenge_Mycotocracy": [
+    "Malé kráľovstvo na bledej modrozelenej machovej zemi, pohľad zhora zo šikmého uhla, s kosoštvorcovou mriežkou políčok vyznačenou tenkými bielymi čiarami.",
+    "Na strednom políčku stojí tmavozelený tvor s jasnozelenou lalokovitou hlavou a tmavými zvinutými koreňmi.",
+    "Horné a dolné políčko nesú každé tri veľké zelené huby.",
+    "Štyri políčka okolo stredu nesú každé jednu strednú hubu a tri drobné.",
+    "Celkom vľavo a vpravo stoja veľké zelené huby odrezané okrajmi.",
+    "Hore vedie tmavozelená tráva a kmeň stromu s bledými tvárami a svetlo je chladné a modrozelené."
+  ],
+  "Challenge_NatureRevolt": [
+    "Dve armády proti sebe na bledej modrozelenej machovej zemi, pohľad zhora zo šikmého uhla.",
+    "Vľavo hore stojí zelená armáda niekoľkých stoviek v uhlopriečnych radoch, s vysokými tenkými postavami vzadu a štvornohými zvieratami vpredu.",
+    "Vpravo stojí tmavosivá armáda zvierat a vojakov v dlhých uhlopriečnych radoch.",
+    "Pred ňou kráča veľký tmavosivý obor so širokým hrbolatým vrchom a hrubými nohami.",
+    "Navrchu stoja stromy s bledými tvárami na kmeňoch nad asi dvadsiatimi malými bledými hubami a dole stoja stromy so zelenými korunami.",
+    "Svetlo je chladné a modrozelené."
+  ],
+  "Challenge_NatureTotalWar": [
+    "Dve armády proti sebe na bledej modrozelenej machovej zemi, pohľad zhora zo šikmého uhla.",
+    "Vľavo hore stojí zelená armáda niekoľkých stoviek v uhlopriečnych radoch, s vysokými tenkými postavami vzadu a štvornohými zvieratami vpredu.",
+    "Dole a vpravo leží oveľa väčšia armáda v dlhých uhlopriečnych pásoch, každý pás má jednu farbu.",
+    "Zhora vpravo nadol vľavo idú pásy sivé, tmavočervené, hnedé, žlté, zelené, tyrkysové, modré, tmavomodré, fialové a purpurové.",
+    "Navrchu stoja stromy s bledými tvárami na kmeňoch nad asi dvadsiatimi malými bledými hubami.",
+    "Svetlo je chladné a modrozelené."
+  ],
+  "Challenge_Necropolis": [
+    "Cintorínske kráľovstvo na červenohnedej zemi, pohľad zhora zo šikmého uhla, s kosoštvorcovou mriežkou asi tuctu políčok obklopených tenkými tmavými drevenými plotmi.",
+    "V ľavom rohu stojí tmavočervená veža s dvoma poschodiami zakrivených striech a zástavou navrchu.",
+    "Štyri políčka nesú každé asi šesť zaoblených červených náhrobkov v radoch.",
+    "Parcely medzi nimi nesú tmavé drevené kríže obalené červenou látkou, s malými červenými výhonkami.",
+    "Hore a dole stoja skrútené tmavé stromy s červenými pruhmi a blízko vrchu sa dvíhajú zakrivené červené hroty.",
+    "Svetlo je tlmené a červené."
+  ],
+  "Challenge_NomadsRevolt": [
+    "Dve armády proti sebe na bledej, zamrznutej planine, pohľad zhora zo šikmého uhla.",
+    "Vľavo hore stojí modrá armáda asi dvesto malých vojakov v uhlopriečnych radoch.",
+    "Nad ňou letí veľký modrý drak s dlhými širokými krídlami a zubatým chvostom.",
+    "Vpravo stojí tmavá armáda v dlhých uhlopriečnych radoch.",
+    "Pred ňou stojí veľká sivo-čierna šelma na dvoch nohách, s hrotmi pozdĺž chrbta a ťažkým chvostom.",
+    "Blízko vrchu leží tmavý balvan.",
+    "Vzduchom sa unášajú malé biele bodky a svetlo je studené a bledomodré."
+  ],
+  "Challenge_NomadsTotalWar": [
+    "Dve armády proti sebe na bledej, zamrznutej planine, pohľad zhora zo šikmého uhla.",
+    "Vľavo hore stojí modrá armáda asi dvesto malých vojakov v uhlopriečnych radoch.",
+    "Nad ňou letí veľký modrý drak s dlhými širokými krídlami a zubatým chvostom.",
+    "Dole a vpravo leží oveľa väčšia armáda v dlhých uhlopriečnych pásoch, každý pás má jednu farbu.",
+    "Zhora vpravo nadol vľavo idú pásy sivé, tmavočervené, hnedé, žlté, zelené, tyrkysové, modré, tmavomodré, fialové a purpurové.",
+    "Vzduchom sa unášajú malé biele bodky a svetlo je studené a bledomodré."
+  ],
+  "Challenge_Northlands": [
+    "Dve armády proti sebe na tmavofialovomodrom poli, pohľad zhora zo šikmého uhla.",
+    "Vľavo hore stojí armáda malých tmavomodrých vojakov v asi tucte uhlopriečnych radov.",
+    "Vpravo dole stojí väčšia armáda jasnomodrých vojakov a štvornohých zvierat v dlhých radoch, najhustejšie vpredu.",
+    "V ľavom hornom rohu je bledofialová dlažba.",
+    "Vpravo hore stojí vysoký zhluk jasnomodrých kryštálov a po tráve sú rozosiate zvinuté tyrkysové rastliny.",
+    "Svetlo je tlmené a chladné, v tmavomodrej a fialovej."
+  ],
+  "Challenge_NothingRevolt": [
+    "Dve armády proti sebe na zelenej lúke, pohľad zhora zo šikmého uhla.",
+    "Vľavo hore stojí modrosivá armáda v uhlopriečnych radoch, s malými lukostrelcami vzadu a veľkými hranatými štítonošmi vpredu.",
+    "Vpravo vypĺňa okraj hustý dav tmavosivých vojakov.",
+    "Pred ním stojí veľký čierny rytier v prilbe s rohmi s dvoma bielymi štrbinami na oči, ktorý dvíha široký meč.",
+    "Pozdĺž hornej a dolnej strany stoja tmavozelené borovice.",
+    "Svetlo je jemné a zelené."
+  ],
+  "Challenge_NothingTotalWar": [
+    "Dve armády proti sebe na zelenej lúke, pohľad zhora zo šikmého uhla.",
+    "Vľavo hore stojí modrosivá armáda v uhlopriečnych radoch, s malými lukostrelcami vzadu a veľkými hranatými štítonošmi vpredu.",
+    "Dole a vpravo leží oveľa väčšia armáda v dlhých uhlopriečnych pásoch, každý pás má jednu farbu.",
+    "Zhora vpravo nadol vľavo idú pásy sivé, tmavočervené, hnedé, žlté, zelené, tyrkysové, modré, tmavomodré, fialové a purpurové.",
+    "Pozdĺž hornej a dolnej strany stoja tmavozelené borovice.",
+    "Svetlo je jemné a zelené."
+  ],
+  "Challenge_Nowhereland": [
+    "Dve armády proti sebe na bledej, zamrznutej planine, pohľad zhora zo šikmého uhla.",
+    "Vľavo hore stojí modrá armáda asi stopäťdesiatich malých vojakov v uhlopriečnych radoch, každý s oboma rukami zdvihnutými.",
+    "Vpravo dole stojí oveľa väčšia tmavá tyrkysová armáda, natlačená v hustom dave v tvare kosoštvorca s úhľadnými radmi vzadu.",
+    "Vpravo hore leží tmavý balvan a vľavo hore vidno roh hnedej drevenej strechy.",
+    "Vzduchom sa unášajú malé biele bodky a svetlo je studené a bledomodré."
+  ],
+  "Challenge_Overproduction": [
+    "Detailný pohľad na drsnú oranžovohnedú zem, pohľad zhora zo šikmého uhla.",
+    "Vľavo od stredu stojí to, čo vyzerá ako vysoký hnedý žeriav na stupňovitej štvorcovej základni.",
+    "Jeho rameno stúpa, ohýba sa doprava a končí zahnutým pazúrom mieriacim nadol.",
+    "Pod ním vedie uhlopriečne bledá pruhovaná cesta.",
+    "Na ceste vpravo leží hŕba okrúhlych hnedých rúr a vpravo dole je kopa rozbitých kamenných blokov.",
+    "Vľavo hore je okrúhly tmavofialový odznak s tromi ružovými kockami, jednou veľkou a dvoma malými.",
+    "Svetlo je teplé a hnedé."
+  ],
+  "Challenge_ProgressBad": [
+    "Dve armády proti sebe na bledej modrozelenej machovej zemi, pohľad zhora zo šikmého uhla.",
+    "Vľavo hore stojí zelená armáda v uhlopriečnych radoch, s vysokými tenkými postavami vzadu a štvornohými zvieratami vpredu.",
+    "Vpravo dole stojí béžová armáda v hustom bloku okrúhlych čupiacich postáv.",
+    "Pred ňou vedú rady tenkých béžových vojakov s dlhými tmavými puškami.",
+    "Navrchu stojí strom s bledými tvárami na kmeni a dole stoja stromy so zelenými korunami.",
+    "Svetlo je chladné a modrozelené."
+  ],
+  "Challenge_ProgressRevolt": [
+    "Dve armády proti sebe na oranžovej púšti, pohľad zhora zo šikmého uhla.",
+    "Vľavo stojí tmavohnedá budova so špicatou strechou, krémovým lemovaním a rohovými vežami.",
+    "Vedľa nej stojí béžová armáda v uhlopriečnych radoch ležiacich vojakov s dlhými puškami, okrúhlych čupiacich postáv a malých čiernych postáv.",
+    "Vpravo dole stojí čierna armáda v dlhých uhlopriečnych radoch.",
+    "Pred ňou stojí veľký čierny stroj na dvoch hrubých nohách s okrúhlou bielou platňou na hrudi.",
+    "Vpravo hore leží hŕba okrúhlych hnedých rúr a svetlo je teplé a zahmlené."
+  ],
+  "Challenge_ProgressTotalWar": [
+    "Dve armády proti sebe na oranžovej púšti, pohľad zhora zo šikmého uhla.",
+    "Vľavo hore stojí tmavohnedá budova so špicatou strechou, krémovým lemovaním a rohovými vežami.",
+    "Vedľa nej stojí béžová armáda v uhlopriečnych radoch ležiacich vojakov s dlhými puškami a okrúhlych čupiacich postáv.",
+    "Dole a vpravo leží oveľa väčšia armáda v dlhých uhlopriečnych pásoch, každý pás má jednu farbu.",
+    "Zhora vpravo nadol vľavo idú pásy sivé, tmavočervené, hnedé, žlté, zelené, tyrkysové, modré, tmavomodré, fialové a purpurové.",
+    "Svetlo je teplé a zahmlené."
+  ],
+  "Challenge_Replication": [
+    "Malé kráľovstvo na bledej modrozelenej machovej zemi, pohľad zhora zo šikmého uhla, s kosoštvorcovou mriežkou políčok vyznačenou tenkými bielymi čiarami.",
+    "Na strednom políčku stojí tmavozelený tvor s jasnozelenou lalokovitou hlavou a tmavými zvinutými koreňmi.",
+    "Štyri políčka okolo neho nesú jasnočervené jednotky: vľavo hore sedem malých okrúhlych tvorov, pravdepodobne slizov, vpravo hore šesť mohutných postáv, vľavo dole asi dvanásť štvornohých zvierat a vpravo dole sedem červenočiernych vojakov.",
+    "Vonkajšie políčka pokrývajú vyvýšené záhony zelených kríkov.",
+    "Svetlo je chladné a modrozelené."
+  ],
+  "Challenge_Restructuring": [
+    "Malé kráľovstvo na vyvýšenej štvorcovej plošine zo sivej zeme, pohľad zhora zo šikmého uhla, celé v sivej, krémovej a tmavohnedej.",
+    "Tmavý tehlový múr klesá pozdĺž jej dvoch predných okrajov.",
+    "Na mriežke stoja krémová kamenná vrátnica navrchu, štvorcová tehlová veža, dve hŕby kamenných blokov a rám zo skrížených trámov.",
+    "Jedno políčko vpravo nesie asi tridsať tmavých vojakov a ďalšie asi desať tenkých postáv.",
+    "Fialová postava s kapucňou je odrezaná pri ľavom okraji.",
+    "Pozdĺž spodku vedie rad troch sivých kariet s názvom Earthworks, každá ukazuje zubatú krémovú trhlinu v tmavej skale."
+  ],
+  "Challenge_Ridge": [
+    "Kráľovstvo na zelenej lúke, pohľad zhora zo šikmého uhla, kde je väčšina kosoštvorcovej mriežky políčok prepadnutá do hlbokých tmavých štvorcových jám.",
+    "Jediný rovný pás štyroch políčok zostáva na úrovni zeme a vedie z ľavej strany dolu k pravému dolnému rohu.",
+    "Na jeho najľavejšom políčku stojí malý modrosivý kamenný hrad so žiariacimi modrými oknami a tenkým stožiarom navrchu.",
+    "Tmavozelené borovice stoja husto pozdĺž spodku a navrchu, so sivými kamennými múrmi v horných rohoch.",
+    "Svetlo je chladné a zelené."
+  ],
+  "Challenge_Riots": [
+    "Malé kráľovstvo na bledej, zamrznutej planine, pohľad zhora zo šikmého uhla, s kosoštvorcovou mriežkou políčok vyznačenou tenkými tmavými čiarami.",
+    "Päť políčok nesie malé modré jednotky.",
+    "Vľavo hore sa tlačí asi tridsaťpäť vojakov s vidlicovými palicami a vpravo hore je ďalších asi osemnásť.",
+    "Stredné políčko nesie asi deväť jazdcov a každé dolné políčko asi osem lukostrelcov.",
+    "Okolo mriežky ležia tmavé kamenné dosky vyrezávané špirálami.",
+    "Vzduchom sa unášajú malé biele bodky a svetlo je studené a bledomodré."
+  ],
+  "Challenge_Rite": [
+    "Kráľovstvo deviatich políčok na bledej kamennej dlažbe, pohľad zhora zo šikmého uhla, s tmavofialovou trávou okolo.",
+    "Navrchu stojí nízka červená veža a v strede drží tmavofialový podstavec modrú guľu.",
+    "Vľavo hore sa dvíha tmavofialový hrad so špicatými vežami a vpravo hore ležia štyri žiariace zelené dlaždice.",
+    "Vpravo sedí oranžová pevnosť a vľavo dole tyrkysová budova na tenkých stĺpoch.",
+    "Tri políčka nesú malé tmavé postavy, každé od asi pätnástich do štyridsiatich.",
+    "Pri vrchu stoja modré kryštály a svetlo je chladné a tlmené."
+  ],
+  "Challenge_RootsAndVeins": [
+    "Dve veľké armády proti sebe na holej červenohnedej zemi, pohľad zhora zo šikmého uhla.",
+    "Vľavo hore stojí vyše sto malých čiernych postáv s červenými okrajmi v dlhých šikmých radoch.",
+    "Vpravo dole stojí zelená armáda v dlhých radoch nízkych hrbolatých zelených tvorov, s vysokými tenkými tmavozelenými postavami pozdĺž pravého dolného okraja.",
+    "Skrútené bezlisté stromy s tmavými kmeňmi s jasnočervenými pruhmi stoja vľavo hore a blízko spodku.",
+    "V pravom hornom a ľavom dolnom rohu sú tmavočervené škvrny.",
+    "Svetlo je teplé a načervenalé."
+  ],
+  "Challenge_RoyalGuard": [
+    "Malé kráľovstvo na zelenej lúke, pohľad zhora zo šikmého uhla, jeho deväť políčok vyznačených v kosoštvorci tenkými bielymi čiarami.",
+    "V hornom rohu stojí tmavosivý hrad s opevneným nádvorím a štvorcovou vežou s malou zástavou.",
+    "Vľavo dolu od neho ležia štyri sivé dlaždice medzi dvoma krátkymi stĺpmi.",
+    "Stredné políčko nesie tesný blok asi tridsiatich sivých vojakov so štvorcovými štítmi.",
+    "Pod dlaždicami stojí tmavá nákova na podstavci a po oboch stranách leží nástroj s bielou hlavicou.",
+    "Ostatné políčka sú prázdne.",
+    "Všade okolo stoja tmavozelené borovice a svetlo je chladné a modrozelené."
+  ],
+  "Challenge_RubbleKingdom": [
+    "Kráľovstvo deviatich políčok na zamrznutej planine, pohľad zhora zo šikmého uhla, políčka sú vyznačené v kosoštvorci tenkými tmavozelenými čiarami.",
+    "Osem políčok nesie každé hŕbu rozbitého kameňa, bledomodrého s tmavomodrými trhlinami.",
+    "Stredné políčko nesie šesť malých modrých jazdcov na koňoch s dlhými kopijami.",
+    "Okolo políčok je zem bledá sivomodrá.",
+    "Veľké tmavé sivozelené balvany s vyrezávanými špirálami ležia vľavo hore, vpravo hore, vľavo a vľavo dole.",
+    "Vo vzduchu visia malé bledé bodky snehu a svetlo je studené a bledé."
+  ],
+  "Challenge_RushHour": [
+    "Kráľovstvo na podlahe z bledofialových dlaždíc, pohľad zhora zo šikmého uhla, jeho deväť políčok vyznačených tenkými tmavozelenými čiarami.",
+    "V ľavom rohu stojí štvorcová ružová budova s otvoreným vrchom a okrúhlym bielym ozubeným kolesom na každej prednej stene.",
+    "Pod ňou stojí tmavohnedý stroj v tvare suda na malých bielych kolesách.",
+    "V strede stojí nízky tmavý tyrkysový stroj so sklenenou tabuľou navrchu a malou bielou lebkou na prednej strane.",
+    "Dve políčka vpravo nesú fialové jednotky, asi dvadsaťpäť zavalitých postáv a tridsať tenkých.",
+    "Svetlo je jemné a rovnomerné, vo fialovej a bledofialovej."
+  ],
+  "Challenge_SalvationDay": [
+    "Široká mriežka štvorcových políčok na zamrznutej planine, pohľad zhora zo šikmého uhla, kde je väčšina políčok hlbokými tmavohnedými jamami.",
+    "Medzi jamami vedie cikcakový pás asi ôsmich rovných bledých políčok zľava hore k pravému dolnému rohu.",
+    "Blízko jeho stredu stojí asi tridsať malých modrých postáv so zdvihnutými rukami.",
+    "Na jeho dolnom konci vypĺňa jedno políčko hustý blok asi osemdesiatich modrých postáv.",
+    "Tmavé sivozelené balvany vyrezávané špirálami ležia vpravo hore a vľavo dole.",
+    "Biele bodky snehu sa unášajú nad všetkým a svetlo je studené a bledé."
+  ],
+  "Challenge_Sanctum": [
+    "Malá skupina červených budov na holej červenohnedej zemi, pohľad zhora zo šikmého uhla, na mriežke políčok vyznačenej tenkými bielymi čiarami.",
+    "V strede stojí tmavočervená pagoda s dvoma poschodiami striech, ktorých rohy sú zakrivené nahor.",
+    "Okolo nej stoja štyri svätyne, jedna na každej strane.",
+    "Každá je štvorcová plošina s oranžovým vrchom označeným bledou hviezdou a kruhom, s malou sviečkou v každom rohu.",
+    "Dve stoja na vysokých tmavočervených podstavách a dve sú nízke a ploché.",
+    "Skrútené bezlisté stromy s jasnočervenými pruhmi stoja hore a dole a svetlo je teplé a načervenalé."
+  ],
+  "Challenge_ShoppingSpree": [
+    "Veľká hracia karta visiaca na dvoch reťaziach, všetko v odtieňoch zlatej a tmavohnedej.",
+    "Karta je kárový spodok, s písmenom J a károm v dvoch rohoch.",
+    "Stojí na nej postava v dlhom splývavom rúchu s kapucňou, tvár má väčšinou v tieni.",
+    "Cez plecia jej leží dlhý zvinutý balík, na jeho pravom konci je vidieť špirálu.",
+    "Na balíku leží hŕba bledých hrbolatých vriec s tmavými okrúhlymi škvrnami.",
+    "Na jej pravej strane visia na šnúrach malé fľaštičky a vrecúška.",
+    "Stena za ňou je tmavozlatá a škvrnitá a svetlo je tlmené a teplé."
+  ],
+  "Challenge_Siege": [
+    "Detailný pohľad na bledosivú prašnú zem s jedným nízkym okrúhlym stĺpom uprostred.",
+    "Stĺp je tmavosivý, s malými bledými úlomkami a zárezmi po bokoch.",
+    "Jeho plochý vrch je bledosivý, prekrížený dvoma tmavými čiarami v tvare X.",
+    "Nie sú vidieť žiadne políčka ani čiary mriežky.",
+    "Cez hornú časť leží hŕba veľkých zaoblených balvanov, plochých navrchu a pruhovaných tmavosivou a hnedou.",
+    "Zem je poznačená slabými tmavšími značkami.",
+    "Farby sú vyblednuté takmer do sivej a svetlo je tlmené a ploché."
+  ],
+  "Challenge_Slaughterhouse": [
+    "Kráľovstvo na holej červenohnedej zemi, pohľad zhora zo šikmého uhla, na širokej mriežke políčok vyznačenej tenkými bielymi čiarami.",
+    "Malá tmavočervená pagoda s poschodovými strechami stojí osamote v strede, s prázdnymi políčkami okolo.",
+    "Desať okrúhlych červených kadí stojí v kruhu okolo okraja mriežky: malé hore a dole, stredné medzi nimi a veľké hrbolaté po stranách s okrúhlymi žiariacimi žltými poklopmi.",
+    "Vľavo hore stojí malá tmavočervená postava s lebkovou tvárou.",
+    "Hore a dole stoja skrútené bezlisté stromy s červenými pruhmi a svetlo je teplé a načervenalé."
+  ],
+  "Challenge_SlimeRanch": [
+    "Detailný pohľad na niekoľko veľkých políčok na tyrkysovomodrej zemi, pohľad zhora zo šikmého uhla, vyznačených tenkými bielymi čiarami.",
+    "Políčko vľavo hore nesie tmavozeleného tvora s okrúhlou štvorlaločnou hlavou žiariacou jasnozeleno a spleťou tenkých údov pod ňou.",
+    "Na strednom políčku sedí šesť malých zaoblených ružových tvorov, pravdepodobne slizov.",
+    "Tri políčka, vpravo hore, vľavo dole a vpravo dole, sú pokryté vyvýšenými kopcami jasnozeleného machu.",
+    "Pozdĺž horného okraja visia zelené listy.",
+    "Svetlo je chladné a jemné."
+  ],
+  "Challenge_SpellsRevolt": [
+    "Dve armády proti sebe na tmavofialovomodrom poli v noci, pohľad zhora zo šikmého uhla.",
+    "Vľavo hore stojí asi sto malých modrých vojakov v dlhých šikmých radoch.",
+    "Vpravo dole stojí ešte väčšia armáda sivých postáv natlačená v radoch.",
+    "Pred ňou sa na dlhých tenkých nohách nakláňa dopredu veľká sivá postava v širokom špicatom klobúku a vystiera palicu zakončenú žiariacim bielym svetlom.",
+    "V ľavom hornom rohu je vidieť bledú dlažbu a jasnomodré kryštály stoja vpravo hore a pozdĺž spodku.",
+    "Svetlo je tlmené a chladné."
+  ],
+  "Challenge_SpellsTotalWar": [
+    "Dve armády proti sebe na tmavofialovomodrom poli v noci, pohľad zhora zo šikmého uhla.",
+    "Vľavo hore stojí asi sto malých modrých vojakov v dlhých šikmých radoch.",
+    "Proti nim cez dolnú polovicu stojí oveľa väčšie vojsko niekoľkých stoviek postáv, natlačených v radoch a zoskupených podľa farby.",
+    "Od pravého okraja k ľavému dolnému rohu idú skupiny sivé, červené a čierne, oranžové, žlté, zelené, modré, tmavofialové a purpurové.",
+    "V ľavom hornom rohu je vidieť bledú dlažbu a jasnomodré kryštály stoja vpravo hore a pozdĺž spodku.",
+    "Svetlo je tlmené a chladné."
+  ],
+  "Challenge_Spired": [
+    "Malé kráľovstvo na bledej kamennej dlažbe, pohľad zhora zo šikmého uhla, jeho políčka vyznačené v kosoštvorci tenkými bielymi čiarami.",
+    "V strede stojí tmavofialový hrad s vysokou tenkou strednou vežou obklopenou piatimi nižšími špicatými vežami.",
+    "Okolo neho stoja štyri tmavofialové podstavce, jeden v každom rohu kosoštvorca, každý drží okrúhlu tmavomodrú guľu.",
+    "Horný je najväčší a dolný najmenší.",
+    "Ostatné políčka sú prázdne.",
+    "Dlažbu obklopuje tmavomodrofialová tráva s jasnomodrými kryštálmi v horných rohoch.",
+    "Svetlo je chladné a tlmené."
+  ],
+  "Challenge_StoneRevolt": [
+    "Dve armády proti sebe na bledosivej prašnej zemi, pohľad zhora zo šikmého uhla.",
+    "Vľavo hore stojí tmavohnedá armáda: šesť dlhých radov postáv spojených hrotitými žrďami a asi štyridsať nízkych postáv v radoch vedľa nich.",
+    "Medzi nimi stoja okrúhle kamenné stĺpy a dve škatuľovité tmavé červenohnedé veže.",
+    "Vpravo dole sa v radoch tlačí sivá armáda vyše sto postáv.",
+    "Pred ňou čupí veľký tvor postavený zo sivých kamenných blokov s ťažkými päsťami.",
+    "Navrchu ležia tmavé balvany a farby sú vyblednuté takmer do sivej."
+  ],
+  "Challenge_StoneTotalWar": [
+    "Dve armády proti sebe na bledosivej prašnej zemi, pohľad zhora zo šikmého uhla.",
+    "Vľavo hore stojí tmavohnedá armáda: šesť dlhých radov postáv spojených hrotitými žrďami a asi štyridsať nízkych postáv v radoch vedľa nich.",
+    "Medzi nimi stoja okrúhle kamenné stĺpy a dve škatuľovité tmavé červenohnedé veže.",
+    "Proti nim cez dolnú polovicu stojí oveľa väčšie vojsko niekoľkých stoviek postáv, natlačených v radoch a zoskupených podľa farby.",
+    "Od pravého okraja k ľavému dolnému rohu idú skupiny sivé, červené a čierne, oranžové, žlté, zelené, modré, tmavofialové a purpurové.",
+    "Svetlo je ploché a sivé."
+  ],
+  "Challenge_Terraforming": [
+    "Tmavomodré pozadie, slabo škvrnité, s jediným okrúhlym odznakom blízko ľavého horného rohu.",
+    "Odznak je tmavý tyrkysový so svetlejším okrajom.",
+    "Na ňom sa zľava ohýba v oblúku široký bledomodrý pás.",
+    "Vpravo dole od neho je malá šachovnicová plocha z bledomodrých a tmavých tyrkysových štvorcov.",
+    "Malý čierny zaoblený štítok pod pravou stranou odznaku nesie biely nápis 99x.",
+    "Zvyšok priestoru je prázdny a tmavý, navrchu o trochu svetlejší.",
+    "Nie sú vidieť žiadne políčka, budovy ani jednotky."
+  ],
+  "Challenge_TheWall": [
+    "Kráľovstvo na vyvýšenej štvorcovej plošine z bledosivej zeme, pohľad zhora zo šikmého uhla, jeho políčka vyznačené tenkými zelenými čiarami.",
+    "Z jej okrajov klesajú vysoké múry z tmavočervenohnedých tehál.",
+    "Tri políčka nesú tmavosivé kamenné pevnosti, každá je štvorcový blok s klenutými dverami a dvoma malými okrúhlymi vežami vedľa.",
+    "Jedna pevnosť stojí blízko vrchu, jedna vpravo a jedna vľavo dole.",
+    "Vľavo od stredu stojí malé opevnenie z bledého kameňa s nízkymi zubatými múrmi okolo otvoreného nádvoria.",
+    "Za múrmi leží sivá zem a farby sú vyblednuté do sivej a tmavočervenej."
+  ],
+  "Challenge_TimeRevolt": [
+    "Dve armády proti sebe na podlahe z bledofialových dlaždíc v jemnej mriežke, pohľad zhora zo šikmého uhla.",
+    "Vľavo hore stojí v rozvoľnenom dave asi sto fialových jednotiek, vysoké purpurové postavy v klobúkoch zmiešané s nízkymi okrúhlymi tmavými.",
+    "Vpravo dole stojí sivá armáda v dlhých šikmých radoch.",
+    "Pred ňou stojí veľký sivý robot so špicatým klobúkom, dvoma malými očami, ťažkými rukami a okrúhlym ciferníkom hodín na hrudi.",
+    "Veľké žiariace fialové kocky s bielym lemom stoja navrchu, pri pravom okraji a vľavo dole.",
+    "Svetlo je jemné a rovnomerné."
+  ],
+  "Challenge_TimeTotalWar": [
+    "Dve armády proti sebe na podlahe z bledofialových dlaždíc v jemnej mriežke, pohľad zhora zo šikmého uhla.",
+    "Vľavo hore stojí v rozvoľnenom dave asi sto fialových jednotiek, vysoké purpurové postavy v klobúkoch zmiešané s nízkymi okrúhlymi tmavými.",
+    "Proti nim cez dolnú polovicu stojí oveľa väčšie vojsko niekoľkých stoviek postáv, natlačených v radoch a zoskupených podľa farby.",
+    "Od pravého okraja k ľavému dolnému rohu idú skupiny sivé, červené a čierne, oranžové, žlté, zelené, modré, tmavofialové a purpurové.",
+    "Veľké žiariace fialové kocky s bielym lemom stoja navrchu a pri pravom okraji."
+  ],
+  "Challenge_TimeTraveler": [
+    "Kráľovstvo na podlahe z bledofialových dlaždíc v jemnej mriežke, pohľad zhora zo šikmého uhla, so širokou mriežkou políčok vyznačenou tenkými bielymi čiarami.",
+    "V strede stojí malá štvorcová fialová budova s okrúhlym ciferníkom hodín na každej prednej stene.",
+    "Okolo nej v kruhu stojí osem vysokých fialových polmesiacov, každý sa dvíha z nízkej tmavej podstavy s oboma hrotmi navrchu.",
+    "Medzi nimi stojí asi šestnásť úzkych tmavých rámov, niektoré s trubicami fialovej tekutiny, a malé tmavé šípky na podlahe mieria doprava hore.",
+    "Svetlo je jemné a rovnomerné."
+  ],
+  "Challenge_Tomeland": [
+    "Malé kráľovstvo na podlahe z bledofialových dlaždíc, pohľad zhora zo šikmého uhla, jeho deväť políčok vyznačených v kosoštvorci tenkými bielymi čiarami.",
+    "Na políčku vľavo hore stojí malá štvorcová fialová budova s okrúhlym ciferníkom hodín na každej prednej stene.",
+    "Stredné políčko nesie šesť malých zavalitých červených tvorov a ostatné políčka sú prázdne.",
+    "Pozdĺž spodku vedie rad kariet odrezaných na okrajoch.",
+    "Dve zelené nesú nápis Clone, s bielym skrúteným rebríkom, a Procreate, s bielym stromom.",
+    "Modrá nesie nápis Swords, s bledomodrou čepeľou, a štvrtá modrá karta je odrezaná."
+  ],
+  "Challenge_TotalDefense": [
+    "Kráľovstvo na veľkej kosoštvorcovej ploche bledoružovej zeme s krémovými pruhmi, pohľad zhora zo šikmého uhla, na prašnej oranžovej planine.",
+    "Jeho políčka sú vyznačené tenkými zelenými a bielymi čiarami a mriežka siaha za ľavý okraj.",
+    "Každé viditeľné políčko nesie oddiel šiestich béžových vojakov v dvoch radoch, každý nesie tmavohnedý štít.",
+    "Šesť oddielov je vidieť celých a ďalšie dva sú odrezané.",
+    "Nad stredným oddielom sa vznáša biele číslo 10.",
+    "Niekoľko malých kamienkov je rozosiatych po planine a svetlo je teplé a jasné."
+  ],
+  "Challenge_TrebuchetValley": [
+    "Malé kráľovstvo na bledosivej prašnej zemi, pohľad zhora zo šikmého uhla, jeho deväť políčok vyznačených v kosoštvorci tenkými zelenými čiarami.",
+    "V strede stojí malé opevnenie z bledého kameňa s nízkymi zubatými múrmi okolo otvoreného nádvoria a schodmi k klenutej bráne.",
+    "Okolo neho stoja štyri drevené katapulty na políčkach vľavo hore, vpravo hore, vľavo dole a vpravo dole.",
+    "Každý má dlhý tmavý nosník na zvislom ráme, s bledým závažím visiacim z jeho ľavého konca.",
+    "Ostatné políčka sú prázdne a farby sú vyblednuté do sivej a tmavohnedej."
+  ],
+  "Challenge_Unification": [
+    "Kráľovstvo na zamrznutej planine, pohľad zhora zo šikmého uhla, jeho deväť políčok vyznačených tenkými tmavozelenými čiarami a každé je plné jednotiek.",
+    "Sedem políčok nesie každé tesný blok asi tridsiatich malých tmavých postáv s modrými okrajmi.",
+    "Pravé horné políčko nesie hustejší dav asi osemdesiatich jasnejších modrých postáv.",
+    "Ľavé dolné políčko nesie asi osem modrých jazdcov na koňoch s dlhými kopijami.",
+    "Tmavé sivozelené balvany vyrezávané špirálami ležia okolo políčok.",
+    "Vo vzduchu sa unášajú bodky snehu a svetlo je studené a bledé."
+  ],
+  "Challenge_Universe25": [
+    "Kráľovstvo na prašnej oranžovej planine, pohľad zhora zo šikmého uhla, jeho políčka vyznačené tenkými bielymi čiarami na širokom páse bledoružovej zeme.",
+    "Štyri políčka nesú každé asi dvanásť malých béžových potkanov s tenkými chvostmi: jedno blízko vrchu, dve vpravo a jedno vľavo dole.",
+    "Políčka medzi nimi sú prázdne.",
+    "Pri ľavom okraji je odrezaná časť tmavohnedej budovy.",
+    "Navrchu leží hŕba hnedých vriec a skál.",
+    "Svetlo je teplé a jasné."
+  ],
+  "Gachaland": [
+    "Malé kráľovstvo na bledosivej prašnej zemi, pohľad zhora zo šikmého uhla, jeho deväť políčok vyznačených v kosoštvorci tenkými zelenými čiarami.",
+    "V strede stojí malé opevnenie z bledého kameňa s nízkymi zubatými múrmi okolo otvoreného nádvoria.",
+    "Okolo neho stoja štyri jasné stĺpy, jeden na každej strane.",
+    "Každý je nízky, zaoblený a jasnožltý, zakončený zelenou kupolou posiatou bledožltými bodkami.",
+    "Pod kupolou vedie tmavomodrý pás a krémový pás, oba na prednej strane klesajú do špičky.",
+    "Ostatné políčka sú prázdne a stĺpy vynikajú proti sivej zemi."
+  ]
+}

@@ -1,0 +1,100 @@
+{
+  "Map_KingOfNothing": [
+    "Široká zelená lúka zhora, obkolesená borovicami.",
+    "Tráva je jemne zelená s nezreteľnými tmavšími škvrnami a stred je voľný.",
+    "Pozdĺž vrchu vedie hrubý múr zo sivých kameňov.",
+    "Stúpa od ľavého okraja hore, vpravo hore klesá do špičky a potom stúpa k pravému okraju.",
+    "Tmavozelené borovice stoja husto po ľavej strane a naprieč spodkom.",
+    "Ďalšie borovice stoja vo voľnej skupine vpravo a pozdĺž päty múru, s niekoľkými nízkymi okrúhlymi krami medzi stromami.",
+    "Vľavo dole leží modré jazero s červenohnedým brehom a úplne vľavo na okraji stojí sivý balvan.",
+    "Svetlo je jemné a zelené, vo vzduchu sa vznášajú malé žlté iskričky."
+  ],
+  "Map_KingOfSpells": [
+    "Tmavé fialovomodré pole v noci so širokou plochou svetlej dlažby v strede.",
+    "Dlažba je z svetlofialovosivého kameňa, na okrajoch popraskaná a rozbitá, s malými chumáčmi trávy medzi dlaždicami.",
+    "Okolo nej je zem pokrytá tmavou modrofialovou trávou.",
+    "Zhluky vysokých jasnomodrých kryštálov stoja okolo okrajov poľa: niekoľko vľavo, rad pozdĺž vrchu, tri veľké vpravo a niekoľko pozdĺž spodku.",
+    "V tráve rastú malé zvinuté rastliny, väčšinou modrozelené a niekoľko tmavočervených.",
+    "V ľavom hornom a pravom hornom rohu vedú pozdĺž okrajov tmavé kamenné múry s tenkými modrými trhlinami a za nimi je plochá sivohnedá zem.",
+    "Svetlo je tlmené a chladné, v sýtej modrej a fialovej."
+  ],
+  "Map_KingOfGreed": [
+    "Široký, otvorený pás zlatého piesku so vzorom z radov vlnitých oranžových čiar.",
+    "Dva dlhé nízke múry z béžového kameňa vedú pozdĺž ľavého horného a pravého horného okraja.",
+    "Každý má rad klenutých otvorov a hore plochý chodník s olivovozeleným lemovaním.",
+    "Roh tretieho múru vyčnieva od ľavého okraja, nižšie.",
+    "Niekoľko hnedých skál leží do polovice zapadnutých v piesku.",
+    "Vľavo je veľká, mohutná postava farby piesku zapadnutá po hruď, s okrúhlou tvárou a otvorenou rukou zdvihnutou z piesku na každej strane.",
+    "Blízko spodku trčí z piesku jedna ruka a vpravo dole leží nakrivo na boku druhá napoly zasypaná postava.",
+    "Svetlo je teplé a zlaté, v strede najjasnejšie."
+  ],
+  "Map_KingOfBlood": [
+    "Pustá pláň s červenohnedou zemou a veľkou plochou rozbitých kamenných dlaždíc v strede.",
+    "Dlaždice sú tmavé červenohnedé, popraskané a na okrajoch nerovné, s malými suchými oranžovými chumáčmi trávy medzi nimi.",
+    "Niekoľko trhlín vľavo dole žiari oranžovočerveno.",
+    "Okolo stoja pokrútené stromy bez listov s tmavými kmeňmi, na ktorých sú jasnočervené pruhy.",
+    "Štyri stoja po ľavej strane, rad naprieč vrchom, dva vpravo hore a skupina pozdĺž spodku.",
+    "Tmavočervené škvrny s oranžovými bodkami ležia na zemi blízko vrchu a na pravom okraji a vľavo je malá okrúhla jama.",
+    "V ľavom hornom a pravom hornom rohu vedú tmavočervené kamenné múry s malými lebkami medzi kameňmi.",
+    "Svetlo je tlmené a červené a miesto je suché a mŕtve."
+  ],
+  "Map_KingOfNature": [
+    "Hmlistá čistina v starom lese so širokou plochou bledého modrozeleného machu v strede.",
+    "Na okrajoch čistiny rastie tmavšia zelená tráva.",
+    "Okolo stoja veľké stromy s hrubými modrosivými kmeňmi s pásmi a s koreňmi rozprestretými po zemi.",
+    "V kôre mnohých kmeňov sú zasadené malé bledé okrúhle tváre s tmavými očami.",
+    "Každý strom má plochú, rozloženú korunu z jasnozelených listov.",
+    "Stromy sa tlačia pozdĺž vrchu a dolu po ľavej strane, jeden vysoký, tenký strom stojí o kúsok pred nimi.",
+    "Niekoľko ďalších stojí vpravo hore a rad ich vedie pozdĺž spodku.",
+    "Svetlo je tlmené a modrozelené a miesto je tiché."
+  ],
+  "Map_KingOfNomads": [
+    "Široká, bledá pláň zamrznutej zeme s roztrúsenými veľkými tmavými balvanmi.",
+    "Zem je bledá sivomodrá, so slabo viditeľnými závejmi a pruhmi.",
+    "Balvany sú tmavé sivozelené, s vyrytými vírivými vzormi a s poprašom ľadu navrchu.",
+    "Veľké stoja vľavo hore, hore, vpravo hore a na pravom okraji.",
+    "Menšie, zaoblené sedia naľavo od stredu, vľavo dole a pozdĺž spodku, s veľkým plochým uprostred dole.",
+    "Tenká, špicatá skala stojí napravo od stredu, smerom k vrchu.",
+    "Na ľavom okraji siaha dnu tmavá modrozelená voda na dvoch miestach, s bledými pásmi pozdĺž brehu.",
+    "Svetlo je studené a bledé, v strede najjasnejšie, a vo vzduchu sa vznášajú malé jasné iskričky."
+  ],
+  "Map_KingOfStone": [
+    "Široká, bledá sivá pláň prašnej zeme, v strede voľná.",
+    "Tmavosivé balvany sú po nej roztrúsené, zaoblené a hore ploché, väčšina z nich smerom k okrajom.",
+    "Tu a tam ležia škvrny suchej, ostnatej sivohnedej trávy, niektoré okolo balvana.",
+    "Blízko vrchu, o kúsok napravo od stredu, leží nízka okrúhla kupola z tmavého kameňa so stupňovitými prstencami.",
+    "Na pravom okraji sú tri okrúhle kamene s plochým vrchom spojené do zhluku.",
+    "Za pláňou, v ľavom hornom a pravom hornom rohu a vľavo dole, ležia hŕby veľkých, tmavých, zaoblených skál, rozmazané a tlmené.",
+    "Svetlo je matné a sivé a miesto je holé a tiché."
+  ],
+  "Map_KingOfProgress": [
+    "Prašná oranžová pláň s veľkou plochou v tvare kosoštvorca z bledej ružovej zeme v strede.",
+    "Plocha je pruhovaná tenkými ružovými a krémovými čiarami.",
+    "Okolo nej ležia malé hnedé kamene a bledé kamienky.",
+    "Hŕby hnedých vriec a debien stoja v oboch horných rohoch, vľavo dole a pozdĺž spodku.",
+    "Vľavo hore a vpravo sú stohy toho, čo vyzerá ako veľké hnedé kovové matice.",
+    "Vpravo hore leží, čo vyzerá ako okrúhla hŕba skál: veľký bledosivý kameň obkolesený menšími oranžovohnedými kameňmi.",
+    "Ohnuté strojové ramená s pazúrmi siahajú dnu vľavo hore, vedľa tej hŕby a na ľavom okraji.",
+    "Vľavo dole stojí celý tmavý rýpací stroj na pruhovanej plošine.",
+    "Svetlo je teplé a hmlisto oranžové."
+  ],
+  "Map_KingOfTime": [
+    "Vyvýšená podlaha z bledofialových dlaždíc v jemnej mriežke, v strede voľná.",
+    "Jej blízky okraj vedie naprieč vľavo dole, kde múr z tmavých mriežkových štvorcov klesá do čiernej.",
+    "Jej vzdialený okraj vedie pozdĺž pravého horného okraja a za ním leží tmavofialová obloha so slabými oblakmi.",
+    "Veľké fialové bloky stoja všade okolo voľného stredu, každý s bielym obrysom a posiaty malými iskričkami.",
+    "Niekoľko sedí pozdĺž vrchu, jeden vpravo, niekoľko vľavo a dva blízko predného okraja.",
+    "Na ľavom okraji a pozdĺž prednej strany sa šikmo nakláňajú vysoké, úzke, tmavofialové skrine so špicatým vrchom.",
+    "Každá má na prednej strane žiariaci biely panel s ružovou žiarou okolo.",
+    "Svetlo je tlmené a fialové, v strede najjasnejšie."
+  ],
+  "Map_MultiplayerEnd": [
+    "Plochá podlaha z hladkého bledosivého kameňa, vyvýšená nad čiernou prázdnotou.",
+    "Vľavo hore vedie dlhý schod na vyššiu úroveň, jeho bok je obložený sivými tehlami.",
+    "Vpravo hore vedie po celej dĺžke vzdialeného okraja nízky vyvýšený lem a za ním je čierna.",
+    "Blízky okraj vedie naprieč vľavo dole, kde podlaha končí tmavým pásom nad čiernou.",
+    "Blízko okrajov ležia na podlahe vyvýšené tenké štvorcové dlaždice, niektoré s malými trhlinami, a do podlahy sú vsadené štvorcové jamy, často vedľa seba.",
+    "Voľný stred je holý a hladký.",
+    "Svetlo je bledé a studené, v strede najjasnejšie a k okrajom bledne do tmavosivej."
+  ]
+}
