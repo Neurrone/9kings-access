@@ -52,8 +52,7 @@ namespace NineKingsAccess.GameScreens.Gameplay
         {
             TerrainPopup.CreationArgs args;
             PopupVisibility shown;
-            bool special;
-            if (area == null || area.Placed == null || !area.TryGetPopupData(out args, out shown, out special)) return -1;
+            if (area == null || area.Placed == null || !PopupData(area, out args, out shown)) return -1;
             return shown.ShowEntityCount ? args.entityCount : -1;
         }
 
@@ -64,8 +63,7 @@ namespace NineKingsAccess.GameScreens.Gameplay
         {
             TerrainPopup.CreationArgs a;
             PopupVisibility shown;
-            bool special;
-            if (area == null || area.Placed == null || !area.TryGetPopupData(out a, out shown, out special)) return null;
+            if (area == null || area.Placed == null || !PopupData(area, out a, out shown)) return null;
             var lines = new List<string>();
             if (a.level > 0)
                 lines.Add(LocalizationManager.GetTermTranslation("KingSelection_KingLevel").Replace("{VAR1}", a.level.ToString()));
@@ -162,5 +160,49 @@ namespace NineKingsAccess.GameScreens.Gameplay
             if (view == null || !view.TryGetEffectiveCataclysmText(true, out title, out description)) return null;
             return TextUtil.StripRichText(title + ": " + description);
         }
+
+        /// <summary>KingdomArea.TryGetPopupData. Under IL2CPP the generated wrapper is unusable: it
+        /// passes the game an 8-byte slot for the CreationArgs struct, the game writes the whole struct
+        /// into it, and the overrun smashes the stack and kills the process. So the call is made here
+        /// with a boxed CreationArgs as the storage.</summary>
+        private static bool PopupData(KingdomArea area, out TerrainPopup.CreationArgs args, out PopupVisibility shown)
+        {
+#if IL2CPP
+            unsafe
+            {
+                args = new TerrainPopup.CreationArgs();
+                var visibility = default(PopupVisibility);
+                bool special = false;
+                System.IntPtr* argv = stackalloc System.IntPtr[3];
+                argv[0] = Il2CppInterop.Runtime.IL2CPP.il2cpp_object_unbox(args.Pointer);
+                argv[1] = (System.IntPtr)(&visibility);
+                argv[2] = (System.IntPtr)(&special);
+                System.IntPtr exception = System.IntPtr.Zero;
+                System.IntPtr result = Il2CppInterop.Runtime.IL2CPP.il2cpp_runtime_invoke(
+                    TryGetPopupDataMethod(),
+                    area.Pointer, (void**)argv, ref exception);
+                Il2CppInterop.Runtime.Il2CppException.RaiseExceptionIfNecessary(exception);
+                shown = visibility;
+                return *(bool*)Il2CppInterop.Runtime.IL2CPP.il2cpp_object_unbox(result);
+            }
+#else
+            return area.TryGetPopupData(out args, out shown, out _);
+#endif
+        }
+
+#if IL2CPP
+        private static System.IntPtr _tryGetPopupData;
+
+        // The game's MethodInfo, which the generated wrapper keeps in a private static field.
+        private static System.IntPtr TryGetPopupDataMethod()
+        {
+            if (_tryGetPopupData == System.IntPtr.Zero)
+                _tryGetPopupData = (System.IntPtr)typeof(KingdomArea)
+                    .GetField("NativeMethodInfoPtr_TryGetPopupData_Public_Boolean_byref_CreationArgs_byref_PopupVisibility_byref_Boolean_0",
+                        System.Reflection.BindingFlags.NonPublic | System.Reflection.BindingFlags.Static)
+                    .GetValue(null);
+            return _tryGetPopupData;
+        }
+#endif
     }
 }
