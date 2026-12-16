@@ -52,7 +52,26 @@ namespace NineKingsAccess.GameScreens.Gameplay
 
         private static readonly System.Collections.Generic.IReadOnlyList<NineKingsAccess.Input.InputCategory> Categories =
             new[] { NineKingsAccess.Input.InputCategory.Battle, NineKingsAccess.Input.InputCategory.Kingdom, NineKingsAccess.Input.InputCategory.UI };
-        public override System.Collections.Generic.IReadOnlyList<NineKingsAccess.Input.InputCategory> InputCategories => Categories;
+        private static readonly System.Collections.Generic.IReadOnlyList<NineKingsAccess.Input.InputCategory> UiOnly =
+            new[] { NineKingsAccess.Input.InputCategory.UI };
+        // While the game's pause layer is up (the pause menu and its pages, the compendium, the missions,
+        // the perks), the battle and speed keys and the jumps to this screen's stops would act on the run
+        // behind it, so they are off.
+        public override System.Collections.Generic.IReadOnlyList<NineKingsAccess.Input.InputCategory> InputCategories
+            => PauseLayerUp() ? UiOnly : Categories;
+
+        // GameplayUI_PauseMenu.IsActive, which the game uses for the same layer.
+        private static bool PauseLayerUp()
+        {
+            if (Core.GameplayUI_PauseMenu.PauseMenuOnScreen) return true;
+            if (GameplayUI.Instance == null) return false;
+            var compendium = GameplayUI.Compendium;
+            if (compendium != null && compendium.IsActive()) return true;
+            var missions = GameplayUI.MissionScreen;
+            if (missions != null && missions.IsActive()) return true;
+            var perks = GameplayUI.PerkShowcase;
+            return perks != null && perks.IsActive();
+        }
 
         public override bool IsActive() => UiRoot() != null;
 
