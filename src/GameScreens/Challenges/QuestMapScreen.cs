@@ -124,8 +124,10 @@ namespace NineKingsAccess.GameScreens.Challenges
 
         // The map's camera (a Cinemachine camera, which the mod doesn't reference, so it is reached by
         // reflection) is moved onto the castle, as the game moves it onto the last quest played.
+#if !IL2CPP
         private static readonly System.Reflection.FieldInfo MainCamera =
             typeof(ChallengeCameraController).GetField("mainCinemachine");
+#endif
 
         private static void FocusCamera(ChallengeCastle castle)
         {

@@ -24,9 +24,11 @@ namespace NineKingsAccess
     public static class FocusMode
     {
         private static bool _on;
+#if !IL2CPP
         private static readonly List<InputActionAsset> _muted = new List<InputActionAsset>();
         private static readonly List<InputAction> _enabled = new List<InputAction>();
         private static readonly HashSet<InputActionAsset> _live = new HashSet<InputActionAsset>();
+#endif
 
         public static bool Active => _on;
 
