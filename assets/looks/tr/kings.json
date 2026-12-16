@@ -1,0 +1,375 @@
+{
+ "Blood backdrop": [
+  "Kırmızı bir gökyüzünün altında çorak, kırmızı bir ova.",
+  "Kızıl kahverengi zeminde, yaprağı olmayan, koyu kırmızı çizgili, çarpık siyah ağaçlar dağınık durur; en büyükleri solda ve sağda önde yer alır.",
+  "Arkalarında, alçak, koyu, bodur çalılardan bir şerit sahnenin tüm genişliğince uzanır.",
+  "Yukarıda gökyüzü dalgalı bulut şeritleriyle katmanlıdır; ufka yakın yerde parlak kırmızı ve turuncu, daha yukarıda koyu kırmızıdır.",
+  "En üstte koyu kahverengi kırmızıya döner; üst kenar boyunca küçük koyu kırmızı bulutlar vardır.",
+  "Işık sıcak ve kırmızıdır; yer kurudur ve cansızdır."
+ ],
+ "Blood card": [
+  "Sol üst ve sağ alt köşelerinde siyah bir K ve siyah bir karo olan kırmızı bir oyun kartı.",
+  "Ortada, öne eğilmiş ve sola dönmüş ince, kırmızı bir kral durur.",
+  "Yüzü dar ve kemiklidir; yuvarlak siyah göz çukurlarının her birinde küçük bir turuncu nokta vardır.",
+  "Başında dikenli siyah bir taç durur; taçtan sağa doğru uzun, kırmızı ve turuncu saçlar savrulur.",
+  "İnce kollarının çevresinde çıkıntılı halkalar vardır, bacakları siyahtır.",
+  "İki eliyle, sol üstten kartın altına doğru çapraz inen uzun bir sırığı tutar.",
+  "Sırığın alt ucunda, beyazla çevrilmiş büyük, hilal biçimli bir bıçak vardır; bir ucu sola doğru yukarı kıvrılır.",
+  "Arka plan kırmızıdır ve üzerinde daha koyu kırmızı lekeler vardır."
+ ],
+ "Blood face": [
+  "Kırmızı ve siyah renkte, kafatası yüzlü bir kralı yakından gösteren yuvarlak bir portre.",
+  "Dikenli siyah bir taç, daireyi üstten keser ve sola yatıktır.",
+  "Altında yüz koyu kırmızıdır ve siyahla kalın çizilmiştir.",
+  "İki yuvarlak siyah göz çukurunun her birinde küçük bir turuncu nokta vardır; yüzün sol yanında parlak turuncu bir leke durur.",
+  "Sağ kenarda turuncu saç telleri görünür.",
+  "Arka plan parlak kırmızıdır."
+ ],
+ "Blood rebellion": [
+  "Üst kenarında ve iki yanında yuvarlak çentikler, sağ alt yakınında yuvarlak bir delik olan, hasarlı, koyu kırmızı bir oyun kartı.",
+  "Sol üst köşe koyu bir şekilde bulaşmıştır; K ve karo neredeyse yok olmuştur.",
+  "Sağ alt köşede siyah bir K ve karo kalmıştır.",
+  "Ortada, öne eğilmiş ve sola dönmüş ince, kırmızı bir kral durur.",
+  "Siyah dikey çizikler dikenli siyah tacının ve yüzünün üzerinden iner, yüzünün çoğunu gizler.",
+  "Uzun, kırmızı ve turuncu saçlar sağa doğru savrulur.",
+  "İki eliyle, kartın altına doğru çapraz inen uzun bir sırığı tutar.",
+  "Sırığın alt ucunda soluk gri çizgili büyük, hilal biçimli bir bıçak vardır.",
+  "Koyu lekeler kenarlığı ve köşeleri kirletir."
+ ],
+ "Greed backdrop": [
+  "Kehribar rengi bir gökyüzünün altında, parlak sarı ve kahverengi, dalgalı geniş bir zemin.",
+  "Ufuk boyunca, düz çatıların altında uzun bir sıra turuncu taş sütun uzanır; aralarında boşluklar olan dört bölümdür.",
+  "Ufkun ortasından parlak sarı bir ışıltı yükselir ve üstünde soluk ışınlar yayılır.",
+  "Kalın kehribar bulutlar gökyüzünün üst köşelerini doldurur.",
+  "Daha yakında, parlak sarının pürüzsüz dalgalarının arkasında kahverengi kum tepeleri yatar.",
+  "Altın hazine sandıkları sarıya yarı gömülü durur; solda iki, sağda bir tane.",
+  "Sarının içinden iki açık el yukarı uzanır; biri solda, biri ortanın hemen sağında.",
+  "Sağ altta, uzun sivri taçlı, sırıtan iri bir adam göğsüne kadar sarıya gömülüdür.",
+  "Işık sıcak ve altın rengidir."
+ ],
+ "Greed card": [
+  "Sol üst ve sağ alt köşelerinde koyu kahverengi bir K ve karo olan altın turuncusu bir oyun kartı.",
+  "Ortada, geniş, yuvarlak yüzlü, sırıtan, iri ve ağır bir kral oturur.",
+  "Başında, önünde yuvarlak bir arma olan uzun, sivri bir taç vardır.",
+  "Koyu bir kumaş boynunu ve omuzlarını sarar; göğsüne parlak altın bir kolye sarkar.",
+  "Onun altında gövdesi geniş, yuvarlak bir cüppedir.",
+  "Yanında, kartın sağ tarafında, beyazla çevrilmiş, önünde küçük bir kilit olan altın bir hazine sandığı tutar.",
+  "Kartın altını dolduran koyu hazine sandıklarından oluşan bir yığının üzerinde oturur.",
+  "Arka plana soluk turuncu halkalar serpilmiştir."
+ ],
+ "Greed face": [
+  "Turuncu ve koyu kahverengi renkte, iri bir kralın yüzünü yakından gösteren yuvarlak bir portre.",
+  "Dolgun yanakları ve geniş bir burnu olan kral geniş bir sırıtışla gülümser.",
+  "Kaşlarının üstünde, üst ortasında halka biçimli bir arma olan bir tacın alt kısmı durur.",
+  "Koyu kıvrımlar yüzünün iki yanını çevreler; çenesinin altında koyu bir kumaş boynunu örter.",
+  "Solda düz turuncu arka plan görünür."
+ ],
+ "Greed rebellion": [
+  "Üst kenarından ve iki yanından tırtıklı çentikler koparılmış, hasarlı, altın turuncusu bir oyun kartı.",
+  "Koyu kırmızı lekeler kenarlık boyunca yayılır ve sağ alt köşeden yukarı tırmanır.",
+  "Sol üstteki K ve karo yok olmuştur; sağ alt köşede koyu kahverengi bir K ve karo kalmıştır.",
+  "Ortada, önünde yuvarlak bir arma olan uzun, sivri bir taç takmış iri ve ağır bir kral oturur.",
+  "Koyu dikey çizgiler yüzünün üzerinden inerek onu gizler, sonra cüppesinden aşağı devam eder.",
+  "Koyu bir kumaş omuzlarını sarar ve göğsünü bir altın kolye keser.",
+  "Yanında, soluk gri çizgili altın bir hazine sandığı tutar; altından koyu kırmızı bir iz süzülür.",
+  "Koyu hazine sandıklarından oluşan bir yığının üzerinde oturur.",
+  "Renkler donuk ve solgundur."
+ ],
+ "Joker backdrop": [
+  "Soluk gri bir gökyüzünün altında, sisli, gri, harabelerle dolu bir çorak arazi.",
+  "Uzakta, kırık kuleler ve taş kemerler pusun içinde durur; ufkun ortasında alçakta parlak bir ışık yanar.",
+  "Havada oyun kartları süzülür: solda K'lı büyük, eğik bir kart, sağda dik duran bir kart ve gökyüzüne dağılmış daha küçük kartlar.",
+  "Ön planda bir moloz yığını ve damalı zemin karoları yatar.",
+  "Solunda, sırıtan yüzlü bir topun arkasında kısa bir taş sütun yükselir.",
+  "Ortada eğik, koyu bir çerçeve ve büyük bir saat kadranı yatar.",
+  "Sağında, ikinci bir sırıtan top, bir kısa sütun daha ve bir taş bloğun üzerinde duran, uçları toplu bir taç vardır.",
+  "Sağ altta uzun bir çubuk, yanında köşede bir çark yatar."
+ ],
+ "Joker card": [
+  "Sol ve sağ kenarlarında aşağı doğru gri harflerle JOKER yazan soluk gri bir oyun kartı.",
+  "Üzerinde K ya da takım işareti yoktur.",
+  "Ortada, iki kolu da iki yana açık bir soytarı oturur.",
+  "Şapkasının her iki yanında, ucunda küçük bir top olan kıvrık sivri uçlar vardır.",
+  "Yüzü solgundur, geniş, dalgalı bir ağzı vardır; boynunu büyük, kırmalı bir yaka çevreler.",
+  "Üstünde, kemer biçiminde dizilmiş dokuz küçük kare soluk mavi kart havada durur; her birinin ortasında bir nokta vardır.",
+  "Belinin altında koyu bir nesne yığını yatar: büyük, yuvarlak bir disk, düz bir kutu, sol altta bir saat kadranı, sağda bir kafatası ve küçük bir hilal.",
+  "Koyu, kıvrık çizgiler yığını çevreler."
+ ],
+ "Joker face": [
+  "Soluk gri, açık mavi ve koyu lacivert renkte, bir soytarıyı yakından gösteren yuvarlak bir portre.",
+  "Şapkasının sola ve sağa sarkan kıvrık uçları vardır; her biri küçük bir topla biter; sağ taraf koyu gölgededir.",
+  "Yüzü solgundur, açık mavi, geniş, dalgalı bir ağzı vardır.",
+  "Altında, soluk ve gri kıvrımlardan oluşan kalın, kırmalı bir yaka dairenin altını doldurur."
+ ],
+ "Joker rebellion": [
+  "Sol üst köşesinde, üst kenarında ve sağ yanında yuvarlak çentikler olan, hasarlı, kararmış gri bir oyun kartı.",
+  "Sol ve sağ kenarlarındaki JOKER yazısı solmuş ve kısmen yok olmuştur.",
+  "Ortada, iki kolu da iki yana açık bir soytarı oturur.",
+  "Ucunda toplar olan kıvrık sivri uçlu bir şapkası, solgun bir yüzü ve büyük, kırmalı bir yakası vardır.",
+  "Üstünde, kemer biçiminde dizilmiş dokuz küçük kare mavimsi gri kart havada durur; her birinin ortasında bir nokta vardır.",
+  "Sivri tepeli, uzun, düz gri bir alan alt kartın ortasını kaplar ve soytarının altındaki koyu nesne yığınının çoğunu gizler.",
+  "Sağında bir kafatası, solunda düz bir kutunun bir kısmı görünür.",
+  "Koyu lekeler kenarlığı bulandırır."
+ ],
+ "Nature backdrop": [
+  "Geceleyin, çimenli bir açıklığın kenarından görülen karanlık bir orman.",
+  "Ortada, koyu gölgeye karşı yeşil aydınlanmış altı yuvarlak, yapraklı ağaçtan oluşan bir sıra durur.",
+  "Arkalarında ve aralarında, ince siyah gövdeler, siyah yeşil bir yaprak örtüsünün altında karanlığa karışır.",
+  "Gövdelerin arasındaki karanlıkta çiftler halinde küçük beyaz gözler parlar.",
+  "Ağaçlardan dördünün dibinde, gövdelere yaslanmış küçük yeşil figürler durur; her birinin yuvarlak, parlayan bir başı ve ince dal gibi kolları vardır.",
+  "Önde, yeşil ve zeytin yeşili lekelerden oluşan yosun ve çimen bir açıklık alta kadar uzanır; üzerinde soluk mavimsi yeşil tutamlar vardır.",
+  "Sahne loş ve sessizdir."
+ ],
+ "Nature card": [
+  "Sol üst ve sağ alt köşelerinde siyah bir K ve karo olan yeşil bir oyun kartı.",
+  "Ortada, koyu yeşil odundan yapılmış bir kral, birbirine dolanmış köklerden bir yığının üzerinde bağdaş kurup oturur.",
+  "Başı, yüzü olan bir ağaç gövdesidir: açık yeşil merkezli geniş, dik bakan gözler, düz bir burun ve ardına kadar açık bir ağız.",
+  "Başının tepesinden ince dallar yukarı çıkar; arkasından kalın dallar iki yana yayılarak kartın üstünde bir yaprak örtüsü oluşturur.",
+  "Gövdesi çıkıntılı halkalarla çevrili bir kütüktür.",
+  "Kolları iki yana uzanır ve kıvrık pençelerle biter.",
+  "Çaprazlanmış köklerinin iki yanında beyaz, kıvrılan birer duman telciği yükselir.",
+  "Arka plan yeşildir ve zeytin yeşili lekeler taşır."
+ ],
+ "Nature face": [
+  "Yeşil ve siyah renkte, odundan yapılmış bir yüzü yakından gösteren yuvarlak bir portre.",
+  "Parlak yeşil merkezli iki geniş göz, ağır, çıkıntılı bir kaşın altından dosdoğru bakar.",
+  "Burun geniş ve düzdür; altında ağız, geniş ve karanlık biçimde ardına kadar açıktır.",
+  "Derin siyah oluklar yanakları ve yüzün çevresini keser; koyu yeşil dallar üstü ve yanları doldurur."
+ ],
+ "Nature rebellion": [
+  "Üst kenarından ve iki yanından küçük çentikler koparılmış, hasarlı, yeşil bir oyun kartı.",
+  "Koyu kızıl kahverengi lekeler kenarlığı kaplar ve sağ alt köşeden yukarı yayılır.",
+  "Sol üstteki K ve karo yok olmuştur; sağ alt köşede siyah bir K ve karo kalmıştır.",
+  "Ortada, koyu yeşil odundan yapılmış bir kral, dolanmış köklerin üzerinde bağdaş kurup oturur.",
+  "Kalın dallar başının arkasından üst boyunca iki yana yayılır.",
+  "Siyah dikey çizgiler yüzünün üzerinden iner ve çoğunu gizler; kızıl kahverengi bir leke başının sol yanını kirletir.",
+  "Gövdesi çıkıntılı halkalı bir kütüktür; kolları iki yana uzanır ve kıvrık pençelerle biter.",
+  "Köklerinin iki yanında soluk gri, kıvrılan birer duman telciği yükselir."
+ ],
+ "Nomads backdrop": [
+  "Geceleyin, soluk, açık bir düzlükte bir kamp.",
+  "Üzerinde çizgili üç çadır durur; biri solda, ikisi sağda, uzaktaki daha küçüktür.",
+  "Her çadırda koyu ve soluk dikey çizgiler, ucunda direk olan sivri bir çatı ve çatının altında beyaz tırtıklı bir şerit vardır.",
+  "Çadırların yakınında kılıçlar yere saplı durur.",
+  "Düzlüğün arkasında koyu, tırtıklı dağlardan oluşan uzun bir sıra yükselir.",
+  "Üstlerinde, mavi bir gece gökyüzünün ortasında, koyu bulutların arasında dolunay parlar.",
+  "Gökyüzünde soluk, kanatlı küçük ejderhalar uçar; solda iki, sağda bir tane.",
+  "Işık soğuk ve mavidir."
+ ],
+ "Nomads card": [
+  "Sol üst ve sağ alt köşelerinde koyu lacivert bir K ve karo olan mavi bir oyun kartı.",
+  "Ortada, kolları göğsünde kavuşturulmuş sakallı bir adam durur.",
+  "Alnında soluk bir bant olan yuvarlak bir miğfer takar; göğsüne uzun, soluk bir sakal iner.",
+  "Belinin üstünde, tokalı bir kemerin yukarısında, kısa, soluk çizgilerden bir sıra uzanır.",
+  "Uzun bir pelerin, kıvrımlarla kartın altına kadar iner.",
+  "Sol üstte, arkasında, ağzı açık, kenarları beyaz, koyu bir ejderha başının çevresinde kıvrılır.",
+  "Sağ üstte koyu, pençeli bir el aşağı uzanır.",
+  "Beyazla çevrilmiş koyu kıvrımlar, solda ve alt köşelerde soluk mavi arka planın içinde kıvrılır."
+ ],
+ "Nomads face": [
+  "Mavi tonlarında, bir adamın yüzünü yakından gösteren yuvarlak bir portre.",
+  "Tepesinde beyaz bir leke olan yuvarlak bir miğfer ve alnında, alt kenarı çentikli soluk bir bant takar.",
+  "Bandın altında yüzü gölgededir; sağda küçük, parlak bir ışıltı vardır.",
+  "Koyu tellerle karışık uzun, soluk bir sakal dairenin altını doldurur."
+ ],
+ "Nomads rebellion": [
+  "Üst kenarından ve iki yanından küçük çentikler koparılmış, donuk gri mavi, hasarlı bir oyun kartı.",
+  "Koyu kırmızı lekeler köşelere ve figürün üzerine yayılır.",
+  "Sol üst köşe kararmıştır ve K'si neredeyse yok olmuştur; sağ alt köşede koyu bir K ve karo kalmıştır.",
+  "Ortada, kolları göğsünde kavuşturulmuş, başında yuvarlak bir miğfer olan ve kıvrımlarla alta kadar inen uzun bir pelerin giyen sakallı bir adam durur.",
+  "Koyu dikey çizgiler yüzünün üzerinden iner ve çoğunu gizler.",
+  "Belinin üstünde, bir kemerin yukarısında, kısa, soluk çizgilerden bir sıra uzanır.",
+  "Sol üstte, arkasında, ağzı açık koyu bir ejderha başının çevresinde kıvrılır; sağ üstte koyu, pençeli bir el aşağı uzanır."
+ ],
+ "Nothing backdrop": [
+  "Karla kaplı üç dağın eteğinde yeşil bir vadi.",
+  "Sol ve sağ kenarlarda çimenin üzerinde çam ağaçları durur; öndekiler büyük, arkadakiler daha küçüktür.",
+  "Vadinin ortasında küçük, mavi bir göl yatar; gölden öne doğru ince bir dere akar.",
+  "Kıyısının yakınında birkaç küçük çam durur.",
+  "Gölün arkasında koyu bir çam ormanı tüm genişlik boyunca uzanır.",
+  "Ormanın üstünde, tepeleri beyaz üç gri dağ yükselir; biri solda, biri ortada, biri sağdadır.",
+  "Tepelerinin çevresinde soluk bulutlar toplanır.",
+  "Üstteki gökyüzü düz, soluk bir yeşildir.",
+  "Yer sakin ve sessizdir; her şey yumuşak yeşil ve çamurcun yeşili tonlarındadır."
+ ],
+ "Nothing card": [
+  "Sol üst ve sağ alt köşelerinde koyu gri bir K ve karo olan soluk yeşil bir oyun kartı.",
+  "Ortada, yere kadar inen uzun, koyu çamurcun yeşili bir pelerin giyen bir kral durur.",
+  "Tacı, üst kenarı boyunca kare çentikleri olan, soluk mavi çizgili uzun bir banttır.",
+  "Koyu saçları, yüzünün iki yanından omuzlarına iner.",
+  "Sağdaki omzunda açık mavi bir toka durur.",
+  "Soldaki kolunun kıvrımında, sayfaları soluk mavi, kenarları beyazla çevrili açık bir kitap tutar.",
+  "Başının ve omuzlarının arkasında, kenarı sivri uçlarla çevrili büyük, gri bir spiral yeşil arka planı kaplar.",
+  "Kartın kenarlığı daha açık yeşil lekelerle benekli."
+ ],
+ "Nothing face": [
+  "Bir kralın başını ve omuzlarını gösteren yuvarlak bir portre.",
+  "Tacı, üst kenarı boyunca kare çentikleri olan, soluk mavi çizgili uzun bir banttır.",
+  "Koyu saçlar, yeşil gölgeli bir yüzün iki yanından aşağı sarkar.",
+  "Altında, koyu çamurcun yeşili bir pelerin omuzlarını örter; sağ yanında açık mavi bir toka vardır.",
+  "Gri ve yeşil girdaplar çevresindeki arka planı doldurur."
+ ],
+ "Nothing rebellion": [
+  "Koyu kırmızı lekelerle sıçranmış, yırtık, soluk yeşil bir oyun kartı; sağ alt köşesinde koyu gri bir K ve karo var.",
+  "Kırmızı lekeler sol üst köşeyi kaplar.",
+  "Kenarları pürüzlüdür; üst, sol ve sağ yanlarda boşluklar kesilmiştir.",
+  "Ortada, yere kadar inen uzun, koyu çamurcun yeşili bir pelerin giyen bir kral durur.",
+  "Tacı, üst kenarı boyunca kare çentikleri olan, soluk mavi çizgili uzun bir banttır.",
+  "Koyu çizgiler yüzünün üzerinden iner; yanında yuvarlak, kırmızı bir leke durur.",
+  "Soldaki kolunun kıvrımında, sayfaları soluk mavi, açık bir kitap tutar.",
+  "Dikenli uçları olan gri bir spiral, arkasındaki boşluğu doldurur.",
+  "Yuvarlak kırmızı damlalar pelerinine sıçramıştır ve kalın kırmızı lekeler alt kenar boyunca yayılır."
+ ],
+ "Progress backdrop": [
+  "Yığılmış lastiklerden oluşan uzun bir yığının önünde, tozlu turuncu bir ova.",
+  "Lastikler koyu kahverengidir; tüm genişlik boyunca uzanan alçak bir duvar halinde istiflenmiştir.",
+  "Ön planda, kuru ve yer yer boş zeminde tek tek lastikler dağınık yatar.",
+  "Solda yuvarlak bir kaya yığınına benzeyen bir şey yatar: küçük turuncu ten rengi taşlarla çevrili büyük, soluk gri bir taş.",
+  "Sağ kenarda, lastik yığınının önünde, paletli küçük, koyu bir kazı makinesi uzun, bükülmüş kolunu kaldırır.",
+  "Gökyüzü soluk turuncudur; üst boyunca yumuşak bulutlar vardır.",
+  "Işık sıcak ve puslu; her şey turuncu ve kahverengi tonlarındadır."
+ ],
+ "Progress card": [
+  "Sol üst ve sağ alt köşelerinde siyah bir K ve karo olan turuncu kahverengi bir oyun kartı.",
+  "Ortada, koyu bir kukuleta ve maske takmış, çıplak göğüslü, kaslı bir adam durur.",
+  "Maskede yuvarlak, nane yeşili tek bir göz ve sağ alta doğru eğilen uzun, sivri bir gaga vardır.",
+  "Göğsü ve karnı açık ten rengindedir; kasları büyük ve belirgindir.",
+  "Belini kalın, koyu bir kemer çevreler.",
+  "Soldaki kolu bükülüdür; omzunda yuvarlak bir pet vardır.",
+  "Öbür kolu sağa doğru aşağı sarkar; ön kolu boyunca ve yumruğunda nane yeşili bir ışık vardır.",
+  "Kenarları nane yeşili, koyu kahverengi iki dalgalı boru omuzlarının arkasından kartın üstüne doğru yükselir.",
+  "Sol altta koyu bir lastik yatar.",
+  "Arkasındaki arka plan koyu kahverengidir."
+ ],
+ "Progress face": [
+  "Turuncu bir arka planda, kukuletalı ve maskeli bir başı gösteren yuvarlak bir portre.",
+  "Kukuleta koyu kahverengidir ve tüm başı örter.",
+  "Maskenin ortasında yuvarlak, nane yeşili tek bir göz vardır.",
+  "Gözün altında, uzun, soluk ten rengi bir gaga sağ alta doğru uzanır; üst kenarı boyunca nane yeşili bir çizgi vardır.",
+  "Kenarı nane yeşili, koyu bir boru sağ yan boyunca aşağı kıvrılır.",
+  "Koyu omuzlar dairenin altını doldurur."
+ ],
+ "Progress rebellion": [
+  "Koyu kırmızıyla lekelenmiş, yırtık, turuncu kahverengi bir oyun kartı; sağ alt köşesinde siyah bir K ve karo var.",
+  "Kırmızı lekeler sol üst köşeyi kaplar; kenarlar pürüzlüdür ve üst, sol ve sağ yanlarda boşluklar kesilmiştir.",
+  "Ortada, koyu bir kukuleta ve maske takmış, çıplak göğüslü, kaslı bir adam durur.",
+  "Maskede yuvarlak, nane yeşili tek bir göz ve sağ alta doğru eğilen uzun, sivri bir gaga vardır.",
+  "Koyu kırmızı damlalar kukuletasının ve açık ten rengi göğsünün üzerinden süzülür.",
+  "Belini kalın, koyu bir kemer çevreler.",
+  "Bir kolu bükülüdür; öbürü sağa doğru aşağı sarkar ve ön kolu boyunca nane yeşili bir ışık vardır.",
+  "Kenarları nane yeşili iki dalgalı boru omuzlarının arkasında yükselir.",
+  "Sol altta koyu bir lastik yatar; kırmızı lekeler alt kenarlar boyunca yayılır."
+ ],
+ "Spells backdrop": [
+  "Geceleyin, büyük bir dolunayın altında çimenli bir tarla.",
+  "Ay, gökyüzünün ortasında yüksekte durur; soluk morumsudur ve kraterlerle işaretlidir.",
+  "Koyu bulutlar sol üst ve sağ üst köşelerde asılıdır; daha aşağıda daha yumuşak mor bulutlar vardır.",
+  "Tarlanın ortasından uzun, alçak, kayalık bir sırt geçer.",
+  "Büyük, soluk kristaller sırtın arkasından eğik açılarla yukarı çıkar; bazıları tek, bazıları kümelerdir.",
+  "Diplerinde dikenli, koyu bitkiler büyür.",
+  "Ön planda, solda ve sağda koyu çimenden küçük mavi kristaller yukarı çıkar.",
+  "Her şey koyu mavi ve mor tonlarındadır; ışık serin ve sessizdir."
+ ],
+ "Spells card": [
+  "Sol üst ve sağ alt köşelerinde koyu lacivert bir K ve karo olan mavimsi mor bir oyun kartı.",
+  "Ortada, karşıya bakan yaşlı bir kral oturur.",
+  "Başında, üstünde küçük bir topuz olan uzun, düz tepeli bir taç vardır.",
+  "Gözleri küçük ve parlak mavidir; göğsüne uzun, soluk bir sakal iner.",
+  "Omuzlarının arkasında iki büyük tüylü kanada benzeyen bir şey yükselir.",
+  "Koyu, ağır bir cüppe giyer.",
+  "Belindeki bir eli, beyazla çevrilmiş uzun bir asa tutar.",
+  "Asa, vücudunun önünden sol alttan sağ üste doğru uzanır ve tepesi tümsekli, yuvarlak bir topuzdur."
+ ],
+ "Spells face": [
+  "Koyu kırmızı çizgili, yaşlı bir kralı gösteren yuvarlak bir portre.",
+  "Tepesinde küçük bir diken olan bir taç takar.",
+  "İki küçük, parlak mavi göz tacın altından bakar.",
+  "Uzun, soluk mor bir sakal, daha açık çizgilerle çizgilenmiş olarak, yüzünün alt yarısını örter.",
+  "Kenarı koyu kırmızı bir kukuleta başını iki yandan çerçeveler.",
+  "Arka plan mavimsi mordur."
+ ],
+ "Spells rebellion": [
+  "Koyu kırmızıyla lekelenmiş, yırtık, mavimsi mor bir oyun kartı; sağ alt köşesinde koyu lacivert bir K ve karo var.",
+  "Kırmızı lekeler sol üst köşeyi kaplar; kenarlar pürüzlüdür ve üst, sol ve sağ yanlarda boşluklar kesilmiştir.",
+  "Ortada, uzun, düz tepeli bir taç ve koyu, ağır bir cüppe giyen yaşlı bir kral oturur.",
+  "Koyu kırmızı damlalar tacından yüzüne ve sakalına süzülür, onları gizler.",
+  "Yuvarlak kırmızı lekeler başının yanındaki boşluğa ve göğsünün sol yanına bulaşmıştır.",
+  "Omuzlarının arkasında iki büyük tüylü kanada benzeyen bir şey yükselir.",
+  "Bir eli, beyazla çevrilmiş uzun bir asa tutar; asa sol alttan sağ üstteki tümsekli bir topuza doğru uzanır.",
+  "Kırmızı lekeler alt kenar boyunca yayılır."
+ ],
+ "Stone backdrop": [
+  "Uzun, düz tepeli kaya sütunlarından oluşan bir sıranın önünde kasvetli, gri bir ova.",
+  "Sütunlar koyu gridir; yanlarından aşağı koyu kırmızı çizgiler iner.",
+  "Aralarındaki boşlukları daha alçak, kırık kayalar doldurur.",
+  "Sütunların önünde, zeminin üzerinden bir yandan öbürüne koyu kırmızı bir çizgi geçer.",
+  "Yuvarlak gri taş kubbeler solda ve sağda zeminden yukarı çıkar; yanlarında sığ, koyu kırmızı çukurlar vardır.",
+  "Alt ortada, çatlaklardan oluşan koyu bir leke gri zemine yayılır.",
+  "Gökyüzü düz, soluk gridir; üst boyunca ince bulut telleri vardır.",
+  "Işık donuktur ve yer boştur."
+ ],
+ "Stone card": [
+  "Sol üst ve sağ alt köşelerinde koyu gri bir K ve karo olan gri bir oyun kartı.",
+  "Ortada, çok uzun kollarıyla öne eğilmiş, kamburlaşmış kocaman, koyu gri bir taş dev durur.",
+  "Tepesinden kaba taşlardan bir taç yükselir: üzerinden beyaz bir çatlak inen uzun, yuvarlak bir levha, küçük topuzlar ve sivri dikenler.",
+  "Tacın altında, küçük, Y biçimli beyaz bir çatlak başının ortasını işaretler.",
+  "Omuzları geniş ve ağırdır.",
+  "Soldaki kol, kartın altına yakın büyük bir yumruğa doğru aşağı bükülür.",
+  "Öbür kol sağ yan boyunca, altta bir ele doğru uzanır.",
+  "İnce beyaz bir çizgi her iki kolun dış kenarlarını çevreler.",
+  "Arka planda, bacaklarının arasında koyu, sivri kayalar yükselir."
+ ],
+ "Stone face": [
+  "Koyu gri bir taş başı yakından gösteren yuvarlak bir portre.",
+  "Üstte, önünden beyaz, tırtıklı bir çatlak inen uzun, koyu bir taş dikilir.",
+  "Solunda daha küçük, yuvarlak bir taş, sağında kare bir taş durur.",
+  "Altlarında baş, kaba, eğik levhalardan yapılmıştır; ortasında Y biçimli beyaz bir çatlak vardır.",
+  "Solda, aşağıda, yuvarlak, oyma bir göze benzeyen bir şey vardır.",
+  "Üstte soluk gri arka plan görünür."
+ ],
+ "Stone rebellion": [
+  "Koyu kırmızıyla lekelenmiş, yırtık, gri bir oyun kartı; sağ alt köşesinde silik gri bir K var.",
+  "Kırmızı lekeler sol üst köşeyi kaplar; kenarlar pürüzlüdür ve üst, sol ve sağ yanlarda boşluklar kesilmiştir.",
+  "Ortada, çok uzun kollarıyla öne eğilmiş, kamburlaşmış kocaman, koyu gri bir taş dev durur.",
+  "Tepesinden kaba taşlardan ve dikenlerden bir taç yükselir.",
+  "Koyu kırmızı damlalar başından süzülür; yuvarlak kırmızı lekeler başına ve göğsüne bulaşmıştır.",
+  "Soldaki kol büyük bir yumruğa doğru aşağı bükülür; öbürü sağ yan boyunca bir ele doğru uzanır.",
+  "İnce, soluk bir çizgi her iki kolun dış kenarlarını çevreler.",
+  "Kalın kırmızı lekeler alt ve sağ kenarlar boyunca yayılır."
+ ],
+ "Time backdrop": [
+  "Koyu bir gece gökyüzünün altında geriye doğru uzanan, düz, soluk mor ızgara bir zemin.",
+  "Beyaz çizgili ve küçük parıltılı pembe ve mor kutular zeminde durur; ikisi büyük olup önde solda ve sağdadır, daha küçükleri arkadadır.",
+  "Zeminin ötesinde mor bir bulut kümesi yatar.",
+  "Bulutların üzerinde, eğik çerçeveler içinde üç küçük koyu kum saati havada durur; her birinin kumu beyaz parlar.",
+  "Yukarıdaki koyu gökyüzüne, akrepli yelkovanlı soluk daireler, küçük elmaslar ve minik pembe yıldızlar dağılmıştır.",
+  "Işık loş ve mordur."
+ ],
+ "Time card": [
+  "Sol üst ve sağ alt köşelerinde koyu bir K ve karo olan mor bir oyun kartı.",
+  "Ortada, silindir şapkalı, uzun paltolu, başı saat olan uzun boylu bir figür durur.",
+  "Silindir şapka koyu mordur; soluk pembe bir bandı ve önünde küçük bir taç biçimi vardır.",
+  "Siperliğin altında baş, biri yukarıyı biri solu gösteren iki ibresi olan, yuvarlak, pembe bir saat kadranıdır.",
+  "Saatin alt kenarından pembe damlalar sarkar.",
+  "Koyu paltonun tek bir düğmesi ve pürüzlü, yırtık bir eteği vardır.",
+  "Soldaki elinde, beyazla çevrilmiş, tepesinde küçük bir saat kadranı olan bir baston tutar.",
+  "Öbür eli kalçasının yakınında durur ve o kola yuvarlak bir parça tutturulmuştur."
+ ],
+ "Time face": [
+  "Silindir şapkalı, saat yüzlü bir başı yakından gösteren yuvarlak bir portre.",
+  "Silindir şapka koyu mordur ve geniş, soluk pembe bir bandı vardır.",
+  "Geniş siperliği dairenin ortasını keser.",
+  "Altında, daha koyu morla çevrili, biri yukarıyı biri solu gösteren iki siyah ibresi olan yuvarlak, pembe bir saat kadranı vardır.",
+  "Koyu bir gölge sağ yan boyunca düşer."
+ ],
+ "Time rebellion": [
+  "Sağ alt köşesinde koyu bir K ve karo olan yırtık, mor bir oyun kartı.",
+  "Koyu mor lekeler köşeleri kaplar; üst, sol ve sağ kenarlarda geniş boşluklar kesilmiştir.",
+  "Ortada, silindir şapkalı, uzun paltolu, başı saat olan uzun boylu bir figür durur.",
+  "Silindir şapka koyu mordur ve soluk pembe bir bandı vardır; önünü koyu pençe çizikleri keser.",
+  "Siperliğin altında yuvarlak, pembe saat kadranını koyu dikey çizikler yarar; alt kenarından damlalar sarkar.",
+  "Koyu paltonun tek bir düğmesi ve pürüzlü bir eteği vardır.",
+  "Soldaki elinde, tepesinde küçük, çizilmiş bir saat kadranı olan bir baston tutar.",
+  "Öbür eli kalçasının yakınında durur."
+ ]
+}

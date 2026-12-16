@@ -1,0 +1,1267 @@
+{
+  "Amplifier 1": [
+    "Alçak, eşkenar dörtgen biçimli bir kaidenin üstünde, sağ üste doğru eğilmiş küçük, mor bir çanak.",
+    "Kaide, köşeden görünen düz bir levhadır; kenarları siyaha yakın koyu kahverengi, yanları koyu mordur.",
+    "Üst yüzünde macenta çizgiler ön köşeye doğru uzanır.",
+    "Levhanın arkasındaki kısa, koyu bir sap çanağı yukarıda tutar.",
+    "Çanak yuvarlak ve macentadır, kenarı koyu mordur.",
+    "Ortasına yakın küçük, koyu mor bir topuz durur.",
+    "Sağ üst kısmını geniş, soluk pembe bir parlak vurgu kaplar; daha aşağıda küçük, soluk pembe bir kare vardır."
+  ],
+  "Amplifier 2": [
+    "Alçak, eşkenar dörtgen biçimli bir kaidenin üstünde dik duran, yüzü sağ üste dönük büyük, yuvarlak, mor bir çanak.",
+    "Kaide, köşeden görünen düz bir levhadır; kenarları siyaha yakın koyu kahverengi, yanları koyu mordur, üst yüzünde de macenta çizgiler ön köşeye doğru uzanır.",
+    "Çanak levhanın arkasından yükselir ve üstündeki boşluğun çoğunu doldurur.",
+    "Yüzü macentadır; solda ve altta soluk pembe bir kenarı vardır.",
+    "Ortasında koyu mor çizgili yuvarlak bir topuz durur.",
+    "Yüzün sol üstüne küçük, soluk pembe işaretler serpilmiştir; sağ üstünden aşağı geniş, soluk pembe bir bant iner.",
+    "Koyu mor bir çizgi çanağın tamamını çevreler."
+  ],
+  "Amplifier 3": [
+    "Alçak, kare bir kaidenin üstünde, kavisli yüzü sağ üste dönük büyük, koyu mor bir çanak.",
+    "Kaide, köşeden görünen düz bir levhadır; koyu mordur, kenarları siyaha yakın koyu kahverengidir ve ön kenarları boyunca bir sıra macenta çizgi uzanır.",
+    "Çanak levhanın arkasından yükselir ve üstü kubbelidir.",
+    "Yüzünün ortasından sağa doğru kısa, sivri bir boynuz çıkar.",
+    "Boynuz mordur, koyu çizgilidir ve üst kenarı boyunca beyaz bir parıltı vardır.",
+    "Çanağın sol yanı boyunca soluk pembe gölge iner; üst kısmında parlak beyaz vurgular vardır."
+  ],
+  "Bastion 1": [
+    "Köşeden görünen, alçak dört yüzlü bir çatısı olan, koyu, eşkenar dörtgen biçimli bir zeminin üstünde duran kısa, geniş, mor bir bina.",
+    "Zemin siyaha yakın koyu kahverengidir; kenarları boyunca koyu mor karolar vardır.",
+    "İki ön duvarın alt kısmında uzun, dar, koyu kapı açıklıkları vardır; koyu çizgiler duvarları bölmelere ayırır.",
+    "Kapıların üstünde her duvarda koyu akrepli yuvarlak bir saat kadranı bulunur: daha koyu sol duvarda soluk pembe, macenta sağ duvarda parlak beyaz.",
+    "Çatı arkada alçak bir uca doğru yükselir.",
+    "Tepesine koyu, dört köşeli bir yıldız biçimi gömülmüştür; yamaçları boyunca kısa, soluk pembe çizgiler iner."
+  ],
+  "Bastion 2": [
+    "Köşeden görünen, kareli karolardan oluşan eşkenar dörtgen biçimli bir zeminin üstünde duran, uzun, mor, küp biçimli bir bina.",
+    "Zemin karoları siyaha yakın koyu kahverengi ile koyu mor arasında dönüşümlüdür.",
+    "Her ön duvarın alt kısmında, dar sütunların arasında iki uzun koyu açıklık vardır.",
+    "Sol duvar koyu mor gölgededir, sağ duvar parlak macentadır.",
+    "Her duvarın üst kısmına yakın, koyu akrepli yuvarlak bir saat kadranı bulunur: solda soluk pembe, sağda parlak beyaz.",
+    "Düz tepesinde, koyu bir ızgaraya doğru eğimle inen çökük bir karenin çevresinde geniş, soluk pembe bir kenar vardır."
+  ],
+  "Bastion 3": [
+    "Köşeden görünen, kareli karolardan oluşan eşkenar dörtgen biçimli bir zeminin üstünde duran, uzun, mor, kule biçimli bir blok.",
+    "Karolar siyaha yakın koyu kahverengi ile macenta arasında dönüşümlüdür.",
+    "Uzun koyu açıklıklar, dar pembe ve mor sütunların arasında iki duvarın da alt kısmı boyunca sıralanır.",
+    "Üst duvarları koyu akrepli yuvarlak saat kadranları kaplar.",
+    "Gölgedeki sol duvarda üst kısma yakın bir sırada üç soluk pembe saat vardır, ortadaki en büyüğüdür; bunların altında da bir saat daha var.",
+    "Macenta sağ duvarda ortada büyük beyaz bir saat, solunda küçük beyaz bir saat, en sağ kenarda soluk pembe bir saat ve daha aşağıda bir saat daha vardır.",
+    "Düz tepesinde, koyu ızgaralı çökük bir karenin çevresinde geniş, soluk pembe bir kenar vardır."
+  ],
+  "Bastion 4": [
+    "Köşeden görünen, kareli karolardan oluşan geniş bir zeminin üstünde duran, uzun, mor, kule biçimli bir blok.",
+    "Zemin koyu mor ve siyaha yakın kahverengidir; ön sağ kenarı soluk pembe ve yükselmiştir, arkada ince koyu korkuluklar vardır.",
+    "Her duvarın alt kısmında, pembe ve mor sütunların arasında üç uzun koyu açıklık sıralanır.",
+    "Üst duvarları koyu akrepli saat kadranları kaplar.",
+    "Gölgedeki sol duvarda bir sırada üç soluk pembe saat vardır, ortadaki en büyüğüdür; altında bir saat daha var.",
+    "Macenta sağ duvarda büyük bir beyaz saat, solunda küçük bir beyaz saat, en sağda bir pembe saat ve altında bir beyaz saat vardır.",
+    "Düz tepesinde, çökük bir ızgaranın çevresinde soluk pembe bir kenar vardır."
+  ],
+  "Beacon 1": [
+    "İnce, uzun iki uca yükselen, pürüzlü, kahverengi bir kaya oluşumu; uçlar yan yana durur.",
+    "Altta, topaklı koyu kahverengi kaya parçaları sola ve sağa yayılır; sağ önde yuvarlak bir yumru vardır.",
+    "Bu tabandan kaya yukarı doğru daralarak iki uca dönüşür; uçlar aralarında dar bir boşlukla dümdüz yükselir.",
+    "Siyaha yakın koyu kahverengi çatlaklar bütün kütleyi boydan boya geçer.",
+    "Parlak sarı ve turuncu çizgiler kayayı yer yer işaretler: uçların iç kenarları boyunca, ortasında ve alttaki kaya parçalarının üstünde."
+  ],
+  "Beacon 2": [
+    "Geniş, düz tepeli bir kaidenin üstünde duran, arasında parlayan beyaz bir küre olan iki uzun uca yükselen kahverengi bir kaya kulesi.",
+    "Kaide, kenarları turuncu, sağ tarafı daha geniş, koyu kahverengi kayadan yapılmış geniş, pürüzlü bir levhadır.",
+    "Parlak sarı çizgiler alt kısma yakın ön yüzlerinden aşağı iner.",
+    "Kaidenin ortasından kalın bir kaya sütunu yükselir ve iki ince uca ayrılır.",
+    "Ayrıldıkları yerde aralarındaki U biçimli çentiğin kenarı sarıdır; içinde kenarı soluk sarı küçük, beyaz bir küre durur.",
+    "Sarı çizgiler her iki ucun da iç kenarlarını işaretler."
+  ],
+  "Beacon 3": [
+    "İki yanında altın kenarlı birer kanat olan geniş bir kaidenin üstünde duran, arasında parlayan beyaz bir küre olan iki uzun uca yükselen kahverengi bir kaya kulesi.",
+    "Önde, kaidenin ortasından aşağı oluklu, kahverengi basamaklardan bir merdiven iner.",
+    "Solda ve sağda kaide, her birinin üst kenarı parlak sarı ve önünde koyu, kemerli bir açıklığı olan geniş altın ve turuncu platformlara yayılır.",
+    "Ortadan kalın bir kaya sütunu yükselir ve iki ince uca ayrılır.",
+    "Aralarındaki U biçimli çentikte sarı bir kenar, kenarı soluk sarı küçük, beyaz bir kürenin altından kıvrılır.",
+    "Sarı çizgiler her iki ucun da iç kenarlarını işaretler."
+  ],
+  "Blacksmith 1": [
+    "Üstü soluk mavi, koyu bir örse benzeyen şey; yerde durur, yakınında iki küçük alet yatar.",
+    "Gövdesi kömür grisidir; ortasında dardır, ayağına doğru genişler ve beline bir deniz mavisi bant sarılıdır.",
+    "Uzun üst kısmı soldan sağ üste doğru eğimle yükselir.",
+    "Üst yüzü soluk mavidir, kenarları deniz mavisidir ve sol ucu daha koyu mavidir.",
+    "Muhtemelen duman olan soluk gri bir sis ondan sol üste doğru uzanır.",
+    "Bir küçük alet örsün sol altında, bir diğeri sağında yatar.",
+    "Her birinin koyu, deniz mavisi bantlı bir sapı ve dışa dönük kısa, soluk mavi bir başı vardır."
+  ],
+  "Blacksmith 2": [
+    "Sağ üste doğru yükselen eğimli bir tepesi olan, çevresinde birkaç küçük nesne bulunan, büyük, koyu mavimsi siyah, kutu biçimli bir bina.",
+    "Soluk mavi çizgili deniz mavisi bir panel, önünün sağ üst kısmını kaplar.",
+    "Panelin altında, alt orta kısma yakın, üstü geniş, beli dar ve iki kısa ayaklı küçük, soluk mavi bir örs durur.",
+    "Deniz mavisi çizgili zemin, binanın sol alt köşesinden ve sağ yanı boyunca yayılır.",
+    "Binanın sağında, altı koyu, üstü deniz mavisi küçük, yuvarlak bir taş durur.",
+    "Önünde, yerde küçük, soluk mavi bir alet yatar."
+  ],
+  "Blacksmith 3": [
+    "Büyük, koyu bir bina: solda uzun, mavimsi siyah bir ana salon ve sağa doğru eğimle inen uzun, alçak bir çatı.",
+    "Ana salonun duvarları üzerinde deniz mavisi çizgiler uzanır.",
+    "Sağ duvarında, deniz mavisi çizgili direkleri olan uzun, koyu bir kapı açıklığı vardır.",
+    "Kapı açıklığının yanında, ön köşede, ucu yukarı bakan küçük, soluk mavi bir kılıç durur.",
+    "Eğimli çatının altında iki yuvarlak, soluk mavi kalkan asılıdır; birinin ortası kare, diğerininki artı işaretlidir; aralarında küçük bir kılıç vardır.",
+    "Önde, yerde küçük, soluk mavi bir örse benzeyen şey durur.",
+    "Sol altta, deniz mavisi çizgili bir bankın üstünde soluk mavi bir çubuk yatar."
+  ],
+  "BonePile 1": [
+    "Kırmızı çizgili siyah kemiklerden alçak bir yığın; çevresinde yerde dağınık kemikler vardır.",
+    "Yığın geniş ve tümsek biçimlidir; merkezin biraz solunda en yüksektir.",
+    "Kemikleri birbirine karışmış halde yatar; siyahtırlar, üzerlerinde parlak kırmızı ve koyu kırmızı izler vardır, en parlakları üst kısımdadır.",
+    "Yığının sağ altından uzun bir kemik dışarı uzanır.",
+    "Beş kemik daha ondan ayrı olarak yerde yatar: biri sağ üstte, biri en solda, biri en sağda, küçük biri sol altta ve daha uzun, bükülmüş biri alt ortada.",
+    "Dağınık kemiklerin her biri uzun ve incedir, uçları topuzludur; siyahtır ve koyu kırmızı bantları vardır."
+  ],
+  "Camp 1": [
+    "Yan yana duran, iki küçük piramit biçimli çadır; soldaki sağdakinden biraz daha geridedir.",
+    "Her çadırın dört eğimli yüzü vardır ve tepede bir noktada birleşir.",
+    "Sola bakan yüzler koyu lacivert ve mavimsi gridir, sağa bakan yüzler beyaz çizgili parlak mavidir.",
+    "Her çadırın ön köşesinden aşağı beyaz bir dikiş iner.",
+    "İnce, soluk mavi iplikler köşelerden yere uzanır ve her çadırın ön tarafına yakın kısa, soluk mavi bir kazık durur."
+  ],
+  "Camp 2": [
+    "Yan yana duran iki piramit biçimli çadır; aralarında yerde küçük bir kamp ateşi vardır.",
+    "Soldaki çadır sağdakinden biraz daha geridedir.",
+    "Her birinin dört eğimli yüzü vardır ve bir noktada birleşir.",
+    "Sol yüzler koyu lacivert, sağ yüzler beyaz çizgili parlak mavidir.",
+    "Her çatının sağ üst kenarı boyunca koyu ve beyaz karelerden oluşan kareli bir çizgi iner.",
+    "Her çadırın tepesinden sağa bakan küçük, soluk mavi bir bayrak dalgalanır.",
+    "İnce, soluk mavi iplikler köşelerden yere uzanır.",
+    "Çadırların arasında, öne yakın duran ateş, beyaz ve soluk mavi bir alevin çevresinde koyu mavi taşlardan bir halkadır."
+  ],
+  "Camp 3": [
+    "Köşeden görünen, tepesinden soluk mavi bir bayrak dalgalanan tek, büyük, piramit biçimli bir çadır.",
+    "Sol yüzleri koyu lacivert, sağ yüzleri geniş beyaz çizgili parlak mavidir.",
+    "Tepeden ön köşeye doğru beyaz bir dikiş iner.",
+    "Uzun, ince, koyu iplikler sol köşeden ve önden yere uzanır.",
+    "Sol köşede küçük, soluk mavi bir direk, sağ köşede beyaz bir direk durur.",
+    "Ön köşenin ve sağ köşenin yanında, üstleri bükülmüş iki kısa beyaz direk, yerde yatan koyu mavi bir tahtanın üstünde durur."
+  ],
+  "Castle 1": [
+    "Köşeden görünen, ortasında uzun bir kule, her köşede kısa bir direk ve tepesinde yeşil bir bayrak olan küçük, gri, taş bir kale.",
+    "İki ön duvarı altta bir noktada birleşir.",
+    "Sol duvar soluk mavimsi gri taştır, sağ duvar koyu laciverttir.",
+    "Her iki duvarın alt kısmı boyunca yeşil sarmaşıklar büyür.",
+    "Direkler sol, sağ ve ön köşelerde durur ve her birinin tepesinde parlak mavi bir kare vardır.",
+    "Ön direk en alçak olandır ve duvarların birleştiği yerin hemen üstüne yükselir.",
+    "Arkasında, orta kule arduvaz grisi olarak yükselir ve sağa bakan küçük, yeşil bir bayrak taşıyan ince, koyu bir direkle biter."
+  ],
+  "Castle 2": [
+    "İki parçalı koyu taş bir kale: sol önde alçak, duvarlı bir avlu ve sağ arkasında daha uzun bir kule bloğu.",
+    "Avlu, köşeden görünen, ortası açık, gri taş duvarlı bir karedir.",
+    "Duvarlarının üst kısımlarında soluk mavimsi gri taşlar sıralanır; iç kenarları boyunca ve sol köşede küçük, parlak mavi ışıklar vardır.",
+    "Arkasında koyu arduvaz kule bloğu, düzensiz ve çentikli bir tepeyle yükselir.",
+    "En yüksek noktasında küçük, koyu bir bayrağı olan ince bir direk durur.",
+    "Üst kısma yakın ön yüzünü üç parlak mavi ışıklı soluk taş bir çıkıntı boydan boya geçer, sol yüzünden aşağı dar, koyu yeşil bir şerit iner."
+  ],
+  "Castle 3": [
+    "Köşeden görünen, kare, taş bir kale: koyu bir iç kalenin çevresinde, her köşesinde bir kule olan dış duvar.",
+    "Ön sol duvar soluk mavimsi gridir; sol ucuna yakın kahverengi, ahşap bir kapısı vardır ve üst kenarı boyunca parlak mavi ışıklar sıralanır.",
+    "Ön sağ duvar koyu arduvazdır; sağ ucuna yakın uzun, koyu bir kapı açıklığı vardır.",
+    "Kare taş kuleler sol, ön ve sağ köşelerde duvarın biraz üstüne çıkar.",
+    "İçeride iç kale durur; solunda uzun bir sütun, oluklu taş basamaklardan eğimli bir çatı ve dar, koyu pencereler vardır.",
+    "Sağında tepesi çentikli yuvarlak bir kule durur; çatısının tepesinden küçük bayraklı ince bir direk yükselir."
+  ],
+  "Castle 4": [
+    "Köşeden görünen, köşelerinde yuvarlak kuleler olan, kareli taş bir zeminin üstünde duran kare, taş bir iç kale.",
+    "Zemin, soluk gri ve koyu arduvaz karolardan oluşan bir eşkenar dörtgendir; sol, sağ ve ön köşelerinde bir direğin üstünde küçük, parlak mavi bir bayrak vardır.",
+    "İç kalenin sol duvarı soluk mavimsi gridir; alt ortasında kahverengi, ahşap bir kapı vardır.",
+    "Sağ duvarı koyu arduvazdır; üst kısmına yakın koyu bir pencere bulunur.",
+    "Sol, sağ ve ön köşelerde üç koyu yuvarlak kule durur; her birinin yanları oluklu, tepesi çentiklidir.",
+    "İç kalenin tepesinde, parlak mavi bayraklı bir direk taşıyan bir uca doğru yükselen koyu, piramit biçimli bir çatı vardır."
+  ],
+  "Cauldron 1": [
+    "Alçak bir gri taş yığınının üstünde duran, karnı yuvarlak, büyük, koyu mor bir kazan.",
+    "Taşlar tabanının çevresinde eşkenar dörtgen biçiminde yayılır.",
+    "Kazanın karnı üst kısma yakın en geniş yerindedir ve alta doğru daralır.",
+    "Gövdesi mat mordur, çok koyu kırmızımsı kahverengi çizgilidir ve tepesinde kalın bir kenarı vardır.",
+    "Açık ağzı küçüktür ve içinde soluk gri bir sıvı bulunur.",
+    "Sıvının kenarını macenta benekler çevreler; alt kenarı boyunca krem rengi vurgular vardır."
+  ],
+  "Cauldron 2": [
+    "Alçak bir gri taş yığınının üstünde duran, karnı yuvarlak, geniş ağızlı, büyük, koyu mor bir kazan.",
+    "Taşlar tabanının çevresinde eşkenar dörtgen biçiminde yayılır.",
+    "Tabanın önünde, soluk deniz mavisi ve morla çerçevelenmiş, içi koyu, küçük, kare bir açıklık vardır.",
+    "Kazanın karnı üst kısma yakın en geniş yerindedir ve alta doğru daralır.",
+    "Gövdesi mat mordur, çok koyu kırmızımsı kahverengi çizgilidir.",
+    "Üstteki geniş ağız, koyu topaklar taşıyan soluk gri sıvıyla doludur.",
+    "Sıvının kenarı boyunca krem benekli bir macenta halka uzanır.",
+    "Kenarın arka kısmı boyunca uçları krem renkli koyu bir çubuk yatar."
+  ],
+  "Cauldron 3": [
+    "Alçak bir gri taş yığınının üstünde duran, karnı yuvarlak, geniş ağızlı, çok büyük, koyu mor bir kazan.",
+    "Taşlar tabanının çevresinde eşkenar dörtgen biçiminde yayılır.",
+    "Tabanın önünde, soluk deniz mavisi ve morla çerçevelenmiş, içi koyu, kare bir açıklık vardır.",
+    "Kazanın karnı geniş ve yuvarlaktır, alta doğru daralır; tepesini kalın, koyu bir kenar çevreler.",
+    "Gövdesi mat mordur, çok koyu kırmızımsı kahverengi çizgilidir.",
+    "Ağzı soluk gri sıvıyla doludur.",
+    "Ortasında macentayla çevrili büyük, krem rengi bir kabarcık durur; çevresinde daha küçük krem rengi kabarcıklar vardır."
+  ],
+  "Cemetery 1": [
+    "Küçük bir mezarlık: kırık, ahşap bir çitin içinde dört mezar haçı.",
+    "Çit ince ve koyu kahverengidir.",
+    "Arkada ayrı bölümler halinde uzanır; en solda ve en sağda kısa parçalar vardır.",
+    "En büyük haç arka ortada durur.",
+    "Siyahtır, koyu kırmızı çizgileri ve kırmızı bir başlığı vardır; geniş yatay kolu sağa doğru aşağı eğimlidir ve iki ucunda ten rengi vurgular bulunur.",
+    "Aynı renklerde daha küçük bir haç ön ortada durur; yatay kolu aynı yöne eğiktir.",
+    "Solda kısa, kırık bir haç yana eğilmiş, sağda kısa, kırmızı bir haç durmaktadır.",
+    "Her haçın dibinde, yerde koyu kahverengi izler yayılır."
+  ],
+  "Cemetery 2": [
+    "Kırık, ahşap bir çitin içinde, yuvarlak tepeli altı kırmızı mezar taşından oluşan küçük bir mezarlık.",
+    "Çit ince ve koyu kahverengidir.",
+    "Arkada düzensiz bölümler halinde uzanır; direkleri eğridir ve arka ortada daha uzun bir direk vardır.",
+    "Mezar taşları, ortasında açık zemin bulunan gevşek bir oval halinde durur.",
+    "Her biri tepesi yuvarlak, uzun bir levhadır; koyu kırmızıdır ve yüzünde parlak kırmızı izler vardır.",
+    "Her birinin sol üst kenarı boyunca ten ve krem renkli bir vurgu uzanır; dibinde, yerde küçük kırmızı kırıntılar yatar."
+  ],
+  "Cemetery 3": [
+    "Arkada boydan boya dikilen üç büyük, kırık, siyah taş duvar ve önlerinde kırmızı mezarlar olan bir mezarlık.",
+    "Soldaki duvar sağ üstte bir uca doğru tırtıklı basamaklarla yükselir.",
+    "Ortadakisi uzundur; tepesi sivridir ve omuzları basamaklıdır.",
+    "Sağdaki duvarın tepesi sola doğru kanca gibi kıvrılır, sonra sağa doğru aşağı eğimle iner.",
+    "Üçü de koyu kırmızı ve parlak kırmızı çizgilidir.",
+    "Önde iki uzun kırmızı mezar yatar; her biri yuvarlak bir mezar taşıdır ve önünde alçak bir levha vardır.",
+    "Sağda dik duran tek bir kırmızı mezar taşı vardır.",
+    "Küçük siyah ve kırmızı haçlar merkezin arka solunda ve ön ortada durur."
+  ],
+  "Citadel 1": [
+    "Her biri tepesinde ince bir diken olan yuvarlak bir kubbeyle taçlanmış üç kuleli, koyu mor bir hisar.",
+    "En uzun kule ortada, diğer ikisi solda ve sağda durur.",
+    "Duvarlar kuleleri birleştirir ve önde bir noktada buluşarak V biçimi oluşturur.",
+    "Ön yüzün ortasından aşağı uzun, daha açık mor bir sütun iner.",
+    "Yan kulelerde yukarı aşağı uzanan dar oluklar vardır.",
+    "Kubbeler siyaha yakındır; her birinde kısa bir lavanta rengi çizgi bulunur.",
+    "Her iki yandaki duvarların üst kenarları boyunca soluk lavanta rengi ve açık pembe vurgular uzanır."
+  ],
+  "Citadel 2": [
+    "Ortada uzun bir kule, yanında iki daha kısa kule ve çevresinde ayrı duran üç küçük kule olan koyu mor bir hisar.",
+    "Ortadaki kule en uzun olanıdır.",
+    "Daha açık mor, dar bir sütundur; tepesinde ince dikenli yuvarlak bir kubbe vardır.",
+    "Yanlarındaki iki kulenin başlıkları daha düzdür, bantlarla çevrilidir ve her birinin bir dikeni vardır.",
+    "Duvarlar bu üç kuleyi birleştirir ve önde V biçiminde buluşur.",
+    "Duvarların üst kenarları boyunca soluk lavanta rengi vurgular uzanır.",
+    "Ana binanın dışında, bantlı başlıklı ve kısa dikenli üç kısa, yuvarlak kule tek başına durur: ikisi solda, biri diğerinin üstünde, biri sağda."
+  ],
+  "Citadel 3": [
+    "Beşi arkada, ikisi önde yedi kuleli, geniş, koyu mor bir hisar.",
+    "En uzun kule arka ortada, biraz daha kısa iki kulenin arasında durur.",
+    "Bu üçünün her birinin ince dikenli yuvarlak bir kubbesi ve lavanta rengi bir çizgisi vardır.",
+    "Bantlı başlıklı ve dikenli iki küçük kule en solda ve en sağda durur.",
+    "Duvarlar kuleleri zikzaklarla birleştirir; üst kenarları boyunca soluk lavanta rengi vurgular vardır.",
+    "Ön duvarın ortasından aşağı daha açık mor bir sütun iner.",
+    "Önde, bantlı başlıklı iki kısa, yuvarlak kule sol altta ve sağ altta durur; gövdeleri daha açık mordur."
+  ],
+  "Citadel 4": [
+    "Büyük, koyu mor bir hisar: köşeden görünen kare bir iç kale; çevresinde kubbeli kuleler ve tabanı boyunca kısa, yuvarlak kuleler.",
+    "İç kalenin iki ön duvarı koyu bir sütunda birleşir; her birinde lavanta rengi pervazlı uzun, kemerli bir pencere vardır.",
+    "Çatısı lavanta rengi kenarlı, düz bir eşkenar dörtgendir; arka köşesinden yuvarlak bir kubbe ve bir diken yükselir.",
+    "İç kalenin çevresinde, yuvarlak kubbeli ve ince dikenli dört uzun kule durur; arkadaki ikisi yanlardakilerden daha uzundur.",
+    "Altta, bantlı başlıklı üç kısa, yuvarlak kule her yanda bir küme oluşturur.",
+    "Soluk lavanta rengi vurgular sağ duvarın üst kısmını işaretler."
+  ],
+  "Codex 1": [
+    "Geniş, altı köşeli bir kaidenin üstünde duran, geniş ve düzensiz tepeli dar, koyu kırmızı bir sütun.",
+    "Kaide alçak ve düzdür; kenarları boyunca kısa altın, yeşil ve mavi izler sıralanır.",
+    "Ortasından sütun yükselir; ön yüzü, sol yanında yeşil bir şerit olan uzun, mavi bir paneldir.",
+    "Sütunun tepesinde, iki düzensiz katmandan oluşan, solda kaideden daha geniş, geniş, düz bir levha durur.",
+    "Levhanın kenarları mavi, yeşil ve altın renkli çizgilidir.",
+    "Binanın çoğu koyu kırmızıdır."
+  ],
+  "Codex 2": [
+    "Köşeden görünen, alçak bir uca doğru yükselen eşkenar dörtgen biçimli bir çatısı olan, büyük, kare, koyu kırmızı bir bina.",
+    "Sol duvar aydınlıktır; üzerinde geniş altın ve yeşil lekeler vardır.",
+    "İki duvar arasındaki ön köşeden aşağı uzun, mavi bir panel iner.",
+    "Sağ duvar koyu kırmızıdır; sıralar halinde küçük mavi kareler ve sağ kenarından aşağı mavi ve yeşil bir şerit vardır.",
+    "Duvarların çatıyla buluştuğu üst köşeler boyunca mavi bantlar uzanır.",
+    "Çatı koyu kırmızıdır; üzerinden altın, yeşil ve mavi ince eğik çizgiler geçer."
+  ],
+  "Codex 3": [
+    "Köşeden görünen, duvarlarının dışına taşan geniş, düz, eşkenar dörtgen biçimli bir çatının altında duran büyük, kare, koyu kırmızı bir bina.",
+    "Sol duvar aydınlıktır; geniş altın ve yeşil lekeler ve sağ kenarından aşağı ince bir altın çizgi vardır.",
+    "İki duvar arasındaki ön köşeden aşağı uzun, mavi bir panel iner.",
+    "Sağ duvar koyu kırmızıdır; sıralar halinde küçük mavi kareler ve sağ kenarından aşağı yeşil bir şerit vardır.",
+    "Çatının altındaki üst köşeler boyunca mavi bantlar uzanır.",
+    "Çatı koyu kırmızıdır; solda ve sağda uçlara uzanan çok sayıda eğik altın ve yeşil çizgi vardır."
+  ],
+  "Codex_Broken 1": [
+    "Çevresinde dağınık parçalar olan, kırık, alçak, koyu kırmızı bir harabe.",
+    "Alt kısmı, sol kenarı boyunca birkaç altın ve yeşil izi olan kısa, geniş, koyu kırmızı bir bloktur.",
+    "Ön yüzünün ortasından aşağı yeşil şeritli uzun, mavi bir panel iner.",
+    "Tepesinde mavi ve yeşil yamalı, birkaç altın lekeli, eğik, düzensiz bir levha durur.",
+    "Sağ yanından, sağ üste doğru eğimli, ince, mavi ve kırmızı bir kiriş çıkar.",
+    "Solda, sağda ve önde yerde küçük mavi ve koyu kırmızı parçalar yatar."
+  ],
+  "Concabulator 1": [
+    "Geniş, koyu kahverengi bir kaidenin üstünde, koyu kahverengi kapaklı kısa, yuvarlak, bakır turuncusu bir davul.",
+    "Kaide altta alçak ve geniş yayılır; solda ve sağda kısa, koyu direkler dışarı çıkar.",
+    "Davulun gövdesi parlak bakır turuncusudur; üst köşelerine yakın soluk şeftali rengi vurgular vardır.",
+    "Sol ve sağ kenarları soluk nane yeşilidir.",
+    "Alt ön kısmına küçük, koyu kahverengi izler serpilmiştir.",
+    "Tepedeki kapak koyu kahverengidir, önde bir noktaya doğru çöker ve arka kenarında küçük bir çentik vardır."
+  ],
+  "Concabulator 2": [
+    "Koyu kahverengi bir kaidenin üstünde, kubbeli koyu kahverengi kapaklı, kaideden uzun kabloların kıvrılarak çıktığı yuvarlak, bakır turuncusu bir davul.",
+    "Kaide alçaktır ve geniş yayılır.",
+    "İnce, koyu bir kablo sola ve aşağı doğru halka yapar, bir diğeri yukarı ve sağa doğru kıvrılır.",
+    "Davulun gövdesi bakır turuncusudur; soluk şeftali rengi vurgular ve sol ile sağ kenarları boyunca soluk nane yeşili şeritler vardır.",
+    "Ön yüzünün ortasında koyu bir girdap izi, her iki yanında küçük koyu bağlantılar durur.",
+    "Tepedeki kubbeli kapağın ortasına küçük bir bakır halka yerleştirilmiştir."
+  ],
+  "Concabulator 3": [
+    "Geniş, düz, koyu kahverengi bir kapağın altında duran, kaidesinden ince koyu kabloların kıvrılarak çıktığı uzun, yuvarlak, bakır turuncusu bir davul.",
+    "Kaide, önde bir noktaya doğru daralan koyu kahverengi bir halkadır.",
+    "Bir kablo ön tarafın altına doğru kıvrılır, her yana da bir kablo halka yapar.",
+    "Davulun gövdesi bakır turuncusudur ve soluk şeftali rengi vurguları vardır.",
+    "Sol ve sağ kenarları boyunca soluk nane yeşili şeritler iner; ön yüzünde birkaç küçük nane yeşili leke durur.",
+    "Ön ortadan aşağı koyu bir çubuk, ortası soluk şeftali rengi koyu, yuvarlak bir bağlantıya iner.",
+    "Koyu kahverengi borular ve bağlantılar alt ön kısmı doldurur.",
+    "Düz kapağın ortasında bir bakır halka vardır."
+  ],
+  "Concabulator_Broken 1": [
+    "Geniş, düz bir kapağın altında duran, kaidesinden ince koyu kabloların kıvrılarak çıktığı kırık, koyu kahverengi bir davul.",
+    "Kaide, önde bir noktaya doğru daralan koyu kahverengi bir halkadır.",
+    "Bir kablo ön tarafın altına doğru kıvrılır, her yana da bir kablo halka yapar.",
+    "Davulun duvarları paramparçadır.",
+    "Sol ve sağ kenarlarında ince, soluk deniz mavisi şeritler durur; tırtıklı deniz mavisi parçalar ön yüzü zikzak halinde keser.",
+    "Parçaların arkasında koyu kahverengi ve mat bakır renkli kırık levhalar yatar.",
+    "Tepedeki düz kapak koyu kahverengidir; ortasında mat bakır renkli bir halka vardır."
+  ],
+  "Converter 1": [
+    "Üç ince, koyu bacağın üstünde duran yuvarlak, bakır turuncusu bir depo.",
+    "Bacaklar deponun altından yayılır: biri sola, biri sağa, biri ortadan dümdüz aşağı.",
+    "Depo sağ yanda bakır turuncusu, sol yanda koyu kahverengidir.",
+    "Sağ üstüne yakın soluk şeftali rengi bir lekenin içinde küçük, nane yeşili bir nokta vardır.",
+    "Deponun altından sola doğru kısa, soluk şeftali rengi bir çubuk çıkar.",
+    "En solda, tepesi kancalı, ince, ayrı, koyu kahverengi bir çubuk durur."
+  ],
+  "Converter 2": [
+    "Yerde eşkenar dörtgen biçimli bir rayın üstünde, koyu bir iskeletin üzerinde yüksekte duran bakır turuncusu bir depo.",
+    "Ray, boyunca daha açık çubukları olan kahverengi bir çizgidir; sağ tarafı açıktır ve orada kısa, ayrı bir parça durur.",
+    "Kalın, koyu kirişler depodan rayın sol ve sağ köşelerine doğru eğimle iner.",
+    "Üç ince, koyu bacak ve ortadaki koyu bir direk depodan rayın ortasına iner.",
+    "Depo yuvarlaktır; sağda bakır turuncusu, solda koyu kahverengidir ve sağ alt kısmında soluk şeftali rengi bir leke vardır.",
+    "Tepedeki kısa, soluk şeftali rengi bir ağız küçük, nane yeşili bir uçla biter."
+  ],
+  "Converter 3": [
+    "Köşeden görünen geniş, kare, ahşap bir platformun üstünde, koyu bir orta direğin üzerinde duran bakır turuncusu bir depo.",
+    "Platformun kenarı yükselmiş, bakır turuncusudur; ön kenarları boyunca soluk şeftali rengi vardır.",
+    "Zemini koyu kahverengi ve bakır turuncusu çizgilerle döşenmiş tahtalardan oluşur.",
+    "Ortadan, bakır bantlı koyu bir direk depoya yükselir.",
+    "Depo yuvarlaktır; sağda bakır turuncusu, solda koyu kahverengidir.",
+    "Sol yanında soluk, ten renkli bir lekeden parlak nane yeşili çizgiler fışkırır.",
+    "Tepedeki kısa, soluk şeftali rengi bir ağız, nane yeşili parıltılı küçük bir topuz taşır."
+  ],
+  "Demon's Altar 1": [
+    "Köşeden görünen, her yanında küçük, eşkenar dörtgen biçimli bir karo olan alçak, düz, kare bir platform.",
+    "Platformun yanları koyu kırmızıdır.",
+    "Üst yüzü turuncudur; birbirinin içine yerleşmiş, soluk turuncu ve kırmızımsı turuncu bantlardan elmas desenleri vardır.",
+    "Arka köşede kısa, turuncu bir diken, sol ve sağ köşelerde daha küçük dikenler durur.",
+    "Platformun ön köşesinden aşağı koyu bir çizgi iner.",
+    "İki yan karo solda ve sağda ayrı durur; koyu kırmızıdır ve turuncu ile soluk turuncu lekeleri vardır."
+  ],
+  "Demon's Altar 2": [
+    "Köşeden görünen, üstü desenli turuncu, uzun, kare, koyu kırmızı bir platform; her ön köşesinde küçük, eşkenar dörtgen biçimli bir karo vardır.",
+    "Yanları solda çok koyu kırmızı, sağda koyu kırmızıdır.",
+    "Sağ yanından aşağı birkaç ince, kırmızımsı turuncu çizgi iner.",
+    "Üst yüzü turuncudur; birbirinin içine yerleşmiş, soluk turuncu ve kırmızımsı turuncu bantlardan elmas desenleri vardır.",
+    "Arka köşede kısa, turuncu bir diken, sol ve sağ köşelerde daha küçük dikenler durur.",
+    "İki küçük karo sol altta ve sağ altta yerde yatar; koyu kırmızıdır ve turuncu ile soluk turuncu lekeleri vardır."
+  ],
+  "Demon's Altar 3": [
+    "Köşeden görünen, tepesi kesik, geniş, koyu kırmızı bir piramit; üstünde desenli, düz, turuncu bir kare vardır.",
+    "Eğimli yanları altta geniş yayılır.",
+    "Sol yan çok koyu kırmızı, sağ yan daha açık koyu kırmızıdır.",
+    "Her iki yan da oyma, kıvrımlı çizgilerle kaplıdır; sağ yanı boyunca kısa, kırmızımsı turuncu çizgiler uzanır.",
+    "Düz üst yüz turuncudur; birbirinin içine yerleşmiş, soluk turuncu ve kırmızımsı turuncu bantlardan elmas desenleri vardır.",
+    "Üst yüzün arka köşesinde kısa, turuncu bir diken, sol ve sağ köşelerde daha küçük dikenler durur."
+  ],
+  "Dispenser 1": [
+    "Ağır, basamaklı bir kaidenin üstünde duran, tek namlusu sağ alta bakan kısa, geniş, koyu kahverengi bir top.",
+    "Kaide neredeyse siyahtır; sol yanından aşağı eğik sıralar halinde kısa, turuncumsu kahverengi tahtalar uzanır.",
+    "Üstünde topun kare arka ucu durur; üst yüzü aydınlık, turuncumsu kahverengidir ve parlak sarı bir kenarı vardır.",
+    "Önünde, sarı kenarlı, kavisli bir turuncu yaka namlunun dibini sarar.",
+    "Namlu kısa ve koyu kahverengidir; üst kısmı boyunca altın ve sarı bir çizgi uzanır."
+  ],
+  "Dispenser 2": [
+    "İki namlusu da sağ alta bakan, büyük, basamaklı bir kaidenin üstünde duran ağır, koyu kahverengi bir top.",
+    "Kaide neredeyse siyahtır; sol yanından aşağı eğik sıralar halinde kısa, turuncumsu kahverengi tahtalar uzanır ve basamaklar oluşturur.",
+    "Üstünde topun kare arka ucu durur; üst yüzü aydınlık, turuncumsu kahverengidir ve parlak sarı bir kenarı vardır.",
+    "Önünde, sarı kenarlı, kavisli bir turuncu yaka namluların dibini sarar.",
+    "İki namlu biri diğerinin üstünde dışarı çıkar; her birinin üst kısmı boyunca altın ve sarı bir çizgi, ucunda koyu, açık bir ağız vardır."
+  ],
+  "Dispenser 3": [
+    "Köşeden görünen büyük, kare bir çerçevenin ortasında duran, basamaklı bir kaide üstünde iki namlulu koyu kahverengi bir top.",
+    "Çerçeve yerde düz yatar; sol ve sağ köşelerinde açık boşluklar vardır.",
+    "Basamaklı kaide ortada yükselir; sol yüzüne kısa, eğik, turuncumsu kahverengi tahtalar dizilmiştir.",
+    "İnce turuncu çizgiler ön yüzündeki basamakları belirtir.",
+    "Üstünde topun kare arka ucu durur; üst yüzü turuncudur ve parlak sarı bir kenarı vardır.",
+    "Kavisli bir turuncu yaka namluların dibini sarar.",
+    "İki namlu biri diğerinin üstünde sağa bakar; her birinin parlak sarı bir çizgisi ve koyu, açık bir ağzı vardır."
+  ],
+  "Doomstower 1": [
+    "Yayılan koyu bir tümseğin üstünden yükselen, geniş, yuvarlak tepeli, kısa, yuvarlak, koyu kırmızı bir kule.",
+    "Tümsek koyu kırmızıdır, üzerinde küçük mavi izler vardır ve en çok sağa doğru yayılır.",
+    "Kule sol yanında altın, soluk sarı ve yeşil bantlarla aydınlıktır.",
+    "Ortası yeşil ve mavidir; sağ yanı mavi benekli koyu kırmızıdır.",
+    "Yuvarlak tepe kuleden daha geniştir; kenarı mavi ve koyu kırmızı çentiklidir.",
+    "İçinde, yeşille çerçevelenmiş altın bir hilal alt yarısını çevreler.",
+    "Ortası, küçük mavi ve yeşil çapraz işaretli koyu, yuvarlak bir çukurdur."
+  ],
+  "Doomstower 2": [
+    "Geniş, tırtıklı, koyu kırmızı bir tümseğin üstünden yükselen, geniş, yuvarlak tepeli, yuvarlak, koyu kırmızı bir kule.",
+    "Tümsek iki yana yayılır; koyu kırmızıdır ve kenarları boyunca mavi izler vardır.",
+    "Kule sol yanında altın ve soluk sarı bantlarla aydınlıktır.",
+    "Ortası ince mavi çizgilerle kesilmiş yeşildir; sağ yanı mavi benekli koyu kırmızıdır.",
+    "Yuvarlak tepe kuleden daha geniştir; kenarı mavi, yeşil ve koyu kırmızı çentiklidir.",
+    "İçinde kalın, altın bir hilal alt yarısını çevreler.",
+    "Ortası, küçük altın ve yeşil bir merkezin çevresinde koyu ve mavi halkalardan oluşur."
+  ],
+  "Doomstower 3": [
+    "Geniş, tırtıklı, koyu bir tümseğin üstünden yükselen, geniş, yuvarlak tepeli, uzun, yuvarlak, koyu kırmızı bir kule.",
+    "Tümsek geniş yayılır; koyu kırmızıdır, mavi izleri ve küçük altın lekeleri vardır.",
+    "Kule sol yanında altın ve soluk sarı bantlarla aydınlıktır.",
+    "Ortası mavi çizgilerle kesilmiş yeşildir; ön yüzünün yarısına yakın bir yerde koyu bir açıklık vardır.",
+    "Sağ yanı mavi benekli koyu kırmızıdır.",
+    "Yuvarlak tepe kuleden daha geniştir; kenarı mavi, yeşil ve koyu kırmızı çentiklidir.",
+    "İçinde kalın, altın bir hilal, koyu ve mavi halkaları çevreler.",
+    "Ortadan tepenin arkasına doğru, soluk sarı ve altın bir aleve benzeyen şey yükselir."
+  ],
+  "Dragon's Den 1": [
+    "Üst ortasına yakın bir tepeye yükselen, geniş, sarp, mavi kayadan bir tümsek.",
+    "Sol yan gölgededir; koyu laciverttir ve derin çukurları vardır, en büyüğü sol alta yakındır.",
+    "Ortada kaya, orta mavi ve gri mavi, köşeli levhalara ayrılır.",
+    "Sağ yan aydınlıktır; soluk gri mavi ve beyaza yakın yüzleri vardır.",
+    "Sol altta yerde küçük, arduvaz mavisi bir taş yatar."
+  ],
+  "Dragon's Den 2": [
+    "Tepesi merkezin hemen sağında olan, uzun, sarp, mavi kayadan bir tümsek.",
+    "Sol yan gölgededir; koyu laciverttir ve derin çukurları vardır, en büyüğü alta yakındır.",
+    "Ortada kaya, orta mavi ve gri mavi, köşeli levhalara ayrılır.",
+    "Sağ yan aydınlıktır; tepeden tabana inen soluk gri mavi ve parlak beyaz yüzleri vardır.",
+    "Sol altta ve sağ altta yerde küçük, arduvaz mavisi taşlar yatar."
+  ],
+  "Dragon's Den 3": [
+    "Üstünde iki pürüzlü tepe olan, uzun, dar, mavi kayadan bir kütle.",
+    "Sol yan gölgededir, koyu laciverttir; alta yakın büyük, koyu bir çukuru vardır.",
+    "Ortada kaya, orta mavi ve gri mavi, köşeli levhalara ayrılır.",
+    "Sağ yan aydınlıktır; baştan sona soluk gri mavi ve parlak beyaz yüzleri vardır.",
+    "Tabanın her yanında, yerde üstü soluk mavi, küçük, arduvaz mavisi bir kaya durur."
+  ],
+  "Farm 1": [
+    "Daha büyük bir eşkenar dörtgen halinde dizilmiş, dört küçük, eşkenar dörtgen biçimli gri toprak parsel; çevrelerinde üç koyu direk vardır.",
+    "Her parsel koyu mavi kenarlı arduvaz grisidir ve üzerine yeşil, V biçimli filizler serpilmiştir.",
+    "Sol arkada, sağ arkada ve ön köşede koyu çitin kısa parçaları durur.",
+    "Arka parselin arkasında, parlak mavi uçlarla işaretlenmiş soluk mavi başlıklı kısa, koyu bir direk durur.",
+    "En solda ve en sağda, yüzleri yeşilimsi gri olan daha uzun, koyu direkler durur.",
+    "Eğimli tepeleri soluk mavidir ve parlak mavi uçlar taşır."
+  ],
+  "Farm 2": [
+    "Eşkenar dörtgen biçimli bir tarlada yan yana yatan, çevresinde üç koyu kule bulunan üç uzun gri toprak şeridi.",
+    "Şeritler arka soldan ön sağa uzanır; arduvaz grisidir ve kenarları koyu mavidir.",
+    "Üzerlerini küçük, yeşil bitki noktaları kümeler halinde kaplar.",
+    "Koyu çit parçaları arka sol kenar boyunca uzanır.",
+    "En büyük kule solda durur; yeşilimsi gri lekeleri olan geniş, koyu bir bloktur ve parlak mavi uçlarla işaretlenmiş eğimli, soluk mavi bir tepesi vardır.",
+    "Tarlanın arkasında daha dar bir kule, sağda da bir kule daha durur.",
+    "İkisinin de önü yeşilimsi gridir ve tepeleri parlak mavi uçlu soluk mavidir."
+  ],
+  "Farm 3": [
+    "Gri toprağın oluşturduğu tek, büyük, eşkenar dörtgen biçimli bir tarlanın ortasında duran bir yel değirmeni.",
+    "Toprak koyu mavi kenarlı arduvaz grisidir; solda, sağda ve önde yeşil ot öbekleri vardır.",
+    "Sol, sağ ve arka sağ köşelerde koyu çit parçaları durur.",
+    "Yel değirmeni koyu gri-yeşildir; altta geniştir, yükseldikçe daralır.",
+    "Tepesine yakın, dört koyu kanat X biçiminde açılır.",
+    "Kanatların kesiştiği yere yakın, sol üst yanında parlak mavi noktalı, yuvarlak, soluk mavi bir disk durur."
+  ],
+  "Flametower 1": [
+    "Köşeden görünen, düz gri tepeli ve tabanında üç küçük, yuvarlak bağlantısı olan kısa, kare, koyu bir kule.",
+    "Duvarlar koyu kahverengidir; ön köşeden aşağı gri bir çizgi iner.",
+    "Alt duvarlarda daha koyu lekeler vardır.",
+    "Her alt köşede bir bağlantı durur: solda, önde ve sağda.",
+    "Her biri soluk krem rengi vurgulu küçük, gri bir halkadır.",
+    "Düz tepe, üzerinde koyu çapraz desen olan gri bir eşkenar dörtgendir."
+  ],
+  "Flametower 2": [
+    "Köşeden görünen, düz, desenli tepeli ve tabanında üç yuvarlak bağlantısı olan uzun, kare, koyu bir kule.",
+    "Her alt köşede bir bağlantı durur: solda, önde ve sağda.",
+    "Her biri soluk krem rengi vurgulu gri bir halkadır.",
+    "Duvarlar koyu kahverengidir; ön köşeden aşağı gri bir çizgi iner.",
+    "Kuleyi iki gri bant sarar: biri orta yükseklikte, biri tepeye yakın.",
+    "Düz tepe, koyu çapraz desenli ve soluk krem renkli çizgilerle kenarlanmış gri bir eşkenar dörtgendir."
+  ],
+  "Flametower 3": [
+    "Köşeden görünen, üst yarısını çevreleyen çok sayıda bandı ve tabanında üç yuvarlak bağlantısı olan uzun, kare, koyu bir kule.",
+    "Sol, ön ve sağ köşelerdeki bağlantılar, gri kenarlı ve krem rengi vurgulu geniş, koyu halkalardır.",
+    "Duvarlar koyu kahverengidir.",
+    "Ön köşe boyunca yukarı soluk krem rengi bir çizgi, sol kenar boyunca yukarı bir çizgi daha uzanır.",
+    "Sıra sıra gri bantlar üst yarıyı sıkıca sarar; krem rengi uçları sağda dışarı çıkar.",
+    "Düz tepe, koyu çapraz desenli, gri ve krem rengi çizgilerden oluşan bir eşkenar dörtgendir."
+  ],
+  "Forest 1": [
+    "Yukarıdan görünen, ortasında açık bir ormanlık açıklık ve kenarlarında yapraklı kümeler olan, eşkenar dörtgen biçimli bir toprak parçası.",
+    "Açıklık açık yeşildir ve üzerine küçük, daha koyu yeşil benekler serpilmiştir.",
+    "Mavimsi yeşil yaprak örtüsünden yuvarlak kümeler arkada, solda, sağda ve ön köşelerde durur.",
+    "Tepeleri aydınlık, soluk yeşildir.",
+    "Derin gölgeli, daha koyu yeşil bitki örtüsü kümelerle açıklık arasındaki boşlukları doldurur.",
+    "Parçanın alt kenarı boyunca ince, koyu yeşil bir kenar uzanır."
+  ],
+  "Forest 2": [
+    "Yukarıdan görünen, ortasında açık yeşil bir açıklık olan, eşkenar dörtgen biçimli, sık, mavimsi yeşil yapraklı bir parça.",
+    "Açıklık hafifçe yüksektir ve koyu bir gölgeyle çevrilidir.",
+    "Çevresindeki yapraklar, daha açık yeşil lekeleri ve koyu yeşil çukurları olan mavimsi yeşildir.",
+    "Her biri dört taç yapraklı, yaklaşık on küçük, parlak sarı çiçek yapraklara serpilmiştir.",
+    "Parçanın alt kenarı boyunca ince, koyu yeşil bir kenar uzanır."
+  ],
+  "Forest 3": [
+    "Yukarıdan görünen, ortadaki açıklığında küçük bir gölet olan, eşkenar dörtgen biçimli, sık, mavimsi yeşil yapraklı bir parça.",
+    "Açıklık açık yeşildir ve koyu bir gölgeyle çevrilidir.",
+    "Gölet açıklığın sol yarısını doldurur; parlak camgöbeğidir ve kenarları soluk mavidir.",
+    "Çevresindeki yapraklar, daha açık yeşil lekeleri ve koyu yeşil çukurları olan mavimsi yeşildir.",
+    "Üzerlerine, her biri sarı bir merkezin çevresinde soluk yeşil taç yapraklı, bir düzineden fazla küçük çiçek serpilmiştir.",
+    "Parçanın alt kenarı boyunca ince, koyu yeşil bir kenar uzanır."
+  ],
+  "Gacha 1": [
+    "Köşeden görünen kısa, kare bir kaidenin tepesine yerleştirilmiş büyük, yeşil bir küre; kaide altta bir noktaya iner.",
+    "Küre üst yarıyı doldurur.",
+    "Üst kenarı boyunca küçük altın benekler ve kısa altın şeritler, en tepede de bir altın iz vardır.",
+    "Alt kenarında, kaideyle buluştuğu yerde soluk sarımsı yeşil parçalar görünür.",
+    "Çizgiler kaideyi sarar ve ön köşesinde V biçiminde çöker.",
+    "En üstteki çizgi koyu mavidir, sonra soluk sarımsı yeşil bir çizgi, sonra geniş bir altın çizgi gelir.",
+    "Sivri altı ince, yeşil bir kenar çevreler."
+  ],
+  "Gacha 2": [
+    "Köşeden görünen uzun, kare bir kaidenin üstünde, tepesi yuvarlak, altı sivri büyük, yeşil bir küre.",
+    "İnce, altın bir kenar küreyi çevreler; üst kısmında birkaç altın şerit vardır.",
+    "Kenar, kürenin kaideyle buluştuğu solda ve sağda genişler.",
+    "Çizgiler kaideyi sarar ve ön köşesinde V biçiminde çöker.",
+    "Önce koyu mavi bir bant, sonra soluk sarımsı yeşil bir çizgi gelir.",
+    "En alttaki ve en büyük kısım altın rengidir, ince yeşil V biçimli çizgilerle kesilir ve altta bir noktaya doğru daralır."
+  ],
+  "Gacha 3": [
+    "Köşeden görünen uzun, kare bir kaidenin üstünde büyük, yeşil bir küre; kaide altta bir noktaya doğru daralır.",
+    "Altın bir kenar küreyi çevreler, alt yanlarında daha geniştir; üst kısmında birkaç altın şerit vardır.",
+    "Kaidenin ön köşesinden alttaki noktaya doğru ince, koyu mavi bir çizgi iner.",
+    "Sol yüzde köşeye doğru aşağı eğimli geniş, soluk sarımsı yeşil bir bant vardır; üstünde koyu mavi, altında düz altın rengi bulunur.",
+    "Sağ yüz koyu mavidir ve küçük altın karelerden oluşan kareli bir desenle kaplıdır.",
+    "Dış sol kenar boyunca yukarı ve kürenin tabanı çevresinde soluk sarımsı yeşil bir süs uzanır."
+  ],
+  "Gacha_Broken 1": [
+    "Köşeden görünen uzun, kare bir kaidenin üstünde, kırık, yeşil bir küreye benzeyen şey; kaide altta bir noktaya doğru daralır.",
+    "Kürenin yalnızca alt kısmı kalmıştır.",
+    "Kırık kenarından yeşil ve altın rengi pürüzlü uçlar yükselir; ortadaki en uzun uç yeşildir.",
+    "Bunların altında, kaidenin üst yüzü boyunca soluk sarımsı yeşil bir şerit yayılır.",
+    "Kaidenin ön köşesinden alttaki noktaya doğru ince, koyu mavi bir çizgi iner.",
+    "Sol yüzde köşeye doğru aşağı eğimli geniş, soluk sarımsı yeşil bir bant vardır; altında düz altın rengi bulunur.",
+    "Sağ yüz koyu mavidir ve küçük altın karelerden oluşan kareli bir desene sahiptir."
+  ],
+  "Great Hall 1": [
+    "Duvarı ya da çatısı olmayan, dört ince, yuvarlak sütunun arasında duran küçük, altın bir taht.",
+    "Taht, ortada, koyu mavi ve yeşil bir zeminin küçük bir parçasının üstünde durur.",
+    "Uzun arkalığı solda yükselir; soluk krem rengiyle çerçevelidir ve içinde altın bir panel ile yeşil süs vardır.",
+    "Oturak, kısa altın ayaklar üzerinde sağ alta doğru çıkıntı yapar.",
+    "İki sütun solda biri diğerinin önünde durur, iki sütun daha sağ üstte durur.",
+    "Her sütun sol yarısında yeşil, sağ yarısında altın rengidir; tepesi soluk kremdir.",
+    "Her parça çok koyu kırmızımsı kahverengiyle çizgilenmiştir."
+  ],
+  "Great Hall 2": [
+    "Eşkenar dörtgen biçimli koyu mavi bir halının üstünde, çevresinde üç sütun duran altın bir taht.",
+    "Halının kenarı yeşil zikzaklıdır ve tahtın sağına ve altına doğru yayılır.",
+    "Tahtın uzun arkalığı solda yükselir; soluk krem rengiyle çerçevelidir ve içinde yeşil süslü altın bir panel vardır.",
+    "Oturağı, altın ayaklar üzerinde sağ alta doğru çıkıntı yapar.",
+    "Bir sütun en solda, biri en sağda durur; daha uzun bir sütun tahtın arkasında yükselir.",
+    "Her sütun yuvarlaktır; sol yanı yeşil, sağ yanı altın rengidir.",
+    "Her birinin tepesinde geniş, soluk krem rengi bir başlık ve açılan yeşil ve altın rengi bir ayak vardır.",
+    "Koyu, kırmızımsı kahverengi çizgiler her şeyi çevreler."
+  ],
+  "Great Hall 3": [
+    "Eşkenar dörtgen biçimli koyu mavi bir halının üstünde, üç kalın, kare sütunun arasında duran altın bir taht.",
+    "Halının kenarı yeşil zikzaklıdır ve tahtın altında her iki yana yayılır.",
+    "Tahtın uzun arkalığı solda yükselir; soluk krem rengiyle çerçevelidir ve içinde yeşil süslü altın bir panel vardır.",
+    "Oturağı, altın ayaklar üzerinde sağ alta doğru çıkıntı yapar.",
+    "Bir sütun en solda, biri en sağda durur; daha uzun bir sütun tahtın arkasında yükselir.",
+    "Her sütunun düz, eşkenar dörtgen biçimli, soluk krem rengi bir tepesi vardır.",
+    "Yanları solda yeşil, sağda altın rengidir, koyu oluklarla kesilir ve basamaklı bir kaide üzerinde durur.",
+    "Koyu, kırmızımsı kahverengi çizgiler her şeyi çevreler."
+  ],
+  "Hourglass 1": [
+    "Koyu, kare bir kaidenin tepesinde duran mor bir kum saati.",
+    "Kaide neredeyse siyahtır ve tepesi basamaklıdır.",
+    "Sağ yanından aşağı, altta koyu, kemerli bir kapı açıklığının yanında birkaç mor çizgi iner.",
+    "Kum saati, iki koyu direğin arasında kaidenin üstünde durur.",
+    "Alt haznesi üstte açık mor, altta daha koyu mordur.",
+    "Üst haznesi açık mordur ve aşağı doğru, iki yarının buluştuğu koyu bir boyuna daralır.",
+    "Tepeyi, daha koyu mor işaretli geniş, yuvarlak, açık mor bir başlık kaplar.",
+    "Her şey çok koyu morumsu kahverengiyle çizgilenmiştir."
+  ],
+  "Hourglass 2": [
+    "Koyu, kare bir kaidenin üstünde duran, parlayan hazneli uzun, mor bir kum saati.",
+    "Kaide neredeyse siyahtır; basamaklı tepesi boyunca mor kenarlar vardır.",
+    "Sol yüzünü kısa mor çizgiler keser.",
+    "Sağ yüzünden aşağı, altta koyu, kemerli bir kapı açıklığının yanında oluklar iner.",
+    "Kum saati, iki koyu mor direğin arasında tutulan yuvarlak, mor bir kaidenin içinde durur.",
+    "İki cam haznesi de beyaz ve soluk pembe parlar, açık mor renk girdaplar halindedir ve ortada dar bir boyunda birbirine daralır.",
+    "Tepeyi, daha koyu bir halkalı geniş, yuvarlak, açık mor bir başlık kaplar."
+  ],
+  "Hourglass 3": [
+    "Geniş, alçak, kare bir kaidenin üstünde duran, parlayan hazneli mor bir kum saati.",
+    "Kaide, düz tepesinin çevresinde açık mor kenarlı, yükseltilmiş bir kenarı olan koyu mor bir bloktur.",
+    "Sol yanını kısa yatay çizgiler işaretler.",
+    "Sağ yanında, koyu, kemerli bir kapı açıklığının yanında iki dar oluk iner.",
+    "Kum saati, kaidenin üstünde, ince koyu direklerin arasında tutulan yuvarlak bir kaidenin içinde durur.",
+    "İki cam haznesi de beyaz ve soluk pembe parlar, açık mor çizgilidir ve ortada dar bir boyunda daralır.",
+    "Tepeyi, daha koyu bir halkalı geniş, yuvarlak, açık mor bir başlık kaplar."
+  ],
+  "Library 1": [
+    "Sığ bir yay biçiminde dizilmiş dört ayrı kitaplık; önünde zeminde üç küçük halı vardır.",
+    "İki uzun kitaplık arka ortada birbirine doğru eğik durur.",
+    "Daha kısa biri en solda, bir diğeri en sağda durur.",
+    "Her kitaplık koyu kahverengidir ve ince, kırmızımsı kahverengi kitap sırtlarıyla doludur.",
+    "Her birinin üst kenarı boyunca birkaç mor ve soluk lavanta rengi leke durur.",
+    "Eşkenar dörtgen biçimli bir halı ortadaki çiftin önünde, bir halı da her dış kitaplığın önünde yatar.",
+    "Halılar macentadır ve daha koyu mor, küçük, kareli bir desenleri vardır."
+  ],
+  "Library 2": [
+    "Arkada bir köşede buluşan, önde açılan bir V oluşturan iki uzun kitaplık duvarı.",
+    "Bir duvar sola, diğeri sağa doğru iner.",
+    "İkisi de uzun ve koyu kahverengidir; düzensiz sıralar halinde ince, kırmızımsı kahverengi kitap sırtlarıyla doludur.",
+    "Daha açık kahverengi bir direk, buluştukları köşeyi işaretler.",
+    "Her duvarın üst kenarı boyunca birkaç mor ve soluk lavanta rengi leke durur.",
+    "Uzun, macenta bir halı iki duvarın dibini aynı V biçiminde izler.",
+    "Kenarları soluk pembedir ve ortası boyunca daha koyu mor bir çizgi uzanır."
+  ],
+  "Library 3": [
+    "Bir odanın köşesi: arkada birleşen iki kitaplık duvarı ve önlerinde zeminde büyük bir halı.",
+    "Birlikte altı köşeli bir dış çizgi oluştururlar.",
+    "İki duvar da koyu kahverengidir ve ince, kırmızımsı kahverengi kitap sırtları sıralarıyla doludur.",
+    "Her duvarın yarı yüksekliğinde daha açık kahverengi bir raf çizgisi uzanır.",
+    "Her iki duvara da birkaç mor kitap sırtı serpilmiştir; üst kenarları boyunca soluk lavanta rengi lekeler durur.",
+    "Halı, duvarların arasındaki zemini dolduran büyük, macenta bir eşkenar dörtgendir.",
+    "Daha koyu mor deseninin ortasında bir halka vardır; ondan köşelere doğru dört kol uzanır ve aralarında küçük izler bulunur."
+  ],
+  "Mangler 1": [
+    "Tepesinde geniş, kırmızı bir huni ve sol altta bir ağzı olan kısa, yuvarlak, siyah bir makine.",
+    "Gövdesi siyahtır; önünde birkaç koyu kırmızı çizgi ve sağ yanında geniş, koyu kırmızı bir panel vardır.",
+    "Tepedeki huni parlak kırmızıdır ve daha koyu kırmızı gölgeleri vardır.",
+    "Açıklığının içinde, turuncu ve soluk turuncu şeritlerle ayrılmış siyah çubuklar yatar.",
+    "Sol yanında, aşağıda, kısa, yuvarlak bir ağız sol alta doğru çıkıntı yapar.",
+    "Açık ucu, turuncu ve soluk turuncuyla çevrilmiş siyah bir deliktir."
+  ],
+  "Mangler 2": [
+    "Tepesinde kırmızı bir huni, solunda bir davul ve sağında topaklı, siyah bir kasası olan kısa, geniş, siyah ve koyu kırmızı bir makine.",
+    "Orta gövdesinde koyu kırmızı ve koyu kahverengi paneller vardır; önünden aşağı inen siyah çizgilerle bölünür.",
+    "Tepedeki huni parlak kırmızıdır; derin, siyah bir açıklığı ve ön dudağı boyunca soluk turuncu bir parıltısı vardır.",
+    "Sol altta, tepesi kırmızı, daha kısa bir davul durur.",
+    "Ön yüzünde turuncuyla çevrilmiş yuvarlak, siyah bir açıklık ve altında küçük, koyu kırmızı kareler görünür.",
+    "Sağda, siyah kasa dışarı çıkıntı yapar; parlak kırmızı plakalarla ve tek bir turuncu ışıkla donatılmıştır."
+  ],
+  "Mangler 3": [
+    "Tepesinde geniş bir huni, solunda büyük bir davul ve sağında topaklı, siyah bir kasası olan büyük, siyah ve kırmızı bir makine.",
+    "Orta kısmı siyah dikişli, koyu kahverengidir; ortasına yakın küçük, parlak kırmızı bir çarpı durur.",
+    "Huninin içi koyu kırmızıdır ve ön dudağı boyunca soluk turuncu bir parıltı vardır.",
+    "Solda, yan yatmış yuvarlak bir davul durur; tepesi kırmızı ve turuncudur.",
+    "Ön yüzünde, parlayan kırmızı ve turuncu bir merkezin çevresinde turuncu bir halka vardır.",
+    "Sağdaki siyah kasa parlak kırmızı plakalar ve turuncu ışıklarla donatılmıştır.",
+    "Sağ altta, turuncuyla çevrilmiş yuvarlak, siyah bir açıklıkla biter."
+  ],
+  "Mothership 1": [
+    "İki kısa, yuvarlak kulenin arasında, koyu, oval bir gölgenin üstünde duran, tepesi sivri, koyu kahverengi taş bir yapı.",
+    "Ana kısım pürüzlü bir tepeye yükselir ve soluk şeftali rengi çizgilerle çatlamıştır.",
+    "Ortasında parlak nane yeşili geniş bir bant yayılır ve ondan ön yüze doğru ince nane yeşili çizgiler iner.",
+    "Alt kısmı koyu bir uca doğru daralır.",
+    "Her yanda koyu kahverengi, önünde şeftali rengi çizgileri olan kısa, yuvarlak bir kule durur.",
+    "Her kulenin tepesine yakın küçük, nane yeşili bir iz vardır.",
+    "Taşın üzerine turuncumsu kahverengi benekler serpilmiştir."
+  ],
+  "Mothership 2": [
+    "Geniş, kare bir bloğun üstüne oturan, köşelerinde üç kısa, yuvarlak kule olan ve altında koyu, oval bir gölge bulunan koyu kahverengi taş bir piramit.",
+    "Bloğun üst kenarı boyunca parlak nane yeşili bir bant uzanır ve duvarlarından ince nane yeşili çizgiler damlar.",
+    "Soluk şeftali rengi çizgiler duvarları bir çatlak ızgarası halinde keser.",
+    "Bir kule sol köşede, bir kule sağ köşede, bir kule de önde durur; her biri şeftali rengi bantlıdır.",
+    "Piramit bloğun ortasından yükselir; yüzleri şeftali rengi çizgilerle işaretlidir.",
+    "Ucunda küçük, nane yeşili bir nokta, hemen altında küçük, kare, şeftali rengi bir çerçeve vardır."
+  ],
+  "Mothership 3": [
+    "Kare bir bloğun üstünde, her birinin ucunda parlayan nane yeşili bir top olan beş yuvarlak kuleyle çevrili koyu kahverengi taş bir piramit.",
+    "Bloğun üst kenarı boyunca parlak nane yeşili bir bant uzanır ve duvarlarından ince nane yeşili çizgiler damlar.",
+    "Soluk şeftali rengi çizgiler taşı keser.",
+    "Üç kısa kule sol, sağ ve ön köşelerde durur.",
+    "İki daha uzun kule piramidin arkasında, sol üstte ve sağ üstte yükselir.",
+    "Her kule şeftali rengi çizgili koyu kahverengidir ve tepesinde nane yeşili bir top vardır.",
+    "Piramidin iki ön yüzünün her birinde, içinde nane yeşili bir kare olan, eşkenar dörtgen biçimli, şeftali rengi bir çerçeve bulunur.",
+    "Ucunu küçük, nane yeşili bir nokta işaretler."
+  ],
+  "Mothership 4": [
+    "İki katlı kare bir bloğun üstünde, üç köşesinde kısa, yuvarlak kuleler olan uzun, koyu kahverengi taş bir piramit.",
+    "Alt kat geniştir; şeftali rengi kemerler duvarları boyunca koyu panelleri çevreler.",
+    "Sol, sağ ve ön köşelerinde birer kısa kule durur; her birinin tepesinde parlayan nane yeşili bir top vardır.",
+    "Üst kat daha dardır.",
+    "Her katın üst kenarı boyunca parlak nane yeşili bir bant uzanır ve duvarlardan ince nane yeşili çizgiler damlar.",
+    "Piramit üst kattan yükselir; yüzleri kısa şeftali rengi çizgilerle çizgilidir.",
+    "Ucuna yakın küçük, kare, şeftali rengi bir çerçeve durur ve en tepede nane yeşili bir nokta vardır."
+  ],
+  "Orchard 1": [
+    "Birkaç ince dalı olan, burkulmuş, koyu bir ağaç gövdesi; çevresinde yerde yatan gevşek, kavisli teller.",
+    "Gövde altta şişkindir ve yukarı doğru, geriye, sol üste kanca biçiminde kıvrılır.",
+    "Neredeyse siyahtır; alt önü boyunca ve üst kıvrımı boyunca koyu ve orta yeşil çizgiler vardır.",
+    "İnce, koyu dallar gövdenin tepesinden sol üste doğru uzanır.",
+    "Gövdeden ayrı olarak çevresinde birkaç ince, koyu yeşil, kavisli tel yatar: biri solda, ikisi sağda, biri altta."
+  ],
+  "Orchard 2": [
+    "Yayılan dalları olan, kalın, burkulmuş, koyu bir ağaç gövdesi; çevresinde yerde yatan kavisli teller.",
+    "Gövde altta şişkindir ve yukarı doğru sola burkulur.",
+    "Neredeyse siyahtır; alt önü boyunca ve üst kıvrımı boyunca parlak yeşil çizgiler vardır.",
+    "Tepede, birkaç ince dal sol üste ve sağ üste çatallanır.",
+    "Altta, sağa yakın kısa bir yan dal çıkıntı yapar.",
+    "İnce, koyu yeşil, kavisli teller gövdeden ayrı olarak solda, sağda ve altında yatar."
+  ],
+  "Orchard 3": [
+    "Geniş dalları olan, kalın, burkulmuş, koyu bir ağaç gövdesi; çevresinde parlayan, kavisli teller.",
+    "Gövde altta şişkindir ve yukarı doğru burkulur.",
+    "Neredeyse siyahtır; alt önü boyunca ve üst kıvrımı boyunca parlak yeşil çizgiler ve birkaç beyaz vurgu vardır.",
+    "Tepede, ince dallar sol üste ve sağ üste uzağa çatallanır.",
+    "Çevresinde, beyaz parlayan, kenarları parlak yeşil birkaç kavisli tel yatar.",
+    "İkisi sol yan boyunca aşağı kıvrılır, biri sağda yükselir ve iki kısa tanesi gövdenin altında durur."
+  ],
+  "Pagoda 1": [
+    "Her birinin köşeleri yukarı kıvrılan üç üst üste çatısı olan, koyu kırmızı bir kule.",
+    "Çatılar yukarıdan aşağıya doğru genişler ve alt bölüm aşağıda bir noktaya doğru daralır.",
+    "Kule neredeyse siyah olacak kadar koyu bir kırmızıdır; sağa bakan yanlarında daha parlak kırmızı vardır.",
+    "Her çatının kenarları boyunca kısa turuncu çizgiler uzanır.",
+    "Her çatının ön köşesini küçük, soluk şeftali rengi benekler işaretler.",
+    "En alt bölümün sağ yanından aşağı ince, kırmızı bir çizgi iner.",
+    "En tepede, ucu turuncu, küçük, çatallı bir diken durur."
+  ],
+  "Pagoda 2": [
+    "Üç üst üste çatısı ve tepesinde uzun bir bayrak direği olan koyu kırmızı bir kule.",
+    "Alt çatı çok geniştir; köşeleri en solda ve en sağda yukarı kıvrılır.",
+    "Üstünde, her biri yukarı kıvrık köşeli iki daha küçük çatı yükselir.",
+    "Kule neredeyse siyah kırmızıdır; sağa bakan yanlarında daha parlak kırmızı ve çatı kenarları boyunca kısa turuncu çizgiler vardır.",
+    "Her çatının ön köşesini küçük, soluk şeftali rengi benekler işaretler.",
+    "En alt bölüm altta bir noktaya doğru daralır; sağ yanından aşağı ince, kırmızı bir çizgi iner.",
+    "Tepede koyu bir direk, sağa doğru uzanan ve çatallı bir kuyrukla biten koyu bir flama taşır."
+  ],
+  "Pagoda 3": [
+    "Her birinin köşeleri yukarı kıvrılan beş üst üste çatısı olan, uzun, dar, koyu kırmızı bir kule.",
+    "Çatılar geniş alttan tepedeki küçük bir uca doğru düzenli olarak küçülür.",
+    "Kule neredeyse siyah kırmızıdır; sağa bakan yanlarında daha parlak kırmızı vardır.",
+    "Çatı kenarları boyunca kısa turuncu çizgiler uzanır ve her çatının ön köşesini küçük, soluk şeftali rengi benekler işaretler.",
+    "En alt bölümün sağ yanından aşağı ince, kırmızı bir çizgi iner; bu bölüm altta bir noktaya doğru daralır.",
+    "En üst çatıdan tek bir ince diken yükselir."
+  ],
+  "Pagoda 4": [
+    "Büyük, koyu kırmızı bir tapınak: iki daha küçük yan binanın arasında, dört üst üste çatısı ve tepesinde bir bayrağı olan uzun bir orta kule.",
+    "Orta kulenin çatılarının köşeleri yukarı kıvrılır ve alta doğru genişler.",
+    "Eğimli kendi çatısı olan daha küçük bir bina sol yana, bir diğeri sağ yana dayanır.",
+    "Her şey neredeyse siyah kırmızıdır; sağa bakan çatı yamaçlarında daha parlak kırmızı vardır.",
+    "Sıra sıra turuncu çizgiler çatıları boyunca uzanır ve küçük, soluk şeftali rengi benekler birkaç çatının ön köşelerini işaretler.",
+    "Alt kısım bir noktaya doğru daralır.",
+    "Tepede, kısa bir direk, sağa doğru uzanan kırmızı bir flama taşır."
+  ],
+  "Palace 1": [
+    "Eğimli bir çatısı ve ön sağ köşesinde altın çerçeveli bir kapı açıklığı olan alçak, kutu biçimli, kahverengi bir salon.",
+    "Çatı sırtı soldan sağa doğru yükselir; uçları tepede ve sağ üstte ince uçlar halinde yukarı kıvrılır.",
+    "Duvarlar ve çatı, turuncumsu kahverengi kenarlı koyu kahverengidir; siyaha yakın çizgilerle panellere bölünmüştür.",
+    "Çatının sağ yanında parlak sarı bir iz durur.",
+    "Sol duvarda, biri yüksekte, biri alçakta, kavisli sarı süsler vardır.",
+    "Ön sağda, koyu, kemerli bir kapı açıklığı, altın bir tepenin altında sarı ve altın direklerle çerçevelenir."
+  ],
+  "Palace 2": [
+    "Soldan, sağ uçtaki altın çerçeveli bir kapı açıklığına uzanan, eğimli çatılı, uzun, alçak, kahverengi bir salon.",
+    "Çatı koyu kahverengidir; tepe ve sol uçlarında ince uçlar yukarı kıvrılır.",
+    "Sol yamacında yan yana iki eşkenar dörtgen biçimli altın süs durur.",
+    "Çatının sağ ucunda kıvrık uçlu bir altın parça durur.",
+    "Uzun sol duvar, aşağı eğimli turuncumsu kahverengi ve koyu kahverengi bantlarla çizgilidir.",
+    "Altın süs, ön köşenin üstündeki çatı kenarları boyunca uzanır ve o köşenin dibinde küçük bir altın süs durur.",
+    "Sağ uçta, koyu, kemerli bir kapı açıklığı parlak sarı ve altınla çerçevelenir."
+  ],
+  "Palace 3": [
+    "Yüksek, eğimli bir çatısı, altın çerçeveli bir kapı açıklığı ve dışarıda iki çizgili altın direği olan kahverengi bir salon.",
+    "Çatı sırtı soldan sağa doğru yükselir; köşeleri solda, tepede ve sağda ince, boynuz biçimli uçlar halinde yukarı kıvrılır.",
+    "Duvarlar kahverengidir; turuncumsu kahverengi ve siyaha yakın bantlarla bölünmüştür.",
+    "Çatının sol köşesinde kavisli, sarı bir süs durur.",
+    "Ön sağda, koyu, kemerli bir kapı açıklığı parlak sarı ve altınla çerçevelenir; üstünde altın bir arma vardır.",
+    "Bir direk ön köşede, bir diğeri sağ yanda durur.",
+    "Her biri üst üste altın ve sarı bantlardan oluşur; tepesi sivri ve eşkenar dörtgen biçimlidir."
+  ],
+  "Palace 4": [
+    "Uzun, yüksek bir çatısı, altın çerçeveli bir kapı açıklığı ve çevresinde dört çizgili altın direği olan büyük, kahverengi bir salon.",
+    "Çatı sırtı soldan sağa doğru yükselir, kenarları altınla çevrilidir; uçları solda, tepede ve sağda ince uçlar halinde yukarı kıvrılır.",
+    "Duvarlar, daha koyu bantlarla çerçevelenmiş daha açık kahverengi panellerdir.",
+    "Çatının sol köşesinde kavisli, sarı bir süs durur.",
+    "Ön sağda, koyu, kemerli bir kapı açıklığı sarı ve altınla, altın bir armanın altında çerçevelenir.",
+    "Bir direk sol köşede, ikisi yan yana ön köşede, biri sağda durur.",
+    "Her biri üst üste altın ve sarı bantlardan oluşur."
+  ],
+  "Portal 1": [
+    "İki koyu çerçevenin arasında, yarım kalmış mor bir kemer; yerde iki ok.",
+    "Kemer, alçak, koyu mor bir tabandan yükselen kalın, kavisli bir banttır.",
+    "Sol yanı yüksekte tırtıklı, kırık bir uca tırmanır; sağ yanı ise o yüksekliğin yalnızca yarısına ulaşır.",
+    "Kemer iç kenarı boyunca parlak menekşe rengi, başka yerlerde daha koyu mordur.",
+    "Sağ ucunun arkasında ince, koyu bir merdiven dik durur.",
+    "Solda, sıra sıra kare açıklıkları olan uzun, koyu bir çerçeve yerde durur.",
+    "Sağda, daha kısa, koyu bir çerçeve kısmen mor taşla doludur.",
+    "İki koyu ok sol altta ve sağ altta yerde yatar; ikisi de sağ üste bakar."
+  ],
+  "Portal 2": [
+    "Alçak, düz, taştan bir platformun üstünde kenarı üzerinde duran uzun, mor bir halka.",
+    "Platform, koyu yanlı ve ince çizgilerden oluşan bir ızgarayla işaretlenmiş mor üstlü geniş, dikdörtgen bir levhadır.",
+    "Halka levhanın ortasından yükselir; neredeyse bir daire halinde kapanan kalın, kavisli bir banttır.",
+    "Sağda bir boşluk onu keser; orada iki ucu da tırtıklı kenarlarla biter, biri tepeye yakın, biri yaklaşık yarı yükseklikte.",
+    "Halkanın ortası boştur.",
+    "Bant, dış sol yanında soluk pembe ve menekşe rengi, içe doğru daha koyu mordur ve siyaha yakın bir çizgiyle çevrilidir."
+  ],
+  "Portal 3": [
+    "Alçak, düz, taştan bir platformun üstünde kenarı üzerinde duran, ortasını parlayan bir yüzeyin doldurduğu uzun, oval, mor bir halka.",
+    "Platform, koyu yanlı ve ince çizgilerden oluşan bir ızgarayla işaretlenmiş mor üstlü geniş, dikdörtgen bir levhadır.",
+    "Halka levhanın ortasından kesintisiz, kalın bir bant olarak yükselir.",
+    "Sol yanında soluk pembe ve menekşe rengi, başka yerlerde daha koyu mordur ve siyaha yakın bir çizgiyle çevrilidir.",
+    "Halkanın içinde soluk lavanta rengi bir yüzey parlar.",
+    "Üç kavisli beyaz çizgi merkezinin çevresinde spiral halinde döner ve merkezin hemen altında birkaç küçük menekşe rengi iz durur."
+  ],
+  "Quarry 1": [
+    "Yerde dağınık, kırık gri taş parçaları ve aralarında iki küçük kazma.",
+    "En büyük parça sağdaki kalın, kare bir bloktur; soluk gri üst yüzünü koyu çatlaklar keser ve yanları siyaha yakındır.",
+    "Solda, üstü soluk gri, yanları koyu birkaç dik levha ve taş kütük durur.",
+    "En uzun olanı sol üstte yükselir; en solda yanında kırık bir parça vardır.",
+    "Her kazmanın koyu, kavisli bir başı ve ince, koyu bir sapı vardır; ikisinin buluştuğu yerde yeşil bir nokta bulunur.",
+    "Sol üste yakın olanın sapı sağa doğru aşağı eğimlidir.",
+    "Ortadakinin sapı sola doğru aşağı eğimlidir."
+  ],
+  "Quarry 2": [
+    "Ortasından inen derin, koyu bir yarıkla bölünmüş, büyük gri taş blokların oluşturduğu bir küme.",
+    "Solda, üstü soluk gri ve yanları koyu geniş bir blok durur; arkasında daha küçük bir blok üst üste yığılmıştır.",
+    "Sağda daha uzun ve daha boylu bir blok yükselir; soluk üst yüzünü koyu çatlaklar keser ve uzun yanı koyu gridir.",
+    "İki yarının arasında dar bir levha arkada içeri doğru yaslanır ve sağ yarının önünde küçük, düz bir blok durur.",
+    "Aralarındaki yarık siyaha yakın bir gölgeye iner.",
+    "Küçük, koyu bir kazma arka sol bloğun tepesinde durur; başının sapla buluştuğu yerde yeşil bir nokta vardır."
+  ],
+  "Quarry 3": [
+    "Koyu bir orta yarığın çevresinde büyük bir gri taş blok kütlesi; arkasında yığılmış koyu moloz vardır.",
+    "Ön solda, soluk gri üst yüzünü koyu izlerin kestiği geniş bir blok, arka soldaki daha uzun bir bloğun önünde durur.",
+    "Sağda, uzun, boylu bir blok arkaya doğru uzanır; önünde düz tepeli bir blok vardır.",
+    "Yarık siyaha yakın bir gölgeyle doludur ve koyu gri moloz arkada onun üstünde yükselir.",
+    "Taşların üzerinde üç küçük, koyu kazma durur: biri arka sol blokta, biri molozda, biri arka sağ blokta.",
+    "Her birinde, başın sapla buluştuğu yerde küçük bir yeşil nokta ve küçük bir mor nokta vardır."
+  ],
+  "Reactor 1": [
+    "Koyu kırmızı bir kaidenin üstünde duran, küçük, beyaz bir parıltıyı saran, birbirini kesen metal bantlardan oluşan yuvarlak bir kafes.",
+    "Kaide, kavisli alt kenarı boyunca ince, koyu mavi bir bandı olan ve ortasından kısa, mavi bir direk yükselen yuvarlak, koyu kırmızı bir kasedir.",
+    "Direğin üstünde kafes durur; koyu mavi, yeşil ve altın rengi, birbirinin üstünden geçen kavisli bantlardan oluşan bir toptur.",
+    "Birkaç bant, tepeye ve sol üste yakın kırıktır; boşluklar ve serbest uçlar bırakır.",
+    "Ortasından kalın, altın bir bant geçer ve bir altın halka merkezin çevresinde kıvrılır.",
+    "Merkezde küçük, yarım yuvarlak bir çekirdek durur; üstü altın rengi, altı parlayan beyazdır."
+  ],
+  "Reactor 2": [
+    "Koyu kırmızı bir kaidenin üstünde duran, parlak beyaz bir çekirdeği saran, birbirini kesen metal bantlardan oluşan yuvarlak bir kafes.",
+    "Kaide, kavisli alt kenarı boyunca ince, koyu mavi bir bandı olan ve ortasından kısa, mavi bir direk yükselen yuvarlak, koyu kırmızı bir kasedir.",
+    "Direğin üstünde kafes durur; koyu mavi, yeşil ve altın rengi, birbirinin üstünden geçen kavisli bantlardan oluşan bir toptur.",
+    "Üst kenarı boyunca yalnızca birkaç küçük kırık görünür.",
+    "Ortasından kalın, altın bir bant geçer ve iki altın halka merkezin çevresinde kıvrılır.",
+    "Çekirdek, üstte geniş, altta sivri, parlayan beyaz bir biçimdir; küçük altın noktalarla çevrilidir."
+  ],
+  "Reactor 3": [
+    "Koyu kırmızı bir tabanın üzerinde, büyük, parlayan beyaz bir çekirdeği saran, birbirini kesen metal bantlardan yapılmış yuvarlak bir kafes.",
+    "Taban, eğri alt kenarı boyunca ince koyu mavi bir bant olan ve ortasından kısa mavi bir direk yükselen, yuvarlak, koyu kırmızı bir kasedir.",
+    "Direğin üzerinde kafes durur: birbirinin üstünden geçen, koyu mavi, yeşil ve altın rengi eğri bantlardan oluşan kapalı bir top.",
+    "Bütün dış kenarı boyunca kesintisiz bir altın halka uzanır, ortadan da kalın bir altın bant geçer.",
+    "Çekirdek büyük, parlak beyaz, yuvarlak ve hafif yumrulu bir biçimdir; kenarlarında altın rengi görünür."
+  ],
+  "Recycler 1": [
+    "Arkada tek bir makine kolu olan, iki yanında yerde birer küçük koyu hurda parçası bulunan alçak, kare, kahverengi bir platform.",
+    "Platform köşesi üzerinde durur; yanları kahverengidir, üstü kahverengi olup koyu çizgilerle kesilir.",
+    "Üstünün birkaç kenarı boyunca turuncu şeritler uzanır.",
+    "Arkada, platformdan yükselen uzun bir kahverengi direk vardır; önünde aşağı inen turuncu bir şerit bulunur.",
+    "Yanında, sağa doğru yukarı eğimli bir kol, uçları turuncu, açık, C biçiminde bir pençeyle biter.",
+    "En solda yerde dolu, koyu, yuvarlak bir yumru, en sağda ise içinde küçük kahverengi bir nokta olan koyu bir halka durur."
+  ],
+  "Recycler 2": [
+    "Arkada iki pençe kolu olan, solda bir çuval ve yerde koyu halkalar bulunan geniş, kahverengi bir platform.",
+    "Platform köşesi üzerinde durur; yanları kahverengidir, üstünün ön kenarları boyunca turuncu şeritler uzanır.",
+    "Arkada iki direk yükselir; her birinin önünde aşağı inen turuncu bir şerit vardır.",
+    "Her direğin tepesinden bir kol uzanır ve uçları turuncu, açık, C biçiminde bir pençeyle biter; biri sola, biri sağa bakar.",
+    "Yuvarlak, kahverengi bir çuval, bağlı ve dışa açılan boynuyla sol yana dayanmıştır.",
+    "Sağda koyu bir halka, ön köşenin altında da bir tane daha yatar; ikisinin de iç üst kenarında küçük, üçgen bir çentik vardır."
+  ],
+  "Recycler 3": [
+    "Arkada uzun, kutu biçiminde bir makine, iki yanında çuvallar ve önünde yerde koyu halkalar bulunan büyük, kahverengi bir platform.",
+    "Platform köşesi üzerinde durur; yanları kahverengidir, üstünden uzun bir turuncu şerit geçer.",
+    "Arkada, eğimli üst kenarı turuncuyla çerçevelenmiş uzun, kahverengi bir blok durur.",
+    "Yanlarında yuvarlak turuncu işaretler vardır; sağ üst köşesinden uçları turuncu, açık, C biçiminde bir pençe uzanır.",
+    "Yuvarlak, kahverengi bir çuval sol yana, bir tane daha sağ yana dayanmıştır.",
+    "Platformun önünde, her birinin iç üst kenarında küçük, üçgen bir çentik olan iki koyu halka ile dolu, koyu, yuvarlak bir yumru yatar."
+  ],
+  "Reflector 1": [
+    "Muhtemelen dik duran oval bir ayna; çerçevesi pürüzlü ve tırtıklı, camı düz yeşil.",
+    "Çerçevenin dış kenarı koyu kırmızıdır ve çevresi boyunca küçük çıkıntılara ve çentiklere bölünmüştür.",
+    "Bu kenarın içinde çerçeve, karışık yeşil ve koyu mavi bir banttır.",
+    "Ortadaki cam düz yeşildir; sol üstünde çapraz uzanan kısa bir altın çizgi vardır.",
+    "Alt tarafa doğru cam, çerçeveye karışan küçük mavi ve yeşil karelere ayrılır."
+  ],
+  "Reflector 2": [
+    "Altın renkli bir ayna taşıyan, kenarı pürüzlü ve tırtıklı, dik duran oval bir çerçeve.",
+    "Dış kenar koyu kırmızıdır ve çevresi boyunca küçük çıkıntılara ve çentiklere bölünmüştür.",
+    "Bunun içinde çerçeve, küçük koyu mavi lekeler taşıyan yeşil bir banttır.",
+    "Ayna, ovalin üst ortasını parlak altın rengiyle doldurur; sol üst kenarı boyunca soluk sarımsı yeşil bir çizgi uzanır.",
+    "Sağ alta doğru altın renk, yeşilin üzerinde dağınık altın benekler halinde dağılır."
+  ],
+  "Reflector 3": [
+    "Kısa, koyu kırmızı bir kaidenin üzerinde duran, pürüzlü yeşil çerçeveli oval altın bir ayna.",
+    "Kaidenin ayağı geniş ve dışa açılır; gövdesi düzdür ve yukarı aşağı giden ince koyu mavi ve yeşil çizgilerle şeritlidir.",
+    "Tepesindeki dar bir yaka aynayı tutar.",
+    "Çerçeve, yeşil ve koyu mavi lekelerden oluşan bir banttır; dış kenarı tırtıklı ve koyu kırmızıdır.",
+    "Ayna ovalin neredeyse tamamını parlak altın rengiyle doldurur; sol üstünden geniş, soluk sarımsı yeşil bir çizgi geçer.",
+    "Sağ alt kenarı boyunca altın renk, altın ve yeşilden oluşan damalı bir sıraya dönüşür."
+  ],
+  "Scout Tower 1": [
+    "Alçak, sivri bir çatısı olan, yere çakılmış iki iple tutulan, koyu mavi tonlarda kısa, kare bir kule.",
+    "Alt kısım kapalı bir kutudur; solda düz koyu arduvaz renkli bir yüzü, sağda ince çaprazlarla kesilen turkuaz bir yüzü vardır.",
+    "Üstünde, köşelerinde koyu direkler ve iki ön yüzünde turkuaz paneller bulunan açık bir kat vardır; direklerin arasında boşluklar var.",
+    "Çatı, lekeli koyu mavi ve soluk gri-mavi tahtalardan yapılmış alçak, geniş bir piramittir.",
+    "Açık katın her iki yanından ince koyu bir ip, yerdeki küçük kare bir kazığa iner.",
+    "Kulenin tamamı neredeyse siyah bir çizgiyle çevrelenmiştir."
+  ],
+  "Scout Tower 2": [
+    "Dik bir piramit çatısı ve küçük bir yelkovanla biten, koyu mavi tonlarda uzun, dar, kare bir kule.",
+    "Alt duvarlar, ince turkuaz çizgili dik koyu çıtalardan yapılmıştır.",
+    "Sağ alt yüzü açıktır ve içinde koyu arduvaz grisi görünür.",
+    "Üstünde, köşelerinde koyu direkler ve iki ön yüzünde turkuaz paneller bulunan açık bir kat vardır.",
+    "Çatı keskin bir uca doğru yükselir; sağ tarafı koyudur, sol tarafı turkuaz lekelidir.",
+    "Tepede, küçük çapraz çubukları ve sağ üstte ok ucu biçiminde bir ucu olan ince koyu bir çubuk durur.",
+    "Kule neredeyse siyah bir çizgiyle çevrelenmiştir."
+  ],
+  "Scout Tower 3": [
+    "Önden görülen, üst kenarında dört kare kule ve parlayan mavi pencereleri olan, koyu mavi taştan uzun, bloklu bir kule.",
+    "Taban geniştir; önünde geniş bir basamak ve onun üstünde yükseltilmiş bir panel vardır.",
+    "Bunun üstünde, ön yüzün ortasında koyu bir kapı açıklığı durur; üstünde ve altında birer parlak mavi işaret vardır.",
+    "Her iki yanda, omuz hizasında soluk gri-mavi taşla başlıklanmış kalın bloklar öne çıkar.",
+    "Daha yukarıda ön yüz, parlayan iki mavi pencere ve aralarında koyu bir yarık bulunan bir bloğa daralır.",
+    "İki dış kulenin her birinin tepesine yakın parlayan mavi bir pencere vardır ve dört kulenin hepsinin başlığı soluk gri-mavidir."
+  ],
+  "Shrine 1": [
+    "Koyu kırmızı, yeşil, mavi ve altın renklerde, iki kare bloktan ve dar bir sehpadan oluşan küçük bir türbe.",
+    "Sol önde, yüzleri koyu mavi kenarlı yeşil olan ve üstü düz, dört köşeli bir altın biçimle kapanan bir blok durur.",
+    "Aynısından bir blok sağ arkada durur.",
+    "Aralarından, koyu mavi şeritli dar, koyu kırmızı bir sehpa yükselir.",
+    "Sehpanın üzerinde, aşağıyı gösteren iki soluk sarımsı yeşil üçgen alt alta durur; aralarında parlayan küçük beyaz bir blok vardır.",
+    "Tepeyi yuvarlak, koyu kırmızı bir başlık kapatır."
+  ],
+  "Shrine 2": [
+    "Köşesi üzerinde duran, önünde bir çubuk, arkasında iki kare blok ve dar bir sehpa bulunan uzun, alçak bir türbe.",
+    "Ön çubuk sol alttan sağa doğru uzanır; yanları yeşil ve mavidir, üstü boyunca uzun bir altın şerit vardır.",
+    "Arkasında, solda bir blok ve sağ arkada daha yüksek bir blok durur; ikisinin de yüzleri koyu mavi kenarlı yeşildir ve üstleri düz, dört köşeli bir altın biçimdir.",
+    "Aralarından, koyu mavi şeritli dar, koyu kırmızı bir sehpa yükselir.",
+    "Sehpanın üzerinde, aşağıyı gösteren iki soluk sarımsı yeşil üçgen alt alta durur; aralarında parlayan küçük beyaz bir blok vardır.",
+    "Tepeyi yuvarlak, koyu kırmızı bir başlık kapatır."
+  ],
+  "Shrine 3": [
+    "Koyu kırmızı, yeşil, mavi ve altın renklerde, üst üste dizilmiş kare bloklardan oluşan büyük, basamaklı bir türbe.",
+    "Önde, yüzleri yeşil ve koyu mavi olan uzun bir blok, geniş koyu kırmızı bir tabandan yükselir ve üstü düz bir altın biçimle kapanır.",
+    "Üstü altın renkli üç blok daha çevresinde ve arkasında durur: solda, sağda ve sağ arkada.",
+    "Türbenin sağ yüzü, küçük yeşil ve mavi panellerden oluşan bir ızgarayla kaplıdır.",
+    "Arkada, koyu mavi şeritli dar, koyu kırmızı bir sehpa en yükseğe çıkar.",
+    "Sehpanın üzerinde, aşağıyı gösteren iki soluk sarımsı yeşil üçgen alt alta durur; aralarında parlayan küçük beyaz bir blok vardır.",
+    "Tepeyi yuvarlak, koyu kırmızı bir başlık kapatır."
+  ],
+  "Spire 1": [
+    "Geniş, dışa açılan bir tabanı ve tepesinde koyu mavi bir topu olan uzun, dar, koyu mor bir kule.",
+    "Taban, önünde soluk eflatun lekeler bulunan alçak, yuvarlak bir tümsek halinde yayılır.",
+    "Tabandan ince bir boyun, soluk eflatun bir halkanın ve oluklu bir yakanın içinden yükselir.",
+    "Yakanın üstünde ince bir çubuk durur ve topu tutar.",
+    "Top koyu lacivert renklidir; sol üstünde açık mavi bir parlama, sağ altı boyunca mor bir hilal vardır."
+  ],
+  "Spire 2": [
+    "Geniş, dışa açılan bir tabanı ve tepesinde bir kasenin içinde duran büyük, koyu mavi bir topu olan koyu mor bir kule.",
+    "Taban, önünde soluk eflatun lekeler bulunan alçak, yuvarlak bir tümsek halinde yayılır.",
+    "Kenarında üç küçük mavi taş durur: biri solda, biri sağda, biri önde.",
+    "Tabandan kalın bir boyun yükselir; altına yakın soluk eflatun bir bant, üstünde oluklu bir yaka vardır.",
+    "Yakanın üzerinde topu tutan geniş, sığ bir kase durur.",
+    "Top koyu lacivert renklidir; sol üstünde açık mavi bir parlama, sağ altı boyunca mor bir hilal vardır."
+  ],
+  "Spire 3": [
+    "Dışa açılan bir tabanı ve tepesinde dört koyu halkayla çevrili büyük, koyu mavi bir topu olan koyu mor bir kule.",
+    "Taban, önünde soluk eflatun lekeler bulunan alçak, yuvarlak bir tümsek halinde yayılır.",
+    "Ön kenarı boyunca altı küçük mavi taş sıralanır.",
+    "Tabandan, soluk eflatun bantlı kalın bir boyun ve oluklu bir yaka yükselir.",
+    "Yakanın üzerinde topu tutan geniş, sığ bir kase durur.",
+    "Dört ince halka kaseden X biçiminde dışarı uzanır: ikisi topun yanında yükselir, ikisi yanlara doğru aşağı eğilir.",
+    "Top koyu lacivert renklidir; sol üstünde açık mavi bir parlama, sağ altı boyunca mor bir hilal vardır."
+  ],
+  "Spore 1": [
+    "Dört yeşil mantardan oluşan küçük bir küme: arkada orta boy bir tane ve çevresinde üç küçük tane.",
+    "Her birinin kısa, neredeyse siyah bir sapı ve yuvarlak, yeşil bir şapkası vardır.",
+    "Ortadaki mantarın şapkası geniştir, koyu yeşil ve zeytin rengi benekli olup önünden parlak açık yeşil bir leke geçer.",
+    "Üç küçük mantar ayrı durur: solda, sağda ve sol önde.",
+    "Şapkaları koyu yeşildir; üst kenarları boyunca zeytin rengi benekler vardır."
+  ],
+  "Spore 2": [
+    "Dört yeşil mantardan oluşan bir küme: arkada yan yana iki büyük mantar, aralarında önde orta boy bir mantar ve sol önde küçük bir mantar.",
+    "Her birinin kısa, neredeyse siyah bir sapı ve yuvarlak bir şapkası vardır.",
+    "İki büyük şapka geniş ve koyu yeşildir; her birinin önünde, zeytin rengi ve koyu yeşil kabartılarla ayrılmış üç parlak açık yeşil lob bulunur.",
+    "Kalın sapları altlarında birbirine yakın durur.",
+    "Orta boy mantarın şapkası daha küçüktür, zeytin rengi benekli olup önünde parlak açık yeşil bir leke taşır.",
+    "Küçük mantarın şapkası koyu yeşildir ve zeytin rengi benekleri vardır."
+  ],
+  "Spore 3": [
+    "Kalın, neredeyse siyah bir sapı olan, altı küçük mantardan oluşan bir halkanın ortasında duran büyük bir mantar.",
+    "Şapkası sapın üzerinde geniş açılır; neredeyse siyahtır ve üstünde kabartılar vardır.",
+    "Şapkanın önünde, zeytin rengi bantlar içinde üç parlak yeşil lob durur: ortada büyük bir tane, iki yanda birer küçük tane.",
+    "Üç orta boy mantar sol üstte, sol altta ve sağda durur; her birinin şapkası yuvarlaktır ve ön tarafı parlak açık yeşildir.",
+    "Koyu yeşil şapkalı üç küçük mantar durur: en sağda, önde büyük sapın yanında ve büyük şapkanın sol kenarının altında.",
+    "Bütün küçük sapların rengi neredeyse siyahtır."
+  ],
+  "Stronghold 1": [
+    "Köşesi üzerinde duran, sola ve sağa uzun duvarları uzanan alçak, kare, taş bir kale.",
+    "Duvarlar sıra sıra döşenmiş koyu gri taştandır ve koyu kırmızıyla çevrelenmiştir.",
+    "Ön köşede, dibine yakın daha koyu taşla bantlanmış kare, gri bir sütun yere iner.",
+    "Ana bloğun sağ yüzünde, gri bir kemer koyu bir kapı açıklığını çerçeveler.",
+    "Düz gri çatının çevresi, küçük mazgallar halinde çentikli krem rengi bir kenarlıkla kaplıdır.",
+    "Her yan duvarın üstü boyunca krem rengi bir bant uzanır."
+  ],
+  "Stronghold 2": [
+    "Köşesi üzerinde duran, sola ve sağa uzun duvarları uzanan ve çatısında kısa bir blok bulunan kare, taş bir kale.",
+    "Duvarlar sıra sıra döşenmiş koyu gri taştandır ve koyu kırmızıyla çevrelenmiştir.",
+    "Ön köşede, dibine yakın daha koyu taşla bantlanmış kare, gri bir sütun yere iner.",
+    "Sağ yüzde, gri bir kemer koyu bir kapı açıklığını çerçeveler.",
+    "Çatı düz ve gridir; dış kenarları boyunca krem rengi mazgallar vardır.",
+    "Ortasında, üstü krem rengiyle süslenmiş gri olan kısa, kare, koyu taştan bir blok yükselir."
+  ],
+  "Stronghold 3": [
+    "Köşesi üzerinde duran, çatısından kare bir kule yükselen ve sola ve sağa uzun duvarları uzanan uzun, kare, taş bir kale.",
+    "Duvarlar sıra sıra döşenmiş koyu gri taştandır ve koyu kırmızıyla çevrelenmiştir.",
+    "Ön köşede, koyu bantlarla işaretli kare, gri bir sütun yere iner.",
+    "Ana bloğun sağ yüzünde, uzun, gri bir kemer koyu bir kapı açıklığını çerçeveler.",
+    "Çatının kenarları ve yan duvarların üstü boyunca krem rengi mazgallar uzanır.",
+    "Ortadaki kulenin duvarları koyu taştandır; sağ yüzünde uzun, koyu, kemerli bir açıklık vardır.",
+    "Düz gri tepesi krem rengi mazgallarla çevrelenmiştir."
+  ],
+  "Stronghold 4": [
+    "Köşesi üzerinde duran, çatısında yüksek bir kare kule ve solda ve sağda kısa duvarları olan uzun, kare, taş bir kale.",
+    "Duvarlar sıra sıra döşenmiş koyu gri taştandır ve koyu kırmızıyla çevrelenmiştir.",
+    "Ön köşede, soluk taş bloklardan yapılmış geniş, gri bir sütun çatıdan yere iner.",
+    "Sağ yüzde, gri bir kemer uzun, koyu bir kapı açıklığını çerçeveler.",
+    "Çatının bütün kenarları boyunca krem rengi mazgallar uzanır.",
+    "Kule çatının ortasından yükseğe çıkar; duvarları koyu taştandır ve sağ yüzünde gri çerçeveli, kemerli bir açıklık vardır.",
+    "Düz gri tepesi krem rengi mazgallarla çevrelenmiştir."
+  ],
+  "Stronghold Tower 1": [
+    "Yukarıdan eğik açıyla görülen, düz tepeli, yuvarlak, koyu taştan bir kule.",
+    "Tepesi soluk gri bir oval olup X oluşturan iki koyu çizgiyle kesilir.",
+    "Altında yuvarlak duvar, eğri bir alt kenara kadar iner.",
+    "Duvarın sol yarısı koyu gridir, sağ yarısı daha koyudur, neredeyse siyahımsı kahverengidir.",
+    "Duvarın üzerine dağılmış beş küçük kare pencere vardır; her biri koyudur ve üstünde soluk gri bir şerit bulunur.",
+    "Birkaç soluk gri taş duvardan dışarı çıkar ve biri sol kenarının ötesine taşar."
+  ],
+  "Stronghold Tower 2": [
+    "Yukarıdan eğik açıyla görülen, düz tepeli, yuvarlak, koyu taştan bir kule.",
+    "Tepesi, koyu bir X'le kesilen soluk gri bir ovaldir.",
+    "Krem rengi taşlar kenarını önde, arkada ve iki yanda çevreler.",
+    "Altında yuvarlak duvarın sol yarısı koyu gri, sağ yarısı daha koyu, neredeyse siyahımsı kahverengidir.",
+    "Duvarın üzerine, kenarları basamaklı birkaç küçük koyu pencere dağılmıştır; her birinin üstünde soluk gri bir çıkıntı vardır.",
+    "İki yanda soluk gri taşlar dışarı çıkar, solda ise iki krem rengi taş çıkar.",
+    "Duvar eğri bir alt kenarla biter."
+  ],
+  "Stronghold Tower 3": [
+    "Yukarıdan eğik açıyla görülen, düz tepeli, yuvarlak, koyu taştan bir kule.",
+    "Tepesi, koyu bir X'le kesilen soluk gri bir ovaldir; kenarına ve yüzeyine çok sayıda krem rengi taş yerleştirilmiştir.",
+    "Kenarın hemen altında, iki yanda duvara koyu çentikler oyulmuştur.",
+    "Duvarın sol yarısı koyu gri, sağ yarısı daha koyu, neredeyse siyahımsı kahverengidir.",
+    "Kenarları basamaklı çok sayıda küçük koyu pencere duvarı kaplar; her birinin üstünde soluk gri bir çıkıntı vardır.",
+    "İki yanda soluk gri taşlar dışarı çıkar, solda ise iki krem rengi taş çıkar.",
+    "Duvar eğri bir alt kenarla biter."
+  ],
+  "Temple 1": [
+    "Yukarıdan eğik açıyla görülen, bir köşesi izleyiciye dönük geniş bir piramit.",
+    "Tepesi, koyu mavi kenarlı düz, yeşil bir eşkenar dörtgendir.",
+    "Sol yüz koyu kırmızıdır ve eğik sıralar halinde kısa koyu mavi çizgilerle kesilir.",
+    "Sağ yüz koyu mavidir; üst kısmında basamaklar halinde dizilmiş küçük yeşil bloklar vardır.",
+    "Sağ yüzün alt kısmında, ince yeşil direklerle çerçevelenmiş koyu kırmızı bir açıklık bulunur.",
+    "Açıklığın üstünden soluk sarımsı yeşil bir kiriş çapraz geçer.",
+    "Piramidin sağ alt kenarını koyu kırmızı lekeler işaretler."
+  ],
+  "Temple 2": [
+    "Yukarıdan eğik açıyla görülen, bir köşesi izleyiciye dönük geniş bir piramit.",
+    "Tepede, yeşil kenarlı küçük, soluk sarımsı yeşil bir eşkenar dörtgen durur.",
+    "Altında, geniş bir yeşil bant üst kısmı V biçiminde keser; bant ile tepe arasında koyu kırmızı vardır.",
+    "Sol yüz koyu kırmızıdır ve eğik sıralar halinde kısa koyu mavi çizgilerle kesilir.",
+    "Sağ yüz koyu mavidir; basamaklar halinde dizilmiş küçük yeşil bloklar vardır.",
+    "Sağ yüzün alt kısmında, ince yeşil direklerle çerçevelenmiş koyu kırmızı bir açıklık bulunur.",
+    "Açıklığın üstünden geniş, soluk sarımsı yeşil bir kiriş çapraz geçer.",
+    "Piramidin sağ alt kenarını koyu kırmızı lekeler işaretler."
+  ],
+  "Temple 3": [
+    "Yukarıdan eğik açıyla görülen, bir köşesi izleyiciye dönük geniş bir piramit.",
+    "Tepede, sıra sıra altın noktalarla kesilen, büyük, düz, soluk sarımsı yeşil bir kare yan yatmış durur.",
+    "Altında, geniş bir yeşil bant üst kısmı V biçiminde keser.",
+    "Sol yüz koyu kırmızıdır ve eğik sıralar halinde kısa koyu mavi çizgiler taşır; ortasında, ortası koyu kırmızı olan küçük bir koyu mavi halka durur.",
+    "Sağ yüz koyu mavidir; basamaklar halinde dizilmiş küçük yeşil bloklar vardır.",
+    "Alt kısmında, ince yeşil direklerle çerçevelenmiş koyu kırmızı bir açıklık bulunur.",
+    "Açıklığın üstünden altın noktalı, soluk sarımsı yeşil bir kiriş çapraz geçer; içinde iki soluk sarımsı yeşil sütun durur."
+  ],
+  "Trashmaker 1": [
+    "Yukarıdan eğik açıyla görülen, eğimli çatılı ve sağ ön köşesinde küçük, alçak bir kanadı olan alçak, geniş bir bina.",
+    "Çatı, yeşil ve mavi damalı kiremitlerle kaplıdır.",
+    "Sırtında, sivri tepeli küçük, koyu kırmızı bir kule durur; kulenin önündeki yeşil panelde tek bir altın pencere vardır.",
+    "Sol duvar koyu mavidir; eğik sıralar halinde küçük altın pencereler taşır.",
+    "Sağ duvar koyu kırmızıdır.",
+    "Yeşil çerçeveli ve ortasından yeşil bir çubukla ikiye bölünmüş uzun bir altın pencere taşır.",
+    "Alçak kanadın duvarı mavidir; çatısı, sağ alta doğru eğimli yeşil ve koyu kırmızı damalıdır."
+  ],
+  "Trashmaker 2": [
+    "Yukarıdan eğik açıyla görülen uzun bir bina: yüksek bir arka blok, daha alçak bir ön blok ve sağ önde küçük bir kanat.",
+    "İki bloğun da çatısı yeşil ve mavi damalı kiremitlerle kaplıdır.",
+    "Arka blokta, sivri tepeli küçük, koyu kırmızı bir kule ile altın bir pencere taşıyan yeşil bir panel durur.",
+    "Alçak çatıda da altın pencereli aynı türden bir yeşil panel bulunur.",
+    "Ön bloğun sol duvarı koyu mavidir; eğik sıralar halinde küçük altın pencereler taşır.",
+    "Sağ duvarı koyu kırmızıdır, üzeri küçük mavi karelerle noktalıdır ve yeşil çerçeveli uzun bir altın pencere taşır.",
+    "Alçak kanadın duvarı mavidir; çatısı yeşil ve koyu kırmızı damalıdır."
+  ],
+  "Trashmaker 3": [
+    "Yukarıdan eğik açıyla görülen, üç binadan oluşan geniş bir grup: ortada uzun bir blok ve iki yanında birer alçak kanat.",
+    "Çatıları yeşil ve mavi damalı kiremitlerdir.",
+    "Çatılarda, her biri yeşil bir panelin içinde altın bir pencere taşıyan, sivri tepeli altı küçük, koyu kırmızı kule durur.",
+    "Üçü ortadaki blokta, ikisi sol kanatta, biri sağ kanattadır.",
+    "Orta bloğun önü koyu kırmızıdır ve sıra sıra dar mavi yarıklar taşır.",
+    "Sol alt ve sağ alt köşesinde, yeşil çerçeveli büyük altın pencereler bulunur.",
+    "Sol kanadın mavi duvarında, eğik sıralar halinde küçük altın pencereler vardır.",
+    "Önden aşağı doğru, yeşil ve koyu kırmızı damalı iki rampa iner."
+  ],
+  "Treant 1": [
+    "Koyu, birbirine dolanmış köklerden ve odundan oluşan, tepesinde parlak yeşil yapraklar bulunan kısa, geniş bir ağaç.",
+    "Yapraklar beş yuvarlak küme oluşturur: biri tepede, ikisi ortadaki sırada, ikisi altta; aralarında zeytin yeşili lekeler vardır.",
+    "Yaprakların altında gövde neredeyse siyahtır; içinden koyu yeşil ve parlak yeşil çizgiler geçer.",
+    "Kalın kökler tabandan sola, sağa ve aşağıya yayılır; aralarında küçük boşluklar vardır."
+  ],
+  "Treant 2": [
+    "Tepesinde bir küme parlak yeşil yaprak bulunan, birbirine dolanmış odundan uzun, koyu bir gövde.",
+    "Yapraklar beş yuvarlak küme oluşturur: tepede küçük bir tane, üst yanlarda iki tane ve altta daha büyük iki tane; aralarında zeytin yeşili lekeler vardır.",
+    "Alttaki gövde neredeyse siyahtır ve bükülüdür; yeşil çizgileri ile birkaç zeytin rengi ve parlak yeşil lekesi vardır.",
+    "Kökler tabanından kıvrılarak dışarı çıkar.",
+    "Uzun bir kök sola uzanır, diğerleri aşağıya ve sağa yayılır."
+  ],
+  "Treant 3": [
+    "Kubbeli yeşil bir tacın altında, iki yana uzun kökler yayılan geniş, koyu bir gövde.",
+    "Taç, tepedeki küçük yeşil bir topuzun çevresinde dört büyük, eğri yeşil plakadan oluşur.",
+    "Plakaların arasından koyu çizgiler geçer ve kenarları boyunca zeytin rengi benekler vardır.",
+    "Tacın altında gövde neredeyse siyahtır; üst kısmına yakın zeytin rengi bir leke bulunur.",
+    "Parlak ve koyu yeşil çizgiler önünden aşağı doğru kıvrılır.",
+    "Tabanda ince, koyu kökler sola ve sağa uzağa uzanır ve alt kenar boyunca yatar."
+  ],
+  "Treant 4": [
+    "Kubbeli yeşil bir tacın altında, altta kökleri kıvrılarak dışarı çıkan uzun, koyu bir gövde.",
+    "Taç, tepedeki, daha koyu yeşil benekli yuvarlak, soluk nane yeşili bir topuzun çevresinde dört eğri yeşil plakadan oluşur.",
+    "Plakaların kenarları boyunca zeytin rengi benekler vardır.",
+    "Tacın altında gövde uzundur ve neredeyse siyahtır; içinden ince yeşil çizgiler dümdüz aşağı iner.",
+    "Altına yakın çizgiler yayılır ve dışa doğru bükülür.",
+    "İnce, koyu kökler sola ve sağa kıvrılır; biri alt ortadan aşağı doğru halka yapar."
+  ],
+  "Trebuchet 1": [
+    "İki parçalı, soluk ten rengi kirişlerden yapılmış bir makine: üstte uzun bir kol, altta küçük bir taban.",
+    "Kol, koyu çizgili uzun, soluk ten rengi bir kiriştir; sol üstten sağa doğru aşağı eğimlidir.",
+    "Sağ ucuna yakın, altına iki açıklıklı koyu bir blok sabitlenmiştir.",
+    "Sol üst ucundan, biri büyük ikisi küçük üç yuvarlak, soluk ten rengi top taşıyan kısa, soluk bir çubuk sarkar.",
+    "Kolun altında ve ondan ayrı olarak, arkasında gri, üçgen bir panel bulunan tek bir soluk direk tabandan yukarı doğru eğilir.",
+    "Taban, koyu gri taş karolardan oluşan bir eşkenar dörtgenin üzerinde durur."
+  ],
+  "Trebuchet 2": [
+    "İki parçalı, soluk ten rengi kirişlerden yapılmış bir makine: üstte uzun bir kol, altta çerçeveli bir taban.",
+    "Kol, koyu çizgili uzun, soluk ten rengi bir kiriştir; sol üstten sağa doğru aşağı eğimlidir.",
+    "Sağ ucuna yakın, altına iki açıklıklı koyu bir blok sabitlenmiştir.",
+    "Sol üst ucundan, biri büyük ikisi küçük üç yuvarlak, soluk ten rengi top taşıyan kısa, soluk bir çubuk sarkar.",
+    "Taban koyu bir çerçevedir; önünde iki soluk ten rengi direk X biçiminde çaprazlanır.",
+    "Solunda, gri gölgeli yuvarlak, soluk ten rengi bir blok durur.",
+    "Taban, koyu gri taş karolardan oluşan bir eşkenar dörtgenin üzerinde durur."
+  ],
+  "Trebuchet 3": [
+    "İki parçalı, soluk ten rengi kirişlerden yapılmış bir makine: üstte uzun bir kol, altta büyük, çerçeveli bir taban.",
+    "Kol, koyu çizgili soluk ten rengi bir kiriştir; sol üstten sağa doğru aşağı eğimlidir.",
+    "Sol ucundan, biri büyük ikisi küçük üç yuvarlak, soluk ten rengi top taşıyan kısa bir çubuk sarkar.",
+    "Sağ ucundan, koyu, eğri bir kayış sağ alttaki yere kadar sarkar ve çapraz örgülü bir ağla biter.",
+    "Taban koyu bir çerçevedir; önünde iki soluk ten rengi direk X biçiminde çaprazlanır.",
+    "Direklerin arkasında, bir yanı gri gölgeli büyük, oval, soluk ten rengi bir blok durur.",
+    "Hepsi geniş, koyu gri taş karoların üzerinde durur."
+  ],
+  "Vault 1": [
+    "Yukarıdan eğik açıyla görülen, farklı yüksekliklerde birkaç kutu biçimli parçadan oluşan, düzensiz, altın ve kahverengi bir bina.",
+    "Solda, koyu kahverengi duvarlı ve düz altın tepeli alçak bir blok vardır; en sol köşesinden ince bir altın kanca yukarı kıvrılır.",
+    "Ortada, daha alçak bir ön bölümün parlak sarı lekeli altın bir çatısı vardır.",
+    "Sağda, önünde koyu bir kapı açıklığı ve sağ kenarı boyunca aşağı inen parlak sarı bir şerit bulunan daha uzun bir altın blok durur.",
+    "Sağ üst köşesinden parlak sarı bir kanca yukarı kıvrılır.",
+    "Ortanın arkasında, tepesi turuncu ve altın renkli uzun, koyu kahverengi bir blok en yükseğe çıkar."
+  ],
+  "Vault 2": [
+    "Yukarıdan eğik açıyla görülen, bir köşesi izleyiciye dönük ve alçak, sivri bir çatısı olan altın renkli bir küp.",
+    "Çatı altın renklidir; ortasında parlak sarı bir eşkenar dörtgen, iki ön kenarı boyunca da parlak sarı bir bant vardır.",
+    "Tepeden kısa bir diken yükselir; sol ve sağ köşelerden ince kancalar yukarı kıvrılır.",
+    "Sol duvar turuncumsu kahverengidir ve gölgededir.",
+    "Sağ duvar altın renklidir; üst kısmına yakın küçük koyu bir pencere, altında uzun koyu bir kapı açıklığı vardır.",
+    "Ön köşe boyunca ve sağ kenar boyunca parlak sarı çizgiler iner.",
+    "Alt kenar boyunca, koyu kahverengi ve altın damalı bir kenar alçak bir basamak oluşturur."
+  ],
+  "Vault 3": [
+    "Yukarıdan eğik açıyla görülen, geniş, koyu kahverengi bir çatının altında uzun, alçak, altın renkli bir bina.",
+    "Çatı düz bir tepeye doğru yükselir; kenarlarından en uzunu tepede olmak üzere dört ince koyu kanca yukarı kıvrılır.",
+    "Altın ve parlak sarı damalar, çatının sağ ön kenarını süsler.",
+    "Sol uçta, altın duvarda altın çerçeveli uzun, koyu bir kapı açıklığı vardır.",
+    "Uzun ön duvarda, parlak sarı sütunlarla ayrılmış, art arda dört koyu kemerli açıklık bulunur.",
+    "Ön cephenin dibi boyunca parlak sarı bir şerit uzanır; sağ alt köşeden parlak sarı bir platform dışarı çıkar.",
+    "Koyu kahverengi basamaklar alt kenarı çevreler."
+  ],
+  "WallMaker 1": [
+    "Çevresinde yapı malzemeleri yatan, yukarıdan eğik açıyla görülen yıkık, taş bir kule.",
+    "Kulenin tepesi, tırtıklı, soluk gri bir kenarın içinde koyu gri bir çukurdur.",
+    "Önü koyu gridir ve dik, koyu çizgiler taşır.",
+    "Sol altta, yuvarlak kesik uçları soluk gri olan ve sol alta bakan üç koyu kütük yan yana yatar.",
+    "Sağda, tepesinden iki soluk gri sivri parça yukarı çıkan, koyu, kırık bir sütun durur.",
+    "Önde, iki ince koyu çubuk yerde eğik yatar.",
+    "Aralarında, başın sapla birleştiği yerde yeşil bir nokta bulunan küçük, koyu bir kazma durur.",
+    "Kütüklerle kule arasında ikinci, çok küçük bir yeşil benek vardır."
+  ],
+  "WallMaker 2": [
+    "Bir köşesi izleyiciye dönük, her iki yanında alçak bir blok bulunan, yukarıdan eğik açıyla görülen kare, taş bir kule.",
+    "Kulenin düz tepesi gridir ve soluk gri bir kenarlıkla çevrelenmiştir.",
+    "Duvarları koyu gri ve neredeyse siyah taş bloklardan yapılmıştır.",
+    "Ön köşesinde, altta kısa, koyu bir basamak dışarı çıkar.",
+    "Soldaki ve sağdaki alçak bloklar neredeyse siyahtır; her birinin üstünde iki soluk gri taş vardır.",
+    "Kısa, koyu gri bir duvar kuleyi sağdaki bloğa bağlar.",
+    "Sol bloğun ötesinde, küçük koyu bir kare ile koyu, yuvarlak bir yumru, geri kalanından ayrı durur."
+  ],
+  "WallMaker 3": [
+    "Yukarıdan eğik açıyla görülen, her iki yanından arkaya doğru uzun bir duvar uzanan uzun, kare, taş bir kule.",
+    "Kulenin düz tepesi, koyu bir kenarın içine yerleştirilmiş soluk gri bir karedir.",
+    "Duvarları, soluk gri çizgili koyu gri tuğladır; sağ yüzünün alt kısmında koyu, kemerli bir kapı açıklığı bulunur.",
+    "Önünün altında geniş, koyu gri taş bir taban yayılır.",
+    "Sol duvar sol üste, sağ duvar sağ üste doğru uzanır.",
+    "İkisi de, sıra sıra soluk gri çizgili koyu tuğladır.",
+    "Her duvarın üstü boyunca bir sıra yuvarlak krem rengi başlık durur: solda beş, sağda dört."
+  ],
+  "Warehouse 1": [
+    "Yukarıdan eğik açıyla görülen, bir köşesi izleyiciye dönük, uzun, sivri bir çatısı olan kutu biçiminde bir bina.",
+    "Çatı koyu kırmızı, yeşil ve koyu mavi küçük damalarla kaplıdır; kenarı yeşildir.",
+    "Tepeden çatının sağ kenarı boyunca aşağı, sonra ön kenarı boyunca ve duvarın ön köşesinden dümdüz aşağı bir altın çizgi uzanır.",
+    "Çatının sağ kenarının alt kısmı boyunca soluk sarımsı yeşil bir şerit uzanır.",
+    "Duvarlar koyu kırmızıdır ve ince, dik koyu mavi ve yeşil şeritler taşır.",
+    "Yerde, koyu mavi ve koyu kırmızı damalardan oluşan eğik küçük şeritler yatar: ikisi binanın solunda, biri sağında."
+  ],
+  "Warehouse 2": [
+    "Yukarıdan eğik açıyla görülen, bir köşesi izleyiciye dönük, dik bir çatısı olan uzun, kutu biçiminde bir bina.",
+    "Çatı koyu kırmızı, yeşil ve koyu mavi küçük damalarla kaplıdır; kenarlarını altın bir süs çevreler ve ön tarafında V biçiminde çöker.",
+    "Sağ kenarı boyunca soluk sarımsı yeşil bir şerit iner.",
+    "Duvarlar koyu kırmızıdır ve ince, dik koyu mavi, yeşil ve altın şeritler taşır.",
+    "Sağ duvarın büyük bir kısmını geniş, koyu kırmızı bir kapı açıklığı doldurur.",
+    "Sol alt köşede, duvara dayalı yeşil, altın ve mavi şeritli bir panel durur.",
+    "Yerde, sol önde ve sağ önde koyu mavi ve koyu kırmızı damalardan oluşan şeritler yatar."
+  ],
+  "Warehouse 3": [
+    "Yukarıdan eğik açıyla görülen, dik çatılı, çevresinde üç kısa fıçıya benzeyen nesne bulunan kutu biçiminde bir bina.",
+    "Çatı koyu kırmızı, yeşil ve koyu mavi küçük damalarla kaplıdır, altın kenarlıdır ve ön tarafında altın bir V vardır.",
+    "Duvarlar koyu kırmızıdır, ince mavi, yeşil ve altın şeritler taşır ve altınla çerçevelenmiştir.",
+    "Sol duvarın yüksek bir yerinde büyük, koyu bir kapı açıklığı, sağ duvarda da bir tane daha vardır.",
+    "Sağ altta koyu mavi ve koyu kırmızı damalardan oluşan bir şerit yatar.",
+    "İki fıçı sol altta, bir fıçı sağda durur.",
+    "Her biri altı yüzlüdür, mavi, yeşil ve altın şeritlidir; mavi üstünde koyu kırmızı, dört köşeli bir yıldız vardır."
+  ]
+}

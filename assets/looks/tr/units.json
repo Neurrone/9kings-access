@@ -1,0 +1,789 @@
+{
+  "Archer 1": [
+    "Solda duran, sağa bakan minik bir okçu; önünde küçük bir yay tutuyor.",
+    "Baş sade ve orta tonda, yüzü yok; başın altında daha geniş bir gövde var.",
+    "Başın yanında, sol üstte küçük bir çıkıntı duruyor, muhtemelen yayı çeken dirsek ya da bir ok kılıfı.",
+    "İki koyu bacak soluk renkli ayakların üzerinde duruyor.",
+    "Yay sağa doğru şişkin, kısa bir kavis; uçları okçuya doğru kıvrılıyor.",
+    "Yayın tam ortasında bir ok yatıyor, sağa doğru nişan almış."
+  ],
+  "Archer 2": [
+    "Solda duran, sağa bakan minik bir okçu; önünde bir yay tutuyor.",
+    "Başın tepesinde çok soluk renkli bir uç var, muhtemelen bir başlık.",
+    "Yüzün ön tarafında koyu bir nokta, başın solunda ise küçük bir çıkıntı duruyor, muhtemelen yayı çeken dirsek ya da bir ok kılıfı.",
+    "Aşağıda, daha geniş bir gövde soluk ayaklı iki koyu bacağın üzerinde duruyor.",
+    "Yay sağa doğru şişkin bir kavis; alt ve üst uçları açık renkli.",
+    "Yayın tam ortasında bir ok yatıyor, sağa doğru nişan almış."
+  ],
+  "Archer 3": [
+    "Solda duran, sağa bakan minik bir okçu; önünde uzun bir yay tutuyor.",
+    "Üç çok soluk kare, başın üstünde sivri bir tepe oluşturuyor, muhtemelen bir kukuleta ya da başlık.",
+    "Yüzün ön tarafında koyu bir nokta, başın solunda ise küçük bir çıkıntı duruyor.",
+    "Aşağıda, daha geniş bir gövde soluk ayaklı iki koyu bacağın üzerinde duruyor.",
+    "Yay okçudan daha uzun ve sağa doğru şişkin.",
+    "Yayın tam ortasında bir ok yatıyor, çok soluk renkli ok ucu yayın yanında."
+  ],
+  "Ballista 1": [
+    "Bir ayaklığın üzerinde duran küçük bir savaş makinesi, yandan görünüyor, muhtemelen büyük, sabitlenmiş bir arbalet.",
+    "Ana parçası, sol üstten sağ kenara doğru eğimle inen, alt yüzü koyu, uzun ve soluk bir kiriş.",
+    "Kirişin sol üst ucunu koyu bir başlık kaplıyor, altından kısa ve soluk bir parça çıkıyor.",
+    "Sağ uca yakın yerde kalın, koyu bir direk dikey duruyor.",
+    "Ortanın altında soluk bir ayak aşağıdaki koyu tabana iniyor."
+  ],
+  "Ballista 2": [
+    "Bir ayaklığın üzerinde duran küçük bir savaş makinesi, yandan görünüyor, muhtemelen büyük, sabitlenmiş bir arbalet.",
+    "Ana parçası, sol üstten sağ kenara doğru eğimle inen, alt yüzü koyu, uzun ve soluk bir kiriş.",
+    "Sol üst ucu koyu bir başlık kaplıyor, altından kısa ve soluk bir parça çıkıyor.",
+    "Sağ uçta, makinenin bütün boyunca yükselen uzun, koyu bir direk var.",
+    "Ortanın altında soluk bir ayak çok koyu bir tabana iniyor."
+  ],
+  "Ballista 3": [
+    "Bir ayaklığın üzerinde duran iri bir savaş makinesi, yandan görünüyor, muhtemelen büyük, sabitlenmiş bir arbalet.",
+    "Ana parçası, sol üstten sağ kenara doğru eğimle inen uzun, soluk bir kiriş.",
+    "Üst ve alt kenarı boyunca koyu şeritler uzanıyor, bu da kirişi kalın gösteriyor.",
+    "Sol altta kısa ve soluk bir parça dışarı çıkıyor.",
+    "Sağ uçta, makinenin bütün boyunca yükselen uzun, koyu bir direk var.",
+    "Ortanın altında soluk bir ayak, uzun, geniş ve çok koyu bir tabana iniyor."
+  ],
+  "Boar Enemy 1": [
+    "Orta tonda, bodur bir yaban domuzu; dört kısa bacağı üzerinde duruyor, yandan görünüyor ve sağa bakıyor.",
+    "Sırtı, alçak bir kalçadan yüksek bir omuza ve başa doğru basamak basamak yükseliyor.",
+    "Başında koyu bir göz var; burnun ucunda, gözün altında soluk bir diş duruyor.",
+    "Sol üstte, kalçadan kısa bir kuyruk yukarı dikiliyor.",
+    "Karın, gövdenin alt kenarı boyunca soluk bir şerit.",
+    "Dört bacağın üst kısmı soluk, ayaklara doğru gölgeli; adım atmış halde, birbirinden ayrı duruyorlar."
+  ],
+  "Boar Enemy 2": [
+    "Orta tonda, uzun ve alçak bir yaban domuzu; dört kısa bacağı üzerinde duruyor, yandan görünüyor ve sağa bakıyor.",
+    "Sırtı, kalçadan yüksek bir başa doğru basamak basamak yükseliyor; üstünde daha açık renkli bir sırt çizgisi uzanıyor.",
+    "Başında koyu bir göz ve yüzün önünden inen soluk bir şerit var.",
+    "Burundan iki kısa, soluk diş çıkıyor, biri yukarıda biri aşağıda.",
+    "Sol üstte, kalçadan ince bir kuyruk yukarı eğimle çıkıyor.",
+    "Karın soluk bir şerit; bacakların üst kısmı soluk, ayaklar gölgeli, adım atmış halde, birbirinden ayrı duruyorlar."
+  ],
+  "Boar Enemy 3": [
+    "Orta tonda, uzun ve alçak bir yaban domuzu; dört kısa bacağı üzerinde duruyor, yandan görünüyor ve sağa bakıyor.",
+    "Başının üstünde iki soluk diken, sırtının ortasının üstünde ise üçüncü bir soluk diken yükseliyor.",
+    "Sırtı, kalçadan başa doğru basamak basamak yükseliyor.",
+    "Başında koyu bir göz ve yüzün önünden inen soluk bir şerit var.",
+    "Burundan iki uzun, soluk diş öne doğru uzanıyor, biri yukarıda biri aşağıda.",
+    "İnce bir kuyruk kalçadan yukarı eğimle çıkıyor; dört bacak soluk, ayaklar gölgeli."
+  ],
+  "Bomber 1": [
+    "Dar, çok koyu renkli bir figür; dik duruyor, kolları iki yana düz uzanmış.",
+    "Başı sivri bir kukuletaya doğru yükseliyor, sivri ucun altında sağa doğru bir basamak var.",
+    "Gövde uzun, koyu bir sütun.",
+    "Sağ elden soluk bir kıvrım yukarı ve sağa doğru yükseliyor, muhtemelen duman.",
+    "İki kısa, koyu bacak soluk ayakların üzerinde duruyor."
+  ],
+  "Bomber 2": [
+    "Dar, çok koyu renkli bir figür; dik duruyor, kolları iki yana düz uzanmış.",
+    "Başı sivri bir kukuletaya doğru yükseliyor, sivri ucun altında sağa doğru bir basamak var; sağ üstte, havada küçük, koyu bir kare asılı duruyor.",
+    "Gövde uzun, koyu bir sütun.",
+    "Her elden soluk, kancalı bir kıvrım yukarı ve gövdeden uzağa doğru yükseliyor, muhtemelen duman.",
+    "İki kısa, koyu bacak soluk ayakların üzerinde duruyor."
+  ],
+  "Bomber 3": [
+    "Dar, çok koyu renkli bir figür; dik duruyor, kolları iki yana düz uzanmış.",
+    "Başın üstünde küçük bir sivrilik var, altında geniş, koyu omuzlar iki yana açılıyor.",
+    "Gövde uzun, koyu bir sütun.",
+    "Her elden soluk, kancalı bir kıvrım yukarı ve gövdeden uzağa doğru yükseliyor, muhtemelen duman.",
+    "Her kıvrımın üstünde havada küçük, soluk bir kare asılı duruyor.",
+    "İki kısa, koyu bacak soluk ayakların üzerinde duruyor."
+  ],
+  "Defender 1": [
+    "Kısa ve geniş bir şövalye, önden görünüyor; iki yanında birer uzun, koyu kalkan tutuyor.",
+    "Miğfer koyu; içinde damalı, açık ve orta tonlu bir yüz, altında koyu bir çene koruması var.",
+    "Açık renkli kollar omuzlardan kalkanların üst kenarlarının üzerine uzanıyor.",
+    "Gövde açık renkli, göğüs gölgeli.",
+    "Aşağıda iki kısa, koyu bacak duruyor.",
+    "Soldaki kalkan gövdeye dayanmış, sağdaki ise biraz ayrı duruyor."
+  ],
+  "Defender 2": [
+    "Kısa ve geniş bir şövalye, önden görünüyor; iki yanında birer koyu kalkan tutuyor.",
+    "Miğferin yanları koyu; damalı, açık ve orta tonlu bir yüz ile yüzün altında koyu bir çene koruması var.",
+    "Açık renkli kollar omuzlardan kalkanların üst kenarlarının üzerine uzanıyor.",
+    "Gövde açık renkli; göğüs gölgeli, belde çok koyu bir kemer var.",
+    "Aşağıda iki kısa, koyu bacak duruyor.",
+    "Sağdaki kalkan soldakinden daha geniş."
+  ],
+  "Defender 3": [
+    "Kısa ve geniş bir şövalye, önden görünüyor; iki yanında birer uzun, çok koyu kalkan tutuyor.",
+    "Miğferin yanları çok koyu; yüz damalı, yüzün altında çok koyu bir çene koruması var.",
+    "Açık renkli kollar omuzlardan kalkanların üst kenarlarının üzerine uzanıyor.",
+    "Gövde açık renkli, göğüs gölgeli.",
+    "Belden geçen geniş, çok koyu bir kemer soldaki kalkana bağlanıyor.",
+    "Aşağıda iki kısa, koyu bacak duruyor; iki kalkan da yere kadar iniyor."
+  ],
+  "Demon 1": [
+    "Çok koyu renkli bir iblis, önden görünüyor; dik duruyor, geniş kanatları iki yana açık.",
+    "Başının üstünden iki düz, koyu boynuz yükseliyor; ikisinin arasında açık renkli bir şerit var.",
+    "Gövde, ortada dar, koyu bir sütun.",
+    "Her kanat üstte yükselmiş bir uca doğru basamak basamak çıkıyor ve çok koyu bir kenara sahip; içinde gölgeli ve açık renkli bölmeler var.",
+    "Aşağıda iki ince, koyu bacak duruyor; soldakinin yanında birkaç küçük soluk nokta var."
+  ],
+  "Dragon 1": [
+    "Uçan bir ejderha, gövdesi sol üstten sağ alta doğru eğimli.",
+    "Uzun bir boyun sağ alttaki küçük başa uzanıyor; başta koyu bir göz var, arkasında ince, açık renkli bir diken yükseliyor.",
+    "Orta tonda iki büyük kanat açılmış; biri sağ üste doğru yükseliyor, öbürü sola uzanıyor.",
+    "Üstteki kanadın ön kenarında çok koyu bir kanca var.",
+    "Gövdenin altında ince bir bacak sarkıyor.",
+    "Koyu kuyruk sol üste doğru uzanıyor, üst kenarı boyunca bir sıra kısa diken var."
+  ],
+  "Dwarf 1": [
+    "Kısa ve tıknaz bir cüce, önden görünüyor; kolları iki yana açık duruyor.",
+    "Miğferin her yanında yukarı kıvrılan bir boynuz, iki koyu gözün arasında ortadan inen açık renkli bir koruma var.",
+    "Orta tonlu kısa bir sakal göğüste sivri uçla bitiyor.",
+    "Gövde çok koyu; omuzlarda gölgeli askılar, üstlerinde koyu omuzluklar var.",
+    "Gölgeli kollar açık renkli ellerle bitiyor.",
+    "Sağ el çok koyu bir çekiç tutuyor; sapı yatay, başı dik duruyor.",
+    "Aşağıda iki gölgeli bacak duruyor."
+  ],
+  "Dwarf 2": [
+    "Kısa ve tıknaz bir cüce, önden görünüyor; kolları iki yana açık duruyor.",
+    "Miğferin her yanında yukarı kıvrılan bir boynuz, iki koyu gözün arasında ortadan inen açık renkli bir koruma var.",
+    "Orta tonlu geniş bir sakal göğsün çoğunu kaplıyor ve belin yakınında sivri uçla bitiyor.",
+    "Gövde çok koyu; gölgeli askılar ve büyük, koyu omuzluklar var.",
+    "Gölgeli kollar açık renkli ellerle bitiyor.",
+    "Sağ el çok koyu bir çekiç tutuyor; sapı yatay, başı dik duruyor.",
+    "Aşağıda iki gölgeli bacak duruyor."
+  ],
+  "Dwarf 3": [
+    "Kısa ve tıknaz bir cüce, önden görünüyor; kolları iki yana açık duruyor.",
+    "Miğferin her yanında yukarı doğru yükselen uzun bir boynuz, tepesinde ise açık renkli bir tepelik var.",
+    "İki koyu gözün arasında ortadan açık renkli bir koruma iniyor.",
+    "Orta tonlu büyük bir sakal göğsün tamamını kaplıyor ve bele kadar iniyor.",
+    "Gövde çok koyu; gölgeli askılar ve uçlarında küçük, daha açık renkli sivrilikler olan büyük, koyu omuzluklar var.",
+    "Gölgeli kollar açık renkli ellerle bitiyor; sağ el uzun, çok koyu bir çekiç tutuyor.",
+    "Aşağıda iki gölgeli bacak duruyor."
+  ],
+  "Elf 1": [
+    "Orta ve açık tonlarda, uzun boylu, ince bir okçu; dik duruyor, sağında uzun, koyu bir yay tutuyor.",
+    "Başı uzun ve dar, tepede tek bir sivri uca doğru yükseliyor, muhtemelen bir kukuleta.",
+    "Gövdenin sol yanında kısa, koyu bir parça sarkıyor, muhtemelen bir ok kılıfı.",
+    "Gövdenin altında iki ince bacak açık duruyor.",
+    "Bir ok göğüsten yaya doğru uzanıyor.",
+    "Yay okçunun bütün boyuna ulaşıyor; koyu uçları alttan ve üstten okçuya doğru kıvrılıyor."
+  ],
+  "Elf 2": [
+    "Orta ve açık tonlarda, uzun boylu, ince bir okçu; dik duruyor, sağında uzun, koyu bir yay tutuyor.",
+    "Başı uzun ve dar, tepede tek bir sivri uca doğru yükseliyor, muhtemelen bir kukuleta.",
+    "Başın altında omuzlar iki yana açılıyor; gövdenin sol yanında kısa, koyu bir parça sarkıyor, muhtemelen bir ok kılıfı.",
+    "Gövdenin altında iki ince bacak açık duruyor.",
+    "Bir ok göğüsten yaya doğru uzanıyor.",
+    "Yay koyu; daha açık renkli uçları okçuya doğru kıvrılıyor."
+  ],
+  "Elf 3": [
+    "Açık ve koyu tonlarda, uzun boylu, ince bir okçu; dik duruyor, sağında uzun, çizgili bir yay tutuyor.",
+    "Başı uzun, dar ve çok soluk; tepede tek bir sivri uca doğru yükseliyor, muhtemelen bir kukuleta.",
+    "Koyu bir parça gövdenin sol alt yanını sarıyor, muhtemelen bir ok kılıfı; göğüste koyu çizgiler çaprazlanıyor.",
+    "Gövdenin altında iki koyu bacak açık duruyor.",
+    "Bir ok göğüsten yaya doğru uzanıyor.",
+    "Yayın boyunca koyu ve daha açık renkli çizgiler uzanıyor; daha açık renkli uçları okçuya doğru kıvrılıyor."
+  ],
+  "Executioner 1": [
+    "Kukuletalı bir figür, önden görünüyor; beline yatay olarak uzun, çok koyu bir silah tutuyor.",
+    "Kukuleta uzun ve açık renkli; yüzün göründüğü alt kısmında çok soluk bir şerit geçiyor.",
+    "Altında göğüs koyu; omuzlardan açık renkli kollar iki yana açılıyor.",
+    "Sol kol yanda aşağı sarkıyor.",
+    "Silah, sağa doğru uzanan uzun, ağır bir çubuk, muhtemelen bir bıçak; sol ucunun altında kısa bir sap var.",
+    "İki koyu bacak açık renkli ayaklarla bitiyor, sağdaki daha kısa."
+  ],
+  "Executioner 2": [
+    "Kukuletalı bir figür, önden görünüyor; beline yatay olarak uzun, çok koyu bir silah tutuyor.",
+    "Kukuleta uzun ve açık renkli; yüzün göründüğü alt kısmında çok soluk bir şerit geçiyor.",
+    "Altında göğüs koyu; kollar açık renkli, iki uçta koyu omuz koruyucuları var.",
+    "Sol kol koyu renkli, yanda aşağı sarkıyor.",
+    "Silah, sağa doğru çok uzağa uzanan, çok uzun, ağır bir çubuk, muhtemelen bir bıçak; sol ucunun altında kısa bir sap var.",
+    "Aşağıda iki uzun, koyu bacak açık duruyor."
+  ],
+  "Executioner 3": [
+    "Kukuletalı bir figür, önden görünüyor; göğsüne yatay olarak uzun, çok koyu bir silah tutuyor.",
+    "Uzun, açık renkli kukuleta alta doğru genişliyor; yüzün göründüğü yerde çok soluk bir şerit geçiyor.",
+    "Altında göğüs koyu; iki yanda koyu omuz koruyucuları dışarı çıkıyor.",
+    "Silah, sağa doğru çok uzağa uzanan uzun bir çubuk; sağ ucu dümdüz yukarı dönüyor, muhtemelen bir baltanın başı.",
+    "Sol ucunun altında, açık renkli bir elin yanında kısa bir sap sarkıyor.",
+    "Aşağıda iki koyu bacak açık duruyor, soldaki daha uzun."
+  ],
+  "Frog 1": [
+    "Minik, alçak bir kurbağa, önden görünüyor; eni boyundan geniş.",
+    "Gövdesi ortada geniş, koyu bir kare.",
+    "Gövdenin üstünden iki küçük soluk göz yukarı çıkıyor, her köşeye yakın birer tane; ikisinin arasında boşluk var.",
+    "Her yanda orta tonlu bir bacak, gövdenin yarı yüksekliğinden başlayıp gövdenin altına kadar iniyor.",
+    "Gövdenin altında, bacakların arası açık."
+  ],
+  "Garrison 1": [
+    "Geniş, kubbeli bir miğferin altında, öne bakan küçük, bodur bir figür.",
+    "Açık renkli miğfer figürün üst yarısını kaplıyor ve kenarında en geniş.",
+    "Kenar boyunca iki soluk kare duruyor, aralarında daha koyu bir kare var; altında dar bir yüz görünüyor.",
+    "Soluk bir sap gövdeyi çapraz geçiyor: göğsün sol alt kısmından sağ omzun yukarısına çıkıyor ve orada sağa doğru uzanıyor.",
+    "Gövde orta tonlu; iki yanda küçük birer el, altta iki soluk ayak var."
+  ],
+  "Ghost 1": [
+    "Küçük, çok soluk bir hayalet; boyu eninden uzun, tepesi yuvarlak.",
+    "Başının üst kısmında yan yana iki daha koyu, kare göz duruyor.",
+    "Gözlerin altında gövde düz iniyor, sonra alta doğru genişliyor.",
+    "Alt kenar pürüzlü; boşluklarla düzensiz şeritlere bölünmüş, şeritler aşağı sarkıyor.",
+    "Gövdenin sağ yanı hafifçe gölgeli.",
+    "Kol ya da bacak görünmüyor."
+  ],
+  "Gigafunghi 1": [
+    "Uzun, koyu renkli bir mantar yaratık; aşağıya doğru genişleyen katlardan oluşuyor.",
+    "En üstte iki büyük açık renkli lekesi olan sivri bir şapka duruyor; ucu sağ üstte sarmal olarak kıvrılıyor.",
+    "Şapkanın geniş kenarının altında, iki yanında birer açık renkli leke olan daha yuvarlak bir kat var.",
+    "Orta kısım, ince açık renkli çizgilerle kenarlanmış uzun, çok koyu bir açıklığın çevresinde daralıyor.",
+    "Aşağıda gövde, açık renkli lekeleri olan geniş bir tabana doğru açılıyor.",
+    "İnce, koyu kökler tabanın iki yanında sarmal olarak kıvrılıyor, kısa olanlar aşağı sarkıyor."
+  ],
+  "Golem 1": [
+    "İki kısa, koyu bacağın üzerinde öne bakan geniş, ağır bir figür, neredeyse kare.",
+    "Üstte küçük, kare, orta tonlu bir baş duruyor; alında koyu bir şerit, altında iki parlak göz var.",
+    "Başın iki yanından geniş, orta tonlu omuzlar açılıyor, her biri koyu bir köşeyle bitiyor.",
+    "Göğüs ve karın çok koyu.",
+    "Kalın, koyu kollar gövdenin yanında kalça hizasına kadar sarkıyor ve büyük, kare, orta tonlu yumruklarla bitiyor."
+  ],
+  "Golem 2": [
+    "İki kısa, koyu bacağın üzerinde öne bakan geniş, ağır bir figür; eni boyundan fazla.",
+    "Üstte küçük, kare, orta tonlu bir baş duruyor; alında koyu bir şerit, altında iki parlak göz var.",
+    "Başın iki yanından geniş omuzlar açılıyor; her omzun ucunda yukarı ve dışa doğru parlak bir sivrilik çıkıyor.",
+    "Göğüs ve karın çok koyu.",
+    "Kalın, koyu kollar gövdenin yanında kalça hizasına kadar sarkıyor ve büyük, kare, orta tonlu yumruklarla bitiyor."
+  ],
+  "Golem 3": [
+    "İki ince, koyu ve birbirinden çok uzak bacağın üzerinde öne bakan geniş, ağır, neredeyse kare bir figür.",
+    "Üstte küçük, kare, orta tonlu bir baş duruyor; alında koyu bir şerit, altında iki parlak göz var.",
+    "Başın iki yanından geniş omuzlar açılıyor; her birinin dış ucunu basamaklı, büyük, parlak bir leke kaplıyor.",
+    "Göğüs ve karın çok koyu.",
+    "Kalın, koyu kollar aşağı, büyük, kare yumruklara kadar sarkıyor; her yumruğun dış yanı boyunca parlak bir şerit var."
+  ],
+  "Hound 1": [
+    "Yandan görünen, sağa bakan, başını yüksek tutan küçük, koyu renkli bir köpek.",
+    "Başının üstünde tek bir sivri kulak dikiliyor, altında çok koyu bir göz var.",
+    "Burun sağa doğru uzanıyor, altında açık renkli bir leke var.",
+    "Gövde kısa ve yatay; arkada, solda kısa bir kuyruk yukarı dikiliyor.",
+    "Üç bacak görünüyor, orta tonlu ve ayakları koyu: ikisi arka yarının altında, biri göğsün altında."
+  ],
+  "Hound 2": [
+    "Yandan görünen, sağa bakan, uzun ve alçak, koyu renkli bir köpek.",
+    "Başın arkasında uzun, sivri bir kulak dikiliyor, önünde çok koyu bir göz var.",
+    "Açık renkli bir çizgi yüzün önünden buruna doğru eğimle iniyor, gözün altında ise açık renkli bir leke duruyor.",
+    "Gövde uzun ve yatay; arkada, solda kısa bir kuyruk yukarı dikiliyor.",
+    "Altında dört ince, orta tonlu bacak duruyor, üçünün ayakları koyu."
+  ],
+  "Hound 3": [
+    "Yandan görünen, sağa bakan, uzun ve alçak, koyu renkli bir köpek; sırtı boyunca kuyruktan boyuna orta tonlu bir çizgi uzanıyor.",
+    "Baş çoğunlukla açık renkli; ortasında çok koyu bir göz var, arkasında koyu bir kulak dikiliyor.",
+    "Kulağın arka kenarından boyuna orta tonlu bir kenar iniyor, yanında açık renkli bir çizgi var.",
+    "Arkada, solda orta tonlu kısa bir kuyruk yukarı dikiliyor.",
+    "Gövdenin altında dört ince bacak duruyor, üçünün ayakları koyu."
+  ],
+  "Imp 1": [
+    "Küçük, çok koyu renkli, boynuzlu bir yaratık; dik duruyor, sağında uzun, koyu bir sopayı kavramış.",
+    "Kare baş sol üstte duruyor, tepesinden kısa bir boynuz yükseliyor.",
+    "Koyu bir kol başın altından sopaya doğru düz uzanıyor.",
+    "Sopa en üste kadar yükseliyor; üst ucuna yakın, sağa doğru kısa bir kanca çıkıyor, muhtemelen bir yaba ya da mızrak.",
+    "Kolun altında alt gövde açık renkli; iki kısa, koyu bacak ve solda, alt kenar boyunca geniş, koyu bir ayak var."
+  ],
+  "Imp 2": [
+    "Küçük, çok koyu renkli, boynuzlu bir yaratık; dik duruyor, sağında uzun, koyu bir sopayı kavramış.",
+    "Kare baş sol üstte duruyor; sol yanı boyunca uzun, açık renkli bir boynuz, sağ üstünde ise kısa, açık renkli bir boynuz var.",
+    "Koyu bir kol başın altından sopaya doğru düz uzanıyor; sopanın üst ucuna yakın kısa bir kanca var, muhtemelen bir yaba ya da mızrak.",
+    "Kolun altında alt gövde açık renkli; iki kısa, koyu bacak ve solda, alt kenar boyunca geniş, koyu bir ayak var."
+  ],
+  "Imp 3": [
+    "Küçük, çok koyu renkli, boynuzlu bir yaratık; dik duruyor, sağında uzun, koyu bir sopayı kavramış.",
+    "Üst kenar boyunca üç uzun, açık renkli sivrilik yükseliyor.",
+    "İlk ikisi boynuz: biri kare başın sol yanı boyunca, biri sağ üstünde; üçüncüsü sopanın ucunda.",
+    "Koyu bir kol başın altından sopaya doğru düz uzanıyor; sopanın üst ucuna yakın kısa bir kanca var, muhtemelen bir yaba ya da mızrak.",
+    "Kolun altında alt gövde açık renkli; solda, alt kenar boyunca geniş, koyu bir ayak var."
+  ],
+  "Lab Rat 1": [
+    "Yandan görünen, sağa bakan, küçük, uzun ve alçak, açık tonlu bir hayvan.",
+    "Sırtı ortada hafif bir kamburla yükseliyor, iki uca doğru alçalıyor.",
+    "Sağ uçta baş var: çok koyu bir göz, üstünde dikilen açık renkli bir kulak ve burnun ucunda koyu bir uç.",
+    "En solda kısa, koyu bir kuyruk ucu dışarı çıkıyor.",
+    "Gövdenin altında iki kısa, koyu bacak duruyor, biri ortaya, biri öne yakın."
+  ],
+  "Leech 1": [
+    "Bacaksız, şişman bir yaratık; alçak, yuvarlak bir gövdesi ve sağa bakan yuvarlak bir ağzı var.",
+    "Gövde üstte açık renkli, altta orta tonlu.",
+    "Solda, arka ucu boyunca çok koyu bir kenar kıvrılıyor, alt yüzü boyunca koyu bir şerit uzanıyor.",
+    "Sağ uçta ağız, çok koyu, haç biçiminde; dört köşesinin her birinde soluk bir diş var."
+  ],
+  "Leech 2": [
+    "Bacaksız, şişman bir yaratık; uzun, alçak, yuvarlak bir gövdesi ve sağa bakan yuvarlak bir ağzı var.",
+    "Gövde üstte açık renkli, altta orta tonlu.",
+    "Solda, arka ucu boyunca çok koyu bir kenar kıvrılıyor, alt yüzü boyunca koyu bir şerit uzanıyor.",
+    "Sağ uçta ağız, çok koyu, haç biçiminde; çevresinde sekiz soluk diş sıralanıyor.",
+    "Haçın her köşesinde bir diş, her kolunun ucunda da bir diş duruyor."
+  ],
+  "Leech 3": [
+    "Büyük, bacaksız, şişman bir yaratık; uzun, alçak, yuvarlak bir gövdesi ve sağa bakan geniş, yuvarlak bir ağzı var.",
+    "Gövde üstte açık renkli, altta orta tonlu.",
+    "Solda, arka ucu boyunca çok koyu bir kenar kıvrılıyor, alt yüzü boyunca koyu bir şerit uzanıyor.",
+    "Sağ uçta ağız, geniş, çok koyu bir daire.",
+    "Soluk dişler kenarını çevreliyor; içeride, merkezin çevresinde bir kare oluşturan dört diş daha var."
+  ],
+  "MeatTroll 1": [
+    "Çiğ, kırmızı etten yapılmış bodur bir yaratık; öne bakıyor, boynu ve belirgin bir yüzü yok.",
+    "Başı yuvarlak bir kubbe; doğrudan geniş, eğimli omuzlara iniyor.",
+    "Ön yüzü pembemsi kırmızı lekeler ve koyu kırmızı çizgilerle benekli.",
+    "Her omuzdan, gövdeden uzak tutulan ince bir kol sarkıyor, daha koyu bir uçla bitiyor.",
+    "Omuzların altında gövde, iki bodur bacağın üzerinde kısa, kalın bir gövdeye daralıyor.",
+    "Her bacağın dış yanı boyunca daha açık kırmızı bir şerit iniyor."
+  ],
+  "Mercenary 1": [
+    "Öne bakan küçük bir asker; solunda kare bir kalkan, sağında dik duran uzun, çok koyu bir sırık var, muhtemelen bir mızrak.",
+    "Başın üstü koyu, yüzü orta tonlu, çenesi çok koyu.",
+    "Göğüs açık renkli; solda koyu bir omuz koruyucusu var.",
+    "Sağ kol mızrağı kavramak için uzanıyor.",
+    "Kalkan orta tonlu, ortası koyu; solda alt gövdeyi kaplıyor.",
+    "İki koyu bacak açık renkli ayaklarla bitiyor."
+  ],
+  "Mercenary 2": [
+    "Öne bakan küçük bir asker; solunda kare bir kalkan, sağında uzun, çok koyu bir sırık var, muhtemelen bir mızrak.",
+    "Yüz orta tonlu; koyu bir miğfer başın üstünü ve sağ yanını kaplıyor, çene çok koyu.",
+    "Büyük, koyu bir omuz koruyucusu sol omzu kaplıyor, göğüs açık renkli.",
+    "Sağ kol mızrağı kavrıyor; mızrak askerin bütün boyunca yükseliyor.",
+    "Kalkanın ortası koyu, alt köşesi açık renkli; alt gövdeyi kaplıyor.",
+    "İki koyu bacak koyu ayaklarla bitiyor."
+  ],
+  "Mercenary 3": [
+    "Öne bakan küçük, geniş bir asker; solunda kare bir kalkan, sağında uzun, çok koyu bir sırık var, muhtemelen bir mızrak.",
+    "Çok koyu bir miğfer başın üstünü ve sağ yanını kaplıyor, solda küçük, orta tonlu bir yüz açıkta kalıyor.",
+    "Geniş, koyu omuz koruyucuları sola doğru açılıyor, göğüs açık renkli.",
+    "Sağ kol mızrağı kavrıyor; mızrak askerin bütün boyunca yükseliyor.",
+    "Kalkanın ortası koyu, çevresinde açık renkli noktalar var.",
+    "İki koyu bacak çok koyu ayaklarla bitiyor."
+  ],
+  "Mob 1": [
+    "Küçük, açık tonlu bir insan; karşıdan duruyor, iki kolu da açık.",
+    "Başın tepesinden göğse kadar sol yarı orta tonlu, sağ yarı açık renkli.",
+    "Sol el kısa, koyu bir sopayı dik tutuyor.",
+    "Sağ el uzun, koyu bir alet kavrıyor; başı orta tonlu bir parça, koyu ucu sol üste doğru eğimli.",
+    "Soluk bir kemer alt gövdeyi çapraz geçiyor, altında iki bacak açık duruyor."
+  ],
+  "Mob 2": [
+    "Küçük, açık tonlu bir insan; karşıdan duruyor, iki kolu da açık.",
+    "Başın tepesini koyu saç ya da koyu bir takke kaplıyor.",
+    "Altında, göğse kadar sol yarı orta tonlu, sağ yarı açık renkli.",
+    "Sol el kısa, koyu bir sopayı dik tutuyor.",
+    "Sağ el dik duran uzun, koyu bir yaba kavrıyor; üstünde iki çatalı var.",
+    "Soluk bir kemer alt gövdeyi çapraz geçiyor, altında iki bacak açık duruyor."
+  ],
+  "Mob 3": [
+    "Küçük, açık tonlu bir insan; karşıdan duruyor, her elinde dik duran uzun bir alet tutuyor.",
+    "Başın tepesini koyu saç ya da koyu bir takke kaplıyor; altında sol yarı orta tonlu, sağ yarı açık renkli.",
+    "Sol el, üstünde orta tonlu bir parça ve sol üste doğru eğimli koyu bir uç olan koyu bir sopayı kavrıyor, muhtemelen bir çapa ya da balta.",
+    "Sağ el iki çatallı, uzun, koyu bir yaba kavrıyor.",
+    "Soluk bir kemer alt gövdeyi çapraz geçiyor, altında iki bacak açık duruyor."
+  ],
+  "Ogre 1": [
+    "Geniş, çok koyu bir gövdesi ve küçük, orta tonlu bir başı olan iri, ağır bir canavar; öne bakıyor.",
+    "Başta iki koyu göz, aralarında açık renkli bir burun, altında koyu bir ağız ve tepede koyu bir nokta var.",
+    "Her yanda küçük, sivri bir kulak çıkıyor.",
+    "Koyu omuzlar geniş açılıyor; kısa, kalın kollar göğüs hizasında düz dışarı uzanıyor, üstleri çok koyu, altları koyu.",
+    "Gövde, dış kenarlarındaki iki ince, koyu bacağın üzerinde duruyor."
+  ],
+  "Ogre 2": [
+    "Geniş, çok koyu bir gövdesi ve küçük, orta tonlu bir başı olan iri, uzun boylu bir canavar; öne bakıyor.",
+    "Başta iki koyu göz, aralarında uzun, açık renkli bir burun, altında koyu bir ağız ve tepede koyu bir nokta var.",
+    "Her yanda küçük, sivri bir kulak çıkıyor.",
+    "Koyu omuzlar geniş açılıyor; kalın kollar iki yana uzanıyor.",
+    "Her kolun üstü çok koyu, altı koyu; ucunda orta tonlu bir yumruk sarkıyor.",
+    "Gövde, dış kenarlarındaki iki ince, koyu bacağın üzerinde duruyor."
+  ],
+  "Ogre 3": [
+    "Geniş, çok koyu bir gövdesi ve orta tonlu bir başı olan iri, geniş bir canavar; öne bakıyor.",
+    "Başta iki koyu göz, aralarında geniş, açık renkli bir burun, altında koyu bir ağız ve geniş bir çene var.",
+    "Her yanda küçük, sivri bir kulak çıkıyor.",
+    "Koyu omuzlar geniş açılıyor, her biri daha açık renkli bir sivrilikle bitiyor.",
+    "Kalın kollar iki yana uzanıyor, üstleri çok koyu, altları koyu; her birinin ucunda büyük, orta tonlu bir yumruk var.",
+    "Gövde, dış kenarlarındaki iki ince, koyu bacağın üzerinde duruyor."
+  ],
+  "Orbiter 1": [
+    "Minik, dik duran bir figür; iki eli havada, iki yanında kısa birer çubuk asılı duruyor.",
+    "Başı küçük, açık renkli bir kare; ortasından koyu bir şerit iniyor.",
+    "Başın altında, her yanda yukarı bakan çok koyu bir el duruyor, ikisinin arasında boşluk var.",
+    "Ellerin altındaki gövde çok koyu; her iki yanında açık renkli bir uç ve açık renkli bir alt kenar var.",
+    "Aşağıda iki kare, koyu ayak açık duruyor, gövdeye bağlı değil.",
+    "İki dar, koyu çubuk alt gövdeyle aynı hizada, ona değmeden asılı duruyor."
+  ],
+  "Orbiter 2": [
+    "Minik, dik duran bir figür; iki eli havada, iki yanında koyu birer çubuk asılı duruyor.",
+    "Başı küçük, açık renkli bir kare; ortasından çok koyu bir şerit iniyor.",
+    "Başın altında, her yanda yukarı bakan çok koyu bir el duruyor, ikisinin arasında boşluk var.",
+    "Ellerin altındaki gövde çok koyu; her iki yanında koyu bir uç ve koyu bir alt kenar var.",
+    "Aşağıda iki kare, koyu ayak açık duruyor.",
+    "Soldaki çubuk kısa, sağdaki ise gövdenin üstüne kadar ulaşıyor."
+  ],
+  "Orbiter 3": [
+    "Koyu tonlarda, minik, dik duran bir figür; iki eli havada, iki yanında birer çubuk asılı duruyor.",
+    "Başı çok koyu bir kare; üst ortasında küçük, orta tonlu bir çentik var.",
+    "Başın altında, her yanda yukarı bakan çok koyu bir el duruyor, ikisinin arasında boşluk var.",
+    "Ellerin altındaki gövde çok koyu; uçları koyu, alt kenarı koyu.",
+    "Aşağıda iki kare ayak açık duruyor, üstleri koyu, altları çok koyu.",
+    "Soldaki çubuk kısa; daha uzun olan sağdaki çubuğun üstü çok koyu."
+  ],
+  "Paladin 1": [
+    "Uzun bir kalkanın arkasında sağa bakan küçük, zırhlı bir şövalye.",
+    "Başı sade ve açık renkli, yüzü yok.",
+    "Koyu bir omuz koruyucusu sol omzu kaplıyor ve arkaya doğru basamak basamak iniyor.",
+    "Gövde açık renkli; solda orta tonlu bir kenar var.",
+    "Kalkan sağ yanı kaplıyor; kenarı orta tonlu, yüzü açık renkli, sol üstünde bir basamak var.",
+    "Yatay tutulan uzun, koyu bir kılıç alt gövdeyi sol kenardan kalkana kadar geçiyor.",
+    "Altta küçük bir ayak ve daha geniş bir ayak duruyor."
+  ],
+  "Paladin 2": [
+    "Uzun bir kalkanın arkasında sağa bakan küçük, zırhlı bir şövalye.",
+    "Baş, alt önünde açık renkli bir aralığı olan koyu bir miğfer.",
+    "Koyu bir çizgi miğferden sol yan boyunca beline iniyor.",
+    "Gövde açık renkli, sol yanı orta tonlu.",
+    "Kalkan sağ yanı kaplıyor; kenarı orta tonlu, yüzü açık renkli, sol üstünde bir basamak var.",
+    "Yatay tutulan uzun, koyu bir kılıç alt gövdeyi geçip kalkana uzanıyor.",
+    "Altta küçük bir ayak ve daha geniş bir ayak duruyor."
+  ],
+  "Paladin 3": [
+    "Uzun bir kalkanın arkasında sağa bakan küçük, zırhlı bir şövalye.",
+    "Baş, ön tarafına yakın çok koyu, kare bir yarığı olan uzun, koyu bir miğfer.",
+    "Koyu bir çizgi gövdenin sol yanı boyunca iniyor.",
+    "Gövde açık renkli, sol yanı orta tonlu.",
+    "Kalkan sağ yanı kaplıyor; kenarı orta tonlu, yüzü açık renkli, sol üstünde bir basamak var.",
+    "Yatay tutulan uzun, koyu bir kılıç alt gövdeyi geçiyor ve arkadan dışarı çıkıyor.",
+    "Altta küçük bir ayak ve daha geniş bir ayak duruyor."
+  ],
+  "Raptor 1": [
+    "Sağa doğru koşan, iki ayaklı küçük bir sürüngen; gövdesi kuyruktan başa doğru yukarı eğimli.",
+    "Sağ üstteki baş uzun ve alçak; ön tarafına yakın koyu bir göz var.",
+    "Boynun ve üst sırtın üzerinden koyu bir çizgi uzanıyor.",
+    "Gövde orta tonlu; boynun altında öne uzanan küçük, açık renkli bir kol var.",
+    "Uzun bir kuyruk sola doğru daralarak iniyor, ucu soluk.",
+    "Aşağıda iki ince, koyu bacak çıkıyor, biri geriye kıvrık, biri öne adım atıyor."
+  ],
+  "Raptor 2": [
+    "Sağa doğru koşan, iki ayaklı küçük bir sürüngen; gövdesi kuyruktan başa doğru yukarı eğimli.",
+    "İki bloktan oluşan koyu bir ibik başın üstünde duruyor; başın ön tarafına yakın koyu bir göz var.",
+    "Boynun ve sırtın üzerinden geniş, koyu bir çizgi uzanıyor.",
+    "Orta tonlu gövdede boynun altında küçük, açık renkli bir kol, göğüste ise koyu bir leke var.",
+    "Uzun bir kuyruk sola doğru daralarak iniyor, ucu soluk.",
+    "İki uzun, ince, koyu bacak geriye uzanıyor ve öne adım atıyor."
+  ],
+  "Raptor 3": [
+    "Sağa doğru koşan, iki ayaklı küçük bir sürüngen; gövdesi kuyruktan başa doğru yukarı eğimli.",
+    "İki bloktan oluşan koyu bir ibik başın üstünde duruyor.",
+    "Burnun ucu koyu, göz koyu; koyu alt çene bir soluk blok taşıyor.",
+    "Koyu çizgiler boynu ve sırtı çapraz geçiyor.",
+    "Açık renkli bir kol boynun altında öne uzanıyor.",
+    "Uzun bir kuyruk sola doğru daralarak iniyor, ucu soluk.",
+    "İki kalın bacak geriye uzanıyor ve öne adım atıyor; önleri açık renkli, arkaları koyu."
+  ],
+  "Replicator 1": [
+    "Kare yapılı, küçük bir figür; dik duruyor, kolları iki yana açık.",
+    "Kare başı damalı; köşeleri açık renkli, her kenarının ortasında koyu bir kare, merkezi açık renkli.",
+    "Gövdede koyu ve çok koyu dikey çizgiler var; en dıştaki iki çizgi aşağı devam ederek bacakları oluşturuyor.",
+    "Kısa, çok koyu bir kol sola doğru çıkıyor.",
+    "Sağda çok koyu bir kol uzanıyor, ucunda koyu bir el var.",
+    "İki koyu bacak açık duruyor."
+  ],
+  "Replicator 2": [
+    "Kare yapılı, küçük bir figür; dik duruyor, kolları iki yana açık.",
+    "Kare başı damalı; köşeleri açık renkli, her kenarının ortasında koyu bir kare, merkezi açık renkli.",
+    "Geniş gövdede koyu ve çok koyu dikey çizgiler var; en dıştaki iki çizgi aşağı devam ederek bacakları oluşturuyor.",
+    "İki kare boyunda, çok koyu bir kol sola doğru çıkıyor.",
+    "Sağda kısa, koyu bir kol dışarı doğru uzanıyor; kolun gövdeye bağlandığı yerin altında koyu bir el sarkıyor."
+  ],
+  "Replicator 3": [
+    "Kare yapılı, küçük bir figür; dik duruyor.",
+    "Kare başının köşeleri ve merkezi açık renkli; üzerinden koyu bir artı işareti geçiyor.",
+    "Artının kolları başın dışına taşıyor: yukarıda ve her iki yanda bir kare kadar.",
+    "Geniş, uzun gövdede koyu ve çok koyu dikey çizgiler var; en dıştaki iki çizgi aşağı devam ederek bacakları oluşturuyor.",
+    "Sağda kısa, koyu bir kol dışarı doğru uzanıyor; kolun gövdeye bağlandığı yerin altında koyu bir el sarkıyor."
+  ],
+  "Scapegoat 1": [
+    "Uzun, alçak gövdeli, dört ayaklı küçük bir hayvan; sağa doğru yürüyor.",
+    "Baş, sağ uçta kısa bir boyun üzerinde yükseliyor; koyu bir göz ve yüzün alt önünde soluk bir leke var.",
+    "Başın tepesinden düz, yassı bir boynuz geriye doğru uzanıyor.",
+    "Sırt orta tonlu, karın soluk.",
+    "Arka bacak geriye doğru açılıyor, bir orta bacak aşağı uzanıyor; ikisinin de tırnakları koyu. Diğer ikisi koyu kısa kütükler."
+  ],
+  "Scapegoat 2": [
+    "Uzun, alçak gövdeli, dört ayaklı küçük bir hayvan; sağa doğru yürüyor.",
+    "Baş, sağ uçta kısa bir boyun üzerinde yükseliyor; koyu bir göz ve alt önünde soluk bir leke var.",
+    "Bir boynuz baştan geriye doğru uzanıyor ve küçük, yukarı dönük bir uçla bitiyor.",
+    "Sırt alçak bir kamburla yükseliyor, orta tonlu ve daha açık renkli lekeler taşıyor; karın soluk.",
+    "Arka bacak geriye doğru açılıyor, bir orta bacak aşağı uzanıyor; ikisinin de tırnakları koyu. Diğer ikisi koyu kısa kütükler."
+  ],
+  "Scapegoat 3": [
+    "Uzun, düz gövdeli, dört ayaklı küçük bir hayvan; sağa doğru yürüyor.",
+    "Sağ uçtaki başta koyu bir göz ve altında soluk bir leke var.",
+    "Uzun, açık renkli bir boynuz baştan geriye doğru uzanıyor ve ucunda yukarı dönüyor.",
+    "Çenenin hemen önünde ve altında küçük, soluk bir blok duruyor.",
+    "Sırt orta tonlu, daha açık renkli lekeler taşıyor; karın soluk.",
+    "Arka bacak geriye doğru açılıyor, bir orta bacak aşağı uzanıyor; ikisinin de tırnakları koyu. Diğer ikisi koyu kısa kütükler."
+  ],
+  "Shaman 1": [
+    "Uzun, sivri bir kukuleta takmış, cübbeli küçük bir figür; bir kolu sağa doğru kalkık.",
+    "Kukuleta soluk; ön yüzünde dar, koyu bir aralık, altında göğüste orta tonlu bir leke var.",
+    "Cübbe sağda açık renkli, solda soluk; sol tarafta basamak basamak geniş bir etek ucuna doğru açılıyor.",
+    "Koyu bir şerit alt cübbeyi çapraz geçiyor.",
+    "Koyu bir kol sağ yandan dışarı uzanıyor ve yukarı kıvrılıyor."
+  ],
+  "Shaman 2": [
+    "Uzun, sivri bir kukuleta takmış, cübbeli küçük bir figür; bir kolu sağa doğru kalkık.",
+    "Kukuletanın ucunun her iki yanında, havada iki küçük, koyu kare duruyor.",
+    "Kukuleta soluk; ön yüzünde dar, koyu bir aralık, göğüste orta tonlu bir leke var.",
+    "Cübbe sağda açık renkli, solda soluk; sol tarafta basamak basamak uzun bir etek ucuna doğru açılıyor.",
+    "Koyu bir şerit alt cübbeyi çapraz geçiyor.",
+    "Koyu bir kol sağ yandan dışarı uzanıyor ve yukarı kıvrılıyor."
+  ],
+  "Shaman 3": [
+    "Uzun, sivri bir kukuleta takmış, cübbeli küçük bir figür; bir kolu sağa doğru kalkık.",
+    "Kukuletanın ucunun her iki yanında, ona değmeden, L biçiminde küçük, koyu bir parça duruyor; ayakları dışa dönük.",
+    "Kukuleta soluk; ön yüzünde dar, koyu bir aralık, göğüste orta tonlu bir leke var.",
+    "Cübbe sağda açık renkli, solda soluk; sol tarafta basamak basamak uzun bir etek ucuna doğru sürükleniyor.",
+    "Koyu bir kemer alt cübbeyi çapraz geçiyor.",
+    "Koyu bir kol sağ yandan dışarı uzanıyor ve yukarı kıvrılıyor."
+  ],
+  "Skeleton 1": [
+    "Karşıdan duran, aralarında boşluk olan ayrı, açık renkli ve soluk kemiklerden oluşan, minik bir iskelete benziyor.",
+    "Kafatası üstte geniş, açık renkli bir çubuk; ortasının altında soluk bir kare var, muhtemelen çene.",
+    "Altında iki açık renkli kare omuz olarak yan yana duruyor, aralarındaki boşluğun altında omurga için tek bir kare var.",
+    "Ortadan geniş, soluk bir çubuk geçiyor, muhtemelen kalça.",
+    "Altında, ortada açık renkli bir kare sarkıyor, her iki yanda dışarıda açık renkli bir el var.",
+    "Aşağıda iki soluk ayak açık duruyor."
+  ],
+  "Slime 1": [
+    "Alçak, sade bir sümüksü yaratık; tepesi yuvarlak, altı düz, eni boyundan geniş.",
+    "Yüzü ya da uzuvları yok.",
+    "Gövde tek bir orta tonda; geniş bir ortadan dar bir tepeye doğru basamak basamak yükseliyor.",
+    "Sağ üst yanı boyunca açık renkli bir kenar iniyor.",
+    "Alt köşeleri kesik, bu yüzden taban ortadan biraz daha dar."
+  ],
+  "SmallSlime 1": [
+    "Küçük, sade bir sümüksü yaratık; tepesi kubbeli, altı düz, eni boyundan geniş.",
+    "Yüzü ya da uzuvları yok.",
+    "Gövde tek bir orta tonda; basamak basamak daralarak kısa, dar bir tepeye çıkıyor.",
+    "Sağ üst yanı boyunca açık renkli bir kenar iniyor.",
+    "Alt köşeleri kesik, bu yüzden taban ortadan biraz daha dar."
+  ],
+  "Soldier 1": [
+    "Dik duran minik bir asker; sağında uzun bir silah var, muhtemelen bir mızrak.",
+    "Başı sade ve orta tonlu, yüzü yok; daha geniş bir gövdenin üstünde duruyor.",
+    "İki koyu bacak soluk ayakların üzerinde duruyor.",
+    "Mızrak askere değmiyor.",
+    "Alt ucunda dik duruyor, sonra sağa doğru eğimle yükseliyor; tepesi başın tepesiyle aynı hizada."
+  ],
+  "Soldier 2": [
+    "Dik duran, sağa bakan minik bir asker; sağında uzun bir silah var, muhtemelen bir mızrak.",
+    "Başın tepesinde, arkaya doğru soluk bir tepelik uzanıyor.",
+    "Baş orta tonlu; alt önünde koyu bir nokta var.",
+    "Açık renkli bir çizgi üst gövdeyi çapraz geçiyor, muhtemelen bir kol.",
+    "İki koyu bacak soluk ayakların üzerinde duruyor.",
+    "Mızrak alt ucunda dik duruyor, sonra sağa doğru eğimle yükseliyor; tepesi başla aynı hizada."
+  ],
+  "Soldier 3": [
+    "Dik duran, sağa bakan minik bir asker; sağında uzun bir silah var, muhtemelen bir mızrak.",
+    "Başın tepesinden soluk bir tüy yükseliyor ve zikzak çizerek sol üste doğru uzanıyor.",
+    "Baş orta tonlu; alt önünde koyu bir nokta var.",
+    "Açık renkli bir çizgi üst gövdeyi çapraz geçiyor, muhtemelen bir kol.",
+    "İki koyu bacak soluk ayakların üzerinde duruyor.",
+    "Mızrak alt ucunda dik duruyor, sonra sağa doğru eğimle yükseliyor; eğimli kısmı boyunca soluk bir kenar var."
+  ],
+  "Thief 1": [
+    "Çömelmiş, bacakları açık küçük bir figür; her elinde birer soluk hançer olduğu anlaşılıyor.",
+    "Başı sade ve açık renkli, sağ üstte, yüzü yok.",
+    "Koyu bir gövde başın arkasında ve altında kamburlaşıyor.",
+    "Sol kol sola uzanıyor; hançeri elin hemen üstünde ve ötesinde dümdüz yukarı bakıyor.",
+    "Sağ kol yatay uzanıyor; hançeri elinden dümdüz aşağı sarkıyor.",
+    "Aşağıda iki ince bacak açık duruyor, ayakları soluk."
+  ],
+  "Thief 2": [
+    "Çömelmiş, bacakları açık küçük bir figür; her elinde birer soluk hançer olduğu anlaşılıyor.",
+    "Baş sağ üstte, üstü açık renkli; alt önünü koyu bir maske kaplıyor.",
+    "Koyu bir gövde başın arkasında ve altında kamburlaşıyor.",
+    "Sol kol sola uzanıyor; hançeri elin hemen üstünde ve ötesinde dümdüz yukarı bakıyor.",
+    "Sağ kol yatay uzanıyor; hançeri elinden dümdüz aşağı sarkıyor.",
+    "Aşağıda iki ince, koyu bacak açık duruyor, ayakları soluk."
+  ],
+  "Thief 3": [
+    "Bacakları açık, dimdik duran küçük bir figür; her elinde birer soluk hançer olduğu anlaşılıyor.",
+    "Başın tepesinde koyu bir takke, altında açık renkli bir yüz, yüzün alt kısmında ise koyu bir maske var.",
+    "Soluk bir askı koyu göğsü çapraz geçiyor.",
+    "Sol kol uzanıyor; hançeri elin hemen üstünde ve ötesinde dümdüz yukarı bakıyor.",
+    "Sağ kol yatay uzanıyor; hançeri elinden dümdüz aşağı sarkıyor.",
+    "Aşağıda iki uzun, koyu bacak açık duruyor."
+  ],
+  "Trapper 1": [
+    "Önden görünen, ayakta duran küçük bir figür; elleri alçakta açık, bacakları geniş aralıklı.",
+    "Başında koyu, sivri bir şapka var; ucu solda yükseliyor.",
+    "Şapkanın altında açık renkli bir yüz var; sağ yarısı biraz daha gölgeli.",
+    "Omuzlardan geniş, koyu bir şerit geçiyor.",
+    "Altında açık renkli gövdenin her iki yanında açık renkli birer el dışarıda duruyor, aralarında boşluk var.",
+    "İki orta tonlu bacak açık duruyor ve en alta kadar uzanıyor."
+  ],
+  "Trapper 2": [
+    "Önden görünen, ayakta duran küçük bir figür; elleri alçakta açık, bacakları geniş aralıklı.",
+    "Başında koyu, sivri bir şapka var; ucu solda yükseliyor.",
+    "Şapka yüzün sol yarısına iniyor, yalnızca orta tonlu sağ yarı görünüyor.",
+    "Omuzlardan geniş, koyu bir şerit geçiyor.",
+    "Altında açık renkli gövdenin her iki yanında koyu birer el dışarıda duruyor, aralarında boşluk var.",
+    "İki orta tonlu bacak koyu çizmelerle bitiyor."
+  ],
+  "Trapper 3": [
+    "Önden görünen, ayakta duran, derin, koyu tonlarda küçük bir figür; elleri alçakta açık, bacakları geniş aralıklı.",
+    "Başında çok koyu, sivri bir şapka var; ucu solda yükseliyor.",
+    "Şapkanın altında yüz solda koyu, sağda orta tonlu.",
+    "Omuzlardan geniş, çok koyu bir şerit geçiyor.",
+    "Altında koyu gövdenin her iki yanında koyu birer el dışarıda duruyor, aralarında boşluk var.",
+    "İki orta tonlu bacak koyu çizmelerle bitiyor."
+  ],
+  "Walls 1": [
+    "Dik duran, çok koyu vişne rengi, yumurta biçiminde, tepesi sivri bir nesne.",
+    "Tepeye yakın yerde, kenarları daha koyu gri olan yuvarlak, sıcak gri bir leke duruyor.",
+    "O lekenin altından ince, koyu gri bir şerit neredeyse alt kenara kadar iniyor.",
+    "Şeridin solunda daha geniş, koyu gri bir leke yayılıyor; sol kenarı boyunca iki küçük, daha açık gri nokta var.",
+    "Nesnenin sağ yarısı sade, koyu vişne rengi."
+  ],
+  "Walls 2": [
+    "Dik duran, çok koyu vişne rengi nesne; uzun, kenarları düz, üstü ve altı yuvarlak.",
+    "Tepeye yakın yerde, kolları daha koyu griyle kenarlanmış, sıcak gri bir haç duruyor.",
+    "Sol yarı boyunca, alt alta üç koyu gri basamaktan oluşan bir sütun uzanıyor.",
+    "Her basamak üst sol kısmından alt sağ kısmına doğru iniyor.",
+    "Nesnenin sağ yarısı sade, koyu vişne rengi."
+  ],
+  "Walls 3": [
+    "Dik duran, çok koyu vişne rengi nesne; uzun ve dar, kenarları düz, üstü ve altı yuvarlak.",
+    "Üstte, üst köşeleri koyu gri, alt köşeleri soluk pembemsi gri olan geniş, sıcak gri bir leke uzanıyor.",
+    "Alt kenarından iki soluk pembemsi gri kare sarkıyor.",
+    "Sol yarı boyunca, sağa doğru basamak basamak inen üç kaydırılmış kare çiftinden oluşan bir sütun uzanıyor; her çiftte biri soluk pembemsi gri, biri koyu gri.",
+    "Nesnenin sağ yarısı sade, koyu vişne rengi."
+  ],
+  "Warlock 1": [
+    "Önden görünen, ayakta duran küçük bir figür; sağında orta tonlu uzun bir asa tutuyor.",
+    "Başında küçük, orta tonlu bir takke, altında koyu bir şerit var.",
+    "Yüzün sol yanında koyu bir leke ve koyu bir çene var.",
+    "Orta tonlu gövdenin bir kolu solda aşağı uzanıyor.",
+    "Öbürü asaya doğru düz uzanıyor; asa baş hizasından neredeyse yere kadar iniyor.",
+    "Koyu bacaklar, altta genişleyen açık renkli bir etek ucunun içinde ayrılıyor."
+  ],
+  "Warlock 2": [
+    "Önden görünen, ayakta duran küçük bir figür; sağında orta tonlu uzun bir asa tutuyor.",
+    "Şapkanın dar bir tepenin üzerinde geniş, düz bir üst yüzü var.",
+    "Altında yüz koyu.",
+    "Orta tonlu gövdenin bir kolu solda aşağı uzanıyor; elinde küçük, parlak bir kare ışıldıyor.",
+    "Öbürü asaya doğru düz uzanıyor; asanın ucu parlak ve neredeyse yere kadar iniyor.",
+    "Koyu bacaklar, altta genişleyen açık renkli bir etek ucunun içinde ayrılıyor."
+  ],
+  "Warlock 3": [
+    "Önden görünen, ayakta duran küçük bir figür; sağında uzun bir asa tutuyor.",
+    "Parlak, soluk bir kemer orta tonlu başın üstünden kıvrılıyor, iki yanı başın yanlarına iniyor.",
+    "Altındaki yüz ve çene koyu.",
+    "Gövdenin bir kolu solda aşağı uzanıyor ve zikzak dizilmiş üç soluk kareden oluşan küçük, parlak bir kıvılcım tutuyor.",
+    "Öbürü asaya doğru düz uzanıyor; asa üst ucunda parlak, altında orta tonlu.",
+    "Koyu bacaklar, altta açık renkli bir etek ucunun içinde ayrılıyor."
+  ],
+  "Warlord 1": [
+    "Dörtnala koşan, dört ayaklı bir hayvanın üzerinde bir binici; sağa bakıyor.",
+    "Arka tarafta duran binicinin, orta tonlu başında yassı, çok koyu bir takke var.",
+    "Bir kol sol üste doğru kalkıyor, koyu bir bacak aşağı sarkıyor.",
+    "Hayvanın orta tonlu gövdesi uzun ve yatay.",
+    "Başı sağ üstte yükseliyor; ön ve arka kenarları koyu, tepesinde açık renkli bir kulak var.",
+    "Soluk bir kuyruk sol alta doğru eğimle iniyor.",
+    "Aşağıda dört koyu bacak açılıyor."
+  ],
+  "Warlord 2": [
+    "Dörtnala koşan, dört ayaklı bir hayvanın üzerinde bir binici; sağa bakıyor.",
+    "Arka tarafta duran binicinin, orta tonlu başında çok koyu, sivri bir takke var.",
+    "Çok koyu bir çizgi yüzden göğse doğru iniyor.",
+    "Bir kol sol üste doğru kalkıyor, koyu bir bacak aşağı sarkıyor.",
+    "Hayvanın gövdesi uzun ve yatay.",
+    "Sağ üstteki başı koyu; açık renkli bir kulağı ve orta tonlu bir burnu var.",
+    "Soluk bir kuyruk sol alta doğru eğimle iniyor.",
+    "Aşağıda dört koyu bacak açılıyor."
+  ],
+  "Warlord 3": [
+    "Dörtnala koşan, dört ayaklı bir hayvanın üzerinde bir binici; sağa bakıyor.",
+    "Arka tarafta duran binici, başın sol yanını örten ve açık renkli bir yüzü açıkta bırakan çok koyu, sivri bir takke takıyor.",
+    "Çok koyu bir kol sol üste doğru uzanıyor, koyu bir bacak aşağı sarkıyor.",
+    "Hayvanın gövdesi uzun ve yatay.",
+    "Sağ üstteki başı koyu; açık renkli bir kulağı ve orta tonlu bir burnu var.",
+    "Soluk bir kuyruk sol alta doğru eğimle iniyor.",
+    "Aşağıda dört koyu bacak açılıyor."
+  ],
+  "Warlord 4": [
+    "Dörtnala koşan, dört ayaklı bir hayvanın üzerinde bir binici; sağa bakıyor.",
+    "Arka tarafta duran binici, kısa bir tepeliği olan çok koyu bir miğfer takıyor; miğferin yanları küçük, açık renkli bir yüzü çerçeveliyor.",
+    "Çok koyu bir kol dirsekten kıvrılıyor, ön kolu dümdüz yukarı kalkık; koyu bir bacak aşağı sarkıyor.",
+    "Hayvanın gövdesi uzun ve yatay.",
+    "Sağ üstteki başı koyu; üst ve ön kenarı boyunca açık bir tonla kenarlanmış.",
+    "Soluk bir kuyruk sol alta doğru eğimle iniyor.",
+    "Aşağıda dört koyu bacak açılıyor."
+  ],
+  "Warper 1": [
+    "Önden görünen, ayakta duran ince bir figür; koyu bir şapkası, geniş, koyu omuzları ve uzun bir gövdesi var.",
+    "Şapkanın kısa, kare bir tepesi ve geniş bir siperi var.",
+    "Altında açık renkli bir yüz, çenesinin üstünden koyu bir şerit geçiyor.",
+    "Geniş, koyu omuzlar orta tonlu bir göğsün iki yanına yayılıyor.",
+    "Her omzun altında kısa, koyu bir kol sarkıyor; her iki uçta, daha dışarıda küçük, koyu bir el duruyor.",
+    "Sade, orta tonlu bir sütun göğsten en alta kadar iniyor, ayrı bacakları yok."
+  ],
+  "Warper 2": [
+    "Önden görünen, ayakta duran ince bir figür; uzun, koyu bir şapkası, geniş, koyu omuzları ve uzun bir gövdesi var.",
+    "Şapkanın uzun, kare bir tepesi ve geniş bir siperi var.",
+    "Altında açık renkli bir yüz, çenesinin üstünden koyu bir şerit geçiyor.",
+    "Geniş, koyu omuzlar orta tonlu bir göğsün iki yanına yayılıyor.",
+    "Her omzun altında kısa, koyu bir kol sarkıyor; her iki uçta, daha dışarıda uzun, koyu bir el sarkıyor.",
+    "Sade, orta tonlu bir sütun göğsten en alta kadar iniyor, ayrı bacakları yok."
+  ],
+  "Warper 3": [
+    "Önden görünen, ayakta duran ince bir figür; çok uzun, koyu bir şapkası, geniş, koyu omuzları ve uzun bir gövdesi var.",
+    "Şapkanın çok uzun, kare bir tepesi ve geniş bir siperi var.",
+    "Altında açık renkli bir yüz, çenesinin üstünden koyu bir şerit geçiyor.",
+    "Omuzlar küçük, orta tonlu bir göğsün çevresine yayılıyor, belden koyu bir şerit geçiyor.",
+    "Her omzun altında kısa, koyu bir kol sarkıyor; her iki uçta, daha dışarıda uzun, koyu bir el sarkıyor.",
+    "Sade, orta tonlu bir sütun belden en alta kadar iniyor."
+  ],
+  "WarperMinnion 1": [
+    "Önden görünen, kısa, geniş, koyu renkli bir yaratık; ince kolları ve iki kısa bacağı var.",
+    "Gövdesi iki yanda basamak basamak düz bir tepeye yükseliyor.",
+    "Gövdenin ortasında, açık ve orta tonlarda damalı küçük bir kare duruyor.",
+    "İnce kollar gövdenin yanlarından aşağı doğru eğimle iniyor ve en dış kenarlarda küçük, koyu birer elle bitiyor.",
+    "Damalı karenin altından koyu bir şerit geçiyor; aşağıda iki kısa, koyu bacak açık duruyor."
+  ],
+  "WarperMinnion 2": [
+    "Önden görünen, uzun, kare gövdeli, kısa bacaklı küçük, koyu renkli bir yaratık.",
+    "Gövdenin üstünden dar, koyu bir şerit geçiyor.",
+    "Gövdenin ön yüzü büyük, sade, açık renkli bir kare; yanları koyu.",
+    "Gövdenin alt kısmına yakın her yandan çok koyu bir kol çıkıyor; altında ve ötesinde küçük, koyu bir el var.",
+    "Açık renkli karenin altından koyu bir şerit geçiyor; aşağıda iki koyu bacak açık duruyor."
+  ],
+  "WarperMinnion 3": [
+    "Önden görünen, kısa ve geniş bir yaratık; kolları ve iki kısa bacağı var.",
+    "Koyu gövdesi iki yanda basamak basamak dar, düz bir tepeye yükseliyor.",
+    "Gövdenin ortası açık renkli; üstten aşağı inen, sonra sağa dönen çok koyu, kırık bir çizgi onu çapraz geçiyor.",
+    "Koyu kollar her yanda aşağı doğru eğimle iniyor ve en dış kenarlarda küçük, koyu birer elle bitiyor.",
+    "Gövdenin altında iki kısa, koyu bacak açık duruyor."
+  ],
+  "Wizard 1": [
+    "Büyük, eğri bir şapka takmış, cübbeli küçük bir figür; sağında kısa bir asa var.",
+    "Orta tonlu şapka kıvrılıp bükülüyor; ucu sol üste bakıyor, sağında ikinci, kısa bir sivrilik duruyor.",
+    "Şapkanın siperi sola doğru uzanıyor.",
+    "Siperin altında koyu bir yüz, altında orta tonlu bir sakal var.",
+    "Koyu cübbenin her iki yanında koyu kollar sarkıyor, soluk etek ucu koyu kıvrımlarla bölünmüş.",
+    "Sağ elin üstünde ucu parlak kısa bir çubuk yükseliyor."
+  ],
+  "Wizard 2": [
+    "Büyük, eğri bir şapka takmış, cübbeli küçük bir figür; sağında uzun bir asa var.",
+    "Orta tonlu şapka kıvrılıp bükülüyor; ucu sol üste bakıyor, sağında ikinci, kısa bir sivrilik duruyor.",
+    "Siperin altında geniş, koyu bir yüz, altında orta tonlu bir sakal var.",
+    "Koyu cübbenin omuzları daha açık renkli; her iki yanında koyu kollar sarkıyor, soluk etek ucu koyu kıvrımlarla bölünmüş.",
+    "Sağ elin yanında, ucu parlak, yere kadar uzanan uzun bir asa duruyor."
+  ],
+  "Wizard 3": [
+    "Uzun, eğri bir şapka takmış, cübbeli küçük bir figür; sağında uzun bir asa var.",
+    "Orta tonlu şapka basamak basamak kıvrılıp bükülüyor; ucu sol üst köşeye ulaşıyor, sağında ikinci bir sivrilik duruyor.",
+    "Siperin altında geniş, koyu bir yüz, altında orta tonlu bir sakal var.",
+    "Koyu cübbenin omuzları soluk; her iki yanında koyu kollar var, soluk etek ucu koyu kıvrımlarla bölünmüş.",
+    "Sağ elin yanında uzun bir asa duruyor; tepesinde merkezi parlak, soluk, dört köşeli bir yıldız var."
+  ]
+}

@@ -1,0 +1,572 @@
+{
+  "Admiral": [
+    "Uzun, düz kenarlı ve sivri tepeli geniş bir bej şapka.",
+    "Üst kısmında ince, kavisli bir çizgi yay çizer.",
+    "Bakır kenarlı koyu kahverengi bir sekizgen rozetin üzerinde durur."
+  ],
+  "Aggressive": [
+    "X şeklinde çaprazlanmış iki açık mavi silah.",
+    "Sağ üste uzanan silahın başı geniştir.",
+    "Açık mavi kenarlı çelik mavisi bir sekizgen rozetin üzerinde durur."
+  ],
+  "Agile": [
+    "Sağa bakan, biri ötekinin arkasında iki parlak macenta ok ucu.",
+    "Çevrelerinde üç küçük içi boş kare var.",
+    "Rozet, macenta kenarlı koyu mor bir sekizgendir."
+  ],
+  "Agricultural": [
+    "Uzun bir taban çizgisi üzerindeki üç sıra düz bloktan yukarı doğru yükselen camgöbeği bir ok.",
+    "Rozet, çok koyu petrol yeşili bir sekizgendir."
+  ],
+  "Ambitious": [
+    "Tabanı geniş, tepesinde küçük bir yüksek blok olan soluk gri-yeşil bir tepecik.",
+    "Çevresinde noktalardan oluşan küçük eşkenar dörtgenler var.",
+    "Rozet, dört yuvarlak çıkıntılı koyu gri-yeşil bir rozettir."
+  ],
+  "Arcane": [
+    "Uzun cüppeli, yuvarlak başlı, kolları iki yana açık parlak mavi bir figür.",
+    "Vücudundan her yöne ince ışınlar yayılır.",
+    "Rozet, koyu lacivert bir sekizgendir."
+  ],
+  "Armored": [
+    "Ön yüzünde dikey çubuklardan oluşan bir ızgara olan yuvarlak bakır renkli bir miğfer.",
+    "Sol yanından aşağı bej bir parlama iner.",
+    "Koyu kahverengi, bakır kenarlı bir sekizgen rozetin üzerinde durur."
+  ],
+  "Authoritarian": [
+    "Sol üstte, küçük noktalarla çevrili pembe bir eşkenar dörtgen.",
+    "Sağ altta, iki ince pembe çizgi dik açıyla kesişir.",
+    "Rozet, koyu erik rengi bir sekizgendir."
+  ],
+  "Ballisteer": [
+    "Tepesi yuvarlak, ayağı genişleyen mat gri dik bir direk.",
+    "İki düz çubuğun üzerinde durur.",
+    "Rozet, antrasit gri bir sekizgendir ve üzerindeki simge silik."
+  ],
+  "Banisher": [
+    "Büyük pembe bir X.",
+    "Çevresine küçük pembe eşkenar dörtgenler serpilmiş.",
+    "Rozet, koyu erik rengi bir sekizgendir."
+  ],
+  "Benevolent": [
+    "Kanatları kalkık, karşılıklı duran iki camgöbeği kuş; her biri kısa bir tünekte durur.",
+    "Üstlerinde küçük bir kalp ve düz bir çubuk var.",
+    "Rozet, çok koyu petrol yeşili bir sekizgendir."
+  ],
+  "Blighted": [
+    "Farklı boylarda, sol üstten sağ alta doğru dağılmış beş parlak kırmızı içi boş kare.",
+    "Rozet, koyu kırmızımsı kahverengi bir sekizgendir."
+  ],
+  "Brewer": [
+    "Üstünde eğik uzanan uzun bir kürek bulunan geniş, mat gri bir kazan.",
+    "Üstünde iki küçük artı işareti durur.",
+    "Rozet, antrasit gri bir sekizgendir ve üzerindeki simge silik."
+  ],
+  "Brutal": [
+    "Parmakları sol altta kıvrılmış, parlak macenta sıkılı bir yumruk gibi görünen bir şekil.",
+    "Üzerinden sol üste ve sağ üste doğru iki sivri diken yükselir.",
+    "Rozet, macenta kenarlı koyu mor bir sekizgendir."
+  ],
+  "Butcher": [
+    "Parlak kırmızı, köşeli bir rün.",
+    "Uzun dik bir çizgiden sağa doğru üç çubuk uzanır; üstteki ikisi uçlarında aşağı kıvrılır.",
+    "Rozet, koyu kırmızımsı kahverengi bir sekizgendir."
+  ],
+  "Castellan": [
+    "Ortasında sivri bir kule, iki yanında geniş duvarlar olan açık mavi bir kale.",
+    "Tabanında kemerli bir kapı açılır.",
+    "Rozet, koyu arduvaz rengi bir sekizgendir."
+  ],
+  "Cold": [
+    "Yüzeyi çapraz kesen, kopuk ve pürüzlü, açık mavi dönen çizgiler.",
+    "Rozet, açık mavi kenarlı çelik mavisi bir sekizgendir."
+  ],
+  "Cultist": [
+    "Üst üste dizilmiş köşeli çizgilerden oluşan parlak kırmızı bir rün; tepesinde küçük açık bir kutu, altında geniş bir çubuk var.",
+    "Rozet, koyu kırmızımsı kahverengi bir sekizgendir."
+  ],
+  "Defensive": [
+    "Ortasında koyu bir halka olan açık mavi yuvarlak bir kalkan gibi görünen bir şekil.",
+    "Üst kenarı boyunca sivri dikenler dizilir.",
+    "Rozet, açık mavi kenarlı çelik mavisi bir sekizgendir."
+  ],
+  "Destructive": [
+    "Z biçiminde zikzak çizen, kenarları tırtıklı parlak pembe bir yıldırım gibi görünen bir şekil.",
+    "Yanında iki küçük içi boş kare var.",
+    "Rozet, macenta kenarlı koyu mor bir sekizgendir."
+  ],
+  "Diabolical": [
+    "Ortasında küçük bir kare olan parlak kırmızı kare bir halka.",
+    "Üst kenarından, tabanda birleşen iki dik çizgi yükselir.",
+    "Rozet, koyu kırmızımsı kahverengi bir sekizgendir."
+  ],
+  "Draculian": [
+    "Parlak kırmızı bir rün: içinde zikzak olan, üstü açık bir kutu.",
+    "Üstünden üç çizgi yükselir, altından iki kısa çizgi sarkar.",
+    "Rozet, koyu kırmızımsı kahverengi bir sekizgendir."
+  ],
+  "Ecofriendly": [
+    "Geniş kavisli bir yayın üstünde açık yeşil bir spiral.",
+    "Altındaki alanı kısa dik yeşil çizgi sıraları doldurur.",
+    "Rozet, zeytin yeşili bir sekizgendir."
+  ],
+  "Eldritch": [
+    "Sol üstten sağ alta doğru dağılmış, düzensiz parlak mavi lekeler.",
+    "Kenarları pürüzlüdür.",
+    "Rozet, koyu lacivert bir sekizgendir."
+  ],
+  "Electric": [
+    "Yukarıdan aşağıya uzanan, çatallanan tırtıklı parlak mavi bir çizgi.",
+    "Çevresine küçük kıvılcımlar saçılır.",
+    "Rozet, koyu lacivert bir sekizgendir."
+  ],
+  "Elevated": [
+    "Düz, kavisli bir tabandan iki uzun kıvrık uca yükselen açık mavi bir şekil.",
+    "İki yanından kısa düz çizgiler dışarı çıkar.",
+    "Rozet, koyu arduvaz rengi bir sekizgendir."
+  ],
+  "Elven": [
+    "İki uzun ayak üzerinde duran açık yeşil sivri bir kemer.",
+    "Üst köşelerinde küçük yapraklı düğümler var.",
+    "Rozet, zeytin yeşili bir sekizgendir."
+  ],
+  "EmptyPerk": [
+    "Soluk mavimsi gri bir soru işareti.",
+    "Gri kenarlı, neredeyse siyah bir sekizgen rozetin üzerinde durur."
+  ],
+  "Entrepreneur": [
+    "Kalın kenarlı, açık mavi sekizgen bir madeni para.",
+    "Yüzünü çapraz bir artı işareti süsler.",
+    "Rozet, koyu arduvaz rengi bir sekizgendir."
+  ],
+  "Exiler": [
+    "X biçiminde dizilmiş, ortasında küçük içi boş bir halka olan parlak pembe kareler.",
+    "Rozet, macenta kenarlı koyu mor bir sekizgendir."
+  ],
+  "Expander": [
+    "Ortasında koyu bir anahtar deliği olan, sekizgen bir çerçevenin içinde yuvarlak pembe bir şekil.",
+    "Sola ve sağa bakan küçük oklar var, çevresinde de minik eşkenar dörtgenler.",
+    "Rozet, koyu erik rengi bir sekizgendir."
+  ],
+  "Expansionism": [
+    "İnce bir direkte, sağa bakan açık mavi bir bayrak.",
+    "Direk, kısa düz bir tabanın üzerinde durur.",
+    "Rozet, koyu arduvaz rengi bir sekizgendir."
+  ],
+  "Explosive": [
+    "Ortasında içi boş bir kare olan, üstünde kapağı bulunan parlak kırmızı yuvarlak bir kazan.",
+    "Tepesinin üstünde, yay şeklinde üç küçük içi boş kare durur.",
+    "Rozet, koyu kırmızımsı kahverengi bir sekizgendir."
+  ],
+  "Farsighted": [
+    "Solda camgöbeği kancalı bir şekil, sağda kısa çizgilerin kestiği kavisli bir yay.",
+    "İkisi de iki düz çizginin üzerinde durur.",
+    "Rozet, çok koyu petrol yeşili bir sekizgendir."
+  ],
+  "Fixer": [
+    "Eğik kaburgalardan oluşan turuncu ve sarı bir şekil.",
+    "Üstte iki yuvarlak uca, altta iki kısa ayağa ayrılır.",
+    "Rozet, koyu altın sarısı bir sekizgendir."
+  ],
+  "Fortifier": [
+    "Tepesi dişli, açık mavi bir kale kulesi.",
+    "Yüzünde iki küçük koyu pencere var, tabanında kemerli bir kapı açılır.",
+    "Rozet, koyu arduvaz rengi bir sekizgendir."
+  ],
+  "Gardener": [
+    "Yüzün tamamına serpilmiş, alta doğru sıklaşan çok sayıda küçük açık yeşil filiz.",
+    "Rozet, zeytin yeşili bir sekizgendir."
+  ],
+  "Goon": [
+    "Kızgın, eğik kaşlı, sırıtan turuncu ve sarı bir yüz.",
+    "Alt yarısı boyunca dişlerle dolu geniş bir ağız uzanır.",
+    "Rozet, koyu altın sarısı bir sekizgendir."
+  ],
+  "Healer": [
+    "Tepesi kare ve yuvarlak hatlı açık yeşil bir ağaç.",
+    "Kısa gövdesi altta yayılan köklere ayrılır.",
+    "Rozet, zeytin yeşili bir sekizgendir."
+  ],
+  "Heir": [
+    "Ortasında uzun bir sivri uç olan turuncu ve sarı bir taç.",
+    "Altında küçük bir kare ve göz biçiminde bir işaret durur.",
+    "Rozet, koyu altın sarısı bir sekizgendir."
+  ],
+  "Holy": [
+    "Yuvarlak başlı, kolları açık küçük açık mavi bir figür.",
+    "Başının arkasında kısa ışınlı bir halka yükselir.",
+    "Rozet, koyu arduvaz rengi bir sekizgendir."
+  ],
+  "Horologist": [
+    "Ortada parlak pembe bir onay işareti.",
+    "Çevresinde küçük pembe işaretler bir halka oluşturur.",
+    "Rozet, macenta kenarlı koyu mor bir sekizgendir."
+  ],
+  "Hunter": [
+    "Üç uzun düz çizginin üstünde bir sıra beş kısa dik gri çubuk.",
+    "Rozet, antrasit gri bir sekizgendir ve üzerindeki simge silik."
+  ],
+  "Hurler": [
+    "Farklı boylarda üç yuvarlak gri taş.",
+    "Küçüğü üstte, büyük oval olan sağda, ortadaki sol altta durur.",
+    "Rozet, antrasit gri bir sekizgendir."
+  ],
+  "Immigrant": [
+    "Sol üstte geniş, kavisli bir başı olan açık mavi bir balta.",
+    "Sapı sağ alta doğru iner.",
+    "Rozet, açık mavi kenarlı çelik mavisi bir sekizgendir."
+  ],
+  "Impervious": [
+    "Üç dik gri levha; en uzunu solda, en kısası sağda.",
+    "L biçimli bir köşede dururlar.",
+    "Rozet, antrasit gri bir sekizgendir."
+  ],
+  "Incendiary": [
+    "Yuvarlak bir tabandan yükselen, birkaç sivri uçlu gri bir alev.",
+    "Rozet, antrasit gri bir sekizgendir ve üzerindeki simge silik."
+  ],
+  "Ingenious": [
+    "İki sütun iki satır dizilmiş, çerçevesi çizili dört açık mavi panel.",
+    "Sol üst panelde bir onay işareti, sağ üst panelde kesik bir köşe var.",
+    "Rozet, koyu arduvaz rengi bir sekizgendir."
+  ],
+  "Innovator": [
+    "İçinde koyu bir filaman bulunan, bej ve bakır renkli bir ampul.",
+    "Altında kısa, oluklu bir taban durur; yanlarını kavisli çizgiler çevreler.",
+    "Rozet, bakır kenarlı koyu kahverengi bir sekizgendir."
+  ],
+  "Invoker": [
+    "Bloklara bölünmüş, altı üstünden geniş, tırtıklı parlak macenta bir şekil.",
+    "Rozet, macenta kenarlı koyu mor bir sekizgendir."
+  ],
+  "Jurassic": [
+    "Kopuk yatay şeritlerden oluşan, eninden kısa, pürüzlü açık mavi bir şekil.",
+    "Rozet, açık mavi kenarlı çelik mavisi bir sekizgendir."
+  ],
+  "Khan": [
+    "Sola bakan açık mavi bir at başı gibi görünen bir şekil.",
+    "Kulakları tepede yukarı bakar, boynu sağ alta doğru kıvrılarak iner.",
+    "Rozet, açık mavi kenarlı çelik mavisi bir sekizgendir."
+  ],
+  "Leader": [
+    "Uzun bir direkten sarkan açık mavi bir sancak.",
+    "Direğin sağ altında daha küçük, yuvarlak bir şekil durur.",
+    "Rozet, açık mavi kenarlı çelik mavisi bir sekizgendir."
+  ],
+  "Leftist": [
+    "Soldan sağa genişleyen ve uzun dik bir çubukta biten pembe bir koni.",
+    "Çevresinde küçük pembe noktalar var.",
+    "Rozet, koyu erik rengi bir sekizgendir."
+  ],
+  "Lucky": [
+    "Ön tarafında küçük bir mandalı olan, çerçevesi çizili açık mavi bir kutu.",
+    "Üstünde daha geniş bir blok, onun da üstünde aşağı bakan bir üçgen durur.",
+    "Rozet, koyu arduvaz rengi bir sekizgendir."
+  ],
+  "Lunatic": [
+    "Ortasında, koyu bir eğriyle işaretlenmiş yuvarlak bir şekil olan pembe bir eşkenar dörtgen çerçevesi.",
+    "Köşelerinin yakınında minik eşkenar dörtgenler var.",
+    "Rozet, koyu erik rengi bir sekizgendir."
+  ],
+  "Mad": [
+    "Düz bir tabanda dik oturan, başı geriye atılmış bej ve bakır renkli bir yaratık.",
+    "Başından sağa doğru kısa çizgiler akar.",
+    "Rozet, bakır kenarlı koyu kahverengi bir sekizgendir."
+  ],
+  "Manipulative": [
+    "Alt kenarından uzun damlalar sarkan parlak macenta kemerli bir şekil.",
+    "Sol yanının yakınında iki koyu delik var.",
+    "Rozet, macenta kenarlı koyu mor bir sekizgendir."
+  ],
+  "Martyr": [
+    "Üstte kare bir başı, altta düz bir tabanı olan T biçiminde parlak kırmızı bir figür.",
+    "Kollarının yanında küçük kırmızı noktalar var.",
+    "Rozet, koyu kırmızımsı kahverengi bir sekizgendir."
+  ],
+  "Mauler": [
+    "Yatay çizgilerden oluşan camgöbeği bir eşkenar dörtgen; ortasından parlak yeşil bir şerit geçer.",
+    "Rozet, çok koyu petrol yeşili bir sekizgendir."
+  ],
+  "Moderate": [
+    "Eğik duran pembe bir terazi gibi görünen bir şekil.",
+    "Direği alçak bir tepecikte durur, kolu sağ üste doğru eğimlidir.",
+    "Her ucun altında düz bir kefe sarkar; soldaki daha aşağıdadır.",
+    "Rozet, koyu erik rengi bir sekizgendir."
+  ],
+  "MultiplayerAuthoritarian": [
+    "Sol üstte soluk gri-yeşil bir eşkenar dörtgen.",
+    "Sağ altta iki çizgi dik açıyla kesişir.",
+    "Rozet, dört yuvarlak çıkıntılı koyu gri-yeşil bir rozettir."
+  ],
+  "MultiplayerExpander": [
+    "Ortasında koyu bir anahtar deliği olan, sekizgen bir çerçevenin içinde yuvarlak soluk gri-yeşil bir şekil.",
+    "Rozet, dört yuvarlak çıkıntılı koyu gri-yeşil bir rozettir."
+  ],
+  "MultiplayerHardy": [
+    "Ortasından koyu bir şerit geçen, tepesinde yüksek bir blok olan soluk gri-yeşil bir kutu.",
+    "Rozet, dört yuvarlak çıkıntılı koyu gri-yeşil bir rozettir."
+  ],
+  "MultiplayerLeftist": [
+    "Soldan sağa genişleyen ve uzun dik bir çubukta biten soluk gri-yeşil bir koni.",
+    "Rozet, dört yuvarlak çıkıntılı koyu gri-yeşil bir rozettir."
+  ],
+  "MultiplayerModerate": [
+    "Eğik duran soluk gri-yeşil bir terazi gibi görünen bir şekil.",
+    "Direği alçak bir tepecikte durur, kolu sağ üste doğru eğimlidir.",
+    "Her ucun altında bir kefe sarkar.",
+    "Rozet, dört yuvarlak çıkıntılı koyu gri-yeşil bir rozettir."
+  ],
+  "MultiplayerVerticalist": [
+    "Ortasından bir boşlukla ikiye bölünmüş soluk gri-yeşil bir eşkenar dörtgen.",
+    "Üst yarısı yukarı, alt yarısı aşağı bakar.",
+    "Rozet, dört yuvarlak çıkıntılı koyu gri-yeşil bir rozettir."
+  ],
+  "Mystic": [
+    "Sol alttan sağ üste doğru uzanan parlak mavi bir kazma.",
+    "Başının çevresinde dalgalı kıvrımlar dolanır.",
+    "Rozet, koyu lacivert bir sekizgendir."
+  ],
+  "Nationalist": [
+    "Ortasında koyu bir eşkenar dörtgen çerçevesi ve içinde parlak bir nokta olan pembe bir dikdörtgen.",
+    "Çevresinde küçük pembe artı işaretleri var.",
+    "Rozet, koyu erik rengi bir sekizgendir."
+  ],
+  "Nurturer": [
+    "Ortasında noktalı bir halka olan açık mavi yuvarlak bir şekil.",
+    "Sol alt kenarından damlalar sarkar.",
+    "Rozet, koyu arduvaz rengi bir sekizgendir."
+  ],
+  "Oligarch": [
+    "Kolları yukarı kalkık, büyük turuncu bir figür.",
+    "Altında iki sıra halinde altı küçük çöp adam durur.",
+    "Rozet, koyu altın sarısı bir sekizgendir."
+  ],
+  "Opportunist": [
+    "Uzun düz saçlarla çevrili, bej ve bakır renkli bir yüz.",
+    "Gözleri koyu ve kısık, ağzı düzdür.",
+    "Rozet, bakır kenarlı koyu kahverengi bir sekizgendir."
+  ],
+  "Pagan": [
+    "Dört parmağı açık, parlak kırmızı kalkık bir el.",
+    "Avucunu koyu bir yarık keser; sağında küçük bir nokta durur.",
+    "Rozet, koyu kırmızımsı kahverengi bir sekizgendir."
+  ],
+  "Patron": [
+    "Üzerinde S harfi olan yuvarlak bir madeni parayı kavrayan iki turuncu el.",
+    "Rozet, koyu altın sarısı bir sekizgendir."
+  ],
+  "Peddler": [
+    "Üzerinde koyu işaretler olan yuvarlak, turuncu ve sarı bir küre.",
+    "Düz ayaklı kısa bir altlığın üzerinde durur.",
+    "Rozet, koyu altın sarısı bir sekizgendir."
+  ],
+  "Persistent": [
+    "Tek çizgiyle çizilmiş açık mavi kare bir döngü.",
+    "Sağ alt köşesinde sağa bakan bir ok ucuyla biter.",
+    "Rozet, koyu arduvaz rengi bir sekizgendir."
+  ],
+  "Physicist": [
+    "İki kare camlı bir çift parlak macenta gözlük.",
+    "Üstünden bir kayış kavis çizer.",
+    "Rozet, macenta kenarlı koyu mor bir sekizgendir."
+  ],
+  "Planner": [
+    "Üzerinde S harfi olan, çerçevesi çizili turuncu bir madeni para.",
+    "İki düz ovalin üstünde durur.",
+    "Rozet, koyu altın sarısı bir sekizgendir."
+  ],
+  "Politician": [
+    "Bir kürsünün arkasında duran, yuvarlak başlı küçük açık mavi bir figür.",
+    "Kürsü geniş, düz bir tabanın üzerindedir.",
+    "Rozet, koyu arduvaz rengi bir sekizgendir."
+  ],
+  "Pollinator": [
+    "Yuvarlak başlı, kısa bacaklı üç küçük açık yeşil figür.",
+    "Sol alttaki en büyüğüdür.",
+    "Rozet, zeytin yeşili bir sekizgendir."
+  ],
+  "Prodigious": [
+    "Düz bir tabanda duran açık mavi sığ bir kase.",
+    "İçinden ince dik çizgiler yükselir.",
+    "Rozet, koyu arduvaz rengi bir sekizgendir."
+  ],
+  "Progressive": [
+    "Üst üste dizilmiş, hepsi yukarı bakan üç bej ve bakır renkli üçgen.",
+    "Rozet, bakır kenarlı koyu kahverengi bir sekizgendir."
+  ],
+  "Protector": [
+    "Üst kenarında iki sivri uç olan camgöbeği bir kalkan.",
+    "Alt kısmını çizgiler keser.",
+    "Rozet, çok koyu petrol yeşili bir sekizgendir."
+  ],
+  "Quick": [
+    "Sağ üste doğru eğimli iki açık mavi yuvarlak şekil.",
+    "Her birinin solunda kısa çizgiler uzanır.",
+    "Rozet, koyu arduvaz rengi bir sekizgendir."
+  ],
+  "Ranger": [
+    "Sivri bir başlık giymiş, bacakları açık duran küçük, bej ve bakır renkli bir figür.",
+    "Kolları, gövdesinin önünde uzun bir çubuğu tutmak için uzanır.",
+    "Rozet, bakır kenarlı koyu kahverengi bir sekizgendir."
+  ],
+  "Rebellious": [
+    "Sapları altta, X biçiminde çaprazlanmış iki açık mavi kavisli bıçak.",
+    "Rozet, açık mavi kenarlı çelik mavisi bir sekizgendir."
+  ],
+  "Recruiter": [
+    "Camgöbeği bir kancalı şekil ile kısa bir bıçak V biçiminde birleşir.",
+    "Altlarında çubuklardan oluşan küçük bir taban durur.",
+    "Rozet, çok koyu petrol yeşili bir sekizgendir."
+  ],
+  "Reptilian": [
+    "Sola bakan, tepesi sivri, koyu göz işaretli açık mavi bir baş.",
+    "Sağ yanı boyunca küçük benekler iner.",
+    "Rozet, açık mavi kenarlı çelik mavisi bir sekizgendir."
+  ],
+  "Resilient": [
+    "Ağzı tırtıklı açık mavi bir kadeh.",
+    "Kısa bir sap ve geniş bir ayak üzerinde durur.",
+    "Rozet, koyu arduvaz rengi bir sekizgendir."
+  ],
+  "Ruthless": [
+    "Yukarıdan aşağıya yayılan, koyu boşluklarla bölünmüş tırtıklı parlak mavi parçalar.",
+    "Rozet, koyu lacivert bir sekizgendir."
+  ],
+  "Scavenger": [
+    "Soldaki daha uzun, iki açık mavi tuğla blok.",
+    "Üst kenarları boyunca düzensiz dik dikenler yükselir.",
+    "Rozet, koyu arduvaz rengi bir sekizgendir."
+  ],
+  "Scholar": [
+    "Üstte geniş ve pürüzlü, altta uzun bir sivri uca doğru daralan parlak mavi bir şekil.",
+    "Rozet, koyu lacivert bir sekizgendir."
+  ],
+  "Scientific": [
+    "Sağa bakan, iki yuvarlak kulaklı, bej ve bakır renkli bir fare gibi görünen bir şekil.",
+    "Gövdesi sola doğru uzanır ve ince bir kuyrukla biter.",
+    "Rozet, bakır kenarlı koyu kahverengi bir sekizgendir."
+  ],
+  "Scrollmaster": [
+    "Kenarları kıvrık, açılmış parlak mavi bir tomar.",
+    "Yüzünü koyu yazı satırları kaplar.",
+    "Rozet, koyu lacivert bir sekizgendir."
+  ],
+  "Seasoned": [
+    "Üst üste dizilmiş iki pembe üçgen; her biri yukarı bakar ve düz bir çubuğun üstünde durur.",
+    "Çevrelerinde küçük eşkenar dörtgenler var.",
+    "Rozet, koyu erik rengi bir sekizgendir."
+  ],
+  "Seer": [
+    "Sol üstten sağ alta doğru eğimli parlak mavi bir leke.",
+    "Alt kenarından ince çizgiler uzanır.",
+    "Rozet, koyu lacivert bir sekizgendir."
+  ],
+  "Sentinel": [
+    "İnce çizgilerle çevrili camgöbeği bir oval.",
+    "İçinde sağa bakan bir ok durur.",
+    "Rozet, çok koyu petrol yeşili bir sekizgendir."
+  ],
+  "Smuggler": [
+    "Geniş kenarlı şapka giymiş, uzun paltolu turuncu ve sarı bir figür.",
+    "İki T şekli işaretli küçük bir kalkanın arkasında durur.",
+    "Rozet, koyu altın sarısı bir sekizgendir."
+  ],
+  "Sorcerous": [
+    "Halka biçiminde dönen parlak mavi kavisli çizgiler.",
+    "Üst ortada dikenli bir şekil durur.",
+    "Rozet, koyu lacivert bir sekizgendir."
+  ],
+  "Spreader": [
+    "Düzensiz açık yeşil dik çizgiler ve lekeler.",
+    "Alt kenar boyunca bir sıra küçük nokta uzanır.",
+    "Rozet, zeytin yeşili bir sekizgendir."
+  ],
+  "Stubborn": [
+    "Solda üçgen biçiminde dizilmiş üç camgöbeği nokta.",
+    "Sağlarında köşeli bir 3 rakamı durur.",
+    "Rozet, çok koyu petrol yeşili bir sekizgendir."
+  ],
+  "Sturdy": [
+    "Şaşırtmalı sıralarla örülmüş gri tuğlalardan bir duvar.",
+    "Rozet, antrasit gri bir sekizgendir ve üzerindeki simge silik."
+  ],
+  "Summoner": [
+    "İçinde iki küçük içi boş kare bulunan parlak kırmızı kare bir çerçeve.",
+    "Alt kenarından damlalar akar.",
+    "Rozet, koyu kırmızımsı kahverengi bir sekizgendir."
+  ],
+  "Swift": [
+    "Ortada, içinde koyu bir kanca olan açık mavi yuvarlak bir şekil.",
+    "Çevresinde kopuk kavisli yaylar döner.",
+    "Rozet, koyu arduvaz rengi bir sekizgendir."
+  ],
+  "Tactician": [
+    "Ortada küçük bir spiralin çevresinde gri halkalar.",
+    "Dıştaki halkalar yaylara bölünmüştür.",
+    "Rozet, antrasit gri bir sekizgendir ve üzerindeki simge silik."
+  ],
+  "Tamer": [
+    "Ortadaki küçük bir halkanın çevresine yayılmış açık yeşil lekeler.",
+    "Kenarları pürüzlüdür.",
+    "Rozet, zeytin yeşili bir sekizgendir."
+  ],
+  "Tenacious": [
+    "İki sıra halinde açık yeşil köşeli şekiller.",
+    "Sol üstte kadeh biçiminde küçük bir işaret durur.",
+    "Rozet, zeytin yeşili bir sekizgendir."
+  ],
+  "Thorough": [
+    "Eğik duran açık mavi bir çekiç gibi görünen bir şekil.",
+    "Başı sol üstten sağa doğru üstte uzanır, sapı sol alta doğru eğimlidir.",
+    "Rozet, koyu arduvaz rengi bir sekizgendir."
+  ],
+  "Toxic": [
+    "Önden görünen açık yeşil bir kurbağa; yuvarlak gövdesi koyu benekle kaplı.",
+    "Başının tepesinden halka biçiminde iki büyük göz dışarı fırlar.",
+    "Rozet, zeytin yeşili bir sekizgendir."
+  ],
+  "Trashy": [
+    "Birkaç koyu lekesi olan, topak topak, bej ve bakır renkli bir yığın.",
+    "Çevresine küçük benekler saçılmış.",
+    "Rozet, bakır kenarlı koyu kahverengi bir sekizgendir."
+  ],
+  "Tycoon": [
+    "Zengin bir adamın yüzü gibi görünen bir şekil: geniş kenarın üstünde eğik sarı bir şapka, altında kare bir tek gözlük ve kıvrık turuncu bir bıyık.",
+    "Sağında ince bir baston durur.",
+    "Rozet, koyu altın sarısı bir sekizgendir."
+  ],
+  "Vain": [
+    "İçinde koyu gözlü, ağzı açık bir yüz bulunan soluk gri-yeşil oval bir çerçeve.",
+    "Çevresinde noktalardan oluşan küçük eşkenar dörtgenler var.",
+    "Rozet, dört yuvarlak çıkıntılı koyu gri-yeşil bir rozettir."
+  ],
+  "Valiant": [
+    "Burnu sola bakan, dik duran camgöbeği bir bot gibi görünen bir şekil.",
+    "Sağından ve altından kısa yatay çizgiler uzanır.",
+    "Rozet, çok koyu petrol yeşili bir sekizgendir."
+  ],
+  "Verticalist": [
+    "Ortasından bir boşlukla ikiye bölünmüş pembe bir eşkenar dörtgen.",
+    "Üst yarısı yukarı, alt yarısı aşağı bakar; çevresinde küçük noktalar var.",
+    "Rozet, koyu erik rengi bir sekizgendir."
+  ],
+  "Vigilant": [
+    "Koyu noktalarla çevrelenmiş, büyük, soluk gri-yeşil yuvarlak bir kalkan.",
+    "Çevresinde noktalardan oluşan küçük eşkenar dörtgenler var.",
+    "Rozet, dört yuvarlak çıkıntılı koyu gri-yeşil bir rozettir."
+  ],
+  "Warden": [
+    "Tepesi dişli, geniş düz bir tabanda duran gri bir kule.",
+    "Rozet, antrasit gri bir sekizgendir ve üzerindeki simge silik."
+  ],
+  "Wise": [
+    "Tepesi kemerli, yuvarlak parlak macenta bir şekil.",
+    "İçine küçük kare delikler açılmış: ikisi üstte, ikisi altta.",
+    "Rozet, macenta kenarlı koyu mor bir sekizgendir."
+  ],
+  "Wrathful": [
+    "İki kanadı da yukarı kalkık açık mavi bir kuş.",
+    "Kısa, düz bir tabanın üzerinde durur.",
+    "Rozet, koyu arduvaz rengi bir sekizgendir."
+  ]
+}

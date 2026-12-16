@@ -1,0 +1,399 @@
+{
+  "1. HisWinningness": [
+    "Kısa bir sapın üstünde, iki halka kulplu bir kupa.",
+    "Kupa, ön yüzünde küçük koyu bir iz olan blok biçimli bir kaidenin üstünde durur; kaidenin altında ince bir çubuk vardır."
+  ],
+  "10. CrossBoard": [
+    "Yandan görünen, geniş dipçiği sola bakan bir tatar yayı gibi duran şey.",
+    "Kavisli yayı dipçiğin sağ ucunun üstünden aşıp aşağı iner; altında kısa bir çubuk vardır."
+  ],
+  "11. Alibaba": [
+    "Ucu yukarı bakan, dik duran eğri bir kılıç; namlusu sağ üstte bir uca doğru bükülür.",
+    "Dibinde kısa bir siper, onun altında çizgiyle belirtilmiş bir kabza vardır."
+  ],
+  "12. DieHard": [
+    "Yuvarlak bir yasak işareti: sol üstten sağ alta uzanan bir çubukla kesilmiş kalın bir halka.",
+    "Çubuğun arkasında küçük bir kafatasına benzeyen bir şey var."
+  ],
+  "13. Ratticus": [
+    "Önden görünen bir kemirgen kafası; üstte iki büyük yuvarlak kulak.",
+    "Küçük koyu gözleri vardır, altta ince bıyıkları yanlara açılır."
+  ],
+  "14. DeckedUp": [
+    "Yan yana yatan, üst üste binmiş elmas biçimlerden oluşan geniş bir şerit.",
+    "Yüzeyleri koyu, kareli bir kafesle kaplıdır."
+  ],
+  "15. KingOfRecycling": [
+    "Gevşek bir halka biçiminde dizilmiş, her biri bir sonrakini gösteren üç kalın ok."
+  ],
+  "16. Esoteric": [
+    "Hafifçe yana yatmış, bir ucu yukarıyı ve biraz sağı gösteren beş köşeli bir yıldız."
+  ],
+  "17. Wonderwall": [
+    "Altı sıralı bir tuğla duvar.",
+    "Her sıradaki tuğlalar üstteki sıraya göre kaydırılmıştır; aralarında koyu boşluklar var."
+  ],
+  "18. JustOneMore": [
+    "İçe doğru kıvrılan, kalın çizgilerden oluşan kare bir spiral.",
+    "Ortasında, sağı gösteren kısa, bükülmüş bir okla biter."
+  ],
+  "19. KingsWithoutBorders": [
+    "İnce, çapraz çizgilerle dolu bir daire.",
+    "Ortasını kesen, sivri uçlu küçük bir taç durur."
+  ],
+  "2. TrueRoyalty": [
+    "Boyları eşit olmayan beş sivri uçlu bir taç; ortadaki en yüksektir.",
+    "Geniş bandının altından ince bir çubuk geçer."
+  ],
+  "20. Edgelord": [
+    "Kısa bir köprüyle birleşen, kenarları koyu camlı bir çift kare güneş gözlüğü.",
+    "İki sapı da çapraz olarak yukarı ve sola doğru yükselir."
+  ],
+  "21. OneDollarShort": [
+    "Kalın, köşeli rakamlarla yazılmış 29 sayısı.",
+    "Her rakamın altından ince bir çubuk geçer."
+  ],
+  "22. Meatgrinder": [
+    "Sol yanında ince, dik bir çubuk bulunan, yuvarlak uçlu uzun bir oval.",
+    "Üç paralel ince çubuk üst kenarından sağa uzanır, sonra dümdüz aşağı kıvrılır."
+  ],
+  "23. PieceOfCake": [
+    "Ucu sol üstü gösteren, kama biçimli bir pasta dilimi.",
+    "Eğimli üst yüzü çizgiyle belirtilmiştir; kalın ucunda üst üste katmanlar görünür."
+  ],
+  "24. SuicideSquad": [
+    "Gevşek sıralar halinde dağılmış yedi küçük yuvarlak bomba, ya da bombaya benzeyen şeyler.",
+    "Her birinin üstünden, yukarı ve sola doğru kıvrılan kısa bir fitil çıkar."
+  ],
+  "25. NothingLeftToDo": [
+    "En üstte üç sivri uçlu küçük bir taç durur.",
+    "Altında ince çizgiler omuz silkmeyi oluşturur: kavisli parantezler arasında küçük bir yüz ve iki yanda yukarı bükülmüş kollar."
+  ],
+  "26. ToxicRelationship": [
+    "Düzensiz bir çatlak boyunca ikiye ayrılmış bir kalp.",
+    "Sağ yarısı yukarı kaymış ve sol yarıdan uzaklaşmıştır."
+  ],
+  "27. Crownmaxxing": [
+    "Beş sivri uçlu uzun bir taç; ortadaki en yüksektir.",
+    "Bandının alt kenarı boyunca bir sıra küçük koyu çentik vardır; altında noktalı bir çizgi uzanır."
+  ],
+  "28. FlushKinda": [
+    "Gevşek, oval bir halka biçiminde dizilmiş altı küçük köşeli parça.",
+    "Her parça bir sonrakinden boşlukla ayrılır; bir parça altta tek başına durur."
+  ],
+  "29. DoubleDragon": [
+    "Yan yana duran, önden görünen iki boynuzlu baş.",
+    "Her birinin iki kısa boynuzu, koyu göz çukurları ve iki burun deliği olan dar bir burnu vardır."
+  ],
+  "3. Cheapskate": [
+    "Üstü büyük ve yuvarlak, düz kenarlı bir boyna doğru daralan, ampule benzeyen bir şey.",
+    "Tabanının altında ince bir çubuk durur."
+  ],
+  "30. MigrationMigraine": [
+    "Uzun bir sopanın üst ucuna bağlanmış yuvarlak bir bohça.",
+    "Sopa çapraz olarak sağ alta iner; bohçanın düğümlü uçları yanında yukarı doğru çıkar."
+  ],
+  "31. MigrationMigraine 1": [
+    "Kısa bacaklı, ortasından koyu bir yarık geçen köşeli bir biçim.",
+    "Sağ üstünde yuvarlak bir çıkıntı yükselir, sağ yanından daha kısa bir çıkıntı uzanır."
+  ],
+  "32. Timerelapse": [
+    "Bir halka boyunca dönen kalın, dairesel bir ok.",
+    "Sol altta, sola bakan büyük bir ok ucuyla biter.",
+    "Halkanın içinde daha küçük, kıvrılmış bir biçim durur."
+  ],
+  "33. NobelPrize": [
+    "Merkezine yakın yerde koyu çizgiyle belirtilmiş küçük bir baş olan yuvarlak bir madalya.",
+    "Sol alt ve sağ alt kenarları boyunca iki kavisli dal yükselir."
+  ],
+  "34. Achievement_MyEnemy": [
+    "Üstünde oval bir kenarı olan bir davul.",
+    "Yuvarlak gövdesinin önünde koyu, çapraz iplerle büyük bir X oluşur."
+  ],
+  "35. KingOfKings": [
+    "Beş sivri uçlu, çizgiyle belirtilmiş büyük bir taç; ortadaki en yüksektir ve sivri bir kemerle çevrilidir.",
+    "Bandı boyunca bir sıra nokta uzanır; altında ince bir çubuk vardır."
+  ],
+  "36. YourGrindness": [
+    "Sağda sivri bir uca yükselen büyük bir yığın.",
+    "Sol yanında, yuvarlak ve çizgiyle belirtilmiş başlı küçük bir çöp adam yığına yaslanarak durur."
+  ],
+  "37. Agnostic": [
+    "Gevşek sıralar halinde dağılmış dokuz küçük soru işareti."
+  ],
+  "38. WallStreet": [
+    "Çatısı sivri, önü koyu çizgili küçük bir ev biçimi.",
+    "İki yanında iki uzun, yuvarlak biçim durur; sağdakinin üstü kıvrılarak aşağı eğilir."
+  ],
+  "39. SuburbanKing": [
+    "Elmas biçiminde dizilmiş dokuz küçük beş köşeli yıldız.",
+    "Sıralarda yukarıdan aşağıya bir, iki, üç, iki ve bir yıldız vardır."
+  ],
+  "4. KingOfTheHill": [
+    "Geniş bir kubbenin tepesinde, dişli siperleri ve koyu bir penceresi olan küçük bir kale kulesi durur.",
+    "Kubbenin altında iki düz bant uzanır."
+  ],
+  "40. ForScraps": [
+    "Üstü açık, oluklu bir kutu; içinden yükselen bir döküntü yığını sola doğru kıvrılır.",
+    "Sağ alt köşesinin yanında küçük, yuvarlak bir parça yatar."
+  ],
+  "41. MehWhatever": [
+    "Uzun, köşeli büyük harflerle yazılmış MEH sözcüğü ve ardından bir nokta."
+  ],
+  "42. Babylon": [
+    "İnce bir kuleye doğru daralan, basamaklı, sivri bir kule.",
+    "Geniş bir tabandan yükselir; altında düz bir bant vardır."
+  ],
+  "43. BoaredToDeath": [
+    "Yuvarlak biçimlerden ve kıvrık kancalardan oluşan gevşek bir küme.",
+    "Aralarında ortası koyu üç küçük halka durur; alttan aşağı bakan kısa bir çubuk çıkar."
+  ],
+  "44. SelfSufficient": [
+    "İki kalın, kavisli ok bir halka oluşturur; aralarında sağda ve sol altta boşluklar vardır.",
+    "Alttaki ok, sol altta büyük bir ok ucuyla biter."
+  ],
+  "45. Spoiled": [
+    "Sol alta doğru sarkan dört uzun, ince çizgisi olan yuvarlak bir gövde.",
+    "Sağ yanından ince bir sap yükselir ve küçük bir kıvrımla biter."
+  ],
+  "46. TheSpireSlays": [
+    "Etrafına kısa ışınlar yayılan yuvarlak bir biçim.",
+    "Dar tepeli, geniş, sivri bir tümseğin üstünde durur."
+  ],
+  "47. StardewKingdom": [
+    "Sağa bakan, kısa gagalı ve koyu gözlü, tombul, oturan bir kuş.",
+    "Kuyruğu solda kalkıktır; altında iki kısa ayak görünür."
+  ],
+  "48. GlobalWarmer": [
+    "Koyu kara parçaları gösteren yuvarlak bir küre.",
+    "Üst kenarından, bir sıra tırtıklı dil halinde alevler yükselir."
+  ],
+  "49. ColdColdHeart": [
+    "Alt kenarından kimi daha uzun kısa damlalar sarkan bir kalp."
+  ],
+  "5. TowerDefense": [
+    "Ortada dişli siperleri olan bir kule yükselir.",
+    "Tabanından sola ve sağa alçak duvarlar uzanır; duvarlar köşeli, labirent biçimli dönüşler yapar."
+  ],
+  "50. FlashMob": [
+    "Düz bir tabanın üstünde yan yana duran iki küçük figür.",
+    "Soldaki uzun ve sivridir; sağdaki daha kısadır, başı yuvarlak ve gözleri koyudur."
+  ],
+  "51. Adventurer": [
+    "Küçük bir artı ve küçük bir halkayla işaretlenmiş, üstü yuvarlak kapaklı bir sırt çantası.",
+    "Alt ön kısmını kare bir cep kaplar."
+  ],
+  "52. BountyHunter": [
+    "Üst ve alt kenarları sarılı bir kağıt tomar.",
+    "Üzerini koyu işaret sıraları kaplar; sağ alta yakın yerde küçük bir halka vardır."
+  ],
+  "53. Voyager": [
+    "Yan yatmış bir koni; solda dar ve açılan bir uçla başlar.",
+    "Sağda büyük, yuvarlak bir uca doğru genişler; bu uçta oval bir çizgi ve bir nokta vardır."
+  ],
+  "54. TimeBender": [
+    "Kenarı düzensiz ve şişkin, eğri büğrü bir saat kadranı.",
+    "İki akrep ortasında buluşur; kenarı boyunca kısa çizgiler sıralanır."
+  ],
+  "55. Collector": [
+    "Üst kısmına yakın koyu kare bir penceresi ve altında kısa koyu çizgileri olan dikdörtgen bir panel.",
+    "Yanlarında yuvarlak parçalar olan daha geniş bir çerçevenin içinde durur."
+  ],
+  "56. NowWhat": [
+    "Tırtıklı üst kenarlı bir taç, sade bir yüzün üstünde durur.",
+    "İki kısa eğik çubuk gözlerini, düz ve kırık bir çizgi ağzını oluşturur."
+  ],
+  "57. TheConqueror": [
+    "Küçük bir çöp adam, bayrağı sağa doğru dalgalanan bir bayrak direğinin yanında durur.",
+    "İkisi de birkaç düz çizginin üstündeki basamaklı bir platformda durur."
+  ],
+  "58. UnitedWeLag": [
+    "Arada boşluklar olan ayrı parçalardan oluşan küçük bir şövalye.",
+    "Kare bir miğferi, sola bakan bir kılıcı, sağda bir kalkanı ve iki bükülü bacağı vardır."
+  ],
+  "59. ByAWhisker": [
+    "Üstünde bir sıra ince mum olan bir pasta.",
+    "Ön yüzünde koyu bir iz var; düz bir çubuğun üstündeki bir tabağın içinde durur."
+  ],
+  "6. LikeSardines": [
+    "Köşesinin üstünde yana yatmış, kalın kenarlı dikdörtgen bir teneke kutu.",
+    "Kapağında bir balık yatar; başı ve noktadan gözü sağ üstte, kuyruğu sol alttadır."
+  ],
+  "60. MasterOfNine": [
+    "Kalın bir 9 rakamına benzeyen şey; başı sağ üsttedir ve küçük, yuvarlak bir deliği vardır.",
+    "Kuyruğu aşağı kıvrılır, alttan geçip sol yandan yukarı çıkar."
+  ],
+  "61. ItsATrap": [
+    "Kolları iki yana açık küçük bir çöp adam, üst üste dizilmiş çubuklardan oluşan uzun bir platformun üstünde durur.",
+    "Sağda, bir sıra kısa diken daha yüksek bir direkte biter."
+  ],
+  "62. Smurf": [
+    "Ucu sağa doğru katlanan büyük, sarkık bir şapkanın altında bir baş.",
+    "Kenarın altında, koyu bir bantta küçük bir burun ve onun altında geniş, yuvarlak bir çene vardır."
+  ],
+  "63. ThisGameSucks": [
+    "Üstü açık oval, ince kenarlı uzun bir çöp kutusu.",
+    "Alt ön kısmında, üç oktan oluşan bir geri dönüşüm simgesine benzeyen şey durur."
+  ],
+  "64. Ragequitter": [
+    "Sağa doğru yukarı eğilmiş, alt kenarı boyunca pürüzlü dikenler olan geniş, tırtıklı bir biçim.",
+    "Üstünde havada iki kısa eğik çubuk durur."
+  ],
+  "65. TheFellowship": [
+    "Birbirine sokulmuş dört kapüşonlu figür.",
+    "Üçü arkada durur: ortadaki uzun, sivri bir şapkalıdır, soldaki bir asa tutar.",
+    "Daha kısa bir figür önlerinde durur."
+  ],
+  "66. ChaoticGood": [
+    "Kocaman, açık bir sırıtışı olan yuvarlak bir yüz.",
+    "Gözleri dar, eğik biçimler halinde kısılmıştır."
+  ],
+  "67. YoureSoCrazy": [
+    "Gözleri birbirine uymayan yuvarlak bir yüz: solda küçük bir nokta, sağda gözbebeği olan büyük bir halka.",
+    "Sırıtan ağzından bir dil dışarı çıkar."
+  ],
+  "68. BalanceMyA": [
+    "Üstünde küçük bir baş olan büyük, yuvarlak bir figür.",
+    "Solunda bir el durur, sağında bir başparmak yukarı çıkar.",
+    "Alt kısmı iki yuvarlak yarımdan oluşur."
+  ],
+  "69. GamblingProblem": [
+    "Kenarı boyunca aralıklarla dizilmiş kısa koyu çubuklardan bir halka olan yuvarlak bir fiş.",
+    "Ortasında koyu bir daire durur."
+  ],
+  "7. SirSpendsALot": [
+    "Boynundan bağlı, üstü açılarak genişleyen yuvarlak bir çuval.",
+    "İçinden sol üste doğru küçük kare paralar uçar; altında ince bir çubuk durur."
+  ],
+  "70. SmellsLikeMeta": [
+    "Üst taraftaki bir noktadan aşağıya yayılan ince ışınlar, küçük, kutu biçimli bir robotun üstüne düşer.",
+    "Robotun kare bir yüzü, geniş bir gövdesi, blok kolları ve iki kısa ayağı vardır."
+  ],
+  "71. Sacrilege": [
+    "Sol altta, başının üstünde bir soru işareti olan küçük bir çöp adam durur.",
+    "Yanında, noktalı bir çizginin altında, üst üste dizilmiş çubuklardan oluşan, çerçeveli uzun bir panel durur."
+  ],
+  "72. BigGuy": [
+    "Çizgiyle belirtilmiş, iri yapılı büyük bir figür; ayakta durur ve öne bakar.",
+    "Küçük bir başı, geniş omuzları, iki yanında sarkan uzun kolları ve kalın bacakları vardır."
+  ],
+  "73. BadMove": [
+    "İki basit figür yan yana, öne bakarak durur.",
+    "Soldaki kel; noktadan bir gözü ve bir gülümsemesi var.",
+    "Sağdakinin uzun saçı ve koyu bir göğsü var."
+  ],
+  "74. TheGreatUnifier": [
+    "Öne bakan, iri yapılı, dikenli bir figür.",
+    "Küçük koyu gözleri olan başından iki kısa sivri uç yükselir.",
+    "Kalın kolları iki yana uzanır; altında iki kısa bacak vardır."
+  ],
+  "75. GoatFarmer": [
+    "Önden görünen, uzun yüzlü bir hayvan başı; iki küçük kıvrık boynuzu ve dışa doğru açılmış uzun kulakları var.",
+    "Yüzünde koyu gözler ve koyu bir ağız bulunur."
+  ],
+  "76. DeathCheater": [
+    "Ucunda küçük bir kalp olan uzun, dar bir koni.",
+    "Etrafında, her yanda ikişer tane olmak üzere dört küçük kalp durur."
+  ],
+  "77. ItsSuperEffective": [
+    "İki kalın çubuk büyük bir X biçiminde çaprazlanır.",
+    "Üst uçlarının üstünde küçük T biçimli başlıklar durur.",
+    "Alt uçlarının yanında üstü yuvarlak kısa direkler durur."
+  ],
+  "78. Infestation": [
+    "Ortada büyük, yuvarlak bir yumru durur; çevresinde daha küçük yumrular vardır.",
+    "Yığının üstüne çok sayıda küçük kare benek dağılmıştır."
+  ],
+  "79. BarrenLand": [
+    "Çizgiyle belirtilmiş, katlı bir pasta; her kat üstündekinden daha geniştir.",
+    "Tepesinde küçük bir kubbe durur; en alt katın çevresinden püsküllü bir bant geçer."
+  ],
+  "8. SpeedRun": [
+    "Kronometreye benzeyen şey: üstünde kısa bir düğmesi olan yuvarlak bir gövde.",
+    "Sağ yarısında iki koyu ibre, sola bakan bir uçta birleşir."
+  ],
+  "80. Roadrunner": [
+    "Adım atarken görünen ince bir kuş; uzun boynu sağ üstteki tepelikli başına uzanır.",
+    "Gövdesinin altında, parmakları açık iki uzun bacak uzanır."
+  ],
+  "81. WelcomeToMyCrib": [
+    "İki kule arasında ortada bir iç kalesi olan bir kale; hepsinin üstü dişli siperlidir.",
+    "İç kalenin üst kısmına yakın koyu bir penceresi ve altında kemerli bir giriş kapısı vardır."
+  ],
+  "82. Shrekmate": [
+    "İki anteni olan küçük bir figür, geniş bir tahtanın, büyük ihtimalle bir satranç tahtasının, üstünde durur.",
+    "Yüzünü, her sırası bir sonrakinden kaydırılmış küçük koyu karelerden sıralar kaplar."
+  ],
+  "83. AllIn": [
+    "Çatısı boyunca bir sıra harf olan küçük bir dükkan binası.",
+    "Önünü iki geniş koyu pencere keser; altında bir kapı ve üç küçük pencere vardır."
+  ],
+  "84. EveryonesACritic": [
+    "Sol üstte yuvarlak gövdeli, dört ayaklı küçük bir hayvan durur.",
+    "Sağ altta, düğmeli bir palto giyen bir kişinin başının üstünde bir ünlem işareti vardır."
+  ],
+  "85. CrossEyed": [
+    "Çizgisiz, geniş, gülümseyen bir yüz.",
+    "İki düz kaşın altında, üst kapakları ağır iki oval göz durur; altından geniş, kavisli bir gülümseme uzanır."
+  ],
+  "86. Taylorism": [
+    "Solda ince sivri uçlu dar bir kule durur; alt kısmında koyu pencere sıraları vardır.",
+    "Ortasından sağa, dik çentikli uzun bir çubuk uzanır."
+  ],
+  "87. GreatLeap": [
+    "Yan yana üç yüksek bina.",
+    "Soldakinin yatay çizgileri, ortadakinin çapraz çizgileri ve bir anteni var; daha kısa olan sağdakinde bir sütun pencere bulunur."
+  ],
+  "88. Brrrrrrrt": [
+    "Bütün alana dağılmış, sağa doğru uçan birçok kısa yatay çizgi.",
+    "Sol tarafta birkaç daha uzun çubuk durur; biri küçük bir halkayla biter."
+  ],
+  "89. Overkill": [
+    "Bir çöp adam, kafasının arkasında büyük bir bloğu yukarı tutarak sağa doğru uzun adımlarla yürür.",
+    "Arkasına küçük benekler dağılır; yakınında koyu yüzlü küçük bir kare durur."
+  ],
+  "9. BeefedUp": [
+    "Sağ altta şişkin üst koluyla bükülmüş bir kol.",
+    "Ön kol yukarıda bir yumruğa doğru kıvrılır; altından ince bir çubuk geçer."
+  ],
+  "90. TheDevsRiggedMyRng": [
+    "Bir köşesinden görünen, üç yüzünü gösteren bir zar.",
+    "Görünen her yüzde bir koyu nokta vardır."
+  ],
+  "91. DesperateMeasures": [
+    "Sıralar halinde küçük koyu yarıklar ve çubuklarla dolu büyük bir kare.",
+    "Sol kısmında aşağı doğru bir sütun koyu nokta uzanır; üst tarafa yakın yerde kısa bir zikzak durur."
+  ],
+  "92. PlanABAndC": [
+    "Altta, yuvarlak ve çizgiyle belirtilmiş başlı, kolları kavisli küçük bir figür durur.",
+    "Başının üstünde üst üste küçük bir kafatası, kare bir spiral ve yıldız biçimli bir kıvılcım durur."
+  ],
+  "93. RakeItIn": [
+    "Kısa ayaklı, küçük çubuklardan oluşan bir yığınla dolu bir tekne.",
+    "Çubuklar, tepeye doğru daralan sıralar halinde dizilmiştir."
+  ],
+  "94. Cursed": [
+    "İki kalın hilal birbirine doğru kıvrılarak üstte boşluğu olan açık bir halka oluşturur.",
+    "Kısa, kavisli bir sehpanın üstünde dururlar; sehpanın altında küçük bir çubuk vardır."
+  ],
+  "95. FullService": [
+    "Yuvarlak başlı, koyu gözlü bir figür, iki ayaklı geniş bir masanın arkasında durur.",
+    "Masanın önünde küçük koyu biçimler sıralanır: bir fincan, bir kare ve eğik bir çubuk."
+  ],
+  "96. TheLastOfUs": [
+    "Bir figür bacakları açık ve iki kolu havada durur.",
+    "Başını ve omuzlarını büyük, pürüzlü bir kütle kaplar; üstüne küçük benekler dağılır."
+  ],
+  "97. DontYouKnowThatYoureToxic": [
+    "Üstünde koyu bir ağzı olan uzun, yuvarlak bir kavanoz.",
+    "Ön yüzünde küçük bir yüz bulunan koyu bir panel durur; altında dağınık koyu noktalar ve koyu bir kare vardır."
+  ],
+  "98. ChainChainChainReaction": [
+    "Bir sırada üç yuvarlak biçim; soldan sağa her biri bir öncekinden daha küçük ve daha yüksektir.",
+    "İnce halkalar onları birbirine bağlar; büyük olan ikisi çizgiyle belirtilmiş kaideler üstünde durur."
+  ],
+  "99. OneTrickPony": [
+    "Yandan görünen, sağa bakan, ayakta duran küçük bir at.",
+    "Boynu boyunca kısa bir yelesi, sarkan bir kuyruğu ve dört düz bacağı var."
+  ]
+}

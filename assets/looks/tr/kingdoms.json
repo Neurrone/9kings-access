@@ -1,0 +1,100 @@
+{
+  "Map_KingOfNothing": [
+    "Çam ağaçlarıyla çevrili, yukarıdan görülen geniş, yeşil bir çayır.",
+    "Çimen yumuşak yeşildir ve üzerinde belli belirsiz daha koyu lekeler vardır; orta kısım açıktır.",
+    "Üst boyunca kalın bir gri taş duvar uzanır.",
+    "Duvar sol kenardan üste yükselir, sağ üstte sivri bir noktaya iner, sonra sağ kenara doğru yeniden yükselir.",
+    "Koyu yeşil çamlar sol tarafta ve alt boyunca sık durur.",
+    "Sağda ve duvarın dibinde daha çok çam, dağınık bir küme halinde durur; ağaçların arasında birkaç alçak, yuvarlak çalı vardır.",
+    "Sol altta, kızıl kahverengi kıyılı mavi bir göl yer alır; en solda, kenarda gri bir kaya durur.",
+    "Işık yumuşak ve yeşilimsidir; havada küçük sarı benekler süzülür."
+  ],
+  "Map_KingOfSpells": [
+    "Gece, koyu mor mavi bir alan; ortasında geniş, soluk bir kaldırım parçası var.",
+    "Kaldırım leylak grisi taştır; kenarlarında çatlamış ve kırılmıştır, levhaların arasında küçük çimen tutamları vardır.",
+    "Çevresinde zemini koyu mavi mor çimen kaplar.",
+    "Alanın kenarlarında uzun, parlak mavi kristal kümeleri durur: solda birkaç tane, üstte bir sıra, sağda üç büyük ve altta birkaç tane.",
+    "Çimenin içinde küçük kıvrık bitkiler büyür; çoğu çamurcun yeşili, birkaçı koyu kırmızıdır.",
+    "Sol üst ve sağ üst köşelerde, kenarlar boyunca ince mavi çatlaklı koyu taş duvarlar uzanır; duvarların ardında düz gri kahverengi zemin vardır.",
+    "Işık loş ve serindir; koyu mavi ve mor renktedir."
+  ],
+  "Map_KingOfGreed": [
+    "Dalgalı turuncu çizgi sıralarıyla işaretlenmiş, geniş ve açık bir altın rengi kum alanı.",
+    "İki uzun, alçak, ten rengi taş duvar sol üst ve sağ üst kenarlar boyunca uzanır.",
+    "Her birinde bir sıra kemerli açıklık ve üstünde zeytin yeşili süslemeli düz bir yürüyüş yolu vardır.",
+    "Üçüncü bir duvarın köşesi, daha aşağıda, sol kenardan içeri çıkıntı yapar.",
+    "Birkaç kahverengi kaya yarı gömülü halde kumun üzerinde yatar.",
+    "Solda, kum renginde, iri ve ağır bir figür göğsüne kadar kuma gömülüdür; yüzü yuvarlaktır ve iki yanında kumdan yukarı kalkmış açık bir el vardır.",
+    "Alta yakın bir yerde kumdan tek bir el çıkar; sağ altta yarı gömülü ikinci bir figür yan yatmış ve eğilmiş durur.",
+    "Işık sıcak ve altın rengidir, en parlak yer ortadadır."
+  ],
+  "Map_KingOfBlood": [
+    "Ortasında büyük bir kırık taş karo parçası olan, kızıl kahverengi topraktan çorak bir ova.",
+    "Karolar koyu kızıl kahverengidir, kenarlarında çatlak ve düzensizdir; aralarında kuru, küçük turuncu çimen tutamları vardır.",
+    "Sol alttaki birkaç çatlak turuncu kırmızı parlar.",
+    "Çevresinde, gövdeleri parlak kırmızı çizgili, yapraksız, çarpık ağaçlar durur.",
+    "Sol tarafta dört, üstte bir sıra, sağ üstte iki ve altta bir grup ağaç vardır.",
+    "Turuncu benekli koyu kırmızı lekeler üste yakın zeminde ve sağ kenarda yatar; solda küçük, yuvarlak bir çukur vardır.",
+    "Sol üst ve sağ üst köşelerde, taşların arasında küçük kafataslarıyla koyu kırmızı taş duvarlar uzanır.",
+    "Işık loş ve kırmızıdır; yer kurudur ve ölüdür."
+  ],
+  "Map_KingOfNature": [
+    "Eski bir ormanda, ortasında geniş, soluk mavimsi yeşil yosun alanı olan sisli bir açıklık.",
+    "Açıklığın kenarlarında daha koyu yeşil çimen büyür.",
+    "Çevresinde büyük ağaçlar durur; kalın, mavimsi gri gövdeleri halkalı bantlarla çevrilidir ve kökleri zemine yayılır.",
+    "Gövdelerin çoğunun kabuğuna, koyu gözlü küçük, soluk, yuvarlak yüzler yerleşmiştir.",
+    "Her ağacın parlak yeşil yapraklardan, düz ve yayvan bir tacı vardır.",
+    "Ağaçlar üst boyunca ve sol tarafta sık durur; uzun, ince bir ağaç onların biraz önünde yer alır.",
+    "Sağ üstte birkaç tane daha durur ve alt boyunca bir sıra ağaç uzanır.",
+    "Işık loş ve mavimsi yeşildir; yer sessizdir."
+  ],
+  "Map_KingOfNomads": [
+    "Büyük, koyu kayalarla dolu, geniş, soluk, dondan kaplı bir ova.",
+    "Zemin soluk gri mavidir ve üzerinde belli belirsiz yığınlar ve çizgiler vardır.",
+    "Kayalar koyu gri yeşildir; üzerlerine girdap desenleri oyulmuştur ve tepelerinde ince bir don tabakası vardır.",
+    "Büyük olanlar sol üstte, üstte, sağ üstte ve sağ kenarda durur.",
+    "Daha küçük, yuvarlak olanlar ortanın solunda, sol altta ve alt boyunca yer alır; alt ortada büyük, düz bir kaya vardır.",
+    "Ortanın sağında, üste doğru ince, sivri bir kaya durur.",
+    "Sol kenarda koyu çamurcun yeşili su iki yerden içeri uzanır; kıyısında soluk şeritler vardır.",
+    "Işık soğuk ve soluktur, en parlak yer ortadadır; havada küçük parlak benekler süzülür."
+  ],
+  "Map_KingOfStone": [
+    "Ortası açık, geniş, soluk gri, tozlu bir ova.",
+    "Üzerine koyu gri kayalar dağılmıştır; yuvarlak ve tepesi düzdür, çoğu kenarlara doğru durur.",
+    "Orada burada, bazıları bir kayanın çevresinde, kuru, dikenli gri kahverengi çimen lekeleri yatar.",
+    "Üste yakın, ortanın biraz sağında, basamaklı halkaları olan alçak, yuvarlak, koyu taştan bir kubbe durur.",
+    "Sağ kenarda, tepeleri düz üç yuvarlak taş bir küme halinde birleşmiştir.",
+    "Ovanın ötesinde, sol üst ve sağ üst köşelerde ve sol altta, büyük, koyu, yuvarlak kayalardan yığınlar yatar; bulanık ve loştur.",
+    "Işık donuk ve gridir; yer çıplak ve sessizdir."
+  ],
+  "Map_KingOfProgress": [
+    "Ortasında büyük, elmas biçimli, soluk pembe bir zemin parçası olan, tozlu turuncu bir ova.",
+    "Parça ince pembe ve krem çizgilerle şeritlidir.",
+    "Çevresinde küçük kahverengi taşlar ve soluk çakıllar yatar.",
+    "İki üst köşede, sol altta ve alt boyunca kahverengi çuval ve sandık yığınları durur.",
+    "Sol üstte ve sağda, büyük kahverengi metal somunlara benzeyen yığınlar vardır.",
+    "Sağ üstte yuvarlak bir kaya yığınına benzeyen bir şey yatar: küçük turuncu ten rengi taşlarla çevrili büyük, soluk gri bir taş.",
+    "Pençeli, bükülmüş makine kolları sol üstte, o yığının yanında ve sol kenarda içeri uzanır.",
+    "Sol altta, şeritli bir platformun üzerinde, bütün bir koyu kazı makinesi durur.",
+    "Işık sıcak ve puslu turuncudur."
+  ],
+  "Map_KingOfTime": [
+    "İnce bir ızgara halinde soluk mor karolardan yapılmış, ortası açık, yükseltilmiş bir zemin.",
+    "Yakın kenarı sol altta uzanır; orada koyu ızgara karelerinden bir duvar siyaha doğru iner.",
+    "Uzak kenarı sağ üst boyunca uzanır ve ötesinde belli belirsiz bulutlu koyu mor bir gökyüzü yer alır.",
+    "Açık ortanın çevresinde, her biri beyazla çevrilmiş ve küçük parıltılarla noktalanmış büyük mor bloklar durur.",
+    "Birkaçı üst boyunca, biri sağda, birkaçı solda ve ikisi ön kenara yakın durur.",
+    "Sol kenarda ve ön boyunca, uzun, dar, tepeleri sivri koyu mor kutular eğik durur.",
+    "Her birinin ön yüzünde parlayan beyaz bir panel ve çevresinde pembe bir ışıltı vardır.",
+    "Işık loş ve mordur, en parlak yer ortadadır."
+  ],
+  "Map_MultiplayerEnd": [
+    "Siyah bir boşluğun üzerinde yükselen, düz, pürüzsüz, soluk gri taştan bir zemin.",
+    "Sol üst boyunca uzun bir basamak, yanı gri tuğlalarla kaplı daha yüksek bir seviyeye çıkar.",
+    "Sağ üst boyunca, uzak kenarın uzunluğunca alçak, yükseltilmiş bir kenarlık uzanır; ötesi siyahtır.",
+    "Yakın kenar sol altta uzanır; orada zemin, siyahın üzerinde koyu bir bantla biter.",
+    "Kenarlara yakın yerlerde, ince kare karolar zeminden yukarı çıkıntı yapar, bazılarında küçük çatlaklar vardır; zemine kare çukurlar oyulmuştur ve çoğu yan yanadır.",
+    "Açık orta kısım çıplak ve pürüzsüzdür.",
+    "Işık soluk ve soğuktur; ortada en parlaktır ve kenarlara doğru koyu griye solar."
+  ]
+}

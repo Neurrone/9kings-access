@@ -1,0 +1,671 @@
+{
+  "Challenge_AgainstTheVoid": [
+    "Açık turuncu kumun üzerinde karşılıklı duran iki ordu; yukarıdan eğik bir açıyla görülür.",
+    "Sol üstte, basamaklı, piramit biçimli çatısı, ortasında beyaz bir korkuluğu ve her köşesinde yuvarlak bir kulesi olan koyu kahverengi bir saray durur.",
+    "Çevresinde, gevşek sıralar halinde yaklaşık yetmiş küçük bej asker bulunur; çoğu siyah kalkan tutar.",
+    "Sağ altta, yüzden çok küçük petrol yeşili yaratık, eğik sıralar halinde birbirine sokulur.",
+    "Sol üst köşeyi açık pembe çizgili bir döşeme şeridi keser, sağ üstte ise kısa, yuvarlak kahverengi boruların oluşturduğu bir yığın yatar.",
+    "Işık sıcak ve turuncudur."
+  ],
+  "Challenge_Arboretum": [
+    "Mavimsi gri kaldırım taşlı zeminde, ince beyaz çizgilerle çevrilmiş, eşkenar dörtgen biçimli arsalardan oluşan büyük bir ızgara; yukarıdan eğik bir açıyla görülür.",
+    "Hemen her arsada, toplam yaklaşık on sekiz tanesinde, gövdesi bükülmüş koyu yeşil, yapraksız bir ağaç büyür.",
+    "Birkaçının yanında beyazımsı yeşil çizgiler parlar.",
+    "Ortadaki arsada, yuvarlak başı parlayan yeşil loblardan oluşan ve altında dolaşık kökleri olan koyu yeşil bir yaratık oturur.",
+    "Üst kenar boyunca koyu petrol yeşili çimenler, mavimsi gri kalın ağaç gövdelerine doğru yükselir; birinin üzerinde küçük beyaz kafatasları var.",
+    "Alt köşeleri yapraklı yeşil çalılar doldurur.",
+    "Işık loş ve serindir."
+  ],
+  "Challenge_Battlecamp": [
+    "Açık mavi buzun üzerinde, beyaz ve koyu yeşil çizgilerle çevrilmiş eşkenar dörtgen arsalar ızgarasında bir askeri kamp; yukarıdan eğik bir açıyla görülür.",
+    "Sivri, dört kenarlı çatılı on altı mavi çadır ikişer ikişer dizilmiştir: ızgaranın solunda sekiz, sağında sekiz.",
+    "Çatıları açık mavi kenarlı koyu mavidir.",
+    "Açık ortada, yaklaşık yedi küçük mavi atlı gevşek bir grup halinde durur.",
+    "Buzun üzerine beyaz kar tanecikleri serpilmiştir.",
+    "Üst kenardan, kıvrımlı izler taşıyan koyu mavimsi yeşil bir kaya içeri doğru uzanır.",
+    "Işık soğuk ve soluktur."
+  ],
+  "Challenge_BeaconValley": [
+    "Altın sarısı kumun üzerinde, koyu petrol yeşili çizgilerle çevrilmiş, artı biçiminde bir eşkenar dörtgen arsa grubu; yukarıdan eğik bir açıyla görülür.",
+    "Ortada, altın süslemeli ve kemerli altın kapılı alçak, koyu kahverengi bir bina durur.",
+    "Çevresinde altı koyu kahverengi kule vardır: üstte iki, altta iki, en solda bir ve en sağda bir.",
+    "Her birinin blok biçimli bir tabanı ve iki uzun sivri kulesi vardır; ikisinin arasında parlayan sarı bir ışık durur.",
+    "Üstü kemerli ve yosun yeşilli alçak taş duvarlar üst köşeler boyunca uzanır.",
+    "Sol üstte yosunlu bir kaya yatar, altta ise yarı gömülmüş yosunlu bir tümsek durur.",
+    "Işık sıcak ve altın rengidir."
+  ],
+  "Challenge_Blitz": [
+    "Çok koyu mor, alta doğru neredeyse siyah bir ekran; arkasında bir krallığın soluk ana hatları var.",
+    "Sağ üstte beyaz dijital rakamlar 00:09:00 yazar.",
+    "Karanlığın ardında krallık yalnızca soluk koyu kırmızı ana hatlar olarak görünür.",
+    "Her iki yanda, basamak çubuklu uzun bir ahşap kule durur.",
+    "Ortada, düz bir levhanın üzerinde büyük, U biçimli bir çerçeve durur; yanında yukarı ve sağa bakan iki küçük ok var.",
+    "Alt yarıyı bir arsa ızgarasının ince çapraz çizgileri keser.",
+    "Üst kenar boyunca koyu kırmızı bir şerit uzanır.",
+    "Hava karanlık ve sessizdir."
+  ],
+  "Challenge_BloodMoney": [
+    "Altın sarısı açık kumun üzerinde iki büyük ordu; yukarıdan eğik bir açıyla görülür, görünürde arsa yoktur.",
+    "Sol üstte, eşkenar dörtgen biçimli bir blok halinde sıkışmış yaklaşık iki yüz küçük bej asker durur.",
+    "Sağ tarafı, küçük boynuzlu koyu kırmızı figürlerden oluşan daha büyük ve daha sıkı bir blok doldurur; önünde ince bir siyah figür sırası uzanır.",
+    "İki ordunun arasında yosunlu yeşil bir kaya yatar.",
+    "Sol altta, üst üste yığılmış kahverengi kayalardan iki sütun yükselir.",
+    "Sağ üst köşeyi, üstü kemerli ve yosun yeşilli bir taş duvar keser.",
+    "Işık sıcak ve altın rengidir."
+  ],
+  "Challenge_BloodRevolt": [
+    "Kırmızımsı kahverengi zeminde, geniş ve koyu bir kalabalığa bakan bir ordu; yukarıdan eğik bir açıyla görülür.",
+    "Sol üstte, kenarları kırmızı yaklaşık yüz küçük siyah figür eğik sıralar halinde durur; aralarında altı daha büyük koyu kırmızı kanatlı yaratık var.",
+    "Sağ tarafı, yüzlerce siyah ve koyu gri figürden oluşan yoğun bir kalabalık doldurur.",
+    "Önünde, yanına doğru altın kenarlı siyah bir silah tutan büyük gri bir figür durur.",
+    "Gövdesi parlak kırmızı çizgili koyu, bükülmüş, yapraksız ağaçlar sol üstte ve altta durur.",
+    "Sağ üstte kırık, koyu kırmızı bir levha yatar.",
+    "Işık sıcak ve kırmızıdır."
+  ],
+  "Challenge_BloodTotalWar": [
+    "Kırmızımsı kahverengi zeminde iki ordu; yukarıdan eğik bir açıyla görülür.",
+    "Sol üstte, kenarları kırmızı yaklaşık yüz küçük siyah figür eğik sıralar halinde durur; aralarında altı daha büyük koyu kırmızı kanatlı yaratık var.",
+    "Sağ tarafta ve altta, uzun eğik renk şeritlerinden oluşan dev bir ordu uzanır.",
+    "Sağ üstten sol alta doğru şeritler sırasıyla gri, koyu kırmızı, altın sarısı, yeşil, petrol yeşili, mavi, koyu mavi ve mordur; her biri yüzlerce küçük figür barındırır.",
+    "Gövdesi parlak kırmızı çizgili koyu, bükülmüş, yapraksız ağaçlar sol üstte ve altta durur.",
+    "Işık sıcak ve kırmızıdır."
+  ],
+  "Challenge_Boarnanza": [
+    "Mavimsi gri kaldırım taşlı zeminde, ince beyaz çizgilerle çevrilmiş küçük bir eşkenar dörtgen arsa ızgarası; yukarıdan eğik bir açıyla görülür.",
+    "En soldaki arsada, yuvarlak başı parlayan yeşil loblardan oluşan ve altında dolaşık kökleri olan koyu yeşil bir yaratık oturur.",
+    "Yanındaki arsayı sık sıralar halinde dizilmiş koyu yeşil yapraklı bitkiler kaplar.",
+    "Üç arsa, yosunlu kaya parçalarıyla çevrili yükseltilmiş çimen parçalarıdır; birinde küçük sarı çiçekler var.",
+    "Diğer arsalar boştur.",
+    "Üst kenar boyunca koyu petrol yeşili çimenler, küçük beyaz kafatasları işlenmiş kalın mavimsi gri ağaç gövdelerine doğru yükselir; alt köşelerde yapraklı çalılar durur.",
+    "Işık loş ve serindir."
+  ],
+  "Challenge_Bombermen": [
+    "Somon kırmızısı kaldırım taşlı zeminde, beyaz ve koyu yeşil çizgilerle çevrilmiş küçük bir eşkenar dörtgen arsa ızgarası; yukarıdan eğik bir açıyla görülür.",
+    "Soldaki arsada, köşeleri yukarı kıvrılan, üst üste üç çatılı, parlak kırmızı çizgili koyu kırmızı bir pagoda durur.",
+    "Sağında ve altında bulunan diğer üç arsayı, kısa yan dikenleri olan, tabanları koyu kırmızı, uzun ince siyah kazıkların sık sıraları doldurur.",
+    "Izgaranın geri kalanı boştur.",
+    "Izgaranın üstünde ve altında, gövdesi parlak kırmızı çizgili, bükülmüş, yapraksız ağaçlar durur.",
+    "Işık sıcak ve kırmızıdır."
+  ],
+  "Challenge_BreakEven": [
+    "Altın sarısı kumun üzerinde, koyu petrol yeşili çizgilerle çevrilmiş eşkenar dörtgen arsalar ızgarası; yukarıdan eğik bir açıyla görülür.",
+    "Solda, altın süslemeli ve kemerli altın kapılı koyu kahverengi bir bina durur.",
+    "Yeşil ve mavi sandıklardan yapılmış, kapakları sarı yedi alçak bina diğer arsalarda durur; her birinin tepesinde, koyu kenarlı beyaz bir huniye benzeyen bir şey var.",
+    "Yaklaşık altı arsa daha, arsa başına elli kadar küçük bej askerden oluşan yoğun kalabalıklarla doludur.",
+    "Üstü kemerli ve yosun yeşilli taş duvarlar üst köşeler boyunca uzanır.",
+    "Altta, yarı gömülmüş yosunlu bir tümsek durur.",
+    "Işık sıcak ve altın rengidir."
+  ],
+  "Challenge_BrokeAsHell": [
+    "Koyu yeşil bir çam ormanında, ince beyaz çizgilerle çevrilmiş eşkenar dörtgen arsalar ızgarası üzerinde küçük bir krallık; yukarıdan eğik bir açıyla görülür.",
+    "Izgaranın sol köşesinde, koyu mavimsi gri çatılı, küçük bayraklı ve kırmızı kapılı gri taştan bir şato durur.",
+    "Sağındaki arsalarda, siperli ve köşelerinde sarı alevler olan iki küçük turuncu kale durur.",
+    "Izgaranın geri kalanı boş çimendir.",
+    "Koyu yeşil çamlar her yanı sarar, en sık altta durur.",
+    "Sol üst kenar boyunca gri bir taş duvar uzanır; yanında parlayan iki küçük petrol yeşili kristal var.",
+    "Işık serin ve yeşilimsidir."
+  ],
+  "Challenge_Caravan": [
+    "Açık mavi buzun üzerinde, beyaz ve koyu yeşil çizgilerle çevrilmiş yedi eşkenar dörtgen arsa ızgarasında mavi birlikler; yukarıdan eğik bir açıyla görülür.",
+    "Üstteki ve alttaki arsaların her birinde eğik üç sıra mavi dört ayaklı hayvan vardır.",
+    "Soldaki ve sol alttaki arsaların her birinde yirmi kadar küçük mavi figürden oluşan bir kalabalık durur.",
+    "Sağdaki ve sağ alttaki arsalarda uzun mızraklı, uzun ince mavi figürlerin sıraları var.",
+    "Ortadaki arsada, yaklaşık yedi mavi atlı gevşek bir grup halinde durur.",
+    "Solda koyu gri-yeşil kayalar içeri doğru uzanır, sahnenin üzerinden kar taneleri savrulur.",
+    "Işık soğuk ve soluktur."
+  ],
+  "Challenge_Chasm": [
+    "Açık gri, taşlı zeminde eşkenar dörtgen arsalar ızgarası; çoğu derin çukurlara gömülmüştür; yukarıdan eğik bir açıyla görülür.",
+    "Yedi arsa, koyu kahverengi duvarları aşağıya doğru bir noktaya eğimlenen kare deliklerdir.",
+    "Sağda iki arsa sağlam zeminde kalmıştır; beyaz ve koyu yeşil çizgilerle çevrilidir.",
+    "Birincisinde, beyaz siperli, yanında soluk sarı duman bulutları olan küçük koyu kırmızı bir taş bina durur.",
+    "İkincisi kısmen kenardan kesilmiştir; açık renkli yuvarlak bir taşın üzerinde ahşap bir mancınığa benzeyen bir şey taşır.",
+    "Üstte ve altta, kahverengi çatlak kraterlerde koyu yuvarlak taşlar durur.",
+    "Işık düz ve griye çalar."
+  ],
+  "Challenge_CoinAge": [
+    "İnce eşkenar dörtgen desenli lavanta rengi döşeli bir zeminde iki ordu; yukarıdan eğik bir açıyla görülür.",
+    "Sol üstte, eşkenar dörtgen biçimli bir blok halinde yaklaşık yüz küçük mor figür durur: sivri şapkalı uzun macenta olanlar ile kısa, yuvarlak koyu olanlar karışıktır.",
+    "Sağ altta, bir başka blokta sıkışık duran yaklaşık yüz elli küçük altın kahverengi figür var.",
+    "Beyaz kenarlı ve ince camgöbeği çizgilerle işaretli büyük, parlayan macenta küpler, sağ üstte ve sol altta zeminin hemen üzerinde asılı durur.",
+    "Sağ üst köşe karanlığa karışır.",
+    "Işık serin ve morumsudur."
+  ],
+  "Challenge_Colorfoe": [
+    "Düz, benekli koyu yeşil bir arka plan; alt yarısında küçük, yuvarlak bir portre var.",
+    "Portre, turuncu, yeşil, koyu mavi ve koyu kırmızı renklerle çizilmiş, taçlı bir yaratığın, büyük ihtimalle bir kurbağanın başını tutan mor bir dairedir.",
+    "Başında üç sivri uçlu soluk sarı bir taç durur.",
+    "Tacın altında, her biri yeşil merkezli turuncu bir halka olan iki büyük yuvarlak göz ya da gözlük çıkıntı yapar.",
+    "Bunların altında, soluk yeşil bir yanağın yanında kıvrık turuncu bir ağız sırıtır; daha aşağıda soluk yeşil ve petrol yeşili yapraklardan bir yaka var.",
+    "Dairenin sol üstünde küçük, soluk sarı bir kıvılcım parlar; sağ altının dışında soluk petrol yeşili bir üçgen yatar."
+  ],
+  "Challenge_Crossroads": [
+    "Somon kırmızısı kaldırım taşlı zeminde eşkenar dörtgen arsalardan oluşan büyük bir ızgara; çoğu derin siyah çukurlara gömülmüştür; yukarıdan eğik bir açıyla görülür.",
+    "Sağlam arsalardan iki hat ortada X biçiminde kesişir: biri sol üstten sağ alta, öbürü sağ üstten sol alta uzanır.",
+    "Buluştukları yerde, beyaz ve koyu yeşil çizgilerle çevrili bir arsada, köşeleri yukarı kıvrılan üst üste çatılı küçük koyu kırmızı bir pagoda durur.",
+    "Diğer her arsa, koyu eğimli duvarlı kare bir delik.",
+    "Gövdesi parlak kırmızı çizgili, bükülmüş ağaçlar ızgaranın altında ve köşelerde durur.",
+    "Işık sıcak ve kırmızıdır."
+  ],
+  "Challenge_Deforestation": [
+    "Altın sarısı kumun üzerinde duran, sık yeşil ormanla kaplı arsalardan oluşan büyük bir eşkenar dörtgen; yukarıdan eğik bir açıyla görülür.",
+    "Ortada, küçük bir çıplak kum parçasında altın süslemeli ve kemerli altın kapılı koyu kahverengi bir bina durur; her ön köşesinde kısa, çizgili altın bir direk var.",
+    "Çevresini, minik sarı kıvılcımlarla dolu küçük çimenli açıklıkları saran sık ağaç tepeleri kuşatır.",
+    "Binanın yakınındaki dört açıklıkta, parlayan açık camgöbeği kristallerin küçük yığınları durur.",
+    "Üstü kemerli ve yosun yeşilli taş duvarlar üst köşeler boyunca uzanır; sol üstte yosunlu bir kaya yatar.",
+    "Işık sıcak ve altın rengidir."
+  ],
+  "Challenge_Elftopia": [
+    "Mavimsi gri kaldırım taşlı zeminde, ince beyaz çizgilerle çevrilmiş eşkenar dörtgen arsalar ızgarası; yukarıdan eğik bir açıyla görülür.",
+    "Alt ortadaki üç arsada küçük yeşil okçular durur; her biri yayını yanında tutar.",
+    "Sol alt arsada yedi kadar, ortadakinde on iki kadar, sağdakinde sekiz kadar okçu var.",
+    "Bunların üstündeki arsalar boştur.",
+    "Üst kenar boyunca yumuşak petrol yeşili yapraklı bitki sıraları büyür; sağ üst köşede kenardan kesilmiş, daha koyu petrol yeşili yapraklardan bir küme var.",
+    "Zeminin geri kalanı, mavi ve petrol yeşili açık kaldırım taşlarıdır.",
+    "Işık serin ve sakindir."
+  ],
+  "Challenge_Farmlands": [
+    "Bir çam ormanında, beyaz çizgilerle çevrilmiş eşkenar dörtgen arsalar ızgarası üzerinde bir tarım krallığı; yukarıdan eğik bir açıyla görülür.",
+    "Sol köşede, bayraklı ve kulelerinin tepeleri açık mavi olan küçük gri taştan bir şato durur.",
+    "Beş arsa çiftliktir ve haç biçiminde dizilmiştir: biri üstte, üçü ortada boydan boya ve biri altta.",
+    "Her biri koyu grimsi mavi bir tarladır; sıra sıra yeşil ekini, köşelerinde açık mavi çatılı kısa koyu kuleleri ve arkada koyu bir ahırı vardır.",
+    "Koyu yeşil çamlar her yanda durur.",
+    "Işık serin ve yeşilimsidir."
+  ],
+  "Challenge_FeebleArmy": [
+    "Açık leylak rengi taş döşemeli bir parça üzerinde eşkenar dörtgen arsalar ızgarası; çevresi mor çimen; yukarıdan eğik bir açıyla görülür.",
+    "Ortada, tepelerinde koyu soğan biçimli kubbeler bulunan üç kuleli küçük koyu mor bir şato durur.",
+    "Köşelerindeki dört arsada, her birinde yirmi beş kadar küçük koyu mavi figürden oluşan kalabalıklar durur.",
+    "Diğer arsalar boştur; döşemenin kenarları çatlak ve kırıktır.",
+    "Üst köşelerde pembe çiçekli mavi yaprak kümeleri büyür; çimenin üzerine petrol yeşili ve kırmızı küçük kıvrık filizler serpilmiştir.",
+    "Işık yumuşak ve morumsudur."
+  ],
+  "Challenge_Fugitive": [
+    "Altın sarısı kumun yakından görünüşü; sol üstte uzun bir taş duvar ve iki oyun sayacı var.",
+    "Sol üstte, küçük turuncu eşkenar dörtgen biçimli bir mücevher, beyaz 930 sayısının yanında durur.",
+    "Altında, üzerinde dolar işareti olan yuvarlak bir petrol yeşili madeni para ve 9x yazan küçük siyah bir etiket var.",
+    "Alt yarı boyunca, koyu kemerli açıklıkları ve üstünde yosunlu bir yürüme yolu olan bir taş duvar, sol alttan sağ kenara doğru yükselerek uzanır.",
+    "Sağ altta, duvarın altında, yeşil çizgili kahverengi bir el kumun içinden yukarı doğru uzanır.",
+    "Işık sıcak ve alacakaranlıktır."
+  ],
+  "Challenge_Furnaces": [
+    "Koyu kırmızı ahşap kazıklardan yapılmış eşkenar dörtgen biçimli bir çitin içinde, bir çam ormanında kalabalık bir krallık; yukarıdan eğik bir açıyla görülür.",
+    "Dokuz arsanın ortasına yakın bir yerde, bayraklı küçük gri taştan bir şato durur.",
+    "Çevresinde şunlar durur: ön yüzünde birer beyaz kafatası olan iki bodur koyu petrol yeşili bina, parlayan mavi pencereli uzun bir koyu mavi kule, sivri çatılı iki koyu mavi kulübe ve kemerli koyu bir bina.",
+    "Sağda ve altta, her biri bir kütük yığınının ve açık renkli ahşap kazıkların yanında olan iki küçük koyu kırmızı kulübe durur.",
+    "Çamlar çitin içinde de dışında da durur.",
+    "Işık serin ve yeşilimsidir."
+  ],
+  "Challenge_Futurists": [
+    "Turuncu çölde, açık pembe çizgili tahtalardan yapılmış geniş bir platform üzerinde küçük bir krallık; yukarıdan eğik bir açıyla görülür.",
+    "Platformu koyu petrol yeşili çizgilerle çevrilmiş dokuz eşkenar dörtgen arsadan oluşan bir ızgara kaplar.",
+    "Ortadaki arsada, sivri tepeli, her iki yanında kısa yuvarlak bir kulesi olan ve ön yüzünde parlayan krem rengi çizgiler bulunan yuvarlak koyu kahverengi bir bina durur.",
+    "Üstteki, alttaki, soldaki ve sağdaki arsaların her birinde kapakları sarı iki yeşil sandık ve yanlarında koyu kenarlı beyaz bir huniye benzeyen bir şey var.",
+    "Köşe arsaları boştur.",
+    "Kumun üzerine kahverengi kayalar dağılmıştır.",
+    "Işık sıcak ve turuncudur."
+  ],
+  "Challenge_Gigantafield": [
+    "Açık leylak rengi taş döşemeli bir zeminde dokuz eşkenar dörtgen arsadan oluşan bir ızgara; çevresi mor çimen; yukarıdan eğik bir açıyla görülür.",
+    "Solda, tepelerinde koyu soğan biçimli kubbeler bulunan ince kuleli küçük koyu mor bir şato durur.",
+    "Yanında yaklaşık elli küçük koyu mavi figür kalabalıklaşır.",
+    "Ortadaki arsada, parlak ve koyu kırmızı damalı, arsanın kenarlarının ötesine taşan geniş bir kırmızı tümsek durur; tabanının çevresinde siyah açıklıklar ve koyu kırmızı kaburgalar var.",
+    "Sağında, koyu mor bir altlık yuvarlak koyu mavi bir küreyi taşır.",
+    "Yukarıda çimenin içinde pembe çiçekli mavi yaprak kümeleri büyür.",
+    "Işık yumuşak ve morumsudur."
+  ],
+  "Challenge_Goats": [
+    "Altın sarısı kumun üzerinde, ince koyu petrol yeşili çizgilerle çevrilmiş dokuz eşkenar dörtgen arsadan oluşan bir ızgara; yukarıdan eğik bir açıyla görülür.",
+    "Soldaki arsada, altın süslemeli ve kemerli altın kapılı koyu kahverengi bir bina durur.",
+    "Sağ üstteki, sol alttaki ve sağ alttaki diğer üç arsanın her birinde sıralar halinde duran on iki kadar küçük kırmızı dört ayaklı hayvan var.",
+    "Izgaranın geri kalanı boş kumdur.",
+    "Kumun her yanında dalgalı turuncu çizgiler var.",
+    "Sol üstte yosunlu kahverengi bir kaya yatar; sol üst kenarda koyu kahverengi bir yapının köşesi görünür.",
+    "Işık sıcak ve altın rengidir."
+  ],
+  "Challenge_GreatLibrary": [
+    "Açık leylak rengi taş döşemeli bir zeminde dokuz eşkenar dörtgen arsadan oluşan bir ızgara; çevresi mor çimen; yukarıdan eğik bir açıyla görülür.",
+    "Soldaki arsada, tepelerinde koyu soğan biçimli kubbeler bulunan üç kuleli küçük koyu mor bir şato durur.",
+    "Diğer üç arsada, pembe zeminler üzerinde uzun koyu kırmızı ahşap kitaplıklar var.",
+    "Sağ üstte, iki raf duvarı desenli pembe bir halının çevresinde köşe yapar.",
+    "Sol altta iki raf L biçimi oluşturur; sağ altta ise dört kısa raf halka halinde durur.",
+    "Yukarıda çimenin içinde kıvrık petrol yeşili ve kırmızı filizler ile büyük petrol yeşili kristaller var.",
+    "Işık yumuşak ve morumsudur."
+  ],
+  "Challenge_GreedRevolt": [
+    "Altın sarısı kumun üzerinde karşılıklı duran iki ordu; yukarıdan eğik bir açıyla görülür.",
+    "Solda, sıkı sıralar halinde birkaç yüz küçük kahverengi askerden oluşan bir blok durur.",
+    "Sağda, kafası kel ve göğsü çıplak, kolları iki yana açık büyük gri bir dev siyah bir havuzdan yükselir.",
+    "Altında sıralar halinde yaklaşık iki yüz küçük koyu gri asker kalabalıklaşır.",
+    "Ordular arasında yosunlu kahverengi bir kaya yatar.",
+    "Kumun üzerinde dalgalı turuncu çizgiler var, sağ üstte kemerli açıklığı olan bej bir duvarın bir parçası durur, sol altta ise kahverengi bir el yukarı doğru uzanır.",
+    "Işık sıcak ve altın rengidir."
+  ],
+  "Challenge_GreedTotalWar": [
+    "Altın sarısı kumun üzerinde karşılıklı duran iki ordu; yukarıdan eğik bir açıyla görülür.",
+    "Sol üstte, sıkı sıralar halinde birkaç yüz küçük kahverengi askerden oluşan bir blok durur.",
+    "Sağ altta, her biri tek renk olan uzun çapraz asker, atlı ve canavar şeritlerinden oluşan çok daha büyük bir ordu uzanır.",
+    "Sağ üstten sol alta doğru şeritler sırasıyla gri, koyu kırmızı, kahverengi, sarı, yeşil, petrol yeşili, mavi, koyu mavi, mor ve macentadır.",
+    "Ordular arasında yosunlu kahverengi bir kaya yatar.",
+    "Kumun üzerinde dalgalı turuncu çizgiler var; sağ üstte bej bir duvarın bir parçası durur.",
+    "Işık sıcak ve altın rengidir."
+  ],
+  "Challenge_HuntingGame": [
+    "Yeşil bir orman açıklığında, ince beyaz çizgilerle işaretlenmiş eşkenar dörtgen arsa ızgarası üzerinde küçük bir krallık; yukarıdan eğik bir açıyla görülür.",
+    "Solda bir arsada, parlayan mavi pencereli ve tepesinde ince bir direk bulunan küçük grimsi mavi bir taş şato durur.",
+    "Yaklaşık sekiz arsayı yeşil çalılardan yükseltilmiş tarhlar kaplar.",
+    "Sağdaki ikisinde sarı çiçekler var; sol alttakinin ortasında camgöbeği bir parıltı var.",
+    "Geri kalanlar çıplak çimendir.",
+    "Izgaranın çevresinde koyu yeşil çamlar durur; üst kenar boyunca gri bir taş duvar uzanır.",
+    "Işık serin ve yeşilimsidir."
+  ],
+  "Challenge_Imperium": [
+    "Kırmızımsı kahverengi toprak üzerinde büyük bir krallık; yukarıdan eğik bir açıyla görülür; yaklaşık yirmi dört arsadan oluşan eşkenar dörtgen ızgara her iki yana taşar.",
+    "Her arsa, sıkı sıralar halinde dizilmiş, kırmızı işaretli küçük siyah askerlerle doludur.",
+    "Üstteki ve alttaki arsalarda, tepeleri dikenli daha uzun koyu kırmızı figürler var.",
+    "Ortadaki arsada, iki katlı kıvrık çatılı koyu kırmızı bir kule durur.",
+    "Parlak kırmızı çizgili koyu, bükülmüş ağaçlar üstte ve alt köşelerde durur.",
+    "Sağ üstte yerden kıvrık kırmızı dikenler yükselir.",
+    "Işık loş ve kırmızıdır."
+  ],
+  "Challenge_Incantation": [
+    "Açık leylak rengi taşla döşeli eşkenar dörtgen arsalar ızgarasında küçük bir krallık; çevresi mor-mavi çimen; yukarıdan eğik bir açıyla görülür.",
+    "Sol üstte, iki kırmızımsı kahverengi ahşap köşe duvarının arasında, sivri kuleli koyu mor bir şato durur.",
+    "Sağında bir arsada kırk kadar mavi mızraklı, ön arsada ise yirmi kadar daha var.",
+    "Alt kenar boyunca, kenarlardan kesilmiş dört kartlık bir sıra uzanır.",
+    "Mavi olanda, açık renkli bir hilal ay ile birlikte Fros yazar; kırmızı olanda, kırmızı bir yüz ile birlikte Carna yazar.",
+    "Kahverengi olanda, halkalı bir göz ile birlikte Precis yazar; mor olanda ise beyaz bir figürün bir parçası görünür."
+  ],
+  "Challenge_Infertility": [
+    "Turuncu bir çölde, çizgili pembemsi kahverengi bir zemin parçası üzerinde eşkenar dörtgen arsa ızgarasıyla küçük bir krallık; yukarıdan eğik bir açıyla görülür.",
+    "Ortadaki arsada, parlayan krem rengi tepesi ve her iki yanında küçük tankları olan yuvarlak koyu kahverengi bir bina durur.",
+    "Izgaranın kenarındaki yaklaşık on arsanın her birinde, ince üç siyah bacak üzerinde yuvarlak turuncu bir kapsül var.",
+    "Aradaki arsalar boştur.",
+    "Kumun üzerine kahverengi kayalar serpilmiştir; sağ üstte bir kaya yığını var.",
+    "Işık sıcak ve puslu."
+  ],
+  "Challenge_Landfill": [
+    "Turuncu bir çölde, çizgili pembemsi kahverengi bir zemin parçası üzerinde eşkenar dörtgen arsa ızgarasıyla küçük bir krallık; yukarıdan eğik bir açıyla görülür.",
+    "Ortanın solunda, iki katlı ve krem rengi süslemeli uzun koyu kahverengi bir bina durur.",
+    "Tepesinde koyu kapaklı, içinde kahverengi parçalar olan bir cam kavanoz durur.",
+    "Çevresindeki arsalarda böyle yedi kavanoz daha var, üçü sol kenardan kesilmiştir; her biri kıvrık kulplu koyu bir tabanın üzerindedir.",
+    "Kumun üzerine kahverengi kayalar serpilmiştir; sağ üstte bir kaya yığını var.",
+    "Işık sıcak ve puslu."
+  ],
+  "Challenge_LastStand": [
+    "Eşkenar dörtgen desenli mor bir zemin; yukarıdan eğik bir açıyla görülür; sol yan boyunca bir sütun halinde yuvarlak renkli rozetler dizilir.",
+    "Her rozetin üzerinde 2x yazan siyah bir etiket var.",
+    "Yukarıdan aşağıya sırasıyla mor, kıvrımlı altın sarısı, açık renkli kafatasılı kırmızı, sıra sıra minik figürlü yeşil, açık renkli kuleli koyu gri, açık mavi ve turuncudur.",
+    "Arkalarında, parlayan pembe ve petrol yeşili çizgilerle çevrili koyu mor bir kutu durur.",
+    "Zeminde iki dar koyu mor taş durur; her birinin yüzünde pembe kenarlı bir çukur var.",
+    "Sol altta koyu bir duvar aşağı doğru iner; ışık loş ve morumsudur."
+  ],
+  "Challenge_Minefield": [
+    "Düz gri zeminde küçük bir krallık; yukarıdan eğik bir açıyla görülür; sol üstte eşkenar dörtgen arsa ızgarasının bir kısmı var.",
+    "İki arsanın her birinde kolları açık yirmi kadar küçük siyah asker var.",
+    "Diğer arsalar çıplaktır.",
+    "Merkezleri koyu, yaklaşık yetmiş küçük beyaz disk, büyük ihtimalle mayınlar, geniş bir iz halinde sol alttan sağ kenara doğru uzanır; ortada sık, uçlarda dağınıktır.",
+    "Sol altta, içinde koyu bir kaya bulunan yanık bir krater yatar; sağ üstte ve altta birkaç koyu kaya durur.",
+    "Işık düz ve griye çalar."
+  ],
+  "Challenge_Mycotocracy": [
+    "Açık mavimsi yeşil yosunlu zeminde, ince beyaz çizgilerle işaretlenmiş eşkenar dörtgen arsa ızgarasıyla küçük bir krallık; yukarıdan eğik bir açıyla görülür.",
+    "Ortadaki arsada, parlak yeşil loblu bir başı ve koyu kıvrık kökleri olan koyu yeşil bir yaratık durur.",
+    "Üstteki ve alttaki arsaların her birinde üç büyük yeşil mantar var.",
+    "Ortanın çevresindeki dört arsanın her birinde bir orta boy ve üç minik mantar var.",
+    "En solda ve en sağda, kenarlardan kesilmiş büyük yeşil mantarlar durur.",
+    "Üst kenar boyunca koyu yeşil çimen ve açık renkli yüzleri olan bir ağaç gövdesi uzanır; ışık serin ve mavimsi yeşildir."
+  ],
+  "Challenge_NatureRevolt": [
+    "Açık mavimsi yeşil yosunlu zeminde karşılıklı duran iki ordu; yukarıdan eğik bir açıyla görülür.",
+    "Sol üstte, çapraz sıralar halinde birkaç yüz kişilik yeşil bir ordu durur; arkada uzun ince figürler, önde dört ayaklı canavarlar var.",
+    "Sağda, uzun çapraz sıralar halinde canavar ve askerlerden oluşan koyu gri bir ordu durur.",
+    "Önünde, geniş, topak topak bir tepesi ve kalın bacakları olan büyük koyu gri bir dev yürür.",
+    "Gövdelerinde açık renkli yüzler olan ağaçlar, yaklaşık yirmi küçük soluk mantarın üstünde, yukarıda durur; alt kısımda yeşil tepeli ağaçlar durur.",
+    "Işık serin ve mavimsi yeşildir."
+  ],
+  "Challenge_NatureTotalWar": [
+    "Açık mavimsi yeşil yosunlu zeminde karşılıklı duran iki ordu; yukarıdan eğik bir açıyla görülür.",
+    "Sol üstte, çapraz sıralar halinde birkaç yüz kişilik yeşil bir ordu durur; arkada uzun ince figürler, önde dört ayaklı canavarlar var.",
+    "Sağ altta, her biri tek renk olan uzun çapraz şeritlerden oluşan çok daha büyük bir ordu uzanır.",
+    "Sağ üstten sol alta doğru şeritler sırasıyla gri, koyu kırmızı, kahverengi, sarı, yeşil, petrol yeşili, mavi, koyu mavi, mor ve macentadır.",
+    "Gövdelerinde açık renkli yüzler olan ağaçlar, yaklaşık yirmi küçük soluk mantarın üstünde, yukarıda durur.",
+    "Işık serin ve mavimsi yeşildir."
+  ],
+  "Challenge_Necropolis": [
+    "Kırmızımsı kahverengi toprak üzerinde bir mezarlık krallığı; yukarıdan eğik bir açıyla görülür; ince koyu ahşap çitlerle çevrili yaklaşık on iki arsadan oluşan eşkenar dörtgen ızgara var.",
+    "Sol köşede, iki katlı kıvrık çatılı ve tepesinde bayrak olan koyu kırmızı bir kule durur.",
+    "Dört arsanın her birinde sıralar halinde altı kadar yuvarlak kırmızı mezar taşı var.",
+    "Aradaki arsalarda kırmızı kumaşa sarılı koyu ahşap haçlar ve küçük kırmızı filizler var.",
+    "Kırmızı çizgili koyu, bükülmüş ağaçlar üstte ve altta durur; üste yakın yerde kıvrık kırmızı dikenler yükselir.",
+    "Işık loş ve kırmızıdır."
+  ],
+  "Challenge_NomadsRevolt": [
+    "Soluk, buzlu bir ovada karşılıklı duran iki ordu; yukarıdan eğik bir açıyla görülür.",
+    "Sol üstte, çapraz sıralar halinde yaklaşık iki yüz küçük askerden oluşan mavi bir ordu durur.",
+    "Üstünde, uzun geniş kanatlı ve tırtıklı kuyruklu büyük mavi bir ejderha uçar.",
+    "Sağda, uzun çapraz sıralar halinde koyu bir ordu durur.",
+    "Önünde, iki ayak üzerinde duran, sırtı boyunca dikenleri ve ağır bir kuyruğu olan büyük gri-siyah bir canavar durur.",
+    "Üst kısma yakın koyu bir kaya yatar.",
+    "Havada küçük beyaz benekler savrulur; ışık soğuk ve soluk mavidir."
+  ],
+  "Challenge_NomadsTotalWar": [
+    "Soluk, buzlu bir ovada karşılıklı duran iki ordu; yukarıdan eğik bir açıyla görülür.",
+    "Sol üstte, çapraz sıralar halinde yaklaşık iki yüz küçük askerden oluşan mavi bir ordu durur.",
+    "Üstünde, uzun geniş kanatlı ve tırtıklı kuyruklu büyük mavi bir ejderha uçar.",
+    "Sağ altta, her biri tek renk olan uzun çapraz şeritlerden oluşan çok daha büyük bir ordu uzanır.",
+    "Sağ üstten sol alta doğru şeritler sırasıyla gri, koyu kırmızı, kahverengi, sarı, yeşil, petrol yeşili, mavi, koyu mavi, mor ve macentadır.",
+    "Havada küçük beyaz benekler savrulur; ışık soğuk ve soluk mavidir."
+  ],
+  "Challenge_Northlands": [
+    "Koyu mor-mavi bir alanda karşılıklı duran iki ordu; yukarıdan eğik bir açıyla görülür.",
+    "Sol üstte, yaklaşık on iki çapraz sıra halinde küçük koyu lacivert askerlerden oluşan bir ordu durur.",
+    "Sağ altta, uzun sıralar halinde parlak mavi askerler ve dört ayaklı canavarlardan oluşan daha büyük bir ordu durur; en sık yer ön taraftır.",
+    "Sol üst köşede açık leylak rengi bir döşeme yatar.",
+    "Sağ üstte parlak mavi kristallerden oluşan uzun bir küme durur; çimenin üzerine kıvrık petrol yeşili bitkiler serpilmiştir.",
+    "Işık loş ve serindir; koyu mavi ve mor tonlardadır."
+  ],
+  "Challenge_NothingRevolt": [
+    "Yeşil bir çayırda karşılıklı duran iki ordu; yukarıdan eğik bir açıyla görülür.",
+    "Sol üstte, çapraz sıralar halinde mavimsi gri bir ordu durur; arkada küçük okçular, önde büyük, blok biçimli kalkan taşıyıcılar var.",
+    "Sağda, kenarı koyu gri askerlerden oluşan yoğun bir kalabalık doldurur.",
+    "Önünde, boynuzlu bir miğferi ve iki beyaz göz yarığı olan, geniş bir kılıç kaldıran büyük siyah bir şövalye durur.",
+    "Üstte ve altta koyu yeşil çamlar durur.",
+    "Işık yumuşak ve yeşilimsidir."
+  ],
+  "Challenge_NothingTotalWar": [
+    "Yeşil bir çayırda karşılıklı duran iki ordu; yukarıdan eğik bir açıyla görülür.",
+    "Sol üstte, çapraz sıralar halinde mavimsi gri bir ordu durur; arkada küçük okçular, önde büyük, blok biçimli kalkan taşıyıcılar var.",
+    "Sağ altta, her biri tek renk olan uzun çapraz şeritlerden oluşan çok daha büyük bir ordu uzanır.",
+    "Sağ üstten sol alta doğru şeritler sırasıyla gri, koyu kırmızı, kahverengi, sarı, yeşil, petrol yeşili, mavi, koyu mavi, mor ve macentadır.",
+    "Üstte ve altta koyu yeşil çamlar durur.",
+    "Işık yumuşak ve yeşilimsidir."
+  ],
+  "Challenge_Nowhereland": [
+    "Soluk, buzlu bir ovada karşılıklı duran iki ordu; yukarıdan eğik bir açıyla görülür.",
+    "Sol üstte, çapraz sıralar halinde yaklaşık yüz elli küçük askerden oluşan mavi bir ordu durur; her birinin iki kolu da havada.",
+    "Sağ altta, arkasında düzgün sıralar olan, eşkenar dörtgen biçimli yoğun bir kalabalık halinde sıkışmış çok daha büyük bir koyu petrol yeşili ordu durur.",
+    "Sağ üstte koyu bir kaya yatar; sol üstte kahverengi bir ahşap çatının köşesi görünür.",
+    "Havada küçük beyaz benekler savrulur; ışık soğuk ve soluk mavidir."
+  ],
+  "Challenge_Overproduction": [
+    "Pürüzlü turuncumsu kahverengi zeminin yakından görünüşü; yukarıdan eğik bir açıyla görülür.",
+    "Ortanın solunda, basamaklı kare bir tabanda duran uzun kahverengi bir vinç gibi görünen bir şey var.",
+    "Kolu yükselir, sağa doğru eğilir ve aşağıya bakan kancalı bir pençeyle biter.",
+    "Altında açık renkli çizgili bir yol çapraz uzanır.",
+    "Yolun sağında yuvarlak kahverengi boruların oluşturduğu bir yığın yatar; sağ altta kırık taş blokların bir yığını durur.",
+    "Sol üstte, biri büyük ikisi küçük üç pembe zar bulunan yuvarlak koyu mor bir rozet var.",
+    "Işık sıcak ve kahverengimsidir."
+  ],
+  "Challenge_ProgressBad": [
+    "Açık mavimsi yeşil yosunlu zeminde karşılıklı duran iki ordu; yukarıdan eğik bir açıyla görülür.",
+    "Sol üstte, çapraz sıralar halinde yeşil bir ordu durur; arkada uzun ince figürler, önde dört ayaklı canavarlar var.",
+    "Sağ altta, yuvarlak, çömelmiş figürlerden oluşan yoğun bir blok halinde bej bir ordu durur.",
+    "Önünde, uzun koyu tüfekler tutan ince bej askerlerin sıraları uzanır.",
+    "Üstte, gövdesinde açık renkli yüzler olan bir ağaç durur; altta yeşil tepeli ağaçlar durur.",
+    "Işık serin ve mavimsi yeşildir."
+  ],
+  "Challenge_ProgressRevolt": [
+    "Turuncu bir çölde karşılıklı duran iki ordu; yukarıdan eğik bir açıyla görülür.",
+    "Solda, sivri çatılı, krem rengi süslemeli ve köşe kuleli koyu kahverengi bir bina durur.",
+    "Yanında, bej bir ordu çapraz sıralar halinde duruyor: uzun tüfekli yatan askerler, yuvarlak çömelmiş figürler ve küçük siyah figürler.",
+    "Sağ altta, uzun çapraz sıralar halinde siyah bir ordu durur.",
+    "Önünde, göğsünde yuvarlak beyaz bir plaka bulunan, iki kalın bacaklı büyük siyah bir makine durur.",
+    "Sağ üstte yuvarlak kahverengi boruların bir yığını durur; ışık sıcak ve puslu."
+  ],
+  "Challenge_ProgressTotalWar": [
+    "Turuncu bir çölde karşılıklı duran iki ordu; yukarıdan eğik bir açıyla görülür.",
+    "Sol üstte, sivri çatılı, krem rengi süslemeli ve köşe kuleli koyu kahverengi bir bina durur.",
+    "Yanında, bej bir ordu çapraz sıralar halinde duruyor: uzun tüfekli yatan askerler ve yuvarlak çömelmiş figürler.",
+    "Sağ altta, her biri tek renk olan uzun çapraz şeritlerden oluşan çok daha büyük bir ordu uzanır.",
+    "Sağ üstten sol alta doğru şeritler sırasıyla gri, koyu kırmızı, kahverengi, sarı, yeşil, petrol yeşili, mavi, koyu mavi, mor ve macentadır.",
+    "Işık sıcak ve puslu."
+  ],
+  "Challenge_Replication": [
+    "Açık mavimsi yeşil yosunlu zeminde, ince beyaz çizgilerle işaretlenmiş eşkenar dörtgen arsa ızgarasıyla küçük bir krallık; yukarıdan eğik bir açıyla görülür.",
+    "Ortadaki arsada, parlak yeşil loblu bir başı ve koyu kıvrık kökleri olan koyu yeşil bir yaratık durur.",
+    "Çevresindeki dört arsada parlak kırmızı birlikler var: sol üstte büyük ihtimalle balçık olan yedi küçük yuvarlak yaratık, sağ üstte altı iri figür, sol altta on iki kadar dört ayaklı canavar ve sağ altta yedi kırmızı-siyah asker.",
+    "Dıştaki arsaları yeşil çalılardan yükseltilmiş tarhlar kaplar.",
+    "Işık serin ve mavimsi yeşildir."
+  ],
+  "Challenge_Restructuring": [
+    "Gri zeminli yükseltilmiş kare bir platform üzerinde küçük bir krallık; yukarıdan eğik bir açıyla görülür; her şey gri, krem ve koyu kahverengidir.",
+    "Ön iki kenarı boyunca koyu bir tuğla duvar aşağı iner.",
+    "Izgarada üstte krem rengi taştan bir kapı binası, kare bir tuğla kule, iki taş blok yığını ve çapraz kirişlerden oluşan bir çerçeve durur.",
+    "Sağdaki bir arsada otuz kadar koyu asker, bir başkasında ise on kadar ince figür var.",
+    "Sol kenarda, mor, başlıklı bir figür yarıda kesilmiştir.",
+    "Alt kenar boyunca, üzerinde Earthworks yazan üç gri kartlık bir sıra uzanır; her birinde koyu kayanın içinden geçen tırtıklı bir krem rengi çatlak görünür."
+  ],
+  "Challenge_Ridge": [
+    "Yeşil bir çayırda bir krallık; yukarıdan eğik bir açıyla görülür; eşkenar dörtgen arsa ızgarasının çoğu derin, koyu, kare çukurlara gömülmüştür.",
+    "Dört arsadan oluşan tek bir düz şerit zemin seviyesinde kalır; sol taraftan sağ alta doğru uzanır.",
+    "En soldaki arsasında, parlayan mavi pencereli ve tepesinde ince bir direk bulunan küçük grimsi mavi bir taş şato durur.",
+    "Koyu yeşil çamlar altta ve üstte sık durur; üst köşelerde gri taş duvarlar var.",
+    "Işık serin ve yeşilimsidir."
+  ],
+  "Challenge_Riots": [
+    "Soluk, buzlu bir ovada, ince koyu çizgilerle işaretlenmiş eşkenar dörtgen arsa ızgarasıyla küçük bir krallık; yukarıdan eğik bir açıyla görülür.",
+    "Beş arsada küçük mavi birlikler var.",
+    "Sol üstte çatallı değnekli otuz beş kadar asker kalabalıklaşır, sağ üstte ise on sekiz kadar daha var.",
+    "Ortadaki arsada dokuz kadar atlı, alttaki arsaların her birinde sekiz kadar okçu var.",
+    "Izgaranın çevresinde spiral işlenmiş koyu taş levhalar yatar.",
+    "Havada küçük beyaz benekler savrulur; ışık soğuk ve soluk mavidir."
+  ],
+  "Challenge_Rite": [
+    "Açık renkli taş döşeme üzerinde dokuz arsalı bir krallık; yukarıdan eğik bir açıyla görülür; çevresi koyu mor çimen.",
+    "Üstte kısa bir kırmızı kule durur; ortada koyu mor bir kaide mavi bir küreyi yukarı tutar.",
+    "Sol üstte sivri kuleli koyu mor bir şato yükselir; sağ üstte parlayan dört yeşil döşeme taşı yatar.",
+    "Sağda turuncu bir kale, sol altta ince direkler üzerinde petrol yeşili bir bina durur.",
+    "Üç arsada, her birinde on beş ile kırk arası küçük koyu figür var.",
+    "Üste yakın mavi kristaller durur; ışık serin ve loştur."
+  ],
+  "Challenge_RootsAndVeins": [
+    "Çıplak kırmızımsı kahverengi toprağın üzerinde karşılıklı duran iki büyük ordu; yukarıdan eğik bir açıyla görülür.",
+    "Sol üstte, kenarları kırmızı yüzden çok küçük siyah figür uzun, eğik sıralar halinde durur.",
+    "Sağ altta, alçak ve topak topak yeşil yaratıkların uzun sıralarından oluşan yeşil bir ordu durur; sağ alt kenarı boyunca uzun, ince koyu yeşil figürler var.",
+    "Gövdesi parlak kırmızı çizgili koyu, bükülmüş, yapraksız ağaçlar sol üstte ve alta yakın durur.",
+    "Sağ üst ve sol alt köşelerde koyu kırmızı lekeler yatar.",
+    "Işık sıcak ve kırmızımsıdır."
+  ],
+  "Challenge_RoyalGuard": [
+    "Yeşil bir çayırda küçük bir krallık; yukarıdan eğik bir açıyla görülür; dokuz arsası ince beyaz çizgilerle eşkenar dörtgen biçiminde ayrılmıştır.",
+    "Üst köşede, duvarlı bir avlusu ve küçük bir bayrak taşıyan kare bir kulesi olan koyu gri bir şato durur.",
+    "Solunda aşağıda, iki kısa direk arasında dört gri döşeme taşı yatar.",
+    "Ortadaki arsada, kare kalkanlı otuz kadar gri askerden oluşan sıkı bir blok var.",
+    "Döşeme taşlarının altında, bir altlık üzerinde koyu bir örs durur; iki yanında da başı beyaz birer alet yatar.",
+    "Diğer arsalar boştur.",
+    "Koyu yeşil çam ağaçları her yanda durur; ışık serin ve mavimsi yeşildir."
+  ],
+  "Challenge_RubbleKingdom": [
+    "Buzlu bir ovada dokuz arsalı bir krallık; yukarıdan eğik bir açıyla görülür; arsalar ince koyu yeşil çizgilerle eşkenar dörtgen biçiminde ayrılmıştır.",
+    "Sekiz arsanın her birinde, koyu mavi çatlaklı açık mavi kırık taştan bir yığın var.",
+    "Ortadaki arsada, uzun mızraklar taşıyan altı küçük mavi atlı var.",
+    "Arsaların çevresinde zemin açık gri-mavidir.",
+    "Üzerlerine girdaplar işlenmiş büyük koyu gri-yeşil kayalar sol üstte, sağ üstte, solda ve sol altta yatar.",
+    "Havada küçük soluk kar tanecikleri asılı durur; ışık soğuk ve soluktur."
+  ],
+  "Challenge_RushHour": [
+    "Açık mor döşemelerden oluşan bir zeminde bir krallık; yukarıdan eğik bir açıyla görülür; dokuz arsası ince koyu yeşil çizgilerle ayrılmıştır.",
+    "Sol köşede, üstü açık, her ön duvarında yuvarlak beyaz bir dişli olan kare, pembe bir bina durur.",
+    "Altında, küçük beyaz tekerlekler üzerinde varil biçimli koyu kahverengi bir makine durur.",
+    "Ortada, üstünde bir cam panel ve ön yüzünde küçük bir beyaz kafatası bulunan alçak, koyu petrol yeşili bir makine durur.",
+    "Sağdaki iki arsada mor birlikler var: yirmi beş kadar bodur figür ve otuz kadar ince figür.",
+    "Işık yumuşak ve düzdür; mor ve leylak tonlarındadır."
+  ],
+  "Challenge_SalvationDay": [
+    "Buzlu bir ovada, kare arsalardan oluşan geniş bir ızgara; yukarıdan eğik bir açıyla görülür; arsaların çoğu derin, koyu kahverengi çukurlardır.",
+    "Çukurların arasında, sekiz kadar düz, açık renkli arsadan oluşan zikzaklı bir şerit sol üstten sağ alta doğru uzanır.",
+    "Ortasına yakın bir yerde kolları havada yaklaşık otuz küçük mavi figür durur.",
+    "Alt ucunda, seksen kadar mavi figürden oluşan yoğun bir blok bir arsayı doldurur.",
+    "Girdaplar işlenmiş koyu gri-yeşil kayalar sağ üstte ve sol altta yatar.",
+    "Her şeyin üzerinden beyaz kar tanecikleri savrulur; ışık soğuk ve soluktur."
+  ],
+  "Challenge_Sanctum": [
+    "Çıplak kırmızımsı kahverengi toprak üzerinde, ince beyaz çizgilerle işaretlenmiş bir arsa ızgarasında küçük bir kırmızı bina grubu; yukarıdan eğik bir açıyla görülür.",
+    "Ortada, köşeleri yukarı kıvrılan iki katlı çatılı koyu kırmızı bir pagoda durur.",
+    "Çevresinde, her yanda bir tane olmak üzere dört mabet durur.",
+    "Her biri, üzerinde açık renkli bir yıldız ve halka işaretli turuncu bir üst yüzü olan kare bir platformdur; her köşesinde küçük bir mum var.",
+    "İkisi uzun koyu kırmızı tabanlar üzerinde durur, ikisi alçak ve düzdür.",
+    "Gövdesi parlak kırmızı çizgili, bükülmüş, yapraksız ağaçlar üstte ve altta durur; ışık sıcak ve kırmızımsıdır."
+  ],
+  "Challenge_ShoppingSpree": [
+    "İki zincirden asılı büyük bir iskambil kâğıdı; her şey altın sarısı ve koyu kahverengi tonlarındadır.",
+    "Kâğıt bir karo valedir; iki köşesinde bir J ve bir karo işareti var.",
+    "Üzerinde, uzun, dökümlü, başlıklı bir cübbe giymiş bir figür durur; yüzü çoğunlukla gölgededir.",
+    "Omuzlarından uzun, sarılmış bir bohça geçer; sağ ucunda bir spiral görünür.",
+    "Bohçanın üstünde, üzerinde koyu yuvarlak benekler olan açık renkli, topak topak çuvalların bir yığını durur.",
+    "Sağ yanında ipler üzerinde küçük şişeler ve keseler asılıdır.",
+    "Arkadaki duvar koyu altın sarısı ve benekli; ışık loş ve sıcaktır."
+  ],
+  "Challenge_Siege": [
+    "Açık gri, tozlu zeminin yakından görünüşü; ortada tek bir kısa, yuvarlak direk durur.",
+    "Direk koyu gridir; yanlarında küçük açık renkli kırıklar ve çentikler var.",
+    "Düz üst yüzü açık gridir; X biçiminde iki koyu çizgi onu keser.",
+    "Arsa ya da ızgara çizgisi görünmez.",
+    "Üst kısım boyunca, üstleri düz, koyu gri ve kahverengi bantlı büyük yuvarlak kayalardan bir yığın yatar.",
+    "Zemin silik, daha koyu izlerle çizgilenmiştir.",
+    "Renkler griye yakın solgundur; ışık loş ve düzdür."
+  ],
+  "Challenge_Slaughterhouse": [
+    "Çıplak kırmızımsı kahverengi toprak üzerinde, ince beyaz çizgilerle işaretlenmiş geniş bir arsa ızgarasında bir krallık; yukarıdan eğik bir açıyla görülür.",
+    "Katlı çatılı küçük koyu kırmızı bir pagoda ortada tek başına durur; çevresinde boş arsalar var.",
+    "Izgaranın kenarında halka biçiminde on yuvarlak kırmızı kazan durur: üstte ve altta küçükler, arada ortalar, yanlarda ise sarı parlayan yuvarlak kapaklı büyük, topak topak olanlar.",
+    "Sol üstte, yüzü kafatası olan küçük koyu kırmızı bir figür durur.",
+    "Kırmızı çizgili, bükülmüş, yapraksız ağaçlar üstte ve altta durur; ışık sıcak ve kırmızımsıdır."
+  ],
+  "Challenge_SlimeRanch": [
+    "Deniz mavisi zeminde, ince beyaz çizgilerle işaretlenmiş birkaç büyük arsanın yakından görünüşü; yukarıdan eğik bir açıyla görülür.",
+    "Sol üstteki arsada, yuvarlak, dört loblu başı parlak yeşil parlayan ve altında bir yığın ince uzvu olan koyu yeşil bir yaratık var.",
+    "Ortadaki arsada altı küçük, yuvarlak pembe yaratık, büyük ihtimalle balçık, oturur.",
+    "Sağ üstteki, sol alttaki ve sağ alttaki üç arsayı parlak yeşil yosundan yükseltilmiş tümsekler kaplar.",
+    "Üst kenar boyunca yeşil yapraklar aşağı sarkar.",
+    "Işık serin ve yumuşaktır."
+  ],
+  "Challenge_SpellsRevolt": [
+    "Geceleyin koyu mor-mavi bir alanda karşılıklı duran iki ordu; yukarıdan eğik bir açıyla görülür.",
+    "Sol üstte, yaklaşık yüz küçük mavi asker uzun eğik sıralar halinde durur.",
+    "Sağ altta, sıralar halinde sıkışmış gri figürlerden oluşan daha da büyük bir ordu durur.",
+    "Önünde, geniş, sivri bir şapka takan büyük gri bir figür, uzun ince bacakları üzerinde öne eğilir; ucunda parlayan beyaz bir ışık olan bir asa uzatır.",
+    "Sol üst köşede açık renkli döşeme görünür; sağ üstte ve alt kenar boyunca parlak mavi kristaller durur.",
+    "Işık loş ve serindir."
+  ],
+  "Challenge_SpellsTotalWar": [
+    "Geceleyin koyu mor-mavi bir alanda karşılıklı duran iki ordu; yukarıdan eğik bir açıyla görülür.",
+    "Sol üstte, yaklaşık yüz küçük mavi asker uzun eğik sıralar halinde durur.",
+    "Alt yarıda onlara karşı, sıralar halinde sıkışmış ve renge göre gruplanmış birkaç yüz figürden oluşan çok daha büyük bir ordu durur.",
+    "Sağ kenardan sol alta doğru gruplar sırasıyla gri, kırmızı ve siyah, turuncu, sarı, yeşil, mavi, koyu mor ve macentadır.",
+    "Sol üst köşede açık renkli döşeme görünür; sağ üstte ve alt kenar boyunca parlak mavi kristaller durur.",
+    "Işık loş ve serindir."
+  ],
+  "Challenge_Spired": [
+    "Açık renkli taş döşeme üzerinde küçük bir krallık; yukarıdan eğik bir açıyla görülür; arsaları ince beyaz çizgilerle eşkenar dörtgen biçiminde ayrılmıştır.",
+    "Ortada, uzun ince bir orta kulesi ve onu çevreleyen beş daha kısa sivri kulesi olan koyu mor bir şato durur.",
+    "Çevresinde, eşkenar dörtgenin her köşesinde bir tane olmak üzere dört koyu mor kaide durur; her biri yuvarlak, koyu mavi bir küreyi yukarı tutar.",
+    "Üstteki en büyük, alttaki en küçüktür.",
+    "Diğer arsalar boştur.",
+    "Döşemenin çevresinde koyu mavimsi mor çimen var; üst köşelerde parlak mavi kristaller durur.",
+    "Işık serin ve loştur."
+  ],
+  "Challenge_StoneRevolt": [
+    "Açık gri, tozlu zeminde karşılıklı duran iki ordu; yukarıdan eğik bir açıyla görülür.",
+    "Sol üstte koyu kahverengi bir ordu durur: dikenli direklerle birbirine bağlı altı uzun figür sırası ve yanlarında sıralar halinde kırk kadar kısa figür.",
+    "Aralarında yuvarlak taş direkler ve kutu biçimli iki koyu kırmızımsı kahverengi kule durur.",
+    "Sağ altta, yüzden çok figürden oluşan gri bir ordu sıralar halinde sıkışır.",
+    "Önünde, gri taş bloklardan yapılmış, ağır yumrukları olan büyük bir yaratık çömelir.",
+    "Üstte koyu kayalar yatar; renkler griye yakın solgundur."
+  ],
+  "Challenge_StoneTotalWar": [
+    "Açık gri, tozlu zeminde karşılıklı duran iki ordu; yukarıdan eğik bir açıyla görülür.",
+    "Sol üstte koyu kahverengi bir ordu durur: dikenli direklerle birbirine bağlı altı uzun figür sırası ve yanlarında sıralar halinde kırk kadar kısa figür.",
+    "Aralarında yuvarlak taş direkler ve kutu biçimli iki koyu kırmızımsı kahverengi kule durur.",
+    "Alt yarıda onlara karşı, sıralar halinde sıkışmış ve renge göre gruplanmış birkaç yüz figürden oluşan çok daha büyük bir ordu durur.",
+    "Sağ kenardan sol alta doğru gruplar sırasıyla gri, kırmızı ve siyah, turuncu, sarı, yeşil, mavi, koyu mor ve macentadır.",
+    "Işık düz ve griye çalar."
+  ],
+  "Challenge_Terraforming": [
+    "Hafifçe benekli koyu lacivert bir arka plan; sol üste yakın tek bir yuvarlak rozet var.",
+    "Rozet, daha açık renkli bir kenarı olan koyu petrol yeşilidir.",
+    "Üzerinde, soldan başlayıp kavis çizerek kıvrılan geniş açık mavi bir şerit var.",
+    "Sağ altında, açık mavi ve koyu petrol yeşili karelerden oluşan küçük, damalı bir parça durur.",
+    "Rozetin sağ yanının altında, küçük siyah yuvarlak bir etikette beyaz renkle 99x yazar.",
+    "Alanın geri kalanı boş ve karanlıktır; üste yakın biraz daha açıktır.",
+    "Arsa, bina ya da birlik görünmez."
+  ],
+  "Challenge_TheWall": [
+    "Açık gri zeminli yükseltilmiş kare bir platform üzerinde bir krallık; yukarıdan eğik bir açıyla görülür; arsaları ince yeşil çizgilerle işaretlenmiştir.",
+    "Koyu kırmızımsı kahverengi tuğladan uzun duvarlar kenarlarından aşağı iner.",
+    "Üç arsada koyu gri taştan donjonlar var; her biri, kemerli bir kapısı ve yanında iki küçük yuvarlak kulesi olan kare bir bloktur.",
+    "Biri üste yakın, biri sağda ve biri sol altta durur.",
+    "Ortanın solunda, açık bir avlunun çevresinde alçak dişli duvarları olan küçük açık renkli taş bir kale durur.",
+    "Duvarların ötesinde gri zemin yatar; renkler gri ve koyu kırmızıya solmuştur."
+  ],
+  "Challenge_TimeRevolt": [
+    "İnce bir ızgara halinde açık mor döşemelerden oluşan bir zeminde karşılıklı duran iki ordu; yukarıdan eğik bir açıyla görülür.",
+    "Sol üstte, yaklaşık yüz mor birlik gevşek bir kalabalık halinde durur; şapkalı uzun macenta figürler kısa, yuvarlak koyu olanlarla karışıktır.",
+    "Sağ altta, gri bir ordu uzun eğik sıralar halinde durur.",
+    "Önünde, sivri şapkalı, iki küçük gözlü, ağır kollu ve göğsünde yuvarlak bir saat kadranı olan büyük gri bir robot durur.",
+    "Beyaz kenarlı büyük, parlayan mor küpler üstte, sağ kenarda ve sol altta durur.",
+    "Işık yumuşak ve düzdür."
+  ],
+  "Challenge_TimeTotalWar": [
+    "İnce bir ızgara halinde açık mor döşemelerden oluşan bir zeminde karşılıklı duran iki ordu; yukarıdan eğik bir açıyla görülür.",
+    "Sol üstte, yaklaşık yüz mor birlik gevşek bir kalabalık halinde durur; şapkalı uzun macenta figürler kısa, yuvarlak koyu olanlarla karışıktır.",
+    "Alt yarıda onlara karşı, sıralar halinde sıkışmış ve renge göre gruplanmış birkaç yüz figürden oluşan çok daha büyük bir ordu durur.",
+    "Sağ kenardan sol alta doğru gruplar sırasıyla gri, kırmızı ve siyah, turuncu, sarı, yeşil, mavi, koyu mor ve macentadır.",
+    "Beyaz kenarlı büyük, parlayan mor küpler üstte ve sağ kenarda durur."
+  ],
+  "Challenge_TimeTraveler": [
+    "İnce bir ızgara halinde açık mor döşemelerden oluşan bir zeminde bir krallık; yukarıdan eğik bir açıyla görülür; ince beyaz çizgilerle işaretlenmiş geniş bir arsa ızgarası var.",
+    "Ortada, her ön duvarında yuvarlak bir saat kadranı olan küçük kare mor bir bina durur.",
+    "Çevresinde halka biçiminde sekiz uzun mor hilal durur; her biri alçak koyu bir tabandan, iki ucu yukarıda olacak biçimde yükselir.",
+    "Aralarında on altı kadar dar koyu çerçeve durur; bazılarında mor sıvı dolu tüpler var; zeminde küçük koyu oklar sağ üste doğru bakar.",
+    "Işık yumuşak ve düzdür."
+  ],
+  "Challenge_Tomeland": [
+    "Açık mor döşemelerden oluşan bir zeminde küçük bir krallık; yukarıdan eğik bir açıyla görülür; dokuz arsası ince beyaz çizgilerle eşkenar dörtgen biçiminde ayrılmıştır.",
+    "Sol üstteki arsada, her ön duvarında yuvarlak bir saat kadranı olan küçük kare mor bir bina durur.",
+    "Ortadaki arsada altı küçük bodur kırmızı yaratık var; diğer arsalar boştur.",
+    "Alt kenar boyunca, kenarlardan kesilmiş bir kart sırası uzanır.",
+    "İki yeşil kartta, beyaz bükülmüş bir merdivenle birlikte Clone ve beyaz bir ağaçla birlikte Procreate yazar.",
+    "Mavi bir kartta, açık mavi bir bıçakla birlikte Swords yazar; dördüncü mavi kart kesilmiştir."
+  ],
+  "Challenge_TotalDefense": [
+    "Krem çizgili açık pembe zeminden oluşan büyük bir eşkenar dörtgen parça üzerinde bir krallık; yukarıdan eğik bir açıyla görülür; tozlu turuncu bir ovadadır.",
+    "Arsaları ince yeşil ve beyaz çizgilerle işaretlenmiştir; ızgara sol kenardan taşar.",
+    "Görünen her arsada, iki sıra halinde altı bej askerden oluşan bir birlik var; her biri koyu kahverengi bir kalkan taşır.",
+    "Altı birlik tam görünür, iki birlik daha kesilmiştir.",
+    "Ortadaki birliğin üstünde beyaz renkle 10 sayısı asılı durur.",
+    "Ovaya birkaç küçük çakıl taşı serpilmiştir; ışık sıcak ve parlaktır."
+  ],
+  "Challenge_TrebuchetValley": [
+    "Açık gri, tozlu zeminde küçük bir krallık; yukarıdan eğik bir açıyla görülür; dokuz arsası ince yeşil çizgilerle eşkenar dörtgen biçiminde ayrılmıştır.",
+    "Ortada, açık bir avlunun çevresinde alçak dişli duvarları ve kemerli bir kapıya çıkan basamakları olan küçük açık renkli taş bir kale durur.",
+    "Çevresinde, sol üstteki, sağ üstteki, sol alttaki ve sağ alttaki arsalarda dört ahşap mancınık durur.",
+    "Her birinde dik bir çerçeve üzerinde uzun koyu bir kiriş var; sol ucundan açık renkli bir ağırlık sarkar.",
+    "Diğer arsalar boştur; renkler gri ve koyu kahverengiye solmuştur."
+  ],
+  "Challenge_Unification": [
+    "Buzlu bir ovada bir krallık; yukarıdan eğik bir açıyla görülür; dokuz arsası ince koyu yeşil çizgilerle işaretlenmiş ve her biri birliklerle doludur.",
+    "Yedi arsanın her birinde, kenarları mavi, otuz kadar küçük koyu figürden oluşan sıkı bir blok var.",
+    "Sağ üstteki arsada seksen kadar daha parlak mavi figürden oluşan daha yoğun bir kalabalık var.",
+    "Sol alttaki arsada, uzun mızraklar taşıyan sekiz kadar atlı var.",
+    "Arsaların çevresinde girdaplar işlenmiş koyu gri-yeşil kayalar yatar.",
+    "Havada kar tanecikleri savrulur; ışık soğuk ve soluktur."
+  ],
+  "Challenge_Universe25": [
+    "Tozlu turuncu bir ovada bir krallık; yukarıdan eğik bir açıyla görülür; arsaları, geniş bir açık pembe zemin şeridi üzerinde ince beyaz çizgilerle işaretlenmiştir.",
+    "Dört arsanın her birinde ince kuyruklu on iki kadar küçük bej sıçan var: biri üste yakın, ikisi sağda ve biri sol altta.",
+    "Aralarındaki arsalar boştur.",
+    "Sol kenarda koyu kahverengi bir binanın bir parçası kesilmiş olarak görünür.",
+    "Üstte kahverengi çuvallar ve kayalardan bir yığın yatar.",
+    "Işık sıcak ve parlaktır."
+  ],
+  "Gachaland": [
+    "Açık gri, tozlu zeminde küçük bir krallık; yukarıdan eğik bir açıyla görülür; dokuz arsası ince yeşil çizgilerle eşkenar dörtgen biçiminde ayrılmıştır.",
+    "Ortada, açık bir avlunun çevresinde alçak dişli duvarları olan küçük açık renkli taş bir kale durur.",
+    "Çevresinde, her yanda bir tane olmak üzere dört parlak direk durur.",
+    "Her biri kısa, yuvarlak ve parlak sarıdır; tepesinde açık sarı benekli yeşil bir kubbe var.",
+    "Kubbenin altında, ikisi de önde bir noktaya inen koyu mavi bir şerit ve krem rengi bir şerit uzanır.",
+    "Diğer arsalar boştur; direkler gri zeminin karşısında göze çarpar."
+  ]
+}
