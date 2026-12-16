@@ -1,0 +1,572 @@
+{
+  "Admiral": [
+    "Un large chapeau beige à bord long et plat et à calotte pointue.",
+    "Une fine ligne courbe arque le dessus.",
+    "Il repose sur un badge octogonal brun foncé à bord cuivré."
+  ],
+  "Aggressive": [
+    "Deux armes bleu pâle croisées en X.",
+    "Celle qui part vers le haut à droite a une large tête.",
+    "Elles reposent sur un badge octogonal bleu acier à bord bleu pâle."
+  ],
+  "Agile": [
+    "Deux chevrons magenta vif pointés vers la droite, l'un derrière l'autre.",
+    "Trois petits carrés creux les entourent.",
+    "Le badge est octogonal, violet foncé, à bord magenta."
+  ],
+  "Agricultural": [
+    "Une flèche cyan pointée droit vers le haut, qui sort de trois rangées de blocs plats posées sur une longue ligne de base.",
+    "Le badge est octogonal, vert-bleu très foncé."
+  ],
+  "Ambitious": [
+    "Un monticule vert-gris pâle, large à la base, avec un petit bloc surélevé au sommet.",
+    "De petits losanges en pointillé parsèment l'espace autour.",
+    "Le badge est vert-gris foncé, à quatre lobes arrondis."
+  ],
+  "Arcane": [
+    "Un personnage bleu vif en longue robe, à la tête ronde et aux bras grands ouverts.",
+    "De fins rayons jaillissent de son corps dans toutes les directions.",
+    "Le badge est octogonal, bleu marine foncé."
+  ],
+  "Armored": [
+    "Un casque rond couleur cuivre, avec une grille de barres verticales sur le devant.",
+    "Un reflet beige descend le long de son côté gauche.",
+    "Il repose sur un badge octogonal brun foncé à bord cuivré."
+  ],
+  "Authoritarian": [
+    "Un losange rose entouré de petits points, en haut à gauche.",
+    "En dessous et à droite, deux fines lignes roses se croisent à angle droit.",
+    "Le badge est octogonal, prune foncé."
+  ],
+  "Ballisteer": [
+    "Un poteau droit gris terne, au sommet arrondi et au pied évasé.",
+    "Il se dresse sur deux barres plates.",
+    "Le badge est octogonal, gris anthracite, son symbole à peine visible."
+  ],
+  "Banisher": [
+    "Un grand X rose.",
+    "De petits losanges roses sont éparpillés autour.",
+    "Le badge est octogonal, prune foncé."
+  ],
+  "Benevolent": [
+    "Deux oiseaux cyan face à face, les ailes levées, chacun posé sur un court perchoir.",
+    "Un petit cœur et une barre plate se trouvent au-dessus d'eux.",
+    "Le badge est octogonal, vert-bleu très foncé."
+  ],
+  "Blighted": [
+    "Cinq carrés creux rouge vif de tailles différentes, éparpillés du haut à gauche vers le bas à droite.",
+    "Le badge est octogonal, brun-rouge foncé."
+  ],
+  "Brewer": [
+    "Un large pot gris terne, avec une longue pagaie posée en diagonale sur le dessus.",
+    "Deux petites croix flottent au-dessus.",
+    "Le badge est octogonal, gris anthracite, son symbole à peine visible."
+  ],
+  "Brutal": [
+    "Ce qui ressemble à un poing fermé magenta vif, ses doigts repliés en bas à gauche.",
+    "Deux pointes dressées en sortent vers le haut à gauche et le haut à droite.",
+    "Le badge est octogonal, violet foncé, à bord magenta."
+  ],
+  "Butcher": [
+    "Une rune anguleuse rouge vif.",
+    "Trois barres partent vers la droite d'un grand trait vertical, et les deux du haut se courbent vers le bas à leur extrémité.",
+    "Le badge est octogonal, brun-rouge foncé."
+  ],
+  "Castellan": [
+    "Un château bleu pâle avec une tour pointue au centre et de larges murs de chaque côté.",
+    "Une porte voûtée s'ouvre à sa base.",
+    "Le badge est octogonal, gris ardoise foncé."
+  ],
+  "Cold": [
+    "Des traînées tourbillonnantes bleu pâle, brisées et déchiquetées, qui traversent la face en diagonale.",
+    "Le badge est octogonal, bleu acier, à bord bleu pâle."
+  ],
+  "Cultist": [
+    "Une rune rouge vif faite de traits anguleux empilés, avec une petite boîte ouverte en haut et une large barre en bas.",
+    "Le badge est octogonal, brun-rouge foncé."
+  ],
+  "Defensive": [
+    "Ce qui ressemble à un bouclier rond bleu pâle, avec un anneau sombre en son centre.",
+    "Des pointes irrégulières se dressent le long de son bord supérieur.",
+    "Le badge est octogonal, bleu acier, à bord bleu pâle."
+  ],
+  "Destructive": [
+    "Ce qui ressemble à un éclair rose vif aux bords déchiquetés, qui zigzague en forme de Z.",
+    "Deux petits carrés creux se trouvent à côté.",
+    "Le badge est octogonal, violet foncé, à bord magenta."
+  ],
+  "Diabolical": [
+    "Un anneau carré rouge vif avec un petit carré en son centre.",
+    "Deux traits verticaux, reliés à leur base, s'élèvent de son sommet.",
+    "Le badge est octogonal, brun-rouge foncé."
+  ],
+  "Draculian": [
+    "Une rune rouge vif : une boîte ouverte en haut, avec un zigzag à l'intérieur.",
+    "Trois traits s'élèvent au-dessus et deux courts tirets pendent en dessous.",
+    "Le badge est octogonal, brun-rouge foncé."
+  ],
+  "Ecofriendly": [
+    "Une spirale vert clair au-dessus d'un large arc courbe.",
+    "Des rangées de courts traits verticaux verts remplissent l'espace en dessous.",
+    "Le badge est octogonal, vert olive."
+  ],
+  "Eldritch": [
+    "Des taches irrégulières bleu vif, éparpillées du haut à gauche vers le bas à droite.",
+    "Leurs bords sont déchiquetés.",
+    "Le badge est octogonal, bleu marine foncé."
+  ],
+  "Electric": [
+    "Une traînée bleu vif, déchiquetée et fourchue, qui court de haut en bas.",
+    "De petites étincelles sont éparpillées autour.",
+    "Le badge est octogonal, bleu marine foncé."
+  ],
+  "Elevated": [
+    "Une forme bleu pâle qui part d'une base plate et courbe et monte en deux longues pointes recourbées.",
+    "De courts tirets plats dépassent de chaque côté.",
+    "Le badge est octogonal, gris ardoise foncé."
+  ],
+  "Elven": [
+    "Une arche pointue vert clair sur deux longues jambes.",
+    "De petits nœuds de feuillage se trouvent à ses coins supérieurs.",
+    "Le badge est octogonal, vert olive."
+  ],
+  "EmptyPerk": [
+    "Un point d'interrogation bleu-gris terne.",
+    "Il repose sur un badge octogonal presque noir à bord gris."
+  ],
+  "Entrepreneur": [
+    "Une pièce octogonale bleu pâle à épais bord.",
+    "Une croix en diagonale marque sa face.",
+    "Le badge est octogonal, gris ardoise foncé."
+  ],
+  "Exiler": [
+    "Des carrés rose vif disposés en X, avec un petit anneau creux au centre.",
+    "Le badge est octogonal, violet foncé, à bord magenta."
+  ],
+  "Expander": [
+    "Une forme ronde rose avec un trou de serrure sombre en son centre, à l'intérieur d'un cadre octogonal.",
+    "De petites flèches pointent vers la gauche et vers la droite, et de minuscules losanges l'entourent.",
+    "Le badge est octogonal, prune foncé."
+  ],
+  "Expansionism": [
+    "Un drapeau bleu pâle sur un mince mât, le drapeau pointant vers la droite.",
+    "Le mât se dresse sur une courte base plate.",
+    "Le badge est octogonal, gris ardoise foncé."
+  ],
+  "Explosive": [
+    "Un pot rond rouge vif avec un carré creux en son centre et un couvercle au-dessus.",
+    "Trois petits carrés creux forment un arc au-dessus.",
+    "Le badge est octogonal, brun-rouge foncé."
+  ],
+  "Farsighted": [
+    "Une forme cyan en crochet à gauche et un arc courbe traversé de courtes lignes à droite.",
+    "Les deux reposent sur deux lignes plates.",
+    "Le badge est octogonal, vert-bleu très foncé."
+  ],
+  "Fixer": [
+    "Une forme orange et jaune faite de côtes inclinées.",
+    "Elle se divise en deux pointes arrondies en haut et deux courts pieds en bas.",
+    "Le badge est octogonal, or foncé."
+  ],
+  "Fortifier": [
+    "Une tour de château bleu pâle au sommet crénelé.",
+    "Deux petites fenêtres sombres s'ouvrent sur sa face, et une porte voûtée à sa base.",
+    "Le badge est octogonal, gris ardoise foncé."
+  ],
+  "Gardener": [
+    "De nombreuses petites pousses vert clair éparpillées sur toute la face, plus serrées vers le bas.",
+    "Le badge est octogonal, vert olive."
+  ],
+  "Goon": [
+    "Un visage orange et jaune qui grimace, avec des sourcils obliques et furieux.",
+    "Une large bouche pleine de dents s'étire sur sa moitié inférieure.",
+    "Le badge est octogonal, or foncé."
+  ],
+  "Healer": [
+    "Un arbre vert clair à la cime carrée aux angles arrondis.",
+    "Son court tronc se divise en racines étalées à la base.",
+    "Le badge est octogonal, vert olive."
+  ],
+  "Heir": [
+    "Une couronne orange et jaune avec une haute pointe au centre.",
+    "Un petit carré et un symbole en forme d'œil se trouvent en dessous.",
+    "Le badge est octogonal, or foncé."
+  ],
+  "Holy": [
+    "Un petit personnage bleu pâle à la tête ronde et aux bras ouverts.",
+    "Un anneau à courts rayons s'élève derrière la tête.",
+    "Le badge est octogonal, gris ardoise foncé."
+  ],
+  "Horologist": [
+    "Une coche rose vif au centre.",
+    "De petites marques roses forment un anneau autour.",
+    "Le badge est octogonal, violet foncé, à bord magenta."
+  ],
+  "Hunter": [
+    "Une rangée de cinq courtes barres verticales grises au-dessus de trois longues lignes plates.",
+    "Le badge est octogonal, gris anthracite, son symbole à peine visible."
+  ],
+  "Hurler": [
+    "Trois pierres rondes grises de tailles différentes.",
+    "Une petite se trouve en haut, un grand ovale à droite et une pierre moyenne en bas à gauche.",
+    "Le badge est octogonal, gris anthracite."
+  ],
+  "Immigrant": [
+    "Une hache bleu pâle à large tête courbe en haut à gauche.",
+    "Son manche descend vers le bas à droite.",
+    "Le badge est octogonal, bleu acier, à bord bleu pâle."
+  ],
+  "Impervious": [
+    "Trois dalles verticales grises, la plus haute à gauche et la plus basse à droite.",
+    "Elles se dressent dans un angle en forme de L.",
+    "Le badge est octogonal, gris anthracite."
+  ],
+  "Incendiary": [
+    "Une flamme grise à quelques pointes aiguës qui monte d'une base arrondie.",
+    "Le badge est octogonal, gris anthracite, son symbole à peine visible."
+  ],
+  "Ingenious": [
+    "Quatre panneaux bleu pâle en contour, disposés en grille de deux sur deux.",
+    "Le panneau en haut à gauche contient une coche, et celui en haut à droite a un coin coupé.",
+    "Le badge est octogonal, gris ardoise foncé."
+  ],
+  "Innovator": [
+    "Une ampoule beige et cuivre avec un filament sombre à l'intérieur.",
+    "Un court culot nervuré se trouve en dessous, et des lignes courbes encadrent ses côtés.",
+    "Le badge est octogonal, brun foncé, à bord cuivré."
+  ],
+  "Invoker": [
+    "Une forme déchiquetée magenta vif, brisée en blocs, plus large en bas qu'en haut.",
+    "Le badge est octogonal, violet foncé, à bord magenta."
+  ],
+  "Jurassic": [
+    "Une forme déchiquetée bleu pâle faite de bandes horizontales brisées, plus large que haute.",
+    "Le badge est octogonal, bleu acier, à bord bleu pâle."
+  ],
+  "Khan": [
+    "Ce qui ressemble à une tête de cheval bleu pâle tournée vers la gauche.",
+    "Ses oreilles pointent vers le haut, et son encolure descend en courbe vers le bas à droite.",
+    "Le badge est octogonal, bleu acier, à bord bleu pâle."
+  ],
+  "Leader": [
+    "Une bannière bleu pâle qui pend d'un grand mât.",
+    "Une forme arrondie plus petite se trouve en bas à droite du mât.",
+    "Le badge est octogonal, bleu acier, à bord bleu pâle."
+  ],
+  "Leftist": [
+    "Un cône rose qui s'élargit de la gauche vers la droite et se termine par une haute barre verticale.",
+    "De petits points roses l'entourent.",
+    "Le badge est octogonal, prune foncé."
+  ],
+  "Lucky": [
+    "Une boîte bleu pâle en contour, avec un petit loquet sur le devant.",
+    "Un bloc plus large est posé dessus, et un triangle pointé vers le bas repose au-dessus.",
+    "Le badge est octogonal, gris ardoise foncé."
+  ],
+  "Lunatic": [
+    "Un contour de losange rose avec une forme ronde en son centre, marquée d'une courbe sombre.",
+    "De minuscules losanges se trouvent près de ses coins.",
+    "Le badge est octogonal, prune foncé."
+  ],
+  "Mad": [
+    "Une créature beige et cuivre assise bien droite sur une base plate, la tête renversée en arrière.",
+    "De courtes lignes partent de sa tête vers la droite.",
+    "Le badge est octogonal, brun foncé, à bord cuivré."
+  ],
+  "Manipulative": [
+    "Une forme voûtée magenta vif, avec de longues gouttes qui pendent de son bord inférieur.",
+    "Deux trous sombres se trouvent près de son côté gauche.",
+    "Le badge est octogonal, violet foncé, à bord magenta."
+  ],
+  "Martyr": [
+    "Un personnage rouge vif en forme de T, avec une tête carrée au-dessus et une base plate en dessous.",
+    "De petits points rouges se trouvent à côté de ses bras.",
+    "Le badge est octogonal, brun-rouge foncé."
+  ],
+  "Mauler": [
+    "Un losange cyan fait de rayures horizontales, avec une bande vert vif au milieu.",
+    "Le badge est octogonal, vert-bleu très foncé."
+  ],
+  "Moderate": [
+    "Ce qui ressemble à une balance rose, penchée.",
+    "Son montant se dresse sur un bas monticule, son fléau montant en oblique vers la droite.",
+    "Un plateau plat pend sous chaque bout, celui de gauche plus bas.",
+    "Le badge est octogonal, prune foncé."
+  ],
+  "MultiplayerAuthoritarian": [
+    "Un losange vert-gris pâle en haut à gauche.",
+    "En dessous et à droite, deux lignes se croisent à angle droit.",
+    "Le badge est vert-gris foncé, à quatre lobes arrondis."
+  ],
+  "MultiplayerExpander": [
+    "Une forme ronde vert-gris pâle avec un trou de serrure sombre en son centre, à l'intérieur d'un cadre octogonal.",
+    "Le badge est vert-gris foncé, à quatre lobes arrondis."
+  ],
+  "MultiplayerHardy": [
+    "Une boîte vert-gris pâle avec une bande sombre au milieu et un bloc surélevé au sommet.",
+    "Le badge est vert-gris foncé, à quatre lobes arrondis."
+  ],
+  "MultiplayerLeftist": [
+    "Un cône vert-gris pâle qui s'élargit de la gauche vers la droite et se termine par une haute barre verticale.",
+    "Le badge est vert-gris foncé, à quatre lobes arrondis."
+  ],
+  "MultiplayerModerate": [
+    "Ce qui ressemble à une balance vert-gris pâle, penchée.",
+    "Son montant se dresse sur un bas monticule, son fléau montant en oblique vers la droite.",
+    "Un plateau pend sous chaque bout.",
+    "Le badge est vert-gris foncé, à quatre lobes arrondis."
+  ],
+  "MultiplayerVerticalist": [
+    "Un losange vert-gris pâle coupé en deux au milieu par un espace.",
+    "Sa moitié supérieure pointe vers le haut et sa moitié inférieure vers le bas.",
+    "Le badge est vert-gris foncé, à quatre lobes arrondis."
+  ],
+  "Mystic": [
+    "Une pioche bleu vif en diagonale, du bas à gauche vers le haut à droite.",
+    "Des lignes ondulées s'enroulent autour de sa tête.",
+    "Le badge est octogonal, bleu marine foncé."
+  ],
+  "Nationalist": [
+    "Un rectangle rose avec un contour de losange sombre en son centre et un point vif à l'intérieur.",
+    "De petites croix roses l'entourent.",
+    "Le badge est octogonal, prune foncé."
+  ],
+  "Nurturer": [
+    "Une forme ronde bleu pâle avec un anneau en pointillé en son centre.",
+    "Des gouttes pendent de son bord inférieur gauche.",
+    "Le badge est octogonal, gris ardoise foncé."
+  ],
+  "Oligarch": [
+    "Un grand personnage orange aux bras levés bien haut.",
+    "Six petits bonshommes filiformes se tiennent en dessous, sur deux rangées.",
+    "Le badge est octogonal, or foncé."
+  ],
+  "Opportunist": [
+    "Un visage beige et cuivre encadré de longs cheveux raides.",
+    "Il a les yeux sombres et plissés et la bouche en ligne droite.",
+    "Le badge est octogonal, brun foncé, à bord cuivré."
+  ],
+  "Pagan": [
+    "Une main levée rouge vif, aux quatre doigts écartés.",
+    "Une fente sombre traverse sa paume, et un petit point se trouve à sa droite.",
+    "Le badge est octogonal, brun-rouge foncé."
+  ],
+  "Patron": [
+    "Deux mains orange en coupe autour d'une pièce ronde marquée d'un S.",
+    "Le badge est octogonal, or foncé."
+  ],
+  "Peddler": [
+    "Un globe rond orange et jaune, couvert de marques sombres.",
+    "Il repose sur un court support à pied plat.",
+    "Le badge est octogonal, or foncé."
+  ],
+  "Persistent": [
+    "Une boucle carrée bleu pâle tracée d'un seul trait.",
+    "Elle se termine par une pointe de flèche tournée vers la droite, à son coin inférieur droit.",
+    "Le badge est octogonal, gris ardoise foncé."
+  ],
+  "Physicist": [
+    "Une paire de lunettes de protection magenta vif, à deux verres carrés.",
+    "Une sangle passe en arc par-dessus.",
+    "Le badge est octogonal, violet foncé, à bord magenta."
+  ],
+  "Planner": [
+    "Une pièce orange en contour, marquée d'un S.",
+    "Elle repose sur deux ovales plats.",
+    "Le badge est octogonal, or foncé."
+  ],
+  "Politician": [
+    "Un petit personnage bleu pâle à la tête ronde, debout derrière un pupitre.",
+    "Le pupitre repose sur une large base plate.",
+    "Le badge est octogonal, gris ardoise foncé."
+  ],
+  "Pollinator": [
+    "Trois petits personnages vert clair à la tête ronde et aux jambes courtes.",
+    "Celui du bas à gauche est le plus grand.",
+    "Le badge est octogonal, vert olive."
+  ],
+  "Prodigious": [
+    "Une coupe peu profonde bleu pâle sur une base plate.",
+    "De fines traînées verticales s'en élèvent.",
+    "Le badge est octogonal, gris ardoise foncé."
+  ],
+  "Progressive": [
+    "Trois triangles beige et cuivre empilés les uns au-dessus des autres, tous pointés vers le haut.",
+    "Le badge est octogonal, brun foncé, à bord cuivré."
+  ],
+  "Protector": [
+    "Un bouclier cyan avec deux pointes le long de son bord supérieur.",
+    "Des rayures traversent sa partie basse.",
+    "Le badge est octogonal, vert-bleu très foncé."
+  ],
+  "Quick": [
+    "Deux formes arrondies bleu pâle qui montent en oblique vers la droite.",
+    "Chacune traîne de courtes lignes à sa gauche.",
+    "Le badge est octogonal, gris ardoise foncé."
+  ],
+  "Ranger": [
+    "Un petit personnage beige et cuivre en capuche pointue, debout jambes écartées.",
+    "Ses bras s'étendent pour tenir une longue barre en travers du corps.",
+    "Le badge est octogonal, brun foncé, à bord cuivré."
+  ],
+  "Rebellious": [
+    "Deux lames courbes bleu pâle croisées en X, leurs manches en bas.",
+    "Le badge est octogonal, bleu acier, à bord bleu pâle."
+  ],
+  "Recruiter": [
+    "Une forme cyan en crochet et une courte lame se rejoignent en V.",
+    "En dessous se trouve une petite base faite de barres.",
+    "Le badge est octogonal, vert-bleu très foncé."
+  ],
+  "Reptilian": [
+    "Une tête bleu pâle tournée vers la gauche, au sommet pointu et aux yeux marqués de traits sombres.",
+    "De petites taches descendent le long de son côté droit.",
+    "Le badge est octogonal, bleu acier, à bord bleu pâle."
+  ],
+  "Resilient": [
+    "Un gobelet bleu pâle au bord déchiqueté.",
+    "Il repose sur un court pied et une large base.",
+    "Le badge est octogonal, gris ardoise foncé."
+  ],
+  "Ruthless": [
+    "Des fragments déchiquetés bleu vif répartis de haut en bas, coupés de trous sombres.",
+    "Le badge est octogonal, bleu marine foncé."
+  ],
+  "Scavenger": [
+    "Deux blocs de briques bleu pâle, celui de gauche plus haut.",
+    "Des pointes verticales inégales se dressent le long de leur sommet.",
+    "Le badge est octogonal, gris ardoise foncé."
+  ],
+  "Scholar": [
+    "Une forme bleu vif, large et déchiquetée en haut, qui se rétrécit en une longue pointe en bas.",
+    "Le badge est octogonal, bleu marine foncé."
+  ],
+  "Scientific": [
+    "Ce qui ressemble à une souris beige et cuivre tournée vers la droite, aux deux oreilles rondes.",
+    "Son corps s'étire vers la gauche et se termine par une fine queue.",
+    "Le badge est octogonal, brun foncé, à bord cuivré."
+  ],
+  "Scrollmaster": [
+    "Un parchemin déroulé bleu vif aux bords enroulés.",
+    "Des lignes d'écriture sombres couvrent sa face.",
+    "Le badge est octogonal, bleu marine foncé."
+  ],
+  "Seasoned": [
+    "Deux triangles roses empilés l'un au-dessus de l'autre, chacun pointé vers le haut et posé sur une barre plate.",
+    "De petits losanges les entourent.",
+    "Le badge est octogonal, prune foncé."
+  ],
+  "Seer": [
+    "Une tache bleu vif en oblique, du haut à gauche vers le bas à droite.",
+    "De fines traînées partent de son bord inférieur.",
+    "Le badge est octogonal, bleu marine foncé."
+  ],
+  "Sentinel": [
+    "Un ovale cyan entouré de fines lignes.",
+    "Une flèche pointée vers la droite se trouve à l'intérieur.",
+    "Le badge est octogonal, vert-bleu très foncé."
+  ],
+  "Smuggler": [
+    "Un personnage orange et jaune en chapeau à large bord et long manteau.",
+    "Il se tient derrière un petit bouclier marqué de deux T.",
+    "Le badge est octogonal, or foncé."
+  ],
+  "Sorcerous": [
+    "Des traits courbes bleu vif qui tourbillonnent en anneau.",
+    "Une forme hérissée de pointes se trouve en haut au centre.",
+    "Le badge est octogonal, bleu marine foncé."
+  ],
+  "Spreader": [
+    "Des traînées et des taches verticales irrégulières vert clair.",
+    "Une rangée de petits points court le long du bas.",
+    "Le badge est octogonal, vert olive."
+  ],
+  "Stubborn": [
+    "Trois points cyan en triangle à gauche.",
+    "Un chiffre 3 aux angles droits se trouve à leur droite.",
+    "Le badge est octogonal, vert-bleu très foncé."
+  ],
+  "Sturdy": [
+    "Un mur de briques grises en rangées décalées.",
+    "Le badge est octogonal, gris anthracite, son symbole à peine visible."
+  ],
+  "Summoner": [
+    "Un cadre carré rouge vif avec deux petits carrés creux à l'intérieur.",
+    "Des gouttes coulent de son bord inférieur.",
+    "Le badge est octogonal, brun-rouge foncé."
+  ],
+  "Swift": [
+    "Une forme ronde bleu pâle au centre, avec un crochet sombre à l'intérieur.",
+    "Des arcs courbes brisés l'entourent en cercle.",
+    "Le badge est octogonal, gris ardoise foncé."
+  ],
+  "Tactician": [
+    "Des anneaux gris autour d'une petite spirale au centre.",
+    "Les anneaux extérieurs sont brisés en arcs.",
+    "Le badge est octogonal, gris anthracite, son symbole à peine visible."
+  ],
+  "Tamer": [
+    "Des taches vert clair réparties autour d'un petit anneau au centre.",
+    "Leurs bords sont déchiquetés.",
+    "Le badge est octogonal, vert olive."
+  ],
+  "Tenacious": [
+    "Des formes anguleuses vert clair sur deux rangées.",
+    "Une petite marque en forme de coupe se trouve en haut à gauche.",
+    "Le badge est octogonal, vert olive."
+  ],
+  "Thorough": [
+    "Ce qui ressemble à un marteau bleu pâle, incliné.",
+    "Sa tête traverse le haut, du haut à gauche vers la droite, et son manche descend en oblique vers le bas à gauche.",
+    "Le badge est octogonal, gris ardoise foncé."
+  ],
+  "Toxic": [
+    "Une grenouille vert clair vue de face, au corps rond couvert de taches sombres.",
+    "Deux grands yeux en forme d'anneau ressortent sur le dessus de sa tête.",
+    "Le badge est octogonal, vert olive."
+  ],
+  "Trashy": [
+    "Un tas irrégulier beige et cuivre avec quelques taches sombres.",
+    "De petites miettes sont éparpillées autour.",
+    "Le badge est octogonal, brun foncé, à bord cuivré."
+  ],
+  "Tycoon": [
+    "Ce qui ressemble au visage d'un homme riche : un chapeau jaune incliné sur un large bord, un monocle carré en dessous et une moustache orange recourbée.",
+    "Une fine canne se dresse à sa droite.",
+    "Le badge est octogonal, or foncé."
+  ],
+  "Vain": [
+    "Un cadre ovale vert-gris pâle qui contient un visage aux yeux sombres et à la bouche ouverte.",
+    "De petits losanges en pointillé l'entourent.",
+    "Le badge est vert-gris foncé, à quatre lobes arrondis."
+  ],
+  "Valiant": [
+    "Ce qui ressemble à une botte cyan dressée, la pointe tournée vers la gauche.",
+    "De courtes lignes horizontales partent vers sa droite et en dessous.",
+    "Le badge est octogonal, vert-bleu très foncé."
+  ],
+  "Verticalist": [
+    "Un losange rose coupé en deux au milieu par un espace.",
+    "Sa moitié supérieure pointe vers le haut et sa moitié inférieure vers le bas, et de petits points l'entourent.",
+    "Le badge est octogonal, prune foncé."
+  ],
+  "Vigilant": [
+    "Un grand bouclier arrondi vert-gris pâle, bordé de points plus sombres.",
+    "De petits losanges en pointillé l'entourent.",
+    "Le badge est vert-gris foncé, à quatre lobes arrondis."
+  ],
+  "Warden": [
+    "Une tour grise au sommet crénelé, sur une large base plate.",
+    "Le badge est octogonal, gris anthracite, son symbole à peine visible."
+  ],
+  "Wise": [
+    "Une forme arrondie magenta vif au sommet voûté.",
+    "De petits trous carrés y sont percés, deux près du haut et deux en dessous.",
+    "Le badge est octogonal, violet foncé, à bord magenta."
+  ],
+  "Wrathful": [
+    "Un oiseau bleu pâle aux deux ailes levées bien haut.",
+    "Il se tient sur une courte base plate.",
+    "Le badge est octogonal, gris ardoise foncé."
+  ]
+}

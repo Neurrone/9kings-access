@@ -1,0 +1,100 @@
+{
+  "Map_KingOfNothing": [
+    "Une vaste prairie verte vue d'en haut, entourée de pins.",
+    "L'herbe est d'un vert doux avec de légères taches plus sombres, et le milieu est dégagé.",
+    "Le long du haut court un épais mur de pierres grises.",
+    "Il monte depuis le bord gauche jusqu'en haut, descend en pointe en haut à droite, puis remonte jusqu'au bord droit.",
+    "Des pins vert foncé se serrent le long du côté gauche et sur tout le bas.",
+    "D'autres pins forment un groupe lâche à droite et au pied du mur, avec quelques buissons bas et ronds parmi les arbres.",
+    "En bas à gauche se trouve un lac bleu à la rive brun rougeâtre, et un rocher gris se dresse tout au bord gauche.",
+    "La lumière est douce et verte, avec de petites paillettes jaunes qui flottent dans l'air."
+  ],
+  "Map_KingOfSpells": [
+    "Un champ violet-bleu sombre, de nuit, avec une large zone de dallage pâle au milieu.",
+    "Le dallage est en pierre gris lilas, fissurée et brisée sur les bords, avec de petites touffes d'herbe entre les dalles.",
+    "Autour, le sol est couvert d'une herbe bleu-violet foncé.",
+    "Des groupes de hauts cristaux bleu vif se dressent autour du champ : plusieurs à gauche, une rangée en haut, trois grands à droite et quelques-uns en bas.",
+    "De petites plantes enroulées poussent dans l'herbe, la plupart bleu-vert, quelques-unes rouge sombre.",
+    "Dans les coins supérieurs gauche et droit, des murs de pierre sombre aux fines fissures bleues longent les bords, avec un sol plat gris-brun au-delà.",
+    "La lumière est faible et froide, d'un bleu et d'un violet profonds."
+  ],
+  "Map_KingOfGreed": [
+    "Une vaste étendue de sable doré, dégagée, marquée de rangées de lignes ondulées orange.",
+    "Deux longs murs bas de pierre beige courent le long des bords supérieurs gauche et droit.",
+    "Chacun a une rangée d'ouvertures en arc et un chemin plat au sommet, avec une bordure vert olive.",
+    "Le coin d'un troisième mur avance depuis le bord gauche, plus bas.",
+    "Quelques rochers bruns sont à demi enfoncés dans le sable.",
+    "À gauche, une grande silhouette massive couleur de sable est enfoncée jusqu'à la poitrine, avec un visage rond et une main ouverte levée hors du sable de chaque côté.",
+    "Près du bas, une seule main sort du sable, et en bas à droite une seconde silhouette à demi enterrée est couchée sur le côté.",
+    "La lumière est chaude et dorée, plus vive au milieu."
+  ],
+  "Map_KingOfBlood": [
+    "Une plaine aride de terre brun-rouge avec une grande zone de dalles de pierre brisées au milieu.",
+    "Les dalles sont brun-rouge foncé, fissurées et irrégulières sur les bords, avec de petites touffes d'herbe sèche orange entre elles.",
+    "Quelques fissures en bas à gauche brillent d'un rouge orangé.",
+    "Autour se dressent des arbres tordus et sans feuilles, aux troncs sombres striés de rouge vif.",
+    "Il y en a quatre le long du côté gauche, une rangée en haut, deux en haut à droite et un groupe le long du bas.",
+    "Des taches rouge sombre mouchetées d'orange couvrent le sol près du haut et au bord droit, et un petit trou rond se trouve à gauche.",
+    "Dans les coins supérieurs gauche et droit courent des murs de pierre rouge sombre avec de petits crânes parmi les pierres.",
+    "La lumière est faible et rouge, et le lieu est sec et mort."
+  ],
+  "Map_KingOfNature": [
+    "Une clairière brumeuse dans une vieille forêt, avec une large étendue de mousse bleu-vert pâle au milieu.",
+    "Une herbe vert plus foncé pousse sur les bords de la clairière.",
+    "De grands arbres l'entourent, avec d'épais troncs gris-bleu annelés et des racines qui s'étalent sur le sol.",
+    "De petits visages ronds et pâles aux yeux sombres sont incrustés dans l'écorce de nombreux troncs.",
+    "Chaque arbre a une cime plate et large de feuilles vert vif.",
+    "Les arbres se serrent en haut et le long du côté gauche, avec un arbre grand et mince un peu en avant d'eux.",
+    "Plusieurs autres se tiennent en haut à droite, et une rangée court le long du bas.",
+    "La lumière est faible et bleu-vert, et le lieu est calme."
+  ],
+  "Map_KingOfNomads": [
+    "Une vaste plaine pâle de sol gelé, parsemée de grands rochers sombres.",
+    "Le sol est gris-bleu pâle, marqué de légers amas et de traînées.",
+    "Les rochers sont gris-vert foncé, gravés de motifs en spirale, avec un peu de givre sur le dessus.",
+    "De grands rochers se dressent en haut à gauche, en haut, en haut à droite et au bord droit.",
+    "De plus petits, arrondis, se trouvent à gauche du milieu, en bas à gauche et le long du bas, avec un grand rocher plat en bas au centre.",
+    "Un rocher mince et pointu se dresse à droite du centre, vers le haut.",
+    "Au bord gauche, une eau bleu-vert sombre avance à deux endroits, avec des bandes pâles le long de sa rive.",
+    "La lumière est froide et pâle, plus vive au milieu, et de petites paillettes brillantes flottent dans l'air."
+  ],
+  "Map_KingOfStone": [
+    "Une vaste plaine gris pâle de sol poussiéreux, dégagée au milieu.",
+    "Des rochers gris foncé sont éparpillés dessus, arrondis et plats sur le dessus, la plupart vers les bords.",
+    "Des touffes d'herbe sèche, piquante et gris-brun, se trouvent çà et là, certaines autour d'un rocher.",
+    "Près du haut, un peu à droite du centre, se trouve un dôme bas et rond de pierre sombre, aux anneaux en gradins.",
+    "Au bord droit, trois pierres rondes à sommet plat sont réunies en un groupe.",
+    "Au-delà de la plaine, dans les coins en haut à gauche et en haut à droite et en bas à gauche, se trouvent des tas de grosses roches sombres et arrondies, floues et ternes.",
+    "La lumière est terne et grise, et le lieu est nu et calme."
+  ],
+  "Map_KingOfProgress": [
+    "Une plaine orange poussiéreuse avec une grande zone en forme de losange de sol rose pâle au milieu.",
+    "La zone est rayée de fines lignes roses et crème.",
+    "Autour se trouvent de petites pierres brunes et des cailloux pâles.",
+    "Des tas de sacs et de caisses bruns se dressent dans les deux coins du haut, en bas à gauche et le long du bas.",
+    "Des piles de ce qui ressemble à de gros écrous de métal brun se trouvent en haut à gauche et à droite.",
+    "En haut à droite se trouve ce qui ressemble à un tas rond de roches : une grande pierre gris pâle entourée de pierres plus petites orange-beige.",
+    "Des bras de machine articulés, à pinces, avancent en haut à gauche, à côté de ce tas et au bord gauche.",
+    "En bas à gauche, une machine d'excavation sombre, entière, se tient sur une plateforme rayée.",
+    "La lumière est chaude et d'un orange voilé."
+  ],
+  "Map_KingOfTime": [
+    "Un sol surélevé de carreaux violet pâle en fine grille, dégagé au milieu.",
+    "Son bord proche court en bas à gauche, où un mur de carrés sombres en grille plonge dans le noir.",
+    "Son bord éloigné court en haut à droite, et au-delà s'étend un ciel violet foncé aux nuages légers.",
+    "De grands blocs violets se dressent tout autour du milieu dégagé, chacun cerné de blanc et parsemé de petites étincelles.",
+    "Plusieurs sont alignés en haut, un à droite, quelques-uns à gauche et deux près du bord proche.",
+    "Au bord gauche et le long de l'avant, de hauts caissons étroits violet foncé, à sommet pointu, sont penchés de travers.",
+    "Chacun a sur sa face un panneau blanc lumineux, entouré d'une lueur rose.",
+    "La lumière est faible et violette, plus vive au milieu."
+  ],
+  "Map_MultiplayerEnd": [
+    "Un sol plat de pierre grise lisse et pâle, surélevé au-dessus d'un vide noir.",
+    "En haut à gauche, une longue marche monte vers un niveau plus haut, son côté revêtu de briques grises.",
+    "En haut à droite, un rebord bas et surélevé longe tout le bord éloigné, avec du noir au-delà.",
+    "Le bord proche court en bas à gauche, où le sol se termine par une bande sombre au-dessus du noir.",
+    "Près des bords, de fins carreaux carrés sont posés en relief sur le sol, certains avec de petites fissures, et des trous carrés s'enfoncent dans le sol, souvent côte à côte.",
+    "Le milieu dégagé est nu et lisse.",
+    "La lumière est pâle et froide, plus vive au centre et s'estompant en gris foncé vers les bords."
+  ]
+}

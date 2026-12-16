@@ -1,0 +1,629 @@
+{
+  "Abrakadabra": [
+    "Un médaillon rond violet foncé avec un symbole contour violet pâle au milieu.",
+    "Le symbole est un cadre arrondi surmonté d'une petite boucle, avec de courtes pointes de chaque côté et un centre creux."
+  ],
+  "Agronomy": [
+    "Un médaillon rond bleu-vert très foncé avec une pousse aqua vif au milieu.",
+    "Deux feuilles s'ouvrent au sommet d'une courte tige, qui se dresse au-dessus de deux lignes horizontales."
+  ],
+  "ArcanePinnacle": [
+    "Un médaillon rond violet foncé avec une étoile à quatre branches violet pâle, tracée en contour, au milieu.",
+    "Sa partie supérieure gauche est remplie d'un violet plus clair."
+  ],
+  "Archaeology": [
+    "Un médaillon rond bleu ardoise foncé avec un large ovale pointu, en contour bleu pâle, au milieu.",
+    "Des formes sombres se trouvent dans l'ovale, et trois petites étincelles à quatre branches flottent au-dessus."
+  ],
+  "Armory": [
+    "Un médaillon rond bleu-vert très foncé avec un casque de chevalier aqua tourné vers la gauche.",
+    "Le casque a une visière à barreaux et un panache enroulé à l'arrière, et deux lignes horizontales passent en dessous."
+  ],
+  "Athenaeum": [
+    "Un médaillon rond violet foncé avec un symbole en contour violet plus clair.",
+    "Une large bande courbe est inclinée le long du bas, et de fines formes verticales se dressent au-dessus."
+  ],
+  "Augur": [
+    "Un médaillon rond bleu ardoise foncé avec une flèche bleu pâle pointant droit vers le haut.",
+    "Une courte ligne horizontale se trouve sous la tige de la flèche."
+  ],
+  "BabyBoom": [
+    "Un médaillon rond vert foncé avec deux formes verticales vert vif côte à côte.",
+    "Trois petites formes pointues se trouvent au-dessus, une sur chacune et une entre elles."
+  ],
+  "Bargain": [
+    "Un médaillon rond bleu ardoise foncé avec un rectangle en contour bleu pâle au milieu.",
+    "Sa moitié haute contient une forme en zigzag, et deux longues barres horizontales remplissent sa moitié basse."
+  ],
+  "Barricade": [
+    "Un médaillon rond gris anthracite avec un symbole gris pâle.",
+    "Cinq blocs en losange sont disposés en deux rangées décalées au milieu, trois en bas et deux en haut."
+  ],
+  "BigBang": [
+    "Un médaillon rond violet foncé au bord magenta vif, avec une explosion magenta au milieu.",
+    "Un petit anneau carré se trouve au centre, d'où huit rayons partent, chacun terminé par de courtes pointes fourchues."
+  ],
+  "BlackMarket": [
+    "Un médaillon noir aux bords irréguliers et effilochés, avec ce qui ressemble à un visage masqué.",
+    "Un anneau blanc entoure la tête.",
+    "Un masque sombre à deux fentes blanches pour les yeux couvre sa moitié haute, et le bas du visage est blanc et gris."
+  ],
+  "Blight": [
+    "Un médaillon rond vert foncé avec une plante retombante vert vif, probablement un arbre desséché.",
+    "De courtes tiges s'élèvent d'une traverse en haut au milieu, et de nombreux filaments minces en pendent vers le bas."
+  ],
+  "Blitzhaste": [
+    "Un médaillon rond bleu ardoise foncé avec une botte bleu pâle, dont la pointe est tournée vers la gauche.",
+    "Deux petites formes carrées traînent derrière le talon, à droite."
+  ],
+  "Bloodbath": [
+    "Un médaillon rond rouge sombre avec une éclaboussure irrégulière rouge et rose au milieu.",
+    "De petits morceaux pointus dépassent sur ses bords."
+  ],
+  "Bootcamp": [
+    "Un médaillon rond prune foncé avec ce qui ressemble à un bras rose plié.",
+    "Le muscle gonflé remplit le côté gauche, le poing se dresse en haut, et une courte ligne rose passe sous le bras."
+  ],
+  "Bounty": [
+    "Un médaillon rond or foncé avec une balance à plateaux or pâle.",
+    "Deux plateaux pendent aux extrémités d'une traverse, qui repose sur un montant vertical à large base."
+  ],
+  "Brickmaster": [
+    "Un médaillon rond gris anthracite avec deux briques gris pâle côte à côte au milieu.",
+    "De petits points gris sont éparpillés autour des briques."
+  ],
+  "BrokenEnrage": [
+    "Un médaillon cassé violet foncé aux côtés ébréchés, au bord supérieur magenta vif et au bord inférieur déchiqueté.",
+    "Une épée rose pointe vers le haut à droite, avec sa poignée et sa courte garde en bas à gauche."
+  ],
+  "BrokenFastforward": [
+    "Un médaillon cassé violet foncé aux côtés ébréchés, au bord supérieur magenta vif et au bord inférieur déchiqueté.",
+    "Deux chevrons roses côte à côte se trouvent au milieu, tous deux pointant vers la droite."
+  ],
+  "BrokenInterest": [
+    "Un médaillon cassé violet foncé aux côtés ébréchés, au bord supérieur magenta vif et au bord inférieur déchiqueté.",
+    "Un signe dollar rose se trouve au milieu."
+  ],
+  "BrokenLoot": [
+    "Un médaillon cassé violet foncé aux côtés ébréchés, au bord supérieur magenta vif et au bord inférieur déchiqueté.",
+    "Trois morceaux roses sont groupés en diagonale au milieu."
+  ],
+  "BrokenNullify": [
+    "Un médaillon cassé violet foncé aux côtés ébréchés, au bord supérieur magenta vif et au bord inférieur déchiqueté.",
+    "Un fin anneau ovale rose se trouve au milieu, barré d'un trait droit du bas gauche vers le haut droit."
+  ],
+  "BrokenProvisions": [
+    "Un médaillon cassé violet foncé aux côtés ébréchés, au bord supérieur magenta vif et au bord inférieur déchiqueté.",
+    "Une forme rose large et plate, en deux couches, se trouve au milieu, avec quelques fines lignes qui s'élèvent au-dessus."
+  ],
+  "BrokenPunctuality": [
+    "Un médaillon cassé violet foncé aux côtés ébréchés, au bord supérieur magenta vif et au bord inférieur déchiqueté.",
+    "Un fin anneau rose remplit le milieu, avec une épaisse coche à l'intérieur."
+  ],
+  "BrokenRecovery": [
+    "Un médaillon cassé violet foncé aux côtés ébréchés, au bord supérieur magenta vif et au bord inférieur déchiqueté.",
+    "Un épais signe plus rose se trouve au milieu, à l'intérieur d'un fin anneau rose."
+  ],
+  "BrokenRedo": [
+    "Un médaillon cassé violet foncé aux côtés ébréchés, au bord supérieur magenta vif et au bord inférieur déchiqueté.",
+    "Une épaisse flèche courbe rose fait une boucle autour du centre, ouverte en haut à gauche, avec sa pointe à droite."
+  ],
+  "Bulldozers": [
+    "Un médaillon rond gris anthracite avec ce qui ressemble à une tornade gris pâle.",
+    "Elle est faite de bandes horizontales empilées, larges en haut et se rétrécissant en pointe vers le bas."
+  ],
+  "Burglary": [
+    "Un médaillon rond or foncé avec de fines lignes or pâle qui forment une figure verticale en contour.",
+    "Une courte barre horizontale la traverse en bas au milieu, et une longue ligne descend le long de son côté droit."
+  ],
+  "CatchUp": [
+    "Un médaillon noir aux bords irréguliers et effilochés, avec ce qui ressemble à un oiseau ou une chauve-souris blanc et gris aux ailes déployées.",
+    "Les deux larges ailes se lèvent vers l'extérieur, et un corps étroit pointe vers le bas entre elles."
+  ],
+  "Catharsis": [
+    "Un médaillon rond bleu ardoise foncé avec ce qui ressemble à une araignée ou un scarabée bleu pâle vu d'en haut.",
+    "Une petite tête ronde est posée sur un corps plus large, et de fines pattes courbes se cambrent vers l'extérieur et vers le bas de chaque côté."
+  ],
+  "Conscription": [
+    "Un médaillon rond bleu ardoise foncé avec un symbole bleu pâle.",
+    "Une longue barre horizontale traverse le milieu.",
+    "Au-dessus se trouve un bloc d'où une fine tige monte en biais vers la droite, et des formes arrondies pendent en dessous."
+  ],
+  "Covenant": [
+    "Un médaillon rond rouge sombre avec un symbole en forme de V rouge et rose.",
+    "Deux larges bras s'écartent en haut, et la forme se rétrécit en pointe vers le bas."
+  ],
+  "Darkness": [
+    "Un médaillon noir aux bords irréguliers et effilochés, avec ce qui ressemble à un visage blanc effrayé au milieu.",
+    "Deux grands yeux côte à côte se trouvent en haut, et une large bouche grande ouverte s'ouvre en dessous."
+  ],
+  "DeathPool": [
+    "Un médaillon rond rouge sombre avec un large ovale en contour rouge et rose au milieu.",
+    "De nombreuses gouttes pendent de son bord inférieur."
+  ],
+  "Debris": [
+    "Un médaillon rond violet foncé au bord magenta vif.",
+    "Cinq contours carrés rose vif de tailles différentes sont groupés au milieu, certains avec un point ou un centre plein."
+  ],
+  "DemolitionCrew": [
+    "Un médaillon rond bleu ardoise foncé avec une grande forme de cruche en contour bleu pâle, au large bord sur le dessus.",
+    "À sa droite se dresse une forme plus petite et étroite, au motif quadrillé."
+  ],
+  "Development": [
+    "Un médaillon rond bleu-vert très foncé avec une flèche aqua vif pointant vers le haut à droite.",
+    "De courts traits aqua sont éparpillés autour."
+  ],
+  "Devolve": [
+    "Un médaillon rond violet foncé au bord magenta vif, avec une forme verticale arrondie rose vif.",
+    "Une petite croix est creusée à son sommet, des marques sombres se trouvent près de son bas, et une fine barre se dresse sur son côté droit."
+  ],
+  "Dismantling": [
+    "Un médaillon rond bleu moyen au bord bleu pâle.",
+    "Des fragments bleu pâle sont éparpillés au milieu, avec un petit rectangle en contour près du bas."
+  ],
+  "Distillery": [
+    "Un médaillon rond gris anthracite avec une forme arrondie et irrégulière gris pâle au milieu.",
+    "Des morceaux anguleux gris pâle l'entourent dans les coins."
+  ],
+  "Diversification": [
+    "Un médaillon rond prune foncé avec deux feuilles carrées roses qui se chevauchent, celle de derrière plus haute.",
+    "De courtes barres longent le bas, et une petite étincelle en losange se trouve en haut à droite et en bas à gauche."
+  ],
+  "Dragonborn": [
+    "Un médaillon rond bleu moyen au bord pâle, avec une créature épineuse bleu pâle, probablement un dragon.",
+    "Son large corps remplit le milieu, avec de petites épines sur le dos et une tête pointue à droite."
+  ],
+  "Dynamites": [
+    "Un médaillon rond gris anthracite avec une forme en boîte gris pâle divisée en sections.",
+    "De petits morceaux dépassent de son bord supérieur."
+  ],
+  "Embalming": [
+    "Un médaillon rond rouge sombre avec une épaisse forme courbe rouge et rose.",
+    "Elle va en biais du haut à droite vers le bas au milieu, avec un trou rond près de son sommet."
+  ],
+  "Empower": [
+    "Un médaillon rond bleu ardoise foncé avec une épée bleu pâle pointant droit vers le haut.",
+    "Une courte garde se trouve près du bas de la lame."
+  ],
+  "Engineering": [
+    "Un médaillon rond gris anthracite avec ce qui ressemble à une grue gris pâle.",
+    "Une tour en treillis se dresse sur un large pied, et une poutre part vers la droite près de son sommet."
+  ],
+  "Enrichment": [
+    "Un médaillon rond violet foncé avec un rectangle incliné violet plus clair.",
+    "Il va en diagonale du haut gauche vers le bas droit et est divisé en deux sections carrées."
+  ],
+  "Exploration": [
+    "Un médaillon rond bleu ardoise foncé avec une boussole bleu pâle.",
+    "De courtes graduations se trouvent en haut, en bas et sur les côtés de son anneau, et une fine aiguille pointue le traverse du bas gauche vers le haut droit."
+  ],
+  "Eyeglass": [
+    "Un médaillon rond bleu ardoise foncé avec un grand anneau bleu pâle.",
+    "À l'intérieur de l'anneau se trouve ce qui ressemble à un œil : une boucle pointue autour d'un point sombre."
+  ],
+  "Fireball": [
+    "Un médaillon rond bleu-vert très foncé avec une forme ronde aqua dans sa moitié basse.",
+    "Des rangées de courts traits aqua sont empilées au-dessus de la forme."
+  ],
+  "Fireworks": [
+    "Un médaillon rond rouge sombre.",
+    "De fines lignes roses et rouges se croisent en plusieurs petites étoiles réparties sur sa surface."
+  ],
+  "Foreclosure": [
+    "Un médaillon rond or foncé avec une forme or pâle qui va en diagonale du haut gauche vers le bas droit.",
+    "Elle est étroite en haut, plus large et bosselée en bas."
+  ],
+  "Fracture": [
+    "Un médaillon rond violet foncé au bord magenta vif.",
+    "Un cadre en losange rose vif remplit le milieu, avec un losange rose plus clair et plus petit à l'intérieur."
+  ],
+  "Freshmen": [
+    "Un médaillon rond bleu-vert très foncé avec six petites formes aqua éparpillées au milieu.",
+    "Chacune est un large sommet à encoche sur une tige étroite."
+  ],
+  "Frostbite": [
+    "Un médaillon rond bleu moyen au bord pâle.",
+    "Des taches bleu pâle et blanches sont éparpillées en traînées obliques."
+  ],
+  "Futurism": [
+    "Un médaillon rond brun foncé au bord orange rouille.",
+    "Une bande beige et orange descend en biais du haut au milieu vers le bas à droite, avec deux courtes barres verticales à sa gauche."
+  ],
+  "Gambling": [
+    "Un médaillon rond prune foncé avec trois dés roses.",
+    "Un grand dé aux points sombres se trouve en bas à droite, et deux plus petits dés à points se trouvent au-dessus, vers la gauche."
+  ],
+  "Gigafunghi": [
+    "Un médaillon rond vert foncé avec ce qui ressemble à un grand champignon vert vif.",
+    "Son large chapeau bosselé aux taches sombres se trouve en haut, et un épais pied se courbe vers le bas à droite."
+  ],
+  "Gigasaur": [
+    "Un médaillon rond bleu moyen au bord pâle.",
+    "Une grande forme bleu pâle et blanche en occupe la plus grande partie, interrompue par des taches bleu foncé."
+  ],
+  "GoldenHour": [
+    "Un médaillon rond or foncé.",
+    "De nombreuses courtes barres verticales et paillettes or pâle y sont éparpillées."
+  ],
+  "Grace": [
+    "Un médaillon rond bleu ardoise foncé.",
+    "Deux traînées ondulées bleu pâle descendent au milieu, avec de petits points et des taches éparpillés autour."
+  ],
+  "Gunpowder": [
+    "Un médaillon rond bleu ardoise foncé avec un pot rond bleu pâle au milieu.",
+    "Une large bande de couvercle traverse son haut, et de petits points et un minuscule V se trouvent au-dessus."
+  ],
+  "Havoc": [
+    "Un médaillon rond prune foncé avec une éclaboussure rose irrégulière au milieu.",
+    "Des morceaux roses éparpillés l'entourent."
+  ],
+  "Heartvine": [
+    "Un médaillon rond vert foncé.",
+    "Ce qui ressemble à un enchevêtrement de vignes vert vif qui se croisent en remplit la plus grande partie."
+  ],
+  "Homeschooling": [
+    "Un médaillon rond brun foncé au bord orange rouille, avec un groupe de bâtiments beiges et orange.",
+    "Des rangées de fenêtres sombres couvrent leurs façades.",
+    "Le bâtiment de gauche a un sommet arrondi, et le plus haut se dresse à droite."
+  ],
+  "Horticulture": [
+    "Un médaillon rond vert foncé avec le contour d'une fleur vert vif.",
+    "Quatre pétales arrondis entourent un centre plein."
+  ],
+  "Imperialism": [
+    "Un médaillon noir aux bords irréguliers et effilochés.",
+    "Une forme blanche et grise remplit le milieu, avec trois pointes en haut, une base arrondie et un creux sombre à l'intérieur."
+  ],
+  "Implication": [
+    "Un médaillon rond rouge sombre avec une fourche à trois dents rouge et rose.",
+    "Les dents pointent vers le haut, les deux extérieures se courbant vers l'extérieur, et un long manche descend."
+  ],
+  "Imports": [
+    "Un médaillon rond bleu ardoise foncé avec un contour bleu pâle, arrondi en haut et pointu en bas.",
+    "Un rabat plié traverse sa partie haute."
+  ],
+  "Invisibility": [
+    "Un médaillon rond prune foncé.",
+    "De petits points et carrés roses sont éparpillés au milieu, disposés sans ordre en forme de croix."
+  ],
+  "IronFist": [
+    "Un médaillon rond bleu ardoise foncé avec ce qui ressemble à un poing serré, tracé en contour bleu pâle.",
+    "Des jointures bosselées courent le long de son haut, et un épais pouce traverse l'avant en biais, du haut gauche vers le bas droit."
+  ],
+  "Jumpstart": [
+    "Un médaillon rond brun foncé au bord orange rouille.",
+    "Des formes dentelées beiges et orange sont groupées au milieu, avec de petites paillettes éparpillées au-dessus."
+  ],
+  "Junkyard": [
+    "Un médaillon rond brun foncé au bord cuivré.",
+    "Au milieu, quatre morceaux dentelés orange et jaune pâle forment un carré irrégulier, séparés par de sombres fissures."
+  ],
+  "Khanate": [
+    "Un médaillon rond bleu turquoise clair au bord pâle.",
+    "Ce qui ressemble à trois petits chevaux blancs se tient en triangle sur sa surface, chacun la tête levée."
+  ],
+  "Kintsugi": [
+    "Un médaillon rond violet foncé au bord violet vif.",
+    "Une masse arrondie magenta vif se trouve au milieu, fendue en diagonale par une fine fissure sombre.",
+    "Une courte traînée de points magenta part vers le haut à gauche."
+  ],
+  "Loan": [
+    "Un médaillon rond gris ardoise foncé.",
+    "Au milieu se trouve une grande pièce bleu pâle avec un fin anneau sombre à l'intérieur de son bord.",
+    "Un signe dollar sombre est marqué sur sa face."
+  ],
+  "Longtermism": [
+    "Un médaillon rond bordeaux foncé au bord rose poudré.",
+    "Au milieu se trouve un calendrier rose : un large rectangle avec de petites languettes le long de son bord supérieur et des rangées de petits carrés roses sur sa face sombre."
+  ],
+  "Loophole": [
+    "Un médaillon rond violet foncé au bord violet vif.",
+    "Un nœud magenta vif remplit le milieu, avec deux boucles qui s'écartent à gauche et à droite d'un nœud en damier et une courte queue qui pend en dessous."
+  ],
+  "MagicBricks": [
+    "Un médaillon rond bordeaux foncé au bord rose poudré.",
+    "Un bloc rose en damier repose sur deux barres roses plates dans la moitié basse.",
+    "Quatre fines lignes roses ondulées s'élèvent au-dessus."
+  ],
+  "Mecenate": [
+    "Un médaillon rond or foncé.",
+    "Des rangées de pièces dorées arrondies en losange, en or pâle et en or profond, sont empilées en un triangle irrégulier au milieu."
+  ],
+  "Megaminion": [
+    "Un médaillon rond violet foncé au bord violet vif.",
+    "Une grande forme bosselée magenta vif remplit le milieu.",
+    "Elle est étroite et arrondie en haut et s'élargit en deux larges lobes en bas."
+  ],
+  "MenAtArms": [
+    "Un médaillon rond bleu-vert foncé.",
+    "Deux formes courbes cyan et vert menthe se croisent au milieu.",
+    "Chacune se courbe en crochet en bas et se termine par une pointe fourchue en haut."
+  ],
+  "MinimumWage": [
+    "Un médaillon rond gris ardoise foncé.",
+    "Deux piles inégales de barres plates bleu pâle se dressent côte à côte au milieu, celle de gauche avec une bande cyan pâle au centre."
+  ],
+  "Monopoly": [
+    "Un médaillon rond gris anthracite.",
+    "Une forme anguleuse gris pâle remplit le milieu, avec une pointe dressée en haut à gauche et une autre en haut à droite.",
+    "Elle repose sur une courte base plate."
+  ],
+  "Multiculturalism": [
+    "Un médaillon rond bordeaux foncé au bord rose poudré.",
+    "Quatre flèches roses partent vers les quatre coins depuis un petit carré rose au centre."
+  ],
+  "Nativism": [
+    "Un médaillon rond bleu-vert foncé.",
+    "Une large flèche cyan et vert menthe pointe droit vers le bas.",
+    "Au-dessus se trouve un carré creux en contour, avec deux petites encoches dans son bord supérieur."
+  ],
+  "Necromancy": [
+    "Un médaillon rond rouge sombre.",
+    "Une main rouge pâle aux doigts écartés sort d'un large monticule en pente qui remplit la moitié basse."
+  ],
+  "Oddity": [
+    "Un médaillon rond bordeaux foncé au bord rose poudré.",
+    "Une tête rose remplit le milieu, avec deux grandes lunettes carrées sur les yeux.",
+    "En dessous, le visage se rétrécit en un menton en bas à gauche."
+  ],
+  "Outsourcing": [
+    "Un médaillon rond gris ardoise foncé.",
+    "Un bloc rectangulaire incliné bleu pâle se trouve en haut à gauche.",
+    "En bas à droite, un groupe en damier de petits carrés bleu pâle."
+  ],
+  "Overgrowth": [
+    "Un médaillon rond vert foncé au bord vert vif.",
+    "Des filaments enroulés vert vif forment des boucles les uns autour des autres au milieu, en une spirale lâche."
+  ],
+  "Payroll": [
+    "Un médaillon rond bordeaux foncé au bord rose poudré.",
+    "Deux piles inégales de courtes barres roses horizontales se dressent côte à côte au milieu."
+  ],
+  "Perforation": [
+    "Un médaillon rond gris anthracite avec de petits reflets blancs sur son bord.",
+    "Un cône pointu gris pâle se dresse au milieu, avec une fine pointe à son sommet et quelques fines lignes plates à sa base."
+  ],
+  "Pillage": [
+    "Un médaillon rond bleu turquoise clair au bord pâle.",
+    "Un enchevêtrement de boucles en contour blanc remplit la moitié haute de la surface.",
+    "En dessous se trouve une masse pleine bleu pâle."
+  ],
+  "Polemology": [
+    "Un médaillon rond violet profond.",
+    "Un rectangle incliné lavande à rayures obliques se trouve au milieu.",
+    "Une haute pointe fine s'élève de son sommet, et un coin pointu dépasse sur sa droite."
+  ],
+  "Populate": [
+    "Un médaillon rond vert foncé au bord vert vif.",
+    "Une foule de petites silhouettes debout vert vif remplit la surface, les plus grandes devant en bas et les plus petites derrière."
+  ],
+  "PowerGrid": [
+    "Un médaillon rond violet foncé au bord violet vif.",
+    "Un cadre en forme de A magenta vif se dresse au milieu, avec un petit anneau à son sommet et deux pieds qui s'écartent vers le bas."
+  ],
+  "PrimeMeat": [
+    "Un médaillon rond rouge sombre.",
+    "Deux masses arrondies rouge pâle se trouvent au milieu, une en haut à gauche et une en bas à droite.",
+    "De petites taches sont éparpillées au-dessus."
+  ],
+  "Proliferation": [
+    "Un médaillon rond brun foncé au bord cuivré.",
+    "Une forme jaune pâle et orange remplit le milieu, étroite au centre et large en haut comme à la base.",
+    "Un petit crochet dépasse sur sa droite."
+  ],
+  "Purification": [
+    "Un médaillon rond violet profond.",
+    "Des croix lavande et de courtes lignes ramifiées sont éparpillées au milieu de sa surface."
+  ],
+  "Rambo": [
+    "Un médaillon rond brun foncé au bord cuivré.",
+    "Une petite silhouette jaune et orange se tient au milieu, les jambes écartées et les bras largement ouverts.",
+    "Une bande plate traverse le haut de sa tête carrée."
+  ],
+  "Rapine": [
+    "Un médaillon rond gris ardoise foncé.",
+    "Une lame courbe bleu pâle décrit un arc le long du côté droit de la surface.",
+    "Quelques petits anneaux bleu pâle sont éparpillés à sa gauche."
+  ],
+  "RareGoods": [
+    "Un médaillon rond bordeaux foncé au bord rose poudré.",
+    "Des bandes roses en diagonale montent vers le haut à droite, au-dessus d'un bloc rose plat.",
+    "De petits losanges roses sont dispersés autour."
+  ],
+  "Rebirth": [
+    "Un médaillon rond gris ardoise foncé.",
+    "Un oiseau bleu pâle déploie largement ses ailes pointillées au milieu.",
+    "De lignes droites bleu pâle s'ouvrent en éventail vers le bas sous son corps."
+  ],
+  "Rebound": [
+    "Un médaillon rond bordeaux foncé au bord rose poudré.",
+    "Une barre rose penche vers la gauche depuis une base rose plate.",
+    "Un groupe rose en damier se trouve en haut à droite, avec de petits carrés roses éparpillés autour."
+  ],
+  "Refraction": [
+    "Un médaillon rond bordeaux foncé au bord rose poudré.",
+    "De fines lignes roses partent en branches d'un point près du bas à gauche.",
+    "Elles s'écartent en plusieurs rayons vers le haut à droite, avec un large coin rose à leur base."
+  ],
+  "Reinforce": [
+    "Une petite scène rectangulaire sombre, et non un médaillon rond.",
+    "Deux piliers bruns surmontés de pointes orange se dressent sur les côtés, avec une fine perche entre eux.",
+    "Des lignes vert pâle vont de leurs sommets à une petite silhouette orange en bas."
+  ],
+  "Relics": [
+    "Un médaillon rond bordeaux foncé au bord rose poudré.",
+    "Un coffre rose avec un couvercle et un petit loquet se trouve au milieu.",
+    "De petits losanges roses flottent au-dessus, à gauche et en dessous."
+  ],
+  "Repurpose": [
+    "Un médaillon rond brun foncé au bord cuivré.",
+    "Des morceaux courbes orange et jaune pâle entourent un losange jaune en damier au milieu."
+  ],
+  "Resilience": [
+    "Un médaillon rond gris ardoise foncé.",
+    "Une croix bleu pâle remplit le milieu, ses quatre bras s'élargissant vers leurs extrémités.",
+    "Son centre est un petit carré sombre en damier."
+  ],
+  "Revitalize": [
+    "Un médaillon rond vert foncé au bord vert vif.",
+    "Un grand signe plus vert vif se trouve au milieu.",
+    "De plus petits signes plus verts sont éparpillés autour."
+  ],
+  "Ritual": [
+    "Un médaillon rond noir aux bords entaillés de crans irréguliers.",
+    "Des éclats dentelés blancs et gris se dressent en colonnes lâches au milieu de sa surface."
+  ],
+  "Sabotage": [
+    "Un médaillon rond noir aux bords entaillés de crans irréguliers, avec ce qui ressemble à un marteau blanc et gris.",
+    "Sa courte tête est posée en haut à gauche, et son manche plus long descend vers le bas à droite."
+  ],
+  "Salvage": [
+    "Un médaillon rond or foncé.",
+    "Un haut cadre en arche or pâle, fendu d'une fente en son milieu, se dresse au centre.",
+    "Un petit anneau et une courte barre se trouvent à sa gauche, et un court poteau à encoches à sa droite."
+  ],
+  "Scimitar": [
+    "Un médaillon rond or foncé.",
+    "Une grande forme courbe or pâle remplit le milieu.",
+    "Elle est large en haut à droite et s'effile en pointe en bas à gauche, avec une petite courbe en crochet à l'intérieur de son bord gauche."
+  ],
+  "Sectarism": [
+    "Un médaillon rond bordeaux foncé au bord rose poudré.",
+    "Une forme rose arrondie se trouve au milieu : un dôme en contour, une large bande en travers de son milieu et une coupe pleine en bas.",
+    "De petits losanges roses l'entourent."
+  ],
+  "Servitude": [
+    "Un médaillon rond or foncé.",
+    "Une petite silhouette or pâle est accroupie au milieu, penchée en avant, un genou levé.",
+    "Un fin arc doré se courbe au-dessus d'elle, en haut à droite."
+  ],
+  "Settlement": [
+    "Un médaillon rond bleu turquoise clair au bord pâle.",
+    "Deux formes anguleuses bleu pâle se trouvent sur sa surface, une en haut à gauche et une en bas à droite.",
+    "Chacune a des coins pointus qui dépassent vers le haut."
+  ],
+  "Shuffle": [
+    "Un médaillon rond noir aux bords entaillés de crans irréguliers.",
+    "De fines lignes blanches et grises s'enroulent et font des boucles les unes autour des autres au milieu."
+  ],
+  "SmithTower": [
+    "Un médaillon rond bleu-vert foncé.",
+    "Un haut bloc cyan, fendu en son milieu par un étroit espace, se dresse sur trois lignes empilées cyan et vert menthe.",
+    "De petits points cyan se trouvent de chaque côté."
+  ],
+  "Smithy": [
+    "Un médaillon rond bleu turquoise clair au bord pâle.",
+    "Un marteau bleu pâle est posé en travers du milieu, avec sa large tête en haut à gauche et son manche qui descend vers le bas à droite."
+  ],
+  "Speculation": [
+    "Un médaillon rond or foncé.",
+    "Une ligne or pâle monte du bas gauche jusqu'à une pointe en haut à droite.",
+    "Des rangées de courtes barres horizontales dorées se trouvent en dessous."
+  ],
+  "Spikes": [
+    "Un médaillon rond gris ardoise foncé.",
+    "De fines lignes dentelées bleu pâle forment une rangée de hauts pics aigus au milieu.",
+    "Une pointe plus longue pend au centre."
+  ],
+  "Spiremania": [
+    "Un médaillon rond violet profond.",
+    "Trois anneaux lavande sont emboîtés les uns dans les autres au milieu, avec un petit ovale sombre tout au centre."
+  ],
+  "Splicing": [
+    "Un médaillon rond brun foncé au bord cuivré.",
+    "Une seringue orange et jaune pâle est posée en diagonale au milieu, son aiguille pointant vers le bas à gauche.",
+    "Une fine ligne en crochet s'enroule depuis son extrémité haute."
+  ],
+  "Splurge": [
+    "Un médaillon rond bordeaux foncé au bord rose poudré.",
+    "Trois carreaux roses carrés se trouvent en haut, chacun avec une petite marque sombre dans un coin.",
+    "En dessous se trouvent trois barres roses plates."
+  ],
+  "Supplies": [
+    "Un médaillon rond gris ardoise foncé.",
+    "Une forme bleu pâle à sommet plat se trouve au milieu, avec le contour d'une petite boîte carrée dessus.",
+    "Un cadre ouvert pend à sa gauche et une pièce arrondie se trouve en bas à droite."
+  ],
+  "Swiftfire": [
+    "Un médaillon rond gris ardoise foncé.",
+    "Un bouclier bleu pâle à sommet plat et à bas pointu remplit le milieu, bordé de cyan pâle."
+  ],
+  "Tempest": [
+    "Un médaillon rond violet profond.",
+    "Un éclair lavande zigzague au milieu, du haut à droite vers le bas à gauche."
+  ],
+  "Towerdome": [
+    "Un médaillon rond gris anthracite avec de petits reflets blancs sur son bord.",
+    "Deux blocs gris pâle se dressent côte à côte au milieu, celui de droite plus haut.",
+    "Les deux sont couverts de petits trous carrés sombres."
+  ],
+  "Transcendence": [
+    "Un médaillon rond noir aux bords entaillés de crans irréguliers.",
+    "Un anneau brisé blanc et gris aux bords irréguliers se trouve au milieu, autour d'un centre sombre."
+  ],
+  "Transmutation": [
+    "Un médaillon rond rouge sombre.",
+    "Un contour rouge pâle s'élève d'une base ronde jusqu'à une haute pointe étroite au milieu.",
+    "Une petite spirale s'enroule à l'intérieur de sa partie basse arrondie."
+  ],
+  "TravelBoots": [
+    "Un médaillon rond bleu turquoise clair au bord pâle.",
+    "Trois masses arrondies bleu pâle se trouvent sur sa surface, une en haut à droite et deux côte à côte en dessous."
+  ],
+  "Twinshot": [
+    "Un médaillon rond bleu-vert foncé.",
+    "Deux hautes tiges cyan et vert menthe se dressent côte à côte au milieu.",
+    "Chacune a une petite encoche près du haut et un pied évasé en bas."
+  ],
+  "Ultragravity": [
+    "Un médaillon rond brun foncé au bord cuivré.",
+    "Plusieurs bandes courbes orange et jaune pâle, empilées, traversent la moitié haute.",
+    "Chacune s'arque vers le haut au milieu et descend sur les côtés."
+  ],
+  "Upcycling": [
+    "Un médaillon rond gris ardoise foncé.",
+    "Trois hauts cristaux bleu pâle aux extrémités pointues se dressent au milieu.",
+    "Celui du centre est plus bas que les deux autres."
+  ],
+  "Venom": [
+    "Un médaillon rond gris ardoise foncé.",
+    "Une fiole bleu pâle au corps rond se trouve au milieu, avec un court col étroit et un bouchon dessus.",
+    "De courtes rayures verticales sombres marquent son corps."
+  ],
+  "WarHorns": [
+    "Un médaillon rond gris ardoise foncé.",
+    "Une corne courbe bleu pâle remplit le milieu, sa large extrémité ouverte en haut à droite.",
+    "Elle s'enroule jusqu'à une pointe étroite en bas à gauche, avec un petit anneau en son centre."
+  ],
+  "Weakspot": [
+    "Un médaillon rond gris ardoise foncé.",
+    "Un réticule cyan pâle se trouve au milieu : un anneau dont le bord porte quatre courtes marques saillantes, avec une fine croix à l'intérieur."
+  ],
+  "Wilderness": [
+    "Un médaillon rond vert foncé au bord vert vif, avec ce qui ressemble à de minces pins.",
+    "Leurs branches s'étalent sur sa surface, et un arbre pointu plus clair s'élève en bas au milieu."
+  ],
+  "WishingWell": [
+    "Un médaillon rond bordeaux foncé au bord rose poudré.",
+    "Une large boîte rose traversée d'une fente sombre repose sur une barre rose plate.",
+    "Trois fins rayons roses s'ouvrent vers le haut depuis son sommet."
+  ],
+  "Witchcraft": [
+    "Un médaillon rond noir aux bords entaillés de crans irréguliers.",
+    "Un triangle blanc et gris se trouve au milieu, avec un œil sombre en son centre."
+  ],
+  "Witchdoctor": [
+    "Un médaillon rond violet profond.",
+    "Une silhouette lavande se tient au milieu, deux membres levés et deux écartés en dessous.",
+    "De petites croix lavande se trouvent de chaque côté."
+  ],
+  "Wormhole": [
+    "Un médaillon rond violet foncé au bord violet vif.",
+    "Une spirale magenta vif s'enroule vers l'intérieur au milieu, ses tours extérieurs formant un carré arrondi."
+  ],
+  "Yield": [
+    "Un médaillon rond bordeaux foncé au bord rose poudré.",
+    "Une épaisse flèche rose pointe vers le haut à droite.",
+    "Sa queue se brise en petits carrés roses en bas à gauche."
+  ]
+}

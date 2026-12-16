@@ -1,0 +1,108 @@
+{
+  "MenuMap_KingOfBlood": [
+    "Un petit royaume de bâtiments rouge sombre sur une zone de dalles de pierre brisées, dans une plaine aride de terre brun-rouge.",
+    "À gauche se dresse un large temple aux côtés en pente, au sommet plat orange et avec des marches sur une face, et un petit bâtiment carré à côté.",
+    "Ensuite s'élève une haute tour rouge sombre à trois étages de toits courbes, avec des pierres tombales rouges derrière.",
+    "À droite se dresse une grande tour ronde rouge, ouverte en haut.",
+    "Une douzaine de fines silhouettes noires se tiennent devant le temple, et une quarantaine de petites silhouettes noires près de la tour ronde.",
+    "Des murs bas et sombres à l'avant entourent d'autres pierres tombales rouges.",
+    "Des arbres tordus et sans feuilles, striés de rouge vif, se dressent autour de la plaine, plus serrés à gauche.",
+    "Un mur de pierre rouge sombre traverse le coin supérieur gauche.",
+    "La lumière est faible et rouge."
+  ],
+  "MenuMap_KingOfGreed": [
+    "Un petit royaume de bâtiments dorés et bruns sur un sable doré dégagé.",
+    "À gauche se dresse une large salle dorée avec des colonnes sur sa façade, et derrière elle un simple cube doré à une porte étroite.",
+    "Vient ensuite une longue salle brune à porte en arc.",
+    "Deux grands canons brun foncé à double canon reposent sur des socles à gradins, l'un derrière les salles et l'autre tout à droite.",
+    "Deux autres bâtiments se terminent par une paire de hautes cornes courbes, l'un en haut à droite et l'autre à l'avant.",
+    "À l'avant, une dizaine de petites silhouettes jaunes courent en désordre, et une trentaine de silhouettes vert olive se tiennent serrées à côté.",
+    "De longs murs de pierre beige à rangées d'arcades courent le long du côté gauche et du haut.",
+    "Quatre lourdes silhouettes couleur de sable sont à demi enterrées autour de la ville.",
+    "La lumière est chaude et dorée."
+  ],
+  "MenuMap_KingOfNature": [
+    "Un petit royaume de végétation verte dans une clairière brumeuse de forêt, couverte de mousse bleu-vert pâle.",
+    "À gauche se trouve une zone de mousse en forme de losange, avec un bassin bleu pâle lumineux en son milieu.",
+    "Ensuite, une racine sombre et tordue s'enroule vers le haut.",
+    "Au milieu se trouve une grande tête verte au visage barbu, dont les racines s'étalent derrière elle.",
+    "Des champignons verts et ronds se dressent en groupes sous la tête, et à droite se trouve une seconde zone de mousse parsemée de fleurs jaunes.",
+    "Deux blocs d'une dizaine de fines silhouettes vert clair se tiennent au-dessus et au-dessous de la tête, et une dizaine de créatures à quatre pattes vert pâle sont accroupies en haut à droite.",
+    "De grands arbres aux épais troncs gris-bleu annelés et aux cimes plates et vertes entourent la clairière.",
+    "La lumière est faible et bleu-vert, et le lieu est calme."
+  ],
+  "MenuMap_KingOfNomads": [
+    "Un petit campement de tentes et de tas de roches givrées sur une vaste plaine pâle de sol gelé.",
+    "À gauche se dressent deux petites tentes bleu foncé, et à leur droite deux grands monticules de roche bleue couverts de givre.",
+    "Au milieu s'élève une grande tente rayée tenue par des cordes, avec un troisième monticule givré derrière elle à droite et une cabane basse vert foncé devant celui-ci.",
+    "Une dizaine d'animaux gris foncé à quatre pattes se tiennent en rangées en haut, et un bloc d'une vingtaine de silhouettes grises lèvent les deux bras devant la grande tente.",
+    "À droite, une dizaine de cavaliers sombres à cheval tiennent des lances dressées.",
+    "De grands rochers sombres gravés de spirales se dressent autour du camp, et une eau bleu-vert sombre touche la rive tout à gauche.",
+    "La lumière est froide et pâle."
+  ],
+  "MenuMap_KingOfNothing": [
+    "Un petit royaume de bâtiments de pierre sombre dans une prairie verte entourée de pins.",
+    "À gauche se dresse une tour ronde bleu foncé avec des fentes bleu pâle lumineuses sur sa face.",
+    "Ensuite, deux moulins à vent gris foncé aux ailes croisées se dressent sur des parcelles carrées clôturées.",
+    "Au milieu se trouve un château de pierre grise avec un haut donjon et une porte orange.",
+    "À sa droite se dressent une petite tour à toit pointu et une cabane basse et sombre.",
+    "Une dizaine de silhouettes grises armées d'arcs se tiennent derrière le château, et un bloc d'une vingtaine de silhouettes armées de lances se tient devant.",
+    "Plus à droite, une douzaine de silhouettes gris-vert au dos rond se tiennent en groupe lâche.",
+    "Un épais mur de pierres grises court en haut, et un lac bleu se trouve en bas à gauche.",
+    "La lumière est douce et verte."
+  ],
+  "MenuMap_KingOfProgress": [
+    "Un petit royaume de machines sombres sur une zone rayée de sol rose pâle, dans une plaine orange poussiéreuse.",
+    "À gauche se dresse une large cuve ronde et sombre aux parois transparentes, avec des câbles noirs qui s'enroulent depuis sa base.",
+    "Deux disques orange reposent sur trois pieds, l'un sur une plateforme sombre derrière le milieu et l'autre à l'avant.",
+    "Au centre, une petite machine en forme de boîte, aux lignes bleues lumineuses, flotte au-dessus de son ombre.",
+    "À droite se dresse une cuve orange basse à couvercle sombre.",
+    "Trois groupes d'une dizaine de petites silhouettes se tiennent autour d'elles : l'un tient des fusils noirs, l'un est sombre et droit, l'un est orange et marche à quatre pattes.",
+    "À l'avant se tient un bloc d'une douzaine de silhouettes carrées orange et noires.",
+    "Des tas de sacs et de caisses bruns se trouvent dans les coins.",
+    "La lumière est chaude et orange."
+  ],
+  "MenuMap_KingOfSpells": [
+    "Un petit royaume de pierre sombre et de bois brun sur une zone de dallage lilas pâle, dans un champ violet-bleu sombre, de nuit.",
+    "À gauche se dresse un coin de hautes étagères de bois brun sur un sol rose.",
+    "Trois hauts supports sombres portent de grandes sphères bleues lumineuses, une derrière le milieu et deux devant.",
+    "Entre les deux de devant s'élève un château violet foncé aux tours fines et pointues.",
+    "À droite, une rangée d'étagères brunes entoure de petits sols roses.",
+    "Une douzaine de petites silhouettes bleu foncé se tiennent à gauche, et une dizaine de silhouettes à capuche bleu pâle se tiennent derrière le château.",
+    "À l'avant, un bloc d'une douzaine de silhouettes porte de hauts bâtons.",
+    "Des groupes de hauts cristaux bleu vif se dressent dans tout le champ.",
+    "La lumière est faible et froide, d'un bleu et d'un violet profonds."
+  ],
+  "MenuMap_KingOfStone": [
+    "Un petit royaume fortifié sur une vaste plaine gris pâle de sol poussiéreux.",
+    "Un mur bas de pierres brun-rouge foncé entoure une cour en forme de losange.",
+    "De chaque côté, à l'intérieur du mur, se dresse une catapulte, un cadre de bois à long bras, à côté d'un tas de pierres rondes pâles.",
+    "À gauche du milieu se dresse un bâtiment sombre à tour carrée, et devant lui un chaudron sombre contient un liquide rose.",
+    "Au milieu se dresse un fort de pierre aux murs crénelés bordés de crème.",
+    "Devant lui se dresse une haute tour sombre sur de petites roues, probablement une tour de siège.",
+    "Une dizaine de petites silhouettes noires et blanches se tiennent derrière le fort, et une dizaine de fines silhouettes noires se tiennent devant.",
+    "Des rochers gris foncé sont éparpillés hors du mur, avec des tas de roches sombres dans les coins.",
+    "La lumière est terne et grise."
+  ],
+  "MenuMap_KingOfTime": [
+    "Un petit royaume de machines violettes sur un sol surélevé de carreaux violet pâle en fine grille.",
+    "À gauche, une grande boule violet pâle repose sur une base basse et sombre, avec un haut miroir ovale devant elle.",
+    "Au milieu se dresse un bâtiment carré violet, ouvert en haut, avec des cadrans ronds blancs autour de son bord supérieur.",
+    "À droite, un haut croissant courbe se dresse entre deux poteaux sombres et étroits.",
+    "Une dizaine de petites silhouettes violettes aux bras écartés se tiennent à gauche, et une dizaine de silhouettes sombres à tête ronde se tiennent devant le bâtiment.",
+    "À droite, une douzaine de fines silhouettes violettes à grands chapeaux se tiennent en rangées.",
+    "De grands blocs violets cernés de blanc se dressent autour du sol, et au-delà de son bord éloigné s'étend un ciel violet foncé.",
+    "La lumière est faible et violette."
+  ],
+  "MenuMap_MultiplayerEnd": [
+    "Un petit royaume de bâtiments jaune vif, verts, bleus et rouge sombre sur un sol de pierre gris pâle.",
+    "À gauche, une tour ronde rayée de jaune et de vert s'élève d'une base sombre et irrégulière.",
+    "À côté se trouvent trois courtes colonnes jaunes et vertes et une chaise jaune à haut dossier sur un tapis bleu.",
+    "Derrière eux s'élève un bâtiment rouge sombre aux côtés en pente et à la porte jaune.",
+    "À droite se dresse un tambour rayé de jaune et de bleu à dôme vert, et devant lui une petite silhouette sombre est assise sur une base à gradins.",
+    "Une quinzaine de petits monticules ronds rouges sont disposés sans ordre à gauche.",
+    "À l'avant se tiennent environ dix-huit petites silhouettes rouge sombre, et à droite une dizaine de plus grandes à tête cornue.",
+    "Au-delà se trouvent des rangées de ce qui ressemble à des canons rouges.",
+    "La lumière est pâle et froide."
+  ]
+}

@@ -1,0 +1,789 @@
+{
+  "Archer 1": [
+    "Un minuscule archer debout à gauche, tourné vers la droite, avec un petit arc tendu devant lui.",
+    "La tête est unie, de ton moyen, sans visage, au-dessus d'un corps plus large.",
+    "Une petite bosse dépasse en haut à gauche, à côté de la tête, probablement le coude qui tire ou un carquois.",
+    "Deux jambes sombres reposent sur des pieds pâles.",
+    "L'arc est une courte courbe qui bombe vers la droite, ses extrémités recourbées vers l'archer.",
+    "Une flèche est posée en travers de son milieu, pointée vers la droite."
+  ],
+  "Archer 2": [
+    "Un minuscule archer debout à gauche, tourné vers la droite, avec un arc tendu devant lui.",
+    "Une pointe très pâle surmonte la tête, probablement un bonnet.",
+    "Une tache sombre se trouve à l'avant du visage, et une petite bosse dépasse à gauche de la tête, probablement le coude qui tire ou un carquois.",
+    "En dessous, un corps plus large repose sur deux jambes sombres aux pieds pâles.",
+    "L'arc est une courbe qui bombe vers la droite, avec des extrémités claires en haut et en bas.",
+    "Une flèche est posée en travers de son milieu, pointée vers la droite."
+  ],
+  "Archer 3": [
+    "Un minuscule archer debout à gauche, tourné vers la droite, avec un grand arc tendu devant lui.",
+    "Trois carrés très pâles forment une pointe au-dessus de la tête, probablement une capuche ou un bonnet.",
+    "Une tache sombre se trouve à l'avant du visage, et une petite bosse dépasse à gauche de la tête.",
+    "En dessous, un corps plus large repose sur deux jambes sombres aux pieds pâles.",
+    "L'arc est plus haut que l'archer et bombe vers la droite.",
+    "Une flèche est posée en travers de son milieu, sa pointe très pâle contre l'arc."
+  ],
+  "Ballista 1": [
+    "Une petite machine de guerre sur un support, vue de côté, probablement une grande arbalète montée.",
+    "Sa partie principale est une longue poutre pâle qui descend en pente depuis le haut à gauche jusqu'au bord droit, avec un dessous sombre.",
+    "Un embout sombre recouvre l'extrémité en haut à gauche de la poutre, et une courte pièce pâle dépasse en dessous.",
+    "Un épais poteau sombre se dresse près de l'extrémité droite.",
+    "Sous le milieu, un pied pâle descend jusqu'à une base sombre."
+  ],
+  "Ballista 2": [
+    "Une petite machine de guerre sur un support, vue de côté, probablement une grande arbalète montée.",
+    "Sa partie principale est une longue poutre pâle qui descend en pente depuis le haut à gauche jusqu'au bord droit, avec un dessous sombre.",
+    "Un embout sombre recouvre l'extrémité en haut à gauche, et une courte pièce pâle dépasse en dessous.",
+    "Un haut poteau sombre monte sur toute la hauteur de la machine, à l'extrémité droite.",
+    "Sous le milieu, un pied pâle descend jusqu'à une base très sombre."
+  ],
+  "Ballista 3": [
+    "Une lourde machine de guerre sur un support, vue de côté, probablement une grande arbalète montée.",
+    "Sa partie principale est une longue poutre pâle qui descend en pente depuis le haut à gauche jusqu'au bord droit.",
+    "Des bords sombres longent son dessus et son dessous, ce qui l'épaissit.",
+    "Une courte pièce pâle dépasse en bas à gauche.",
+    "Un haut poteau sombre monte sur toute la hauteur de la machine, à l'extrémité droite.",
+    "Sous le milieu, un pied pâle descend jusqu'à une base très sombre, longue et large."
+  ],
+  "Boar Enemy 1": [
+    "Un sanglier trapu de ton moyen, sur quatre pattes courtes, vu de côté et tourné vers la droite.",
+    "Son dos monte par paliers depuis une croupe basse jusqu'à une épaule et une tête hautes.",
+    "La tête a un œil sombre, et une défense pâle se trouve à l'avant du groin, en dessous.",
+    "Une courte queue se dresse sur la croupe, en haut à gauche.",
+    "Le ventre est une bande pâle le long du bas du corps.",
+    "Les quatre pattes sont pâles en haut et ombrées aux pieds, écartées, en plein pas."
+  ],
+  "Boar Enemy 2": [
+    "Un sanglier long et bas de ton moyen, sur quatre pattes courtes, vu de côté et tourné vers la droite.",
+    "Son dos monte par paliers depuis la croupe jusqu'à une tête haute, avec une arête plus claire sur le dessus.",
+    "La tête a un œil sombre et une bande pâle sur le devant du visage.",
+    "Deux courtes défenses pâles sortent du groin, une en haut et une en bas.",
+    "Une queue fine monte en biais depuis la croupe, en haut à gauche.",
+    "Le ventre est une bande pâle, et les pattes sont pâles en haut et ombrées aux pieds, écartées, en plein pas."
+  ],
+  "Boar Enemy 3": [
+    "Un sanglier long et bas de ton moyen, sur quatre pattes courtes, vu de côté et tourné vers la droite.",
+    "Deux pointes pâles se dressent sur le dessus de sa tête, et une troisième pointe pâle s'élève au-dessus du milieu de son dos.",
+    "Son dos monte par paliers depuis la croupe jusqu'à la tête.",
+    "La tête a un œil sombre et une bande pâle sur le devant du visage.",
+    "Deux longues défenses pâles pointent vers l'avant depuis le groin, une en haut et une en bas.",
+    "Une queue fine monte en biais depuis la croupe, et les quatre pattes sont pâles avec les pieds ombrés."
+  ],
+  "Bomber 1": [
+    "Une silhouette étroite, très sombre, debout, les bras tendus droit sur les côtés.",
+    "Sa tête se termine par une capuche pointue, avec un cran vers la droite sous la pointe.",
+    "Le corps est une haute colonne sombre.",
+    "De la main droite, une boucle pâle monte vers le haut et la droite, probablement de la fumée.",
+    "Deux courtes jambes sombres reposent sur des pieds pâles."
+  ],
+  "Bomber 2": [
+    "Une silhouette étroite, très sombre, debout, les bras tendus droit sur les côtés.",
+    "Sa tête se termine par une capuche pointue, avec un cran vers la droite sous la pointe, et un petit carré sombre flotte dans l'air en haut à droite.",
+    "Le corps est une haute colonne sombre.",
+    "À chaque main, une boucle pâle en crochet monte en s'éloignant du corps, probablement de la fumée.",
+    "Deux courtes jambes sombres reposent sur des pieds pâles."
+  ],
+  "Bomber 3": [
+    "Une silhouette étroite, très sombre, debout, les bras tendus droit sur les côtés.",
+    "La tête porte une petite pointe sur le dessus, et de larges épaules sombres s'étalent en dessous.",
+    "Le corps est une haute colonne sombre.",
+    "À chaque main, une boucle pâle en crochet monte en s'éloignant du corps, probablement de la fumée.",
+    "Un petit carré pâle flotte dans l'air au-dessus de chaque boucle.",
+    "Deux courtes jambes sombres reposent sur des pieds pâles."
+  ],
+  "Defender 1": [
+    "Un chevalier court et large, vu de face, qui tient un haut bouclier sombre de chaque côté.",
+    "Le heaume est sombre, avec à l'intérieur un visage en damier clair et de ton moyen, et une mentonnière sombre en dessous.",
+    "Des bras clairs sortent des épaules, par-dessus le haut des boucliers.",
+    "Le corps est clair, avec un torse ombré.",
+    "Deux courtes jambes sombres se trouvent en dessous.",
+    "Le bouclier gauche est appuyé contre le corps, et le droit se tient un peu à l'écart."
+  ],
+  "Defender 2": [
+    "Un chevalier court et large, vu de face, qui tient un bouclier sombre de chaque côté.",
+    "Le heaume a des côtés sombres, un visage en damier clair et de ton moyen, et une mentonnière sombre sous le visage.",
+    "Des bras clairs sortent des épaules, par-dessus le haut des boucliers.",
+    "Le corps est clair, avec un torse ombré et une ceinture très sombre à la taille.",
+    "Deux courtes jambes sombres se trouvent en dessous.",
+    "Le bouclier droit est plus large que le gauche."
+  ],
+  "Defender 3": [
+    "Un chevalier court et large, vu de face, qui tient un haut bouclier très sombre de chaque côté.",
+    "Le heaume a des côtés très sombres, un visage en damier et une mentonnière très sombre sous le visage.",
+    "Des bras clairs sortent des épaules, par-dessus le haut des boucliers.",
+    "Le corps est clair, avec un torse ombré.",
+    "Une large ceinture très sombre traverse la taille et rejoint le bouclier gauche.",
+    "Deux courtes jambes sombres se trouvent en dessous, et les deux boucliers descendent jusqu'au sol."
+  ],
+  "Demon 1": [
+    "Un démon très sombre vu de face, debout, de larges ailes déployées de part et d'autre.",
+    "Deux cornes sombres et droites montent du haut de sa tête, avec une bande claire entre elles.",
+    "Le corps est une étroite colonne sombre au milieu.",
+    "Chaque aile monte par paliers jusqu'à une pointe relevée en haut et a un bord très sombre, avec des panneaux ombrés et clairs à l'intérieur.",
+    "Deux fines jambes sombres se trouvent en dessous, avec quelques petites taches pâles à côté de la gauche."
+  ],
+  "Dragon 1": [
+    "Un dragon en vol, dont le corps descend en biais depuis le haut à gauche vers le bas à droite.",
+    "Un long cou mène à la petite tête, en bas à droite, qui a un œil sombre et une fine pointe claire derrière elle.",
+    "Deux grandes ailes de ton moyen sont déployées, l'une montant vers le haut à droite et l'autre allant vers la gauche.",
+    "Un crochet très sombre se trouve à l'avant de l'aile du haut.",
+    "Une fine patte pend sous le corps.",
+    "La queue sombre s'étire vers le haut à gauche, avec une rangée de courtes pointes sur le dessus."
+  ],
+  "Dwarf 1": [
+    "Un nain court et large, vu de face, debout, les bras écartés sur les côtés.",
+    "Le casque a une corne qui se recourbe vers le haut de chaque côté et une protection claire au milieu, entre deux yeux sombres.",
+    "Une courte barbe de ton moyen se termine en pointe sur la poitrine.",
+    "Le corps est très sombre, avec des bretelles ombrées sur les épaules et des épaulières sombres par-dessus.",
+    "Les bras ombrés finissent par des mains claires.",
+    "La main droite tient un marteau très sombre, le manche à l'horizontale et la tête dressée.",
+    "Deux jambes ombrées se trouvent en dessous."
+  ],
+  "Dwarf 2": [
+    "Un nain court et large, vu de face, debout, les bras écartés sur les côtés.",
+    "Le casque a une corne qui se recourbe vers le haut de chaque côté et une protection claire au milieu, entre deux yeux sombres.",
+    "Une large barbe de ton moyen couvre presque toute la poitrine et se termine en pointe près de la taille.",
+    "Le corps est très sombre, avec des bretelles ombrées et de grandes épaulières sombres.",
+    "Les bras ombrés finissent par des mains claires.",
+    "La main droite tient un marteau très sombre, le manche à l'horizontale et la tête dressée.",
+    "Deux jambes ombrées se trouvent en dessous."
+  ],
+  "Dwarf 3": [
+    "Un nain court et large, vu de face, debout, les bras écartés sur les côtés.",
+    "Le casque a une haute corne dressée de chaque côté et une crête claire sur le dessus.",
+    "Une protection claire descend au milieu, entre deux yeux sombres.",
+    "Une grande barbe de ton moyen couvre toute la poitrine et descend jusqu'à la taille.",
+    "Le corps est très sombre, avec des bretelles ombrées et de grandes épaulières sombres terminées par de petites pointes plus claires.",
+    "Les bras ombrés finissent par des mains claires, et la main droite tient un grand marteau très sombre.",
+    "Deux jambes ombrées se trouvent en dessous."
+  ],
+  "Elf 1": [
+    "Un archer grand et mince, dans des tons moyens et clairs, debout, avec un grand arc sombre tenu à droite.",
+    "La tête est longue et étroite et se termine par une seule pointe sur le dessus, probablement une capuche.",
+    "Une courte pièce sombre pend sur le côté gauche du corps, probablement un carquois.",
+    "Deux jambes minces sont écartées sous le corps.",
+    "Une flèche va de la poitrine jusqu'à l'arc.",
+    "L'arc a la hauteur de l'archer, et ses extrémités sombres se recourbent vers lui en haut et en bas."
+  ],
+  "Elf 2": [
+    "Un archer grand et mince, dans des tons moyens et clairs, debout, avec un grand arc sombre tenu à droite.",
+    "La tête est longue et étroite et se termine par une seule pointe sur le dessus, probablement une capuche.",
+    "Les épaules s'étalent des deux côtés sous la tête, et une courte pièce sombre pend sur le côté gauche du corps, probablement un carquois.",
+    "Deux jambes minces sont écartées sous le corps.",
+    "Une flèche va de la poitrine jusqu'à l'arc.",
+    "L'arc est sombre, avec des extrémités plus claires qui se recourbent vers l'archer."
+  ],
+  "Elf 3": [
+    "Un archer grand et mince, dans des tons clairs et sombres, debout, avec un grand arc rayé tenu à droite.",
+    "La tête est longue, étroite et très pâle, et se termine par une seule pointe sur le dessus, probablement une capuche.",
+    "Une pièce sombre contourne le bas du côté gauche du corps, probablement un carquois, et des lignes sombres croisent la poitrine.",
+    "Deux jambes sombres sont écartées sous le corps.",
+    "Une flèche va de la poitrine jusqu'à l'arc.",
+    "L'arc a des rayures sombres et plus claires sur toute sa longueur, avec des extrémités plus claires qui se recourbent vers l'archer."
+  ],
+  "Executioner 1": [
+    "Un personnage encapuchonné vu de face, qui tient une longue arme très sombre à l'horizontale devant sa taille.",
+    "La capuche est haute et claire, avec une bande très pâle en travers de sa partie basse, là où le visage apparaît.",
+    "En dessous, la poitrine est sombre, et des bras clairs s'écartent depuis les épaules.",
+    "Le bras gauche pend le long du corps.",
+    "L'arme est une longue barre épaisse qui s'avance vers la droite, probablement une lame, avec un court manche sous son extrémité gauche.",
+    "Deux jambes sombres finissent par des pieds clairs, la droite plus courte."
+  ],
+  "Executioner 2": [
+    "Un personnage encapuchonné vu de face, qui tient une longue arme très sombre à l'horizontale devant sa taille.",
+    "La capuche est haute et claire, avec une bande très pâle en travers de sa partie basse, là où le visage apparaît.",
+    "En dessous, la poitrine est sombre, avec des bras clairs et des protège-épaules sombres à chaque bout.",
+    "Le bras gauche pend, sombre, le long du corps.",
+    "L'arme est une très longue barre épaisse qui s'avance loin vers la droite, probablement une lame, avec un court manche sous son extrémité gauche.",
+    "Deux longues jambes sombres sont écartées en dessous."
+  ],
+  "Executioner 3": [
+    "Un personnage encapuchonné vu de face, qui tient une longue arme très sombre à l'horizontale devant sa poitrine.",
+    "La haute capuche claire s'élargit vers le bas, avec une bande très pâle en travers, là où le visage apparaît.",
+    "En dessous, la poitrine est sombre, avec des protège-épaules sombres qui dépassent des deux côtés.",
+    "L'arme est une longue barre qui s'avance loin vers la droite, où son bout se dresse droit vers le haut, probablement la tête d'une hache.",
+    "Un court manche pend sous son extrémité gauche, à côté d'une main claire.",
+    "Deux jambes sombres sont écartées en dessous, la gauche plus longue."
+  ],
+  "Frog 1": [
+    "Une minuscule grenouille basse, vue de face, plus large que haute.",
+    "Son corps est un large carré sombre au milieu.",
+    "Deux petits yeux pâles dépassent du haut du corps, un près de chaque coin, avec un vide entre eux.",
+    "Une patte de ton moyen descend sur chaque côté, à partir de la mi-hauteur du corps, et passe en dessous.",
+    "L'espace sous le corps, entre les pattes, est ouvert."
+  ],
+  "Garrison 1": [
+    "Un petit personnage trapu, tourné vers l'avant, sous un large heaume en dôme.",
+    "Le heaume clair couvre la moitié haute du personnage et est le plus large à son bord.",
+    "Deux carrés pâles se trouvent le long du bord, avec un carré plus sombre entre eux, et un visage étroit apparaît en dessous.",
+    "Une hampe pâle traverse le corps en biais, du bas de la poitrine à gauche jusque devant l'épaule droite, où elle dépasse vers la droite.",
+    "Le corps est de ton moyen, avec une petite main de chaque côté et deux pieds pâles en dessous."
+  ],
+  "Ghost 1": [
+    "Un petit fantôme très pâle, plus haut que large, au sommet arrondi.",
+    "Deux yeux carrés plus sombres se trouvent côte à côte près du haut de sa tête.",
+    "En dessous, le corps descend droit, puis s'élargit près du bas.",
+    "Le bord du bas est déchiqueté, découpé par des vides en bandes inégales qui pendent.",
+    "Le côté droit du corps est légèrement ombré.",
+    "Aucun bras ni aucune jambe n'apparaît."
+  ],
+  "Gigafunghi 1": [
+    "Une grande créature champignon sombre, en étages qui s'élargissent vers le bas.",
+    "Au sommet se trouve un chapeau pointu à deux grandes taches claires, dont la pointe s'enroule en spirale en haut à droite.",
+    "Sous le large bord du chapeau, un étage plus rond porte une tache claire de chaque côté.",
+    "Le milieu se rétrécit autour d'une haute ouverture très sombre, bordée de fines lignes claires.",
+    "En dessous, le corps s'évase en une large base à taches claires.",
+    "De fines racines sombres s'enroulent en spirales des deux côtés en bas, et de courtes racines pendent."
+  ],
+  "Golem 1": [
+    "Une silhouette large et lourde, presque carrée, tournée vers l'avant, sur deux courtes jambes sombres.",
+    "Une petite tête carrée de ton moyen la surmonte, avec une bande sombre sur le front et deux yeux brillants en dessous.",
+    "De larges épaules de ton moyen s'étalent de chaque côté de la tête, chacune finissant par un coin sombre.",
+    "La poitrine et le ventre sont très sombres.",
+    "D'épais bras sombres pendent le long du corps jusqu'à de gros poings carrés de ton moyen, à hauteur des hanches."
+  ],
+  "Golem 2": [
+    "Une silhouette large et lourde, plus large que haute, tournée vers l'avant, sur deux courtes jambes sombres.",
+    "Une petite tête carrée de ton moyen la surmonte, avec une bande sombre sur le front et deux yeux brillants en dessous.",
+    "De larges épaules s'étalent de chaque côté de la tête, chacune avec une pointe brillante qui se dresse vers le haut et l'extérieur à son bout.",
+    "La poitrine et le ventre sont très sombres.",
+    "D'épais bras sombres pendent le long du corps jusqu'à de gros poings carrés de ton moyen, à hauteur des hanches."
+  ],
+  "Golem 3": [
+    "Une silhouette large, lourde et presque carrée, tournée vers l'avant, sur deux fines jambes sombres très écartées.",
+    "Une petite tête carrée de ton moyen la surmonte, avec une bande sombre sur le front et deux yeux brillants en dessous.",
+    "De larges épaules s'étalent de chaque côté de la tête, chacune coiffée à son bout extérieur d'une grande plaque brillante en escalier.",
+    "La poitrine et le ventre sont très sombres.",
+    "D'épais bras sombres pendent jusqu'à de gros poings carrés, chacun avec une bande brillante sur son côté extérieur."
+  ],
+  "Hound 1": [
+    "Un petit chien sombre vu de profil, tourné vers la droite, la tête haute.",
+    "Une seule oreille pointue se dresse sur la tête, et un œil très sombre se trouve en dessous.",
+    "Le museau avance vers la droite, avec une tache claire en dessous.",
+    "Le corps est court et horizontal, et une courte queue se dresse à l'arrière, à gauche.",
+    "Trois pattes sont visibles, de ton moyen avec des pieds sombres : deux sous la moitié arrière et une sous la poitrine."
+  ],
+  "Hound 2": [
+    "Un chien sombre, long et bas, vu de profil, tourné vers la droite.",
+    "Une grande oreille pointue se dresse à l'arrière de la tête, avec un œil très sombre devant elle.",
+    "Une raie claire descend en biais sur le devant de la tête jusqu'au museau, et une tache claire se trouve sous l'œil.",
+    "Le corps est long et horizontal, avec une courte queue qui se dresse à l'arrière, à gauche.",
+    "Quatre fines pattes de ton moyen le soutiennent, trois d'entre elles avec des pieds sombres."
+  ],
+  "Hound 3": [
+    "Un chien sombre, long et bas, vu de profil, tourné vers la droite, avec une raie de ton moyen le long du dos, de la queue au cou.",
+    "La tête est surtout claire, avec un œil très sombre au milieu et une oreille sombre dressée derrière.",
+    "Un bord de ton moyen descend derrière l'oreille jusque sur le cou, avec une raie claire à côté.",
+    "Une courte queue de ton moyen se dresse à l'arrière, à gauche.",
+    "Quatre fines pattes soutiennent le corps, trois d'entre elles avec des pieds sombres."
+  ],
+  "Imp 1": [
+    "Une petite créature cornue très sombre, debout, qui serre une haute perche sombre à sa droite.",
+    "La tête carrée se trouve en haut à gauche, avec une courte corne qui monte de son sommet.",
+    "Un bras sombre passe droit sous la tête en direction de la perche.",
+    "La perche monte jusqu'en haut, avec un court crochet qui dépasse vers la droite près de son extrémité haute, probablement une fourche ou une lance.",
+    "Sous le bras, le bas du corps est clair, avec deux courtes jambes sombres et un large pied sombre le long du bas, à gauche."
+  ],
+  "Imp 2": [
+    "Une petite créature cornue très sombre, debout, qui serre une haute perche sombre à sa droite.",
+    "La tête carrée se trouve en haut à gauche, avec une haute corne claire le long de son côté gauche et une courte corne claire en haut à droite.",
+    "Un bras sombre passe droit sous la tête jusqu'à la perche, qui a un court crochet près de son sommet, probablement une fourche ou une lance.",
+    "Sous le bras, le bas du corps est clair, avec deux courtes jambes sombres et un large pied sombre le long du bas, à gauche."
+  ],
+  "Imp 3": [
+    "Une petite créature cornue très sombre, debout, qui serre une haute perche sombre à sa droite.",
+    "Trois hautes pointes claires s'élèvent le long du haut.",
+    "Les deux premières sont des cornes, une le long du côté gauche de la tête carrée et une en haut à droite, et la troisième surmonte la perche.",
+    "Un bras sombre passe droit sous la tête jusqu'à la perche, qui a un court crochet près de son sommet, probablement une fourche ou une lance.",
+    "Sous le bras, le bas du corps est clair, avec un large pied sombre le long du bas, à gauche."
+  ],
+  "Lab Rat 1": [
+    "Un petit animal de ton clair, long et bas, vu de profil, tourné vers la droite.",
+    "Son dos forme une douce bosse au milieu et descend en pente vers les deux bouts.",
+    "À l'extrémité droite, la tête a un œil très sombre, une oreille claire dressée au-dessus et un bout de nez sombre.",
+    "Un court bout de queue sombre dépasse à l'extrême gauche.",
+    "Deux courtes pattes sombres se trouvent sous le corps, une près du milieu et une près de l'avant."
+  ],
+  "Leech 1": [
+    "Une grosse créature sans pattes, au corps bas et arrondi, avec une bouche ronde tournée vers la droite.",
+    "Le corps est clair sur le dessus et de ton moyen en dessous.",
+    "Un bord très sombre court le long de son arrière, à gauche, et une bande sombre longe son dessous.",
+    "À l'extrémité droite, la bouche est une croix très sombre avec une dent pâle dans chacun de ses quatre coins."
+  ],
+  "Leech 2": [
+    "Une grosse créature sans pattes, au corps long, bas et arrondi, avec une bouche ronde tournée vers la droite.",
+    "Le corps est clair sur le dessus et de ton moyen en dessous.",
+    "Un bord très sombre court le long de son arrière, à gauche, et une bande sombre longe son dessous.",
+    "À l'extrémité droite, la bouche est une croix très sombre entourée de huit dents pâles.",
+    "Une dent se trouve dans chaque coin de la croix et une au bout de chaque bras."
+  ],
+  "Leech 3": [
+    "Une grande et grosse créature sans pattes, au corps long, bas et arrondi, avec une large bouche ronde tournée vers la droite.",
+    "Le corps est clair sur le dessus et de ton moyen en dessous.",
+    "Un bord très sombre court le long de son arrière, à gauche, et une bande sombre longe son dessous.",
+    "À l'extrémité droite, la bouche est un large disque très sombre.",
+    "Des dents pâles bordent son pourtour, et quatre autres forment un carré à l'intérieur, autour du centre."
+  ],
+  "MeatTroll 1": [
+    "Une créature trapue faite de chair rouge crue, tournée vers l'avant, sans cou et sans visage net.",
+    "Sa tête est un dôme arrondi qui descend directement en larges épaules inclinées.",
+    "Le devant est tacheté de plaques rouge rosé et de traînées rouge foncé.",
+    "Un bras mince pend de chaque épaule, écarté du corps, et finit par un bout plus foncé.",
+    "Sous les épaules, le corps se rétrécit en un tronc court et épais, sur deux jambes courtes.",
+    "Une bande rouge plus claire descend sur le côté extérieur de chaque jambe."
+  ],
+  "Mercenary 1": [
+    "Un petit soldat tourné vers l'avant, avec un bouclier carré à gauche et une haute perche très sombre dressée à droite, probablement une lance.",
+    "La tête a un dessus sombre, un visage de ton moyen et un menton très sombre.",
+    "La poitrine est claire, avec une épaulière sombre à gauche.",
+    "Le bras droit s'étend pour serrer la lance.",
+    "Le bouclier est de ton moyen avec un centre sombre et couvre le bas du corps à gauche.",
+    "Deux jambes sombres finissent par des pieds clairs."
+  ],
+  "Mercenary 2": [
+    "Un petit soldat tourné vers l'avant, avec un bouclier carré à gauche et une haute perche très sombre à droite, probablement une lance.",
+    "La tête a un visage de ton moyen, avec un casque sombre qui couvre son dessus et son côté droit, et un menton très sombre.",
+    "Une grande épaulière sombre couvre l'épaule gauche, et la poitrine est claire.",
+    "Le bras droit serre la lance, qui monte sur toute la hauteur du soldat.",
+    "Le bouclier a un centre sombre et un coin clair en bas, et couvre le bas du corps.",
+    "Deux jambes sombres finissent par des pieds sombres."
+  ],
+  "Mercenary 3": [
+    "Un petit soldat large, tourné vers l'avant, avec un bouclier carré à gauche et une haute perche très sombre à droite, probablement une lance.",
+    "Un casque très sombre couvre le dessus et le côté droit de la tête, et ne laisse à gauche qu'un petit visage de ton moyen.",
+    "De larges épaulières sombres s'étalent vers la gauche, et la poitrine est claire.",
+    "Le bras droit serre la lance, qui monte sur toute la hauteur du soldat.",
+    "Le bouclier a un centre sombre entouré de taches claires.",
+    "Deux jambes sombres finissent par des pieds très sombres."
+  ],
+  "Mob 1": [
+    "Une petite personne de ton clair, debout de face, les deux bras écartés.",
+    "Du haut de la tête jusqu'à la poitrine, la moitié gauche est de ton moyen et la moitié droite claire.",
+    "La main gauche tient droit un court bâton sombre.",
+    "La main droite serre un grand outil sombre, dont la tête est une pièce de ton moyen avec un bout sombre incliné vers le haut à gauche.",
+    "Une ceinture pâle traverse le bas du corps en biais, et deux jambes sont écartées en dessous."
+  ],
+  "Mob 2": [
+    "Une petite personne de ton clair, debout de face, les deux bras écartés.",
+    "Des cheveux sombres ou un bonnet sombre couvrent le dessus de la tête.",
+    "En dessous, jusqu'à la poitrine, la moitié gauche est de ton moyen et la moitié droite claire.",
+    "La main gauche tient droit un court bâton sombre.",
+    "La main droite serre une haute fourche sombre dressée, avec deux dents au sommet.",
+    "Une ceinture pâle traverse le bas du corps en biais, et deux jambes sont écartées en dessous."
+  ],
+  "Mob 3": [
+    "Une petite personne de ton clair, debout de face, qui tient un grand outil dressé dans chaque main.",
+    "Des cheveux sombres ou un bonnet sombre couvrent le dessus de la tête, et en dessous la moitié gauche est de ton moyen et la moitié droite claire.",
+    "La main gauche serre un bâton sombre surmonté d'une pièce de ton moyen et d'un bout sombre incliné vers le haut à gauche, probablement une houe ou une hache.",
+    "La main droite serre une haute fourche sombre à deux dents.",
+    "Une ceinture pâle traverse le bas du corps en biais, et deux jambes sont écartées en dessous."
+  ],
+  "Ogre 1": [
+    "Une grande brute massive, au large corps très sombre et à la petite tête de ton moyen, tournée vers l'avant.",
+    "La tête a deux yeux sombres, un nez clair entre eux, une bouche sombre en dessous et une tache sombre sur le dessus.",
+    "Une petite oreille pointue dépasse de chaque côté.",
+    "Les épaules sombres sont très larges, et de courts bras épais sortent droit sur les côtés à hauteur de poitrine, très sombres sur le dessus et sombres en dessous.",
+    "Le corps repose sur deux fines jambes sombres, tout à ses bords extérieurs."
+  ],
+  "Ogre 2": [
+    "Une grande brute haute, au large corps très sombre et à la petite tête de ton moyen, tournée vers l'avant.",
+    "La tête a deux yeux sombres, un long nez clair entre eux, une bouche sombre en dessous et une tache sombre sur le dessus.",
+    "Une petite oreille pointue dépasse de chaque côté.",
+    "Les épaules sombres sont très larges, et d'épais bras sortent sur les côtés.",
+    "Chaque bras est très sombre en haut et sombre en bas, avec un poing de ton moyen qui pend à son bout.",
+    "Le corps repose sur deux fines jambes sombres, tout à ses bords extérieurs."
+  ],
+  "Ogre 3": [
+    "Une grande brute large, au vaste corps très sombre et à la tête de ton moyen, tournée vers l'avant.",
+    "La tête a deux yeux sombres, un large nez clair entre eux, une bouche sombre en dessous et une mâchoire large.",
+    "Une petite oreille pointue dépasse de chaque côté.",
+    "Les épaules sombres sont très larges, chacune finissant par une pointe plus claire.",
+    "D'épais bras sortent sur les côtés, très sombres sur le dessus et sombres en dessous, chacun avec un gros poing de ton moyen.",
+    "Le corps repose sur deux fines jambes sombres, tout à ses bords extérieurs."
+  ],
+  "Orbiter 1": [
+    "Une minuscule silhouette debout, les deux mains levées, avec une courte barre qui flotte de chaque côté.",
+    "Sa tête est un petit carré clair avec une raie sombre au milieu.",
+    "Sous la tête, une main très sombre pointe vers le haut de chaque côté, avec un vide entre elles.",
+    "Le corps sous les mains est très sombre, avec un bout clair de chaque côté et un bord inférieur clair.",
+    "Deux pieds carrés sombres sont écartés en dessous, sans toucher le corps.",
+    "Les deux étroites barres sombres flottent à hauteur du bas du corps, sans le toucher."
+  ],
+  "Orbiter 2": [
+    "Une minuscule silhouette debout, les deux mains levées, avec une barre sombre qui flotte de chaque côté.",
+    "Sa tête est un petit carré clair avec une raie très sombre au milieu.",
+    "Sous la tête, une main très sombre pointe vers le haut de chaque côté, avec un vide entre elles.",
+    "Le corps sous les mains est très sombre, avec un bout sombre de chaque côté et un bord inférieur sombre.",
+    "Deux pieds carrés sombres sont écartés en dessous.",
+    "La barre gauche est courte, et la droite atteint le haut du corps."
+  ],
+  "Orbiter 3": [
+    "Une minuscule silhouette debout, dans des tons sombres, les deux mains levées, avec une barre qui flotte de chaque côté.",
+    "Sa tête est un carré très sombre avec une petite encoche de ton moyen en haut au centre.",
+    "Sous la tête, une main très sombre pointe vers le haut de chaque côté, avec un vide entre elles.",
+    "Le corps sous les mains est très sombre, avec des bouts sombres et un bord inférieur sombre.",
+    "Deux pieds carrés sont écartés en dessous, sombres sur le dessus et très sombres en dessous.",
+    "La barre gauche est courte, et la barre droite, plus haute, a un sommet très sombre."
+  ],
+  "Paladin 1": [
+    "Un petit chevalier en armure, tourné vers la droite, derrière un haut bouclier.",
+    "Sa tête est unie et claire, sans visage.",
+    "Une épaulière sombre couvre l'épaule gauche et descend par paliers vers l'arrière.",
+    "Le corps est clair, avec un bord de ton moyen à gauche.",
+    "Le bouclier couvre le côté droit, avec un rebord de ton moyen, une face claire et un cran en haut à gauche.",
+    "Une longue épée sombre, tenue à l'horizontale, traverse le bas du corps depuis le bord gauche jusqu'au bouclier.",
+    "En dessous se trouvent un petit pied et un pied plus large."
+  ],
+  "Paladin 2": [
+    "Un petit chevalier en armure, tourné vers la droite, derrière un haut bouclier.",
+    "La tête est un heaume sombre avec une ouverture claire en bas à l'avant.",
+    "Une raie sombre descend du heaume le long du côté gauche jusqu'à la taille.",
+    "Le corps est clair, avec un côté gauche de ton moyen.",
+    "Le bouclier couvre le côté droit, avec un rebord de ton moyen, une face claire et un cran en haut à gauche.",
+    "Une longue épée sombre, tenue à l'horizontale, traverse le bas du corps jusqu'au bouclier.",
+    "En dessous se trouvent un petit pied et un pied plus large."
+  ],
+  "Paladin 3": [
+    "Un petit chevalier en armure, tourné vers la droite, derrière un haut bouclier.",
+    "La tête est un haut heaume sombre avec une fente carrée très sombre près de l'avant.",
+    "Une raie sombre descend le long du côté gauche du corps.",
+    "Le corps est clair, avec un côté gauche de ton moyen.",
+    "Le bouclier couvre le côté droit, avec un rebord de ton moyen, une face claire et un cran en haut à gauche.",
+    "Une longue épée sombre, tenue à l'horizontale, traverse le bas du corps et dépasse à l'arrière.",
+    "En dessous se trouvent un petit pied et un pied plus large."
+  ],
+  "Raptor 1": [
+    "Un petit reptile à deux pattes qui court vers la droite, le corps montant en biais de la queue à la tête.",
+    "La tête, en haut à droite, est longue et basse, avec un œil sombre près de l'avant.",
+    "Une raie sombre longe le dessus du cou et le haut du dos.",
+    "Le corps est de ton moyen, avec un petit bras clair qui avance sous le cou.",
+    "Une longue queue s'effile vers le bas à gauche, pâle au bout.",
+    "Deux fines jambes sombres sortent en dessous, une pliée vers l'arrière et une qui avance."
+  ],
+  "Raptor 2": [
+    "Un petit reptile à deux pattes qui court vers la droite, le corps montant en biais de la queue à la tête.",
+    "Une crête sombre de deux blocs surmonte la tête, qui a un œil sombre près de l'avant.",
+    "Une large raie sombre longe le dessus du cou et du dos.",
+    "Le corps de ton moyen a un petit bras clair sous le cou et une tache sombre sur la poitrine.",
+    "Une longue queue s'effile vers le bas à gauche, pâle au bout.",
+    "Deux longues et fines jambes sombres, l'une tendue vers l'arrière et l'autre qui avance."
+  ],
+  "Raptor 3": [
+    "Un petit reptile à deux pattes qui court vers la droite, le corps montant en biais de la queue à la tête.",
+    "Une crête sombre de deux blocs surmonte la tête.",
+    "Le museau a un bout sombre et un œil sombre, et la mâchoire inférieure sombre porte un bloc pâle.",
+    "Des raies sombres croisent le cou et le dos en biais.",
+    "Un bras clair avance sous le cou.",
+    "Une longue queue s'effile vers le bas à gauche, pâle au bout.",
+    "Deux jambes épaisses, claires devant et sombres derrière, l'une tendue vers l'arrière et l'autre qui avance."
+  ],
+  "Replicator 1": [
+    "Une petite silhouette de forme carrée, debout, les bras écartés sur les côtés.",
+    "Sa tête carrée est en damier, avec des coins clairs, un carré sombre au milieu de chaque côté et un centre clair.",
+    "Le corps a des raies verticales sombres et très sombres, et ses deux raies extérieures se prolongent vers le bas en jambes.",
+    "Un court bras très sombre dépasse vers la gauche.",
+    "À droite, un bras très sombre s'étend jusqu'à une main sombre à son bout.",
+    "Les deux jambes sombres sont écartées."
+  ],
+  "Replicator 2": [
+    "Une petite silhouette de forme carrée, debout, les bras écartés sur les côtés.",
+    "Sa tête carrée est en damier, avec des coins clairs, un carré sombre au milieu de chaque côté et un centre clair.",
+    "Le large corps a des raies verticales sombres et très sombres, et ses deux raies extérieures se prolongent vers le bas en jambes.",
+    "Un bras très sombre, haut de deux carrés, dépasse vers la gauche.",
+    "À droite, un court bras sombre pointe vers l'extérieur, avec une main sombre qui pend sous l'endroit où il rejoint le corps."
+  ],
+  "Replicator 3": [
+    "Une petite silhouette de forme carrée, debout.",
+    "Sa tête carrée a des coins clairs et un centre clair, traversés par une croix sombre.",
+    "Les branches de la croix dépassent de la tête, d'un carré vers le haut et d'un carré vers l'extérieur de chaque côté.",
+    "Le corps large et haut a des raies verticales sombres et très sombres, et ses deux raies extérieures se prolongent vers le bas en jambes.",
+    "À droite, un court bras sombre pointe vers l'extérieur, avec une main sombre qui pend sous l'endroit où il rejoint le corps."
+  ],
+  "Scapegoat 1": [
+    "Un petit animal à quatre pattes, au corps long et bas, qui marche vers la droite.",
+    "La tête se dresse sur un cou court à l'extrémité droite, avec un œil sombre et une tache pâle en bas, à l'avant du visage.",
+    "Une corne plate part droit vers l'arrière depuis le haut de la tête.",
+    "Le dos est de ton moyen et le ventre pâle.",
+    "La patte arrière s'écarte vers l'arrière et une patte du milieu descend, toutes deux avec des sabots sombres, et les deux autres sont des moignons sombres."
+  ],
+  "Scapegoat 2": [
+    "Un petit animal à quatre pattes, au corps long et bas, qui marche vers la droite.",
+    "La tête se dresse sur un cou court à l'extrémité droite, avec un œil sombre et une tache pâle en bas, à l'avant.",
+    "Une corne part vers l'arrière depuis la tête et finit par une petite pointe relevée.",
+    "Le dos forme une légère bosse, de ton moyen avec des taches plus claires, et le ventre est pâle.",
+    "La patte arrière s'écarte vers l'arrière et une patte du milieu descend, toutes deux avec des sabots sombres, et les deux autres sont des moignons sombres."
+  ],
+  "Scapegoat 3": [
+    "Un petit animal à quatre pattes, au corps long et plat, qui marche vers la droite.",
+    "La tête, à l'extrémité droite, a un œil sombre et une tache pâle en dessous.",
+    "Une longue corne claire part vers l'arrière depuis la tête et se relève à son bout.",
+    "Un petit bloc pâle se trouve juste devant le menton et en dessous.",
+    "Le dos est de ton moyen avec des taches plus claires, et le ventre est pâle.",
+    "La patte arrière s'écarte vers l'arrière et une patte du milieu descend, toutes deux avec des sabots sombres, et les deux autres sont des moignons sombres."
+  ],
+  "Shaman 1": [
+    "Un petit personnage en robe, sous une haute capuche pointue, un bras levé vers la droite.",
+    "La capuche est pâle, avec une étroite ouverture sombre sur le devant et une tache de ton moyen sur la poitrine, en dessous.",
+    "La robe est claire à droite et pâle à gauche, où elle s'élargit par paliers jusqu'à un large ourlet.",
+    "Une bande sombre traverse le bas de la robe.",
+    "Un bras sombre sort du côté droit et se plie vers le haut."
+  ],
+  "Shaman 2": [
+    "Un petit personnage en robe, sous une haute capuche pointue, un bras levé vers la droite.",
+    "Deux petits carrés sombres flottent au-dessus, un de chaque côté de la pointe de la capuche.",
+    "La capuche est pâle, avec une étroite ouverture sombre sur le devant et une tache de ton moyen sur la poitrine.",
+    "La robe est claire à droite et pâle à gauche, où elle s'élargit par paliers jusqu'à un long ourlet.",
+    "Une bande sombre traverse le bas de la robe.",
+    "Un bras sombre sort du côté droit et se plie vers le haut."
+  ],
+  "Shaman 3": [
+    "Un petit personnage en robe, sous une haute capuche pointue, un bras levé vers la droite.",
+    "Une petite pièce sombre en forme de L se dresse de chaque côté de la pointe de la capuche, sans la toucher, son pied tourné vers l'extérieur.",
+    "La capuche est pâle, avec une étroite ouverture sombre sur le devant et une tache de ton moyen sur la poitrine.",
+    "La robe est claire à droite et pâle à gauche, où elle traîne par paliers jusqu'à un long ourlet.",
+    "Une ceinture sombre traverse le bas de la robe.",
+    "Un bras sombre sort du côté droit et se plie vers le haut."
+  ],
+  "Skeleton 1": [
+    "Ce qui ressemble à un minuscule squelette debout de face, fait d'os séparés, clairs et pâles, avec des vides entre eux.",
+    "Le crâne est une large barre claire en haut, avec un carré pâle sous son milieu, probablement la mâchoire.",
+    "En dessous, deux carrés clairs côte à côte font les épaules, avec un seul carré sous l'espace entre eux pour la colonne.",
+    "Une large barre pâle traverse le milieu, probablement le bassin.",
+    "Sous elle, un carré clair pend au centre, avec une main claire de chaque côté.",
+    "Deux pieds pâles sont écartés en bas."
+  ],
+  "Slime 1": [
+    "Un limon bas et uni, au dessus arrondi et au dessous plat, plus large que haut.",
+    "Il n'a ni visage ni membres.",
+    "Le corps est d'un seul ton moyen, qui monte par paliers d'un large milieu jusqu'à un haut étroit.",
+    "Un bord clair descend sur son côté en haut à droite.",
+    "Les coins du bas sont coupés, si bien que le bas est un peu plus étroit que le milieu."
+  ],
+  "SmallSlime 1": [
+    "Un petit limon uni, au dessus en dôme et au dessous plat, plus large que haut.",
+    "Il n'a ni visage ni membres.",
+    "Le corps est d'un seul ton moyen, qui se rétrécit par paliers jusqu'à un haut court et étroit.",
+    "Un bord clair descend sur son côté en haut à droite.",
+    "Les coins du bas sont coupés, si bien que le bas est un peu plus étroit que le milieu."
+  ],
+  "Soldier 1": [
+    "Un minuscule soldat debout, avec une longue arme à côté de lui sur la droite, probablement une lance.",
+    "Sa tête est unie et de ton moyen, sans visage, au-dessus d'un corps plus large.",
+    "Deux jambes sombres reposent sur des pieds pâles.",
+    "La lance ne touche pas le soldat.",
+    "Elle se dresse droite à son extrémité basse, puis penche vers le haut à droite, son sommet à la hauteur du haut de la tête."
+  ],
+  "Soldier 2": [
+    "Un minuscule soldat debout, tourné vers la droite, avec une longue arme à côté de lui sur la droite, probablement une lance.",
+    "Une crête pâle est posée en travers du haut de la tête, vers l'arrière.",
+    "La tête est de ton moyen, avec une tache sombre en bas, à l'avant.",
+    "Une raie claire traverse le haut du corps, probablement un bras.",
+    "Deux jambes sombres reposent sur des pieds pâles.",
+    "La lance se dresse droite à son extrémité basse, puis penche vers le haut à droite, son sommet à la hauteur de la tête."
+  ],
+  "Soldier 3": [
+    "Un minuscule soldat debout, tourné vers la droite, avec une longue arme à côté de lui sur la droite, probablement une lance.",
+    "Un panache pâle part du haut de la tête et file vers l'arrière, en haut à gauche, en zigzag.",
+    "La tête est de ton moyen, avec une tache sombre en bas, à l'avant.",
+    "Une raie claire traverse le haut du corps, probablement un bras.",
+    "Deux jambes sombres reposent sur des pieds pâles.",
+    "La lance se dresse droite à son extrémité basse, puis penche vers le haut à droite, avec un bord pâle le long de la partie inclinée."
+  ],
+  "Thief 1": [
+    "Un petit personnage accroupi, les jambes écartées, avec ce qui ressemble à deux dagues pâles, une dans chaque main.",
+    "Sa tête est unie et claire, en haut à droite, sans visage.",
+    "Un corps sombre est voûté derrière et sous la tête.",
+    "Le bras gauche s'étend vers la gauche, et sa dague pointe droit vers le haut, juste au-dessus et au-delà de la main.",
+    "Le bras droit est tendu à l'horizontale, et sa dague pend droit vers le bas depuis la main.",
+    "Deux fines jambes sont écartées en dessous, avec des pieds pâles."
+  ],
+  "Thief 2": [
+    "Un petit personnage accroupi, les jambes écartées, avec ce qui ressemble à deux dagues pâles, une dans chaque main.",
+    "La tête est en haut à droite, claire sur le dessus, avec un masque sombre qui couvre le bas de l'avant du visage.",
+    "Un corps sombre est voûté derrière et sous la tête.",
+    "Le bras gauche s'étend vers la gauche, et sa dague pointe droit vers le haut, juste au-dessus et au-delà de la main.",
+    "Le bras droit est tendu à l'horizontale, et sa dague pend droit vers le bas depuis la main.",
+    "Deux fines jambes sombres sont écartées en dessous, avec des pieds pâles."
+  ],
+  "Thief 3": [
+    "Un petit personnage debout, bien droit, les jambes écartées, avec ce qui ressemble à deux dagues pâles, une dans chaque main.",
+    "La tête a un bonnet sombre sur le dessus, un visage clair en dessous et un masque sombre en travers du bas du visage.",
+    "Une sangle pâle traverse en biais la poitrine sombre.",
+    "Le bras gauche s'étend vers l'extérieur, et sa dague pointe droit vers le haut, juste au-dessus et au-delà de la main.",
+    "Le bras droit est tendu à l'horizontale, et sa dague pend droit vers le bas depuis la main.",
+    "Deux longues jambes sombres sont écartées en dessous."
+  ],
+  "Trapper 1": [
+    "Un petit personnage debout, vu de face, les mains tendues vers le bas et les jambes très écartées.",
+    "Un chapeau pointu sombre coiffe la tête, sa pointe montant à gauche.",
+    "Sous le chapeau se trouve un visage clair, un peu plus ombré sur sa moitié droite.",
+    "Une large bande sombre traverse les épaules.",
+    "Dessous, le corps clair a une main claire de chaque côté, avec un vide entre elles et le corps.",
+    "Deux jambes de ton moyen sont écartées et descendent jusqu'au bas."
+  ],
+  "Trapper 2": [
+    "Un petit personnage debout, vu de face, les mains tendues vers le bas et les jambes très écartées.",
+    "Un chapeau pointu sombre coiffe la tête, sa pointe montant à gauche.",
+    "Le chapeau descend sur la moitié gauche du visage, et seule la moitié droite, de ton moyen, apparaît.",
+    "Une large bande sombre traverse les épaules.",
+    "Dessous, le corps clair a une main sombre de chaque côté, avec un vide entre elles et le corps.",
+    "Deux jambes de ton moyen finissent par des bottes sombres."
+  ],
+  "Trapper 3": [
+    "Un petit personnage debout, dans des tons profonds et sombres, vu de face, les mains tendues vers le bas et les jambes très écartées.",
+    "Un chapeau pointu très sombre coiffe la tête, sa pointe montant à gauche.",
+    "Sous le chapeau, le visage est sombre sur sa moitié gauche et de ton moyen sur la droite.",
+    "Une large bande très sombre traverse les épaules.",
+    "Dessous, le corps sombre a une main sombre de chaque côté, avec un vide entre elles et le corps.",
+    "Deux jambes de ton moyen finissent par des bottes sombres."
+  ],
+  "Walls 1": [
+    "Un objet dressé, bordeaux très sombre, en forme d'œuf avec un haut pointu.",
+    "Près du haut se trouve une tache arrondie gris chaud, aux bords gris plus foncé.",
+    "Du bas de cette tache, une fine bande gris foncé descend presque jusqu'au bord inférieur.",
+    "Une tache gris foncé plus large s'étale à gauche de la bande, avec deux petites taches gris plus clair le long de son côté gauche.",
+    "La moitié droite de l'objet est d'un bordeaux foncé uni."
+  ],
+  "Walls 2": [
+    "Un objet dressé, bordeaux très sombre, haut, aux côtés droits et au haut et au bas arrondis.",
+    "Près du haut se trouve une croix gris chaud, dont les branches sont bordées de gris plus foncé.",
+    "Sur la moitié gauche descend une colonne de trois marches gris foncé, l'une sous l'autre.",
+    "Chaque marche descend de sa partie haute à gauche vers sa partie basse à droite.",
+    "La moitié droite de l'objet est d'un bordeaux foncé uni."
+  ],
+  "Walls 3": [
+    "Un objet dressé, bordeaux très sombre, haut et étroit, aux côtés droits et au haut et au bas arrondis.",
+    "En travers du haut se trouve une large tache gris chaud, avec des coins hauts gris foncé et des coins bas gris rosé pâle.",
+    "Deux carrés gris rosé pâle pendent de son bord inférieur.",
+    "Sur la moitié gauche descend une colonne de trois paires de carrés décalées, un gris rosé pâle et un gris foncé, qui descendent vers la droite.",
+    "La moitié droite de l'objet est d'un bordeaux foncé uni."
+  ],
+  "Warlock 1": [
+    "Un petit personnage debout, vu de face, qui tient à droite un haut bâton de ton moyen.",
+    "Un petit bonnet de ton moyen coiffe la tête, avec une bande sombre dessous.",
+    "Le visage a une tache sombre sur son côté gauche et un menton sombre.",
+    "Un bras du corps de ton moyen descend à gauche.",
+    "L'autre s'étend droit jusqu'au bâton, qui se dresse de la hauteur de la tête presque jusqu'au sol.",
+    "Des jambes sombres s'écartent à l'intérieur d'un ourlet clair qui s'élargit en bas."
+  ],
+  "Warlock 2": [
+    "Un petit personnage debout, vu de face, qui tient à droite un haut bâton de ton moyen.",
+    "Le chapeau a un large dessus plat sur une calotte plus étroite.",
+    "Dessous, le visage est sombre.",
+    "Un bras du corps de ton moyen descend à gauche, et un petit carré brillant luit à sa main.",
+    "L'autre s'étend droit jusqu'au bâton, qui a un bout brillant et descend presque jusqu'au sol.",
+    "Des jambes sombres s'écartent à l'intérieur d'un ourlet clair qui s'élargit en bas."
+  ],
+  "Warlock 3": [
+    "Un petit personnage debout, vu de face, qui tient à droite un haut bâton.",
+    "Un arc pâle et brillant se courbe au-dessus de la tête de ton moyen, ses deux côtés descendant à côté d'elle.",
+    "Le visage et le menton en dessous sont sombres.",
+    "Un bras du corps descend à gauche et tient une petite étincelle brillante, trois carrés pâles disposés en zigzag.",
+    "L'autre s'étend droit jusqu'au bâton, qui est brillant à son extrémité haute et de ton moyen en dessous.",
+    "Des jambes sombres s'écartent à l'intérieur d'un ourlet clair en bas."
+  ],
+  "Warlord 1": [
+    "Un cavalier sur un animal à quatre pattes au galop, tourné vers la droite.",
+    "Le cavalier, vers l'arrière, a un bonnet plat très sombre sur une tête de ton moyen.",
+    "Un bras monte vers le haut à gauche, et une jambe sombre pend.",
+    "Le corps de l'animal, de ton moyen, est long et horizontal.",
+    "Sa tête se dresse en haut à droite, avec des bords sombres à l'avant et à l'arrière et une oreille claire sur le dessus.",
+    "Une queue pâle descend en biais vers le bas à gauche.",
+    "Quatre pattes sombres s'écartent en dessous."
+  ],
+  "Warlord 2": [
+    "Un cavalier sur un animal à quatre pattes au galop, tourné vers la droite.",
+    "Le cavalier, vers l'arrière, a un bonnet pointu très sombre sur une tête de ton moyen.",
+    "Une raie très sombre descend du visage en travers de la poitrine.",
+    "Un bras monte vers le haut à gauche, et une jambe sombre pend.",
+    "Le corps de l'animal est long et horizontal.",
+    "Sa tête, en haut à droite, est sombre, avec une oreille claire et un nez de ton moyen.",
+    "Une queue pâle descend en biais vers le bas à gauche.",
+    "Quatre pattes sombres s'écartent en dessous."
+  ],
+  "Warlord 3": [
+    "Un cavalier sur un animal à quatre pattes au galop, tourné vers la droite.",
+    "Le cavalier, vers l'arrière, porte un bonnet pointu très sombre qui couvre le côté gauche de la tête et laisse un visage clair.",
+    "Un bras très sombre monte vers le haut à gauche, et une jambe sombre pend.",
+    "Le corps de l'animal est long et horizontal.",
+    "Sa tête, en haut à droite, est sombre, avec une oreille claire et un nez de ton moyen.",
+    "Une queue pâle descend en biais vers le bas à gauche.",
+    "Quatre pattes sombres s'écartent en dessous."
+  ],
+  "Warlord 4": [
+    "Un cavalier sur un animal à quatre pattes au galop, tourné vers la droite.",
+    "Le cavalier, vers l'arrière, porte un heaume très sombre à courte crête, dont les côtés encadrent un petit visage clair.",
+    "Un bras très sombre est plié, l'avant-bras dressé droit vers le haut, et une jambe sombre pend.",
+    "Le corps de l'animal est long et horizontal.",
+    "Sa tête, en haut à droite, est sombre, bordée d'un ton clair le long du dessus et de l'avant.",
+    "Une queue pâle descend en biais vers le bas à gauche.",
+    "Quatre pattes sombres s'écartent en dessous."
+  ],
+  "Warper 1": [
+    "Un personnage mince debout, vu de face, avec un chapeau sombre, de larges épaules sombres et un long corps.",
+    "Le chapeau a une courte calotte carrée et un large bord.",
+    "En dessous se trouve un visage clair, avec une bande sombre sur le menton.",
+    "De larges épaules sombres s'étalent de chaque côté d'une poitrine de ton moyen.",
+    "Un court bras sombre pend sous chaque épaule, et une petite main sombre se trouve plus loin, à chaque bord.",
+    "Une simple colonne de ton moyen va de la poitrine jusqu'en bas, sans jambes séparées."
+  ],
+  "Warper 2": [
+    "Un personnage mince debout, vu de face, avec un haut chapeau sombre, de larges épaules sombres et un long corps.",
+    "Le chapeau a une haute calotte carrée et un large bord.",
+    "En dessous se trouve un visage clair, avec une bande sombre sur le menton.",
+    "De larges épaules sombres s'étalent de chaque côté d'une poitrine de ton moyen.",
+    "Un court bras sombre pend sous chaque épaule, et une longue main sombre pend plus loin, à chaque bord.",
+    "Une simple colonne de ton moyen va de la poitrine jusqu'en bas, sans jambes séparées."
+  ],
+  "Warper 3": [
+    "Un personnage mince debout, vu de face, avec un très haut chapeau sombre, de larges épaules sombres et un long corps.",
+    "Le chapeau a une très haute calotte carrée et un large bord.",
+    "En dessous se trouve un visage clair, avec une bande sombre sur le menton.",
+    "Les épaules s'étalent autour d'une petite poitrine de ton moyen, et une bande sombre traverse la taille.",
+    "Un court bras sombre pend sous chaque épaule, et une longue main sombre pend plus loin, à chaque bord.",
+    "Une simple colonne de ton moyen va de la taille jusqu'en bas."
+  ],
+  "WarperMinnion 1": [
+    "Une créature sombre, courte et large, vue de face, avec de minces bras et deux courtes jambes.",
+    "Son corps monte par paliers de chaque côté jusqu'à un dessus plat.",
+    "Au milieu du corps se trouve un petit carré en damier de tons clairs et moyens.",
+    "De minces bras descendent en biais depuis les côtés du corps jusqu'à une petite main sombre à chaque bord extérieur.",
+    "Une bande sombre passe sous le carré en damier, et deux courtes jambes sombres sont écartées en dessous."
+  ],
+  "WarperMinnion 2": [
+    "Une petite créature sombre, au corps haut et carré et aux jambes courtes, vue de face.",
+    "Une étroite bande sombre traverse le haut du corps.",
+    "Le devant du corps est un grand carré clair uni, avec des côtés sombres.",
+    "Un bras très sombre sort de chaque côté près du bas du corps, avec une petite main sombre en dessous et plus loin.",
+    "Une bande sombre passe sous le carré clair, et deux jambes sombres sont écartées en dessous."
+  ],
+  "WarperMinnion 3": [
+    "Une créature courte et large, vue de face, avec des bras et deux courtes jambes.",
+    "Son corps sombre monte par paliers de chaque côté jusqu'à un dessus plat et étroit.",
+    "Le milieu du corps est clair, traversé par une ligne brisée très sombre qui descend depuis le haut puis tourne vers la droite.",
+    "Des bras sombres descendent en pente de chaque côté jusqu'à une petite main sombre à chaque bord extérieur.",
+    "Sous le corps, deux courtes jambes sombres sont écartées."
+  ],
+  "Wizard 1": [
+    "Un petit personnage en robe sous un grand chapeau tordu, avec un court bâton à droite.",
+    "Le chapeau de ton moyen se plie, sa pointe dirigée vers le haut à gauche et une seconde courte pointe dressée à sa droite.",
+    "Son bord s'avance vers la gauche.",
+    "Sous le bord se trouve un visage sombre, avec une barbe de ton moyen en dessous.",
+    "La robe sombre a des bras sombres qui pendent des deux côtés et un ourlet pâle fendu par des plis sombres.",
+    "Au-dessus de la main droite se dresse une courte tige à bout brillant."
+  ],
+  "Wizard 2": [
+    "Un petit personnage en robe sous un grand chapeau tordu, avec un long bâton à droite.",
+    "Le chapeau de ton moyen se plie, sa pointe dirigée vers le haut à gauche et une seconde courte pointe dressée à sa droite.",
+    "Sous le bord se trouve un large visage sombre, avec une barbe de ton moyen en dessous.",
+    "La robe sombre a des épaules plus claires, des bras sombres qui pendent des deux côtés et un ourlet pâle fendu par des plis sombres.",
+    "À côté de la main droite se dresse un long bâton à bout brillant, qui descend jusqu'au sol."
+  ],
+  "Wizard 3": [
+    "Un petit personnage en robe sous un haut chapeau tordu, avec un long bâton à droite.",
+    "Le chapeau de ton moyen se plie par paliers, sa pointe atteignant le coin en haut à gauche, et une seconde pointe se dresse à sa droite.",
+    "Sous le bord se trouve un large visage sombre, avec une barbe de ton moyen en dessous.",
+    "La robe sombre a des épaules pâles, des bras sombres des deux côtés et un ourlet pâle fendu par des plis sombres.",
+    "Un long bâton se dresse à côté de la main droite, surmonté d'une étoile pâle à quatre branches au centre brillant."
+  ]
+}

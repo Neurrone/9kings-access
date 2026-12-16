@@ -1,0 +1,375 @@
+{
+ "Blood backdrop": [
+  "Une plaine rouge aride sous un ciel rouge.",
+  "Des arbres noirs, tordus et sans feuilles, striés de rouge sombre, sont dispersés sur un sol brun-rouge, les plus grands à l'avant, à gauche et à droite.",
+  "Derrière eux, une bande basse de buissons sombres et touffus s'étend sur toute la largeur de la scène.",
+  "Au-dessus, le ciel est formé de bandes de nuages ondulées, rouge vif et orange près de l'horizon et d'un rouge plus sombre plus haut.",
+  "En haut, il devient brun-rouge foncé, avec de petits nuages rouge sombre le long du bord supérieur.",
+  "La lumière est chaude et rouge, et le lieu est sec et sans vie."
+ ],
+ "Blood card": [
+  "Une carte à jouer rouge avec un K noir et un carreau noir dans les coins en haut à gauche et en bas à droite.",
+  "Au milieu se tient un roi rouge et maigre, penché en avant et tourné vers la gauche.",
+  "Son visage est étroit et osseux, avec des orbites rondes et noires, chacune contenant un petit point orange.",
+  "Une couronne noire à pointes repose sur sa tête, et de longs cheveux rouges et orange s'en échappent vers la droite.",
+  "Ses bras minces sont entourés de crêtes, et ses jambes sont noires.",
+  "Des deux mains, il saisit une longue perche qui descend en diagonale du haut gauche jusqu'au bas de la carte.",
+  "À son extrémité basse se trouve une grande lame en croissant, cernée de blanc, dont une pointe se recourbe vers le haut, à gauche.",
+  "Le fond est rouge avec des taches rouge plus foncé."
+ ],
+ "Blood face": [
+  "Un portrait rond en rouge et noir, en gros plan sur un roi au visage de crâne.",
+  "Une couronne noire à pointes traverse le haut du cercle, inclinée vers la gauche.",
+  "En dessous, le visage est rouge sombre et fortement cerné de noir.",
+  "Deux orbites rondes et noires contiennent chacune un petit point orange, et une tache orange vif se trouve sur le côté gauche du visage.",
+  "Des mèches de cheveux orange apparaissent au bord droit.",
+  "Le fond est rouge vif."
+ ],
+ "Blood rebellion": [
+  "Une carte à jouer rouge sombre abîmée, avec des encoches rondes découpées dans son bord supérieur et sur ses deux côtés, et un trou rond près du bas à droite.",
+  "Le coin supérieur gauche est maculé de sombre, et son K et son carreau ont presque disparu.",
+  "Un K noir et un carreau restent dans le coin inférieur droit.",
+  "Au milieu se tient un roi rouge et maigre, penché en avant et tourné vers la gauche.",
+  "Des rayures noires verticales descendent sur sa couronne noire à pointes et sur son visage, qu'elles cachent presque entièrement.",
+  "De longs cheveux rouges et orange s'échappent vers la droite.",
+  "Des deux mains, il saisit une longue perche qui descend en diagonale jusqu'au bas de la carte.",
+  "À son extrémité basse se trouve une grande lame en croissant cernée de gris pâle.",
+  "Des taches sombres salissent la bordure et les coins."
+ ],
+ "Greed backdrop": [
+  "Une vaste étendue de terrain ondulé jaune vif et brun sous un ciel ambré.",
+  "Le long de l'horizon court une longue rangée de colonnes de pierre orange sous des toits plats, en quatre sections séparées par des vides.",
+  "Une lueur jaune vif monte du milieu de l'horizon, et des rayons pâles s'ouvrent en éventail au-dessus.",
+  "D'épais nuages ambrés remplissent les coins supérieurs du ciel.",
+  "Plus près, des dunes brunes se trouvent derrière de douces vagues jaune vif.",
+  "Des coffres au trésor dorés sont à demi enfoncés dans le jaune, deux à gauche et un à droite.",
+  "Deux mains ouvertes en sortent vers le haut, une à gauche et une juste à droite du centre.",
+  "En bas à droite, un homme massif et souriant, coiffé d'une haute couronne pointue, est enfoncé jusqu'à la poitrine dans le jaune.",
+  "La lumière est chaude et dorée."
+ ],
+ "Greed card": [
+  "Une carte à jouer orange doré avec un K et un carreau brun foncé dans les coins en haut à gauche et en bas à droite.",
+  "Au milieu est assis un grand roi massif au large visage rond, souriant.",
+  "Sur sa tête se trouve une haute couronne pointue avec un emblème rond sur le devant.",
+  "Un tissu sombre lui enveloppe le cou et les épaules, et un collier d'or brillant pend en travers de sa poitrine.",
+  "En dessous, son corps est une large robe arrondie.",
+  "À son côté, à droite de la carte, il tient un coffre au trésor doré cerné de blanc, avec une petite serrure sur le devant.",
+  "Il est assis sur un tas de coffres au trésor sombres qui remplit le bas de la carte.",
+  "De faibles anneaux orange parsèment le fond."
+ ],
+ "Greed face": [
+  "Un portrait rond en orange et brun foncé, en gros plan sur le visage d'un roi massif.",
+  "Il sourit largement, avec des joues pleines et un large nez.",
+  "Au-dessus de son front se trouve la partie basse d'une couronne, avec un emblème en forme d'anneau en haut au centre.",
+  "Des plis sombres encadrent son visage des deux côtés, et un tissu sombre couvre son cou sous le menton.",
+  "Un fond orange uni apparaît à gauche."
+ ],
+ "Greed rebellion": [
+  "Une carte à jouer orange doré abîmée, avec des encoches irrégulières arrachées dans son bord supérieur et sur ses deux côtés.",
+  "Des taches rouge sombre s'étalent autour de la bordure et montent dans le coin inférieur droit.",
+  "Le K et le carreau du haut à gauche ont disparu, et un K et un carreau brun foncé restent dans le coin inférieur droit.",
+  "Au milieu est assis un grand roi massif coiffé d'une haute couronne pointue avec un emblème rond sur le devant.",
+  "Des lignes sombres verticales descendent sur son visage, qu'elles cachent, puis sur sa robe.",
+  "Un tissu sombre lui enveloppe les épaules et un collier d'or traverse sa poitrine.",
+  "À son côté, il tient un coffre au trésor doré cerné de gris pâle, avec du rouge sombre qui coule en dessous.",
+  "Il est assis sur un tas de coffres au trésor sombres.",
+  "Les couleurs sont ternes et délavées."
+ ],
+ "Joker backdrop": [
+  "Une lande grise et brumeuse de ruines sous un ciel gris pâle.",
+  "Au loin, des tours brisées et des arches de pierre se dressent dans la brume, et une vive lumière brille bas, au centre de l'horizon.",
+  "Des cartes à jouer flottent dans l'air : une grande carte inclinée avec un K à gauche, une carte droite à droite, et de plus petites éparpillées dans le ciel.",
+  "Au premier plan se trouve un tas de gravats et de carreaux de sol en damier.",
+  "À gauche, un court pilier de pierre se dresse derrière une boule au visage souriant.",
+  "Au milieu se trouvent un cadre sombre incliné et un grand cadran d'horloge.",
+  "À droite se trouvent une seconde boule souriante, un autre court pilier et une couronne aux pointes terminées par des boules, posée sur un bloc de pierre.",
+  "Une longue tige est couchée en bas à droite, à côté d'un engrenage dans le coin."
+ ],
+ "Joker card": [
+  "Une carte à jouer gris pâle avec le mot JOKER en lettres grises le long de ses bords gauche et droit.",
+  "Elle n'a ni K ni signe de couleur.",
+  "Au milieu est assis un bouffon, les deux bras largement levés.",
+  "Son chapeau a de chaque côté une pointe recourbée qui se termine par une petite boule.",
+  "Son visage est pâle, avec une large bouche ondulée, et une grande collerette froncée lui entoure le cou.",
+  "Au-dessus de lui, neuf petites cartes carrées bleu pâle flottent en arc, chacune avec un point au milieu.",
+  "Sous sa taille se trouve un tas sombre d'objets : un grand disque rond, une boîte plate, un cadran d'horloge en bas à gauche, un crâne à droite et un petit croissant de lune.",
+  "Des lignes sombres courbes entourent le tas."
+ ],
+ "Joker face": [
+  "Un portrait rond en gris pâle, bleu clair et bleu marine foncé, en gros plan sur un bouffon.",
+  "Son chapeau a des pointes recourbées qui pendent à gauche et à droite, chacune terminée par une petite boule, le côté droit étant dans une ombre sombre.",
+  "Son visage est pâle, avec une large bouche ondulée bleu clair.",
+  "En dessous, une épaisse collerette de plis pâles et gris remplit le bas du cercle."
+ ],
+ "Joker rebellion": [
+  "Une carte à jouer grise abîmée et assombrie, avec des encoches rondes découpées dans son coin supérieur gauche, son bord supérieur et son côté droit.",
+  "Le mot JOKER le long de ses bords gauche et droit est délavé et en partie effacé.",
+  "Au milieu est assis un bouffon, les deux bras largement levés.",
+  "Il porte un chapeau aux pointes recourbées terminées par des boules, a un visage pâle et une grande collerette froncée.",
+  "Au-dessus de lui, neuf petites cartes carrées bleu-gris flottent en arc, chacune avec un point au milieu.",
+  "Une grande zone grise unie à sommet pointu couvre le milieu de la partie basse de la carte et cache presque tout le tas sombre d'objets sous le bouffon.",
+  "Un crâne apparaît à sa droite et une partie d'une boîte plate à sa gauche.",
+  "Des taches sombres ternissent la bordure."
+ ],
+ "Nature backdrop": [
+  "Une forêt sombre de nuit, vue depuis le bord d'une clairière herbeuse.",
+  "Une rangée de six arbres ronds et feuillus se dresse au milieu, éclairés de vert sur une ombre profonde.",
+  "Derrière eux et entre eux, de minces troncs noirs s'effacent dans l'obscurité sous un feuillage noir-vert.",
+  "Des paires de petits yeux blancs brillent dans le noir entre les troncs.",
+  "Au pied de quatre des arbres, de petites silhouettes vertes se tiennent contre les troncs, chacune avec une tête ronde lumineuse et de minces bras de brindilles.",
+  "À l'avant, une clairière de mousse et d'herbe en taches vertes et olive s'étend jusqu'au bas, parsemée de touffes bleu-vert pâle.",
+  "La scène est sombre et calme."
+ ],
+ "Nature card": [
+  "Une carte à jouer verte avec un K et un carreau noirs dans les coins en haut à gauche et en bas à droite.",
+  "Au milieu est assis un roi en bois vert foncé, en tailleur sur un amas de racines tordues.",
+  "Sa tête est un tronc d'arbre avec un visage : de grands yeux fixes aux centres vert clair, un nez plat et une bouche grande ouverte.",
+  "De fines brindilles pointent du sommet de sa tête, et d'épaisses branches s'étendent de derrière elle des deux côtés et forment un feuillage en travers du haut de la carte.",
+  "Son corps est un tronc entouré de crêtes.",
+  "Ses bras s'étendent sur les côtés et se terminent par des griffes courbes.",
+  "Deux volutes blanches s'enroulent de part et d'autre de ses racines croisées.",
+  "Le fond est vert avec des taches olive."
+ ],
+ "Nature face": [
+  "Un portrait rond en verts et noir, en gros plan sur un visage de bois.",
+  "Deux grands yeux aux centres vert vif regardent droit devant, sous un épais front à crêtes.",
+  "Le nez est large et plat, et en dessous la bouche est grande ouverte et sombre.",
+  "De profonds sillons noirs creusent les joues et entourent le visage, et des branches vert foncé remplissent le haut et les côtés."
+ ],
+ "Nature rebellion": [
+  "Une carte à jouer verte abîmée, avec de petites encoches arrachées dans son bord supérieur et sur ses deux côtés.",
+  "Des taches brun-rouge foncé couvrent la bordure et montent depuis le coin inférieur droit.",
+  "Le K et le carreau du haut à gauche ont disparu, et un K et un carreau noirs restent dans le coin inférieur droit.",
+  "Au milieu est assis un roi en bois vert foncé, en tailleur sur des racines tordues.",
+  "D'épaisses branches s'étendent de derrière sa tête des deux côtés, en haut.",
+  "Des traînées noires verticales descendent sur son visage, qu'elles cachent presque entièrement, et une tache brun-rouge salit le côté gauche de sa tête.",
+  "Son corps est un tronc à crêtes, et ses bras s'étendent sur les côtés et se terminent par des griffes courbes.",
+  "Deux volutes gris pâle s'enroulent de part et d'autre de ses racines."
+ ],
+ "Nomads backdrop": [
+  "Un campement sur une clairière pâle et dégagée, de nuit.",
+  "Trois tentes rayées s'y dressent, une à gauche et deux à droite, la plus éloignée étant plus petite.",
+  "Chaque tente a des rayures verticales sombres et pâles, un toit pointu avec un mât à la pointe et une bordure blanche festonnée sous le toit.",
+  "Des épées sont plantées dans le sol près des tentes.",
+  "Derrière la clairière s'élève une longue chaîne de montagnes sombres et déchiquetées.",
+  "Au-dessus, une pleine lune brille au milieu d'un ciel de nuit bleu, parmi des nuages sombres.",
+  "De petits dragons ailés et pâles volent dans le ciel, deux à gauche et un à droite.",
+  "La lumière est froide et bleue."
+ ],
+ "Nomads card": [
+  "Une carte à jouer bleue avec un K et un carreau bleu marine foncé dans les coins en haut à gauche et en bas à droite.",
+  "Au milieu se tient un homme barbu, les bras croisés sur la poitrine.",
+  "Il porte un casque arrondi avec une bande pâle en travers du front, et une longue barbe pâle lui tombe sur la poitrine.",
+  "Une rangée de courtes bandes pâles traverse son milieu, au-dessus d'une ceinture à boucle.",
+  "Une longue cape tombe en plis jusqu'au bas de la carte.",
+  "Derrière lui, en haut à gauche, un dragon sombre aux mâchoires ouvertes bordées de blanc s'enroule autour de sa tête.",
+  "En haut à droite, une main sombre à griffes descend.",
+  "Des volutes sombres bordées de blanc s'enroulent dans le fond bleu pâle, à gauche et dans les coins du bas."
+ ],
+ "Nomads face": [
+  "Un portrait rond dans des tons de bleu, en gros plan sur le visage d'un homme.",
+  "Il porte un casque arrondi avec une tache blanche au sommet et une bande pâle en travers du front, dont le bord inférieur est dentelé.",
+  "Sous la bande, son visage est dans l'ombre, avec un petit reflet brillant à droite.",
+  "Une longue barbe pâle à mèches sombres remplit le bas du cercle."
+ ],
+ "Nomads rebellion": [
+  "Une carte à jouer abîmée d'un gris-bleu terne, avec de petites encoches arrachées dans son bord supérieur et sur ses deux côtés.",
+  "Des taches rouge sombre s'étalent sur les coins et sur le personnage.",
+  "Le coin supérieur gauche est assombri et son K a presque disparu, tandis qu'un K et un carreau sombres restent dans le coin inférieur droit.",
+  "Au milieu se tient un homme barbu, les bras croisés sur la poitrine, un casque arrondi sur la tête et une longue cape qui tombe en plis jusqu'au bas.",
+  "Des traînées sombres verticales descendent sur son visage, qu'elles cachent presque entièrement.",
+  "Une rangée de courtes bandes pâles traverse son milieu, au-dessus d'une ceinture.",
+  "Derrière lui, en haut à gauche, un dragon sombre aux mâchoires ouvertes s'enroule autour de sa tête, et une main sombre à griffes descend en haut à droite."
+ ],
+ "Nothing backdrop": [
+  "Une vallée verte au pied de trois montagnes enneigées.",
+  "Des pins se dressent sur l'herbe le long des bords gauche et droit, grands à l'avant et plus petits plus loin.",
+  "Au milieu de la vallée se trouve un petit lac bleu, d'où un mince ruisseau coule vers l'avant.",
+  "Quelques petits pins se dressent près de sa rive.",
+  "Derrière le lac, une sombre forêt de pins s'étend sur toute la largeur.",
+  "Au-dessus de la forêt s'élèvent trois montagnes grises aux sommets blancs, une à gauche, une au milieu et une à droite.",
+  "De pâles nuages s'amassent autour de leurs sommets.",
+  "Le ciel au-dessus est d'un vert uni et assourdi.",
+  "Le lieu est calme et paisible, tout en vert doux et bleu-vert."
+ ],
+ "Nothing card": [
+  "Une carte à jouer vert pâle avec un K et un carreau gris foncé dans les coins en haut à gauche et en bas à droite.",
+  "Au milieu se tient un roi dans une longue cape bleu-vert foncé qui touche le sol.",
+  "Sa couronne est un haut bandeau aux créneaux carrés le long de son bord supérieur, cerné de bleu pâle.",
+  "Des cheveux sombres lui tombent sur les épaules, de part et d'autre du visage.",
+  "Une agrafe bleu clair se trouve sur l'épaule de droite.",
+  "Au creux du bras gauche, il tient un livre ouvert aux pages bleu pâle, dont les bords sont cernés de blanc.",
+  "Derrière sa tête et ses épaules, une grande spirale grise aux pointes piquantes sur son pourtour couvre le fond vert.",
+  "La bordure de la carte est tachetée de zones d'un vert plus clair."
+ ],
+ "Nothing face": [
+  "Un portrait rond de la tête et des épaules d'un roi.",
+  "Sa couronne est un haut bandeau aux créneaux carrés le long de son bord supérieur, cerné de bleu pâle.",
+  "Des cheveux sombres pendent des deux côtés d'un visage ombré de vert.",
+  "En dessous, une cape bleu-vert foncé lui couvre les épaules, avec une agrafe bleu clair du côté droit.",
+  "Des spirales grises et vertes remplissent le fond autour de lui."
+ ],
+ "Nothing rebellion": [
+  "Une carte à jouer vert pâle déchirée, éclaboussée de taches rouge sombre, avec un K et un carreau gris foncé dans le coin inférieur droit.",
+  "Des taches rouges couvrent le coin supérieur gauche.",
+  "Les bords sont irréguliers, avec des vides découpés en haut, à gauche et à droite.",
+  "Au milieu se tient un roi dans une longue cape bleu-vert foncé qui touche le sol.",
+  "Sa couronne est un haut bandeau aux créneaux carrés le long de son bord supérieur, cerné de bleu pâle.",
+  "Des traînées sombres descendent sur son visage, et une tache rouge ronde se trouve à côté.",
+  "Au creux du bras gauche, il tient un livre ouvert aux pages bleu pâle.",
+  "Une spirale grise aux pointes piquantes remplit l'espace derrière lui.",
+  "Des gouttes rouges rondes sont projetées sur sa cape, et d'épaisses taches rouges s'étalent le long du bord inférieur."
+ ],
+ "Progress backdrop": [
+  "Une plaine orange poussiéreuse devant un long tas de pneus empilés.",
+  "Les pneus sont brun foncé, empilés en un mur bas qui s'étend sur toute la largeur.",
+  "Au premier plan, des pneus isolés sont éparpillés sur un sol sec et inégal.",
+  "À gauche se trouve ce qui ressemble à un tas rond de roches : une grande pierre gris pâle entourée de pierres plus petites orange-beige.",
+  "Au bord droit, une petite machine d'excavation sombre sur chenilles lève un long bras articulé devant le tas de pneus.",
+  "Le ciel est orange pâle, avec de doux nuages le long du haut.",
+  "La lumière est chaude et voilée, et tout est dans des tons d'orange et de brun."
+ ],
+ "Progress card": [
+  "Une carte à jouer orange-brun avec un K et un carreau noirs dans les coins en haut à gauche et en bas à droite.",
+  "Au milieu se tient un homme musclé, torse nu, en capuche et masque sombres.",
+  "Le masque a un œil rond vert menthe et un long bec pointu qui s'incline vers le bas, à droite.",
+  "Sa poitrine et son ventre sont beige clair, aux muscles gros et bien marqués.",
+  "Une épaisse ceinture sombre lui entoure la taille.",
+  "Le bras gauche est plié, avec une épaulette ronde sur l'épaule.",
+  "Son autre bras pend vers la droite, avec une lumière vert menthe le long de l'avant-bras et sur le poing.",
+  "Deux tubes ondulés, brun foncé bordés de vert menthe, montent de derrière ses épaules jusqu'au haut de la carte.",
+  "Un pneu sombre est posé en bas à gauche.",
+  "Le fond derrière lui est brun foncé."
+ ],
+ "Progress face": [
+  "Un portrait rond d'une tête encapuchonnée et masquée sur un fond orange.",
+  "La capuche est brun foncé et couvre toute la tête.",
+  "Au milieu du masque se trouve un œil rond vert menthe.",
+  "Sous l'œil, un long bec beige pâle pointe vers le bas à droite, avec un bord vert menthe le long de son dessus.",
+  "Un tube sombre au bord vert menthe se courbe vers le bas du côté droit.",
+  "Des épaules sombres remplissent le bas du cercle."
+ ],
+ "Progress rebellion": [
+  "Une carte à jouer orange-brun déchirée, tachée de rouge sombre, avec un K et un carreau noirs dans le coin inférieur droit.",
+  "Des taches rouges couvrent le coin supérieur gauche, et les bords sont irréguliers, avec des vides découpés en haut, à gauche et à droite.",
+  "Au milieu se tient un homme musclé, torse nu, en capuche et masque sombres.",
+  "Le masque a un œil rond vert menthe et un long bec pointu qui s'incline vers le bas, à droite.",
+  "Des coulures rouge sombre descendent sur sa capuche et sur sa poitrine beige clair.",
+  "Une épaisse ceinture sombre lui entoure la taille.",
+  "Un bras est plié, et l'autre pend vers la droite, avec une lumière vert menthe le long de l'avant-bras.",
+  "Deux tubes ondulés bordés de vert menthe montent derrière ses épaules.",
+  "Un pneu sombre est posé en bas à gauche, et des taches rouges s'étalent le long des bords inférieurs."
+ ],
+ "Spells backdrop": [
+  "Un champ herbeux de nuit, sous une grande pleine lune.",
+  "La lune se trouve haut au milieu du ciel, violet pâle et marquée de cratères.",
+  "De sombres nuages pendent dans les coins supérieurs gauche et droit, avec des nuages violets plus doux plus bas.",
+  "Au milieu du champ court une longue crête rocheuse basse.",
+  "De grands cristaux pâles jaillissent en biais de derrière elle, certains seuls et d'autres en groupes.",
+  "Des plantes sombres et piquantes poussent à leur base.",
+  "Au premier plan, de petits cristaux bleus sortent de l'herbe sombre, à gauche et à droite.",
+  "Tout est dans des bleus et des violets profonds, et la lumière est froide et calme."
+ ],
+ "Spells card": [
+  "Une carte à jouer bleu-violet avec un K et un carreau bleu marine foncé dans les coins en haut à gauche et en bas à droite.",
+  "Au milieu est assis un vieux roi, de face.",
+  "Il porte une haute couronne à sommet plat, avec un petit bouton dessus.",
+  "Ses yeux sont petits et bleu vif, et une longue barbe pâle lui tombe sur la poitrine.",
+  "Derrière ses épaules s'élèvent ce qui ressemble à deux grandes ailes à plumes.",
+  "Il porte une lourde robe sombre.",
+  "Une main, à sa taille, saisit un long bâton cerné de blanc.",
+  "Le bâton traverse son corps du bas gauche vers le haut droit, et son sommet est un pommeau rond et bosselé."
+ ],
+ "Spells face": [
+  "Un portrait rond d'un vieux roi, cerné de rouge sombre.",
+  "Il porte une couronne avec une petite pointe sur le dessus.",
+  "Deux petits yeux bleu vif regardent de sous la couronne.",
+  "Une longue barbe violet pâle couvre la moitié basse de son visage, striée de lignes plus claires.",
+  "Une capuche bordée de rouge sombre encadre sa tête des deux côtés.",
+  "Le fond est bleu-violet."
+ ],
+ "Spells rebellion": [
+  "Une carte à jouer bleu-violet déchirée, tachée de rouge sombre, avec un K et un carreau bleu marine foncé dans le coin inférieur droit.",
+  "Des taches rouges couvrent le coin supérieur gauche, et les bords sont irréguliers, avec des vides découpés en haut, à gauche et à droite.",
+  "Au milieu est assis un vieux roi coiffé d'une haute couronne à sommet plat et vêtu d'une lourde robe sombre.",
+  "Des coulures rouge sombre descendent de sa couronne sur son visage et sa barbe, qu'elles cachent.",
+  "Des taches rouges rondes salissent l'espace à côté de sa tête et le côté gauche de sa poitrine.",
+  "Derrière ses épaules s'élèvent ce qui ressemble à deux grandes ailes à plumes.",
+  "Une main saisit un long bâton cerné de blanc, qui va du bas gauche jusqu'à un pommeau bosselé en haut à droite.",
+  "Des taches rouges s'étalent le long du bord inférieur."
+ ],
+ "Stone backdrop": [
+  "Une plaine grise et austère devant une rangée de hauts piliers de roche à sommet plat.",
+  "Les piliers sont gris foncé, striés de rouge sombre qui coule sur leurs côtés.",
+  "Des roches plus basses et brisées remplissent les vides entre eux.",
+  "Devant les piliers, une ligne rouge sombre traverse le sol d'un côté à l'autre.",
+  "Des dômes de pierre grise et ronds sortent du sol à gauche et à droite, avec de faibles creux rouge sombre à côté.",
+  "En bas au centre, une zone sombre de fissures s'étend sur le sol gris.",
+  "Le ciel est d'un gris pâle uni, avec de minces traînées de nuages le long du haut.",
+  "La lumière est terne et le lieu est vide."
+ ],
+ "Stone card": [
+  "Une carte à jouer grise avec un K et un carreau gris foncé dans les coins en haut à gauche et en bas à droite.",
+  "Au milieu se tient voûté un immense géant de pierre gris foncé, penché en avant, aux bras très longs.",
+  "Une couronne de pierres brutes s'élève de son sommet : une haute dalle arrondie traversée d'une fissure blanche, de petits boutons et de pointes aiguës.",
+  "Sous la couronne, une petite fissure blanche en forme de Y marque le milieu de sa tête.",
+  "Ses épaules sont larges et lourdes.",
+  "Le bras gauche descend en se pliant jusqu'à un gros poing près du bas de la carte.",
+  "L'autre bras descend le long du côté droit jusqu'à une main près du bas.",
+  "Une fine ligne blanche cerne le bord extérieur des deux bras.",
+  "De sombres rochers pointus s'élèvent entre ses jambes à l'arrière-plan."
+ ],
+ "Stone face": [
+  "Un gros plan rond sur une tête de pierre gris foncé.",
+  "En haut, une haute pierre sombre se dresse, avec une fissure blanche et déchiquetée sur le devant.",
+  "Une pierre arrondie plus petite se dresse à sa gauche et une pierre carrée à sa droite.",
+  "En dessous, la tête est faite de dalles brutes et inclinées, avec une fissure blanche en forme de Y au milieu.",
+  "En bas à gauche se trouve ce qui ressemble à un œil rond sculpté.",
+  "Un fond gris pâle apparaît en haut."
+ ],
+ "Stone rebellion": [
+  "Une carte à jouer grise déchirée, tachée de rouge sombre, avec un K gris pâle dans le coin inférieur droit.",
+  "Des taches rouges couvrent le coin supérieur gauche, et les bords sont irréguliers, avec des vides découpés en haut, à gauche et à droite.",
+  "Au milieu se tient voûté un immense géant de pierre gris foncé, penché en avant, aux bras très longs.",
+  "Une couronne de pierres brutes et de pointes s'élève de son sommet.",
+  "Des coulures rouge sombre descendent sur sa tête, et des taches rouges rondes salissent sa tête et sa poitrine.",
+  "Le bras gauche descend en se pliant jusqu'à un gros poing, et l'autre descend le long du côté droit jusqu'à une main.",
+  "Une fine ligne pâle cerne le bord extérieur des deux bras.",
+  "D'épaisses taches rouges s'étalent le long des bords inférieur et droit."
+ ],
+ "Time backdrop": [
+  "Un sol plat en grille violet pâle qui s'étend vers le fond sous un ciel de nuit sombre.",
+  "Des boîtes roses et violettes aux contours blancs et aux petites étincelles se dressent sur le sol, deux grandes à l'avant, à gauche et à droite, et de plus petites derrière.",
+  "Au-delà du sol s'étend un banc de nuages violets.",
+  "Trois petits sabliers sombres dans des cadres inclinés flottent au-dessus des nuages, le sable de chacun brillant en blanc.",
+  "Dans le ciel sombre au-dessus sont éparpillés de faibles cercles avec des aiguilles d'horloge, de petits losanges et de minuscules étoiles roses.",
+  "La lumière est faible et violette."
+ ],
+ "Time card": [
+  "Une carte à jouer violette avec un K et un carreau sombres dans les coins en haut à gauche et en bas à droite.",
+  "Au milieu se tient un grand personnage en haut-de-forme et long manteau, avec une horloge en guise de tête.",
+  "Le haut-de-forme est violet foncé, avec un ruban rose pâle et une petite forme de couronne sur le devant.",
+  "Sous le bord du chapeau, la tête est un cadran d'horloge rond et rose à deux aiguilles, l'une vers le haut et l'autre vers la gauche.",
+  "Des gouttes roses pendent du bord inférieur de l'horloge.",
+  "Le manteau sombre a un seul bouton et un ourlet déchiré et irrégulier.",
+  "Dans la main gauche, il tient une canne cernée de blanc, surmontée d'un petit cadran d'horloge.",
+  "Son autre main repose près de sa hanche, et une pièce ronde est fixée à cette manche."
+ ],
+ "Time face": [
+  "Un gros plan rond sur une tête à cadran d'horloge sous un haut-de-forme.",
+  "Le haut-de-forme est violet foncé avec un large ruban rose pâle.",
+  "Son large bord traverse le milieu du cercle.",
+  "En dessous se trouve un cadran d'horloge rond et rose cerné de violet plus foncé, avec deux aiguilles noires, l'une vers le haut et l'autre vers la gauche.",
+  "Une ombre sombre tombe sur le côté droit."
+ ],
+ "Time rebellion": [
+  "Une carte à jouer violette déchirée avec un K et un carreau sombres dans le coin inférieur droit.",
+  "Des taches violet foncé couvrent les coins, et de grands vides sont découpés dans les bords supérieur, gauche et droit.",
+  "Au milieu se tient un grand personnage en haut-de-forme et long manteau, avec une horloge en guise de tête.",
+  "Le haut-de-forme est violet foncé avec un ruban rose pâle, et de sombres griffures le traversent sur le devant.",
+  "Sous le bord du chapeau, le cadran d'horloge rond et rose est entaillé de griffures sombres verticales, et des gouttes pendent de son bord inférieur.",
+  "Le manteau sombre a un seul bouton et un ourlet irrégulier.",
+  "Dans la main gauche, il tient une canne surmontée d'un petit cadran d'horloge griffé.",
+  "Son autre main repose près de sa hanche."
+ ]
+}
