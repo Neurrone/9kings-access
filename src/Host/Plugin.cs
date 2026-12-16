@@ -95,6 +95,9 @@ namespace NineKingsAccess
                 ticker.hideFlags = HideFlags.HideAndDontSave;
                 UnityEngine.Object.DontDestroyOnLoad(ticker);
                 ticker.AddComponent<Ticker>();
+#if IL2CPP
+                FrameHook.Install(Ticker.RunFrame, typeof(Ticker));
+#endif
 
 #if DEBUG
                 Dev.DevServer.Instance.Start();
@@ -119,7 +122,8 @@ namespace NineKingsAccess
 
         /// <summary>The per-frame driver. The negative execution order runs it before the game's scripts
         /// each frame, so a key the mod consumes is consumed before the game looks. IL2CPP ignores the
-        /// attribute on an injected class, so there the tick runs among the game's own Updates.</summary>
+        /// attribute on an injected class, so there <see cref="FrameHook"/> runs the frame from Unity's
+        /// player loop instead, and this component's Update runs it only when the hook did not.</summary>
 #if IL2CPP
         private sealed class Ticker : MonoBehaviour
         {
@@ -130,11 +134,28 @@ namespace NineKingsAccess
         {
 #endif
 #if DEBUG
-            private float _volumeBeforeMute = -1f;
+            private static float _volumeBeforeMute = -1f;
 #endif
+
+#if IL2CPP
+            private static int _ranFrame = -1;
 
             private void Update()
             {
+                if (_ranFrame == Time.frameCount) return; // the player loop hook ran it
+                RunFrame();
+                FrameHook.Reinstall(RunFrame, typeof(Ticker));
+            }
+
+            /// <summary>One frame of the mod, at most once per Unity frame.</summary>
+            internal static void RunFrame()
+            {
+                if (_ranFrame == Time.frameCount) return;
+                _ranFrame = Time.frameCount;
+#else
+            private void Update()
+            {
+#endif
 #if DEBUG
                 if (Main.AudioMuted)
                 {

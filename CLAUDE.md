@@ -122,7 +122,7 @@ The Windows game is IL2CPP. The Windows build catches what does not compile ther
 - Delegates given to the game. A Unity event takes an interop delegate, which converts from a `System.Action`: write `new System.Action<string>(Handler)` under `#if IL2CPP`, and keep that object to remove the listener (see `TextEntry`). A game delegate field is an object: call it with `.Invoke()`, which works on both.
 - Wrapper identity. The interop returns the same wrapper for an object only while it is fetched as the same type, so a dictionary keyed by game objects can miss when one lookup has the object as a base type and another as its class.
 - Newtonsoft.Json. The game's copy is unusable from managed code on Windows; `NewtonsoftShim` provides the calls the mod makes, and a new call fails the Windows build until the shim has it.
-- Unity types. A class deriving from MonoBehaviour or another Unity type needs `ClassInjector.RegisterTypeInIl2Cpp` on Windows, and registering it again after a hot reload is untested: keep such classes in the host. `DefaultExecutionOrder` does nothing for an injected class, so the host's tick runs among the game's Updates on Windows.
+- Unity types. A class deriving from MonoBehaviour or another Unity type needs `ClassInjector.RegisterTypeInIl2Cpp` on Windows, and registering it again after a hot reload is untested: keep such classes in the host. `DefaultExecutionOrder` does nothing for an injected class, so on Windows `FrameHook` runs the host's frame from Unity's player loop, just before the game's scripts' Update, and the Ticker component runs it only on a frame the hook missed (then puts the hook back).
 
 ## Writing
 
