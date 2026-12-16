@@ -1,0 +1,1267 @@
+{
+  "Amplifier 1": [
+    "Un pequeño plato morado sobre una base baja en forma de rombo, inclinado hacia arriba a la derecha.",
+    "La base es una losa plana vista desde una esquina, con los bordes de un negro amarronado oscuro y los lados de un morado oscuro.",
+    "Franjas magenta cruzan su parte superior hacia la esquina delantera.",
+    "Un tallo corto y oscuro, en la parte trasera de la losa, sostiene el plato.",
+    "El plato es redondo y magenta, con el borde morado oscuro.",
+    "Un pequeño pomo morado oscuro queda cerca de su centro.",
+    "Un brillo ancho de rosa pálido cubre su parte superior derecha, con un cuadrado pequeño de rosa pálido más abajo."
+  ],
+  "Amplifier 2": [
+    "Un plato morado, grande y redondo, en posición vertical sobre una base baja en forma de rombo, con la cara vuelta hacia arriba a la derecha.",
+    "La base es una losa plana vista desde una esquina, con los bordes de un negro amarronado oscuro y los lados de un morado oscuro, y franjas magenta cruzan su parte superior hacia la esquina delantera.",
+    "El plato se alza desde la parte trasera de la losa y ocupa casi todo el espacio que hay encima.",
+    "Su cara es magenta, con un borde de rosa pálido a la izquierda y abajo.",
+    "Un pomo redondo con el contorno morado oscuro queda en su centro.",
+    "Pequeñas marcas de rosa pálido salpican la parte superior izquierda de la cara, y una banda ancha de rosa pálido baja por su parte superior derecha.",
+    "Una línea morada oscura rodea todo el plato."
+  ],
+  "Amplifier 3": [
+    "Un plato grande de morado intenso sobre una base baja y cuadrada, con la cara curva vuelta hacia arriba a la derecha.",
+    "La base es una losa plana vista desde una esquina, de morado oscuro con los bordes de un negro amarronado oscuro, y una fila de franjas magenta recorre sus bordes delanteros.",
+    "El plato se alza desde la parte trasera de la losa y tiene la parte superior abovedada.",
+    "Del centro de su cara sale hacia la derecha un cuerno corto y puntiagudo.",
+    "El cuerno es morado, con el contorno oscuro y un destello blanco a lo largo de su borde superior.",
+    "Un sombreado de rosa pálido baja por el lado izquierdo del plato, y brillos de un blanco intenso marcan su parte superior."
+  ],
+  "Bastion 1": [
+    "Un edificio morado, bajo y ancho, en forma de bloque, visto desde una esquina, sobre un suelo oscuro en forma de rombo y con un tejado bajo de cuatro lados.",
+    "El suelo es de un negro amarronado oscuro, con baldosas moradas oscuras a lo largo de los bordes.",
+    "Puertas altas y estrechas, oscuras, se abren a lo largo de la parte inferior de las dos paredes delanteras, y líneas oscuras dividen las paredes en paneles.",
+    "Sobre las puertas, cada pared tiene una esfera de reloj redonda con manecillas oscuras: rosa pálido en la pared izquierda, más oscura, y blanco intenso en la pared derecha, magenta.",
+    "El tejado sube hasta una punta baja en la parte trasera.",
+    "Una forma oscura de estrella de cuatro puntas queda hundida en su parte superior, y rayitas cortas de rosa pálido bajan por sus vertientes."
+  ],
+  "Bastion 2": [
+    "Un edificio morado alto, en forma de cubo, visto desde una esquina, sobre un suelo en forma de rombo con baldosas de cuadros.",
+    "Las baldosas del suelo alternan el negro amarronado oscuro y el morado oscuro.",
+    "A lo largo de la parte inferior de cada pared delantera hay dos aberturas altas y oscuras entre pilares estrechos.",
+    "La pared izquierda está en sombra, de un morado oscuro, y la pared derecha es de un magenta intenso.",
+    "Cerca de la parte superior de cada pared hay una esfera de reloj redonda con manecillas oscuras: rosa pálido a la izquierda y blanco intenso a la derecha.",
+    "La parte superior, plana, tiene un borde ancho de rosa pálido alrededor de un cuadrado hundido que baja hasta una rejilla oscura."
+  ],
+  "Bastion 3": [
+    "Un bloque morado en forma de torre alta, visto desde una esquina, sobre un suelo en forma de rombo con baldosas de cuadros.",
+    "Las baldosas alternan el negro amarronado oscuro y el magenta.",
+    "Aberturas altas y oscuras recorren la parte inferior de las dos paredes, entre pilares estrechos rosas y morados.",
+    "Esferas de reloj redondas con manecillas oscuras cubren las paredes superiores.",
+    "La pared izquierda, en sombra, tiene tres relojes de rosa pálido en fila cerca de la parte superior, el del medio el más grande, y uno debajo de ellos.",
+    "La pared derecha, magenta, tiene un reloj blanco grande en el medio, uno blanco pequeño a su izquierda, uno de rosa pálido en el borde derecho del todo y otro más abajo.",
+    "La parte superior, plana, tiene un borde ancho de rosa pálido alrededor de un cuadrado hundido con una rejilla oscura."
+  ],
+  "Bastion 4": [
+    "Un bloque morado en forma de torre alta, visto desde una esquina, sobre un suelo ancho con baldosas de cuadros.",
+    "El suelo es morado oscuro y negro amarronado, con el borde delantero derecho elevado y de rosa pálido, y barandillas oscuras y finas en la parte trasera.",
+    "Tres aberturas altas y oscuras recorren la parte inferior de cada pared, entre pilares rosas y morados.",
+    "Esferas de reloj con manecillas oscuras cubren las paredes superiores.",
+    "La pared izquierda, en sombra, tiene tres relojes de rosa pálido en fila, el del medio el más grande, y uno debajo.",
+    "La pared derecha, magenta, tiene un reloj blanco grande, uno blanco pequeño a su izquierda, uno rosa en el borde derecho del todo y uno blanco debajo.",
+    "La parte superior, plana, tiene un borde de rosa pálido alrededor de una rejilla hundida."
+  ],
+  "Beacon 1": [
+    "Una formación rocosa marrón y áspera que se eleva en dos puntas altas y delgadas, una junto a otra.",
+    "Abajo, peñascos marrones oscuros y abultados se extienden hacia la izquierda y la derecha, con un bulto redondeado delante a la derecha.",
+    "Desde esta base, la roca se estrecha hacia arriba hasta las dos puntas, que suben rectas con un hueco estrecho entre ellas.",
+    "Grietas de un negro amarronado oscuro recorren toda la masa.",
+    "Vetas de amarillo intenso y naranja marcan la roca en algunos lugares: a lo largo de los bordes interiores de las puntas, por el medio y en los peñascos de abajo."
+  ],
+  "Beacon 2": [
+    "Una torre de roca marrón sobre una base ancha de parte superior plana, que se eleva en dos puntas altas con una esfera blanca y brillante entre ellas.",
+    "La base es una losa ancha y áspera de roca marrón oscura con los bordes naranjas, más ancha a la derecha.",
+    "Vetas de amarillo intenso bajan por sus caras delanteras cerca de la parte inferior.",
+    "Del centro de la base sube una columna gruesa de roca que se divide en dos puntas delgadas.",
+    "Donde se separan, la muesca en forma de U que queda entre ellas tiene el borde amarillo, y una pequeña esfera blanca de borde amarillo pálido flota en ella.",
+    "Vetas amarillas marcan los bordes interiores de las dos puntas."
+  ],
+  "Beacon 3": [
+    "Una torre de roca marrón sobre una base ancha con un ala de borde dorado a cada lado, que se eleva en dos puntas altas con una esfera blanca y brillante entre ellas.",
+    "Delante, una escalera de peldaños marrones acanalados baja desde el centro de la base.",
+    "A izquierda y derecha, la base se extiende en amplias plataformas doradas y naranjas, cada una con el borde superior de un amarillo intenso y una abertura oscura con arco al frente.",
+    "Del centro sube una columna gruesa de roca que se divide en dos puntas delgadas.",
+    "En la muesca en forma de U que queda entre ellas, un borde amarillo se curva bajo una pequeña esfera blanca de borde amarillo pálido.",
+    "Vetas amarillas marcan los bordes interiores de las dos puntas."
+  ],
+  "Blacksmith 1": [
+    "Lo que parece un yunque oscuro con la parte superior azul pálido, de pie en el suelo, con dos herramientas pequeñas cerca.",
+    "Su cuerpo es gris carbón, estrecho en el medio y ensanchado en la base, con una banda verde azulado alrededor de la cintura.",
+    "La parte superior, larga, sube inclinada desde la izquierda hacia arriba a la derecha.",
+    "Su cara superior es azul pálido, con los bordes verdes azulados y el extremo izquierdo de un azul más oscuro.",
+    "Una neblina gris tenue, probablemente humo, sale de él hacia arriba a la izquierda.",
+    "Una herramienta pequeña yace abajo a la izquierda del yunque y otra a la derecha.",
+    "Cada una tiene un mango oscuro con bandas verdes azuladas y una cabeza corta de azul pálido que apunta hacia fuera."
+  ],
+  "Blacksmith 2": [
+    "Un edificio grande de color azul negruzco oscuro, en forma de caja, con la parte superior inclinada hacia arriba a la derecha, y unos pocos objetos pequeños alrededor.",
+    "Un panel verde azulado veteado de azul pálido cubre la parte superior derecha de su frente.",
+    "Debajo del panel, cerca del centro de la parte inferior, hay un pequeño yunque azul pálido, ancho arriba, con la cintura estrecha y dos patas cortas.",
+    "Un suelo de rayas verdes azuladas se extiende desde la esquina inferior izquierda del edificio y a lo largo de su lado derecho.",
+    "A la derecha del edificio hay una piedra pequeña y redondeada, oscura abajo y verde azulada arriba.",
+    "Una pequeña herramienta azul pálido yace en el suelo delante de ella."
+  ],
+  "Blacksmith 3": [
+    "Un edificio grande y oscuro: un salón principal alto, de azul negruzco, a la izquierda, con un tejado largo y más bajo que baja inclinado hacia la derecha.",
+    "Vetas verdes azuladas recorren las paredes del salón principal.",
+    "Su pared derecha tiene una puerta alta y oscura con postes de rayas verdes azuladas.",
+    "Una pequeña espada azul pálido está de pie con la punta hacia arriba en la esquina delantera, junto a la puerta.",
+    "Bajo el tejado inclinado cuelgan dos escudos redondos azul pálido, uno con el centro cuadrado y otro con un signo más, y una espada pequeña entre ellos.",
+    "En el suelo, delante, hay lo que parece un pequeño yunque azul pálido.",
+    "Abajo a la izquierda, una barra azul pálido yace sobre un banco de rayas verdes azuladas."
+  ],
+  "BonePile 1": [
+    "Un montón bajo de huesos negros con vetas rojas, con huesos sueltos esparcidos por el suelo a su alrededor.",
+    "El montón es ancho y abultado, y su punto más alto queda un poco a la izquierda del centro.",
+    "Los huesos están revueltos, negros con marcas de rojo intenso y rojo oscuro, más brillantes cerca de la parte superior.",
+    "Un hueso largo sale del montón por abajo a la derecha.",
+    "Otros cinco yacen separados de él en el suelo: uno arriba a la derecha, uno en el extremo izquierdo, uno en el extremo derecho, uno pequeño abajo a la izquierda y uno más largo y doblado abajo en el centro.",
+    "Cada hueso suelto es largo y delgado, con los extremos abultados, negro con bandas de rojo oscuro."
+  ],
+  "Camp 1": [
+    "Dos tiendas pequeñas en forma de pirámide, una junto a otra, la de la izquierda un poco más atrás que la de la derecha.",
+    "Cada tienda tiene cuatro lados inclinados que se juntan en una punta arriba.",
+    "Los lados que miran a la izquierda son azul marino oscuro y gris azulado, y los que miran a la derecha son de un azul intenso con vetas blancas.",
+    "Una costura blanca baja por la esquina delantera de cada tienda.",
+    "Cuerdas finas de azul pálido van desde las esquinas hasta el suelo, y una estaca corta de azul pálido está cerca del frente de cada tienda."
+  ],
+  "Camp 2": [
+    "Dos tiendas en forma de pirámide, una junto a otra, con una pequeña hoguera en el suelo entre ellas.",
+    "La tienda de la izquierda está un poco más atrás que la de la derecha.",
+    "Cada una tiene cuatro lados inclinados que se juntan en una punta.",
+    "Los lados de la izquierda son azul marino oscuro, y los de la derecha son de un azul intenso con vetas blancas.",
+    "Una línea de cuadros oscuros y blancos baja por el borde superior derecho de cada tejado.",
+    "Una pequeña bandera azul pálido ondea en lo alto de cada tienda, apuntando a la derecha.",
+    "Cuerdas finas de azul pálido van desde las esquinas hasta el suelo.",
+    "El fuego entre las tiendas, cerca del frente, es un anillo de piedras azul oscuro alrededor de una llama blanca y azul pálido."
+  ],
+  "Camp 3": [
+    "Una tienda grande en forma de pirámide, vista desde una esquina, con una bandera azul pálido ondeando en la cima.",
+    "Sus lados izquierdos son azul marino oscuro, y los derechos son de un azul intenso con vetas blancas anchas.",
+    "Una costura blanca baja desde la cima por la esquina delantera.",
+    "Cuerdas largas, finas y oscuras se extienden desde la esquina izquierda y desde el frente hasta el suelo.",
+    "Un pequeño poste azul pálido está en la esquina izquierda, y uno blanco en la esquina derecha.",
+    "Cerca de la esquina delantera y cerca de la esquina derecha, dos postes blancos y cortos, doblados por arriba, están sobre una tabla azul oscuro tirada en el suelo."
+  ],
+  "Castle 1": [
+    "Un pequeño fuerte de piedra gris, visto desde una esquina, con una torre central alta, un poste corto en cada esquina y una bandera verde arriba.",
+    "Sus dos muros delanteros se juntan en una punta abajo.",
+    "El muro izquierdo es de piedra gris azulada pálida, y el muro derecho es azul marino oscuro.",
+    "Enredaderas verdes crecen a lo largo de la parte inferior de los dos muros.",
+    "Los postes están en las esquinas izquierda, derecha y delantera, y cada uno remata en un cuadrado de azul intenso.",
+    "El poste delantero es el más bajo y sobresale apenas por encima de donde se juntan los muros.",
+    "Detrás, la torre central se eleva en gris pizarra y termina en un mástil fino y oscuro con una pequeña bandera verde que apunta a la derecha."
+  ],
+  "Castle 2": [
+    "Un castillo de piedra oscura en dos partes: un patio bajo y amurallado delante a la izquierda y un bloque de torre más alto detrás, a la derecha.",
+    "El patio es un cuadrado de muros de piedra gris visto desde una esquina, abierto por el medio.",
+    "Piedras de gris azulado pálido bordean la parte superior de sus muros, con pequeñas luces de azul intenso a lo largo de los bordes interiores y en la esquina izquierda.",
+    "Detrás, el bloque de torre de pizarra oscura se alza con la parte superior desigual y con muescas.",
+    "Un mástil fino con una pequeña bandera oscura está en su punto más alto.",
+    "Una cornisa de piedra pálida con tres luces de azul intenso cruza su frente cerca de la parte superior, y una franja estrecha de verde oscuro baja por su cara izquierda."
+  ],
+  "Castle 3": [
+    "Un castillo cuadrado de piedra, visto desde una esquina: una muralla exterior con una torre en cada esquina, alrededor de un torreón oscuro.",
+    "La muralla delantera izquierda es de gris azulado pálido, con una puerta de madera marrón cerca de su extremo izquierdo y luces de azul intenso a lo largo de la parte superior.",
+    "La muralla delantera derecha es de pizarra oscura, con una puerta alta y oscura cerca de su extremo derecho.",
+    "Torres cuadradas de piedra sobresalen un poco por encima de la muralla en las esquinas izquierda, delantera y derecha.",
+    "Dentro se alza el torreón, con un pilar alto a la izquierda, un tejado inclinado de peldaños de piedra acanalados y ventanas estrechas y oscuras.",
+    "Una torre redonda con la parte superior almenada está a su derecha, y un mástil fino con una pequeña bandera sale de la cima del tejado."
+  ],
+  "Castle 4": [
+    "Un torreón cuadrado de piedra, visto desde una esquina, con torres redondas en las esquinas, sobre un suelo de piedra a cuadros.",
+    "El suelo es un rombo de baldosas gris pálido y pizarra oscura, con una pequeña bandera de azul intenso sobre un mástil en las esquinas izquierda, derecha y delantera.",
+    "La pared izquierda del torreón es de gris azulado pálido, con una puerta de madera marrón en la parte baja del medio.",
+    "Su pared derecha es de pizarra oscura, con una ventana oscura cerca de la parte superior.",
+    "Tres torres redondas y oscuras están en las esquinas izquierda, derecha y delantera, cada una con los lados acanalados y la parte superior almenada.",
+    "Encima del torreón, un tejado oscuro en forma de pirámide sube hasta una punta con un mástil y una bandera de azul intenso."
+  ],
+  "Cauldron 1": [
+    "Un caldero grande, de panza redonda y morado oscuro, sobre un montón bajo de piedras grises.",
+    "Las piedras se extienden en forma de rombo alrededor de su base.",
+    "La panza del caldero es más ancha cerca de la parte superior y se estrecha hacia abajo.",
+    "Su cuerpo es de un morado apagado, con el contorno de un marrón rojizo muy oscuro y un borde grueso arriba.",
+    "La boca abierta es pequeña y contiene un líquido gris pálido.",
+    "Manchas magenta rodean el borde del líquido, con brillos de color crema a lo largo del borde inferior."
+  ],
+  "Cauldron 2": [
+    "Un caldero grande, de panza redonda y morado oscuro, sobre un montón bajo de piedras grises, con la boca ancha y abierta.",
+    "Las piedras se extienden en forma de rombo alrededor de su base.",
+    "Delante de la base hay una pequeña abertura cuadrada, enmarcada en verde azulado pálido y morado, oscura por dentro.",
+    "La panza del caldero es más ancha cerca de la parte superior y se estrecha hacia abajo.",
+    "Su cuerpo es de un morado apagado, con el contorno de un marrón rojizo muy oscuro.",
+    "La boca ancha de arriba está llena de un líquido gris pálido con grumos oscuros.",
+    "Un anillo magenta con manchas color crema rodea el borde del líquido.",
+    "Una varilla oscura con los extremos color crema cruza la parte trasera del borde."
+  ],
+  "Cauldron 3": [
+    "Un caldero muy grande, de panza redonda y morado oscuro, sobre un montón bajo de piedras grises, con la boca ancha y abierta.",
+    "Las piedras se extienden en forma de rombo alrededor de su base.",
+    "Delante de la base hay una abertura cuadrada, enmarcada en verde azulado pálido y morado, oscura por dentro.",
+    "La panza del caldero es ancha y redondeada, y se estrecha hacia abajo, y un borde grueso y oscuro rodea la parte superior.",
+    "Su cuerpo es de un morado apagado, con el contorno de un marrón rojizo muy oscuro.",
+    "La boca está llena de un líquido gris pálido.",
+    "Una burbuja grande color crema queda en su centro, rodeada de magenta, con burbujas más pequeñas color crema alrededor."
+  ],
+  "Cemetery 1": [
+    "Un pequeño cementerio: cuatro cruces de tumba dentro de una valla de madera rota.",
+    "La valla es fina y de un marrón oscuro.",
+    "Recorre la parte trasera en tramos separados, con piezas cortas en el extremo izquierdo y en el derecho.",
+    "La cruz más grande está atrás, en el centro.",
+    "Es negra con vetas rojas oscuras y un remate rojo, y su travesaño ancho se inclina hacia abajo a la derecha, con brillos de color canela en los dos extremos.",
+    "Una cruz más pequeña de los mismos colores está delante, en el centro, con el travesaño inclinado en el mismo sentido.",
+    "A la izquierda, una cruz corta y rota se ladea, y a la derecha hay una cruz roja corta.",
+    "Manchas marrones oscuras se extienden por el suelo al pie de cada cruz."
+  ],
+  "Cemetery 2": [
+    "Un pequeño cementerio de seis lápidas rojas y redondeadas dentro de una valla de madera rota.",
+    "La valla es fina y de un marrón oscuro.",
+    "Recorre la parte trasera en tramos desiguales, con postes torcidos y un poste más alto atrás, en el centro.",
+    "Las lápidas forman un óvalo suelto con terreno abierto en el medio.",
+    "Cada una es una losa alta con la parte superior redondeada, de rojo oscuro con marcas de rojo intenso en la cara.",
+    "Un brillo de color canela y crema recorre el borde superior izquierdo de cada una, y pequeños trozos rojos yacen en el suelo a su pie."
+  ],
+  "Cemetery 3": [
+    "Un cementerio con tres grandes muros de piedra negra rotos que se alzan en la parte trasera y tumbas rojas delante.",
+    "El muro de la izquierda sube en escalones irregulares hasta una punta arriba a la derecha.",
+    "El del centro es alto, con la parte superior en punta y los hombros escalonados.",
+    "El de la derecha se curva hacia la izquierda en lo alto, formando un gancho, y luego baja en pendiente hacia la derecha.",
+    "Los tres tienen vetas de rojo oscuro y rojo intenso.",
+    "Delante yacen dos tumbas rojas alargadas, cada una con una lápida redondeada y una losa baja delante.",
+    "Una sola lápida roja vertical está a la derecha.",
+    "Pequeñas cruces negras y rojas están atrás, a la izquierda del centro, y delante, en el centro."
+  ],
+  "Citadel 1": [
+    "Una fortaleza de morado oscuro con tres torres, cada una rematada por una cúpula redondeada con una espiga fina arriba.",
+    "La torre más alta está en el centro, y las otras dos a la izquierda y a la derecha.",
+    "Muros unen las torres y se juntan en una punta delante, formando una V.",
+    "Una columna alta, de un morado más claro, baja por el centro del frente.",
+    "Las torres laterales tienen surcos estrechos que suben y bajan.",
+    "Las cúpulas son casi negras, con una veta corta de color lavanda en cada una.",
+    "Brillos de lavanda pálido y rosa claro recorren los bordes superiores de los muros a ambos lados."
+  ],
+  "Citadel 2": [
+    "Una fortaleza de morado oscuro con una torre central alta, dos torres más bajas a su lado y tres torres pequeñas y separadas alrededor.",
+    "La torre central es la más alta.",
+    "Es una columna estrecha, de un morado más claro, rematada por una cúpula redondeada con una espiga fina.",
+    "Las dos torres de sus lados tienen remates más planos rodeados de bandas, cada uno con una espiga.",
+    "Muros unen estas tres torres y se juntan en una V delante.",
+    "Brillos de lavanda pálido recorren los bordes superiores de los muros.",
+    "Aparte del edificio principal, tres torres redondas y bajas, con remates de bandas y espigas cortas, están solas: dos a la izquierda, una sobre la otra, y una a la derecha."
+  ],
+  "Citadel 3": [
+    "Una fortaleza ancha de morado oscuro con siete torres, cinco en la parte trasera y dos delante.",
+    "La torre más alta está atrás, en el centro, entre dos algo más bajas.",
+    "Cada una de estas tres tiene una cúpula redondeada con una espiga fina y una veta de color lavanda.",
+    "Dos torres más pequeñas con remates de bandas y espigas están en el extremo izquierdo y en el derecho.",
+    "Muros unen las torres en zigzag, con brillos de lavanda pálido a lo largo de sus bordes superiores.",
+    "Una columna de un morado más claro baja por el centro del muro delantero.",
+    "Delante, dos torres redondas y bajas con remates de bandas están abajo a la izquierda y abajo a la derecha, con el cuerpo de un morado más claro."
+  ],
+  "Citadel 4": [
+    "Una fortaleza grande de morado oscuro: un torreón cuadrado visto desde una esquina, con torres con cúpula alrededor y torres redondas y bajas a lo largo de la base.",
+    "Las dos paredes delanteras del torreón se juntan en un pilar oscuro, y cada una tiene una ventana alta con arco y un alféizar de color lavanda.",
+    "Su tejado es un rombo plano con el borde de color lavanda, con una cúpula redondeada y una espiga que se alzan desde la esquina trasera.",
+    "Cuatro torres altas con cúpulas redondeadas y espigas finas rodean el torreón, las dos de atrás más altas que las de los lados.",
+    "A lo largo de la parte inferior, tres torres redondas y bajas con remates de bandas se agrupan a cada lado.",
+    "Brillos de lavanda pálido marcan la parte superior de la pared derecha."
+  ],
+  "Codex 1": [
+    "Un pilar estrecho de rojo oscuro con la parte superior ancha y desigual, sobre una base ancha de seis lados.",
+    "La base es baja y plana, y sus bordes están bordeados de marcas cortas doradas, verdes y azules.",
+    "De su centro sube el pilar, cuyo frente es un panel azul alto con una franja verde por el lado izquierdo.",
+    "Encima del pilar hay una losa ancha y plana en dos capas desiguales, más ancha que la base por la izquierda.",
+    "Los bordes de la losa tienen vetas azules, verdes y doradas.",
+    "La mayor parte del edificio es de rojo oscuro."
+  ],
+  "Codex 2": [
+    "Un edificio grande y cuadrado de rojo oscuro, visto desde una esquina, con un tejado en forma de rombo que sube hasta una punta baja.",
+    "La pared izquierda está iluminada, con amplias manchas doradas y verdes.",
+    "Un panel azul alto baja por la esquina delantera entre las dos paredes.",
+    "La pared derecha es de rojo oscuro, con pequeños cuadrados azules en filas y una franja azul y verde por su borde derecho.",
+    "Bandas azules recorren las esquinas superiores donde las paredes se unen al tejado.",
+    "El tejado es de rojo oscuro, cruzado por finas rayas inclinadas doradas, verdes y azules."
+  ],
+  "Codex 3": [
+    "Un edificio grande y cuadrado de rojo oscuro, visto desde una esquina, bajo un tejado ancho, plano y en forma de rombo que sobresale de sus paredes.",
+    "La pared izquierda está iluminada, con amplias manchas doradas y verdes y una línea dorada fina por su borde derecho.",
+    "Un panel azul alto baja por la esquina delantera entre las dos paredes.",
+    "La pared derecha es de rojo oscuro, con pequeños cuadrados azules en filas y una franja verde por su borde derecho.",
+    "Bandas azules recorren las esquinas superiores bajo el tejado.",
+    "El tejado es de rojo oscuro, con muchas rayas inclinadas doradas y verdes que llegan hasta puntas a la izquierda y a la derecha."
+  ],
+  "Codex_Broken 1": [
+    "Una ruina baja y rota, de rojo oscuro, con piezas sueltas esparcidas alrededor.",
+    "Su parte inferior es un bloque corto y ancho de rojo oscuro con unas pocas marcas doradas y verdes a lo largo del borde izquierdo.",
+    "Un panel azul alto con una franja verde baja por el medio de su frente.",
+    "Encima hay una losa inclinada y desigual, remendada con azul y verde y marcada con unas pocas manchas doradas.",
+    "Una viga fina azul y roja sobresale por el lado derecho, inclinada hacia arriba a la derecha.",
+    "Pequeños fragmentos azules y rojos oscuros yacen en el suelo a la izquierda, a la derecha y delante."
+  ],
+  "Concabulator 1": [
+    "Un tambor bajo y redondo de color naranja cobre, con una tapa marrón oscura, sobre una base ancha de marrón oscuro.",
+    "La base se extiende baja por abajo, con postes oscuros y cortos que sobresalen a izquierda y derecha.",
+    "El cuerpo del tambor es de un naranja cobre intenso, con brillos de color melocotón pálido cerca de las esquinas superiores.",
+    "Sus bordes izquierdo y derecho son de verde menta pálido.",
+    "Pequeñas marcas marrones oscuras salpican la parte baja del frente.",
+    "La tapa de arriba es marrón oscura y se hunde hasta una punta en la parte delantera, con una pequeña muesca en su borde trasero."
+  ],
+  "Concabulator 2": [
+    "Un tambor redondo de color naranja cobre con una tapa abovedada de marrón oscuro, sobre una base marrón oscura de la que salen cables largos y enroscados.",
+    "La base es baja y se extiende ancha.",
+    "Un cable fino y oscuro hace un lazo hacia la izquierda y hacia abajo, y otro se enrosca hacia arriba y hacia la derecha.",
+    "El cuerpo del tambor es de naranja cobre, con brillos de color melocotón pálido y franjas de verde menta pálido a lo largo de sus bordes izquierdo y derecho.",
+    "Una marca oscura en espiral queda en el medio del frente, con pequeñas piezas oscuras a cada lado.",
+    "La tapa abovedada de arriba tiene un pequeño anillo de cobre en el centro."
+  ],
+  "Concabulator 3": [
+    "Un tambor alto y redondo de color naranja cobre bajo una tapa ancha, plana y de marrón oscuro, con cables finos y oscuros que se enroscan desde su base.",
+    "La base es un anillo marrón oscuro que se estrecha hasta una punta delante.",
+    "Un cable se enrosca hacia abajo por debajo del frente, y uno hace un lazo hacia cada lado.",
+    "El cuerpo del tambor es de naranja cobre con brillos de color melocotón pálido.",
+    "Franjas de verde menta pálido bajan por sus bordes izquierdo y derecho, y unas pocas manchas pequeñas de verde menta están en su frente.",
+    "Una barra oscura baja por el centro del frente hasta una pieza redonda y oscura con el centro de color melocotón pálido.",
+    "Tuberías y piezas de marrón oscuro se amontonan en la parte baja del frente.",
+    "La tapa plana tiene un anillo de cobre en el centro."
+  ],
+  "Concabulator_Broken 1": [
+    "Un tambor roto de marrón oscuro bajo una tapa ancha y plana, con cables finos y oscuros que se enroscan desde su base.",
+    "La base es un anillo marrón oscuro que se estrecha hasta una punta delante.",
+    "Un cable se enrosca hacia abajo por debajo del frente, y uno hace un lazo hacia cada lado.",
+    "Las paredes del tambor están hechas añicos.",
+    "Franjas finas de verde azulado apagado se alzan en sus bordes izquierdo y derecho, y fragmentos dentados de verde azulado cruzan el frente en zigzag.",
+    "Detrás de los fragmentos yacen losas rotas de marrón oscuro y cobre apagado.",
+    "La tapa plana de arriba es de marrón oscuro, con un anillo de cobre apagado en el centro."
+  ],
+  "Converter 1": [
+    "Un depósito redondo de color naranja cobre sobre tres patas finas y oscuras.",
+    "Las patas se abren desde debajo del depósito: una a la izquierda, una a la derecha y una recta por el medio.",
+    "El depósito es de naranja cobre a la derecha y de marrón oscuro a la izquierda.",
+    "Una mancha de color melocotón pálido cerca de su parte superior derecha tiene dentro un pequeño punto de verde menta.",
+    "Una varilla corta de color melocotón pálido sale hacia la izquierda desde la parte inferior del depósito.",
+    "Lejos, a la izquierda, hay una varilla fina, separada y marrón oscura, con la parte superior en forma de gancho."
+  ],
+  "Converter 2": [
+    "Un depósito de color naranja cobre elevado sobre un armazón oscuro, sobre una vía en forma de rombo en el suelo.",
+    "La vía es un contorno marrón con barras más claras a lo largo, abierta en el lado derecho, donde una pieza corta y suelta queda aparte.",
+    "Vigas gruesas y oscuras bajan inclinadas desde el depósito hasta las esquinas izquierda y derecha de la vía.",
+    "Tres patas finas y oscuras y un poste oscuro central bajan desde el depósito hasta el medio de la vía.",
+    "El depósito es redondo, de naranja cobre a la derecha y de marrón oscuro a la izquierda, con una mancha de color melocotón pálido abajo a la derecha.",
+    "Un pitorro corto de color melocotón pálido en la parte superior termina en una pequeña punta de verde menta."
+  ],
+  "Converter 3": [
+    "Un depósito de color naranja cobre sobre un poste central oscuro, de pie sobre una gran plataforma cuadrada de madera vista desde una esquina.",
+    "La plataforma tiene un borde elevado de naranja cobre con color melocotón pálido a lo largo de los bordes delanteros.",
+    "Su suelo está hecho de tablones en franjas de marrón oscuro y naranja cobre.",
+    "Del centro sube hasta el depósito un poste oscuro con bandas de cobre.",
+    "El depósito es redondo, de naranja cobre a la derecha y de marrón oscuro a la izquierda.",
+    "En su lado izquierdo, una mancha de color canela pálido tiene vetas de verde menta intenso que salen disparadas de ella.",
+    "Un pitorro corto de color melocotón pálido en la parte superior sostiene un pequeño pomo con un destello de verde menta."
+  ],
+  "Demon's Altar 1": [
+    "Una plataforma cuadrada, baja y plana, vista desde una esquina, con una pequeña baldosa en forma de rombo a cada lado.",
+    "Los lados de la plataforma son de rojo oscuro.",
+    "Su parte superior es naranja, con un dibujo de rombos metidos unos dentro de otros en bandas de naranja pálido y rojo anaranjado.",
+    "Una púa corta y naranja está en la esquina trasera, y otras más pequeñas en las esquinas izquierda y derecha.",
+    "Una franja oscura baja por la esquina delantera de la plataforma.",
+    "Las dos baldosas laterales están separadas, a la izquierda y a la derecha, de rojo oscuro con manchas naranjas y naranja pálido."
+  ],
+  "Demon's Altar 2": [
+    "Una plataforma cuadrada y alta, de rojo oscuro, con la parte superior naranja y con dibujo, vista desde una esquina, con una pequeña baldosa en forma de rombo en cada esquina delantera.",
+    "Sus lados son de rojo muy oscuro a la izquierda y de rojo oscuro a la derecha.",
+    "Unas pocas vetas finas de rojo anaranjado bajan por el lado derecho.",
+    "La parte superior es naranja, con un dibujo de rombos metidos unos dentro de otros en bandas de naranja pálido y rojo anaranjado.",
+    "Una púa corta y naranja está en la esquina trasera, con otras más pequeñas en las esquinas izquierda y derecha.",
+    "Las dos baldosas pequeñas yacen en el suelo, abajo a la izquierda y abajo a la derecha, de rojo oscuro con manchas naranjas y naranja pálido."
+  ],
+  "Demon's Altar 3": [
+    "Una pirámide ancha de rojo oscuro con la punta cortada, vista desde una esquina, coronada por un cuadrado plano, naranja y con dibujo.",
+    "Los lados inclinados se abren mucho por abajo.",
+    "El lado izquierdo es de rojo muy oscuro y el derecho de un rojo oscuro más claro.",
+    "Los dos lados están cubiertos de líneas talladas y sinuosas, y vetas cortas de rojo anaranjado cruzan el lado derecho.",
+    "La parte superior plana es naranja, con un dibujo de rombos metidos unos dentro de otros en bandas de naranja pálido y rojo anaranjado.",
+    "Una púa corta y naranja está en la esquina trasera de la parte superior, con otras más pequeñas en las esquinas izquierda y derecha."
+  ],
+  "Dispenser 1": [
+    "Un cañón marrón oscuro, corto y ancho, sobre una base pesada y escalonada, con un solo cañón que apunta hacia abajo a la derecha.",
+    "La base es casi negra, y tablones cortos de marrón anaranjado forman filas inclinadas por su lado izquierdo.",
+    "Encima está la parte trasera cuadrada del cañón, con la cara superior iluminada de marrón anaranjado y un borde de amarillo intenso.",
+    "Delante, un collar curvo de color naranja con el borde amarillo rodea la base del cañón.",
+    "El cañón es corto y de marrón oscuro, con una franja dorada y amarilla en la parte superior."
+  ],
+  "Dispenser 2": [
+    "Un cañón pesado de marrón oscuro con dos tubos, sobre una gran base escalonada, con los dos tubos apuntando hacia abajo a la derecha.",
+    "La base es casi negra, y tablones cortos de marrón anaranjado forman filas inclinadas por su lado izquierdo, formando peldaños.",
+    "Encima está la parte trasera cuadrada del cañón, con la cara superior iluminada de marrón anaranjado y un borde de amarillo intenso.",
+    "Delante, un collar curvo de color naranja con el borde amarillo rodea la base de los tubos.",
+    "Los dos tubos sobresalen uno sobre otro, cada uno con una franja dorada y amarilla en la parte superior y un extremo oscuro y abierto."
+  ],
+  "Dispenser 3": [
+    "Un cañón marrón oscuro con dos tubos sobre una base escalonada, de pie en medio de un gran marco cuadrado visto desde una esquina.",
+    "El marco yace plano en el suelo y tiene huecos abiertos en sus esquinas izquierda y derecha.",
+    "La base escalonada se eleva en el medio, con su cara izquierda bordeada de tablones cortos e inclinados de marrón anaranjado.",
+    "Finas líneas naranjas trazan los peldaños en su frente.",
+    "Encima está la parte trasera cuadrada del cañón, con la cara superior naranja y un borde de amarillo intenso.",
+    "Un collar curvo de color naranja rodea la base de los tubos.",
+    "Los dos tubos apuntan hacia la derecha, uno sobre otro, cada uno con una franja de amarillo intenso y un extremo oscuro y abierto."
+  ],
+  "Doomstower 1": [
+    "Una torre baja y redonda de rojo oscuro con la parte superior ancha y redonda, que se alza desde un montículo oscuro que se extiende.",
+    "El montículo es de rojo oscuro con pequeñas marcas azules, y se extiende más hacia la derecha.",
+    "La torre está iluminada en su lado izquierdo con bandas doradas, amarillo pálido y verdes.",
+    "Su parte media es verde y azul, y su lado derecho es de rojo oscuro con manchas azules.",
+    "La parte superior redonda es más ancha que la torre, con un borde almenado de azul y rojo oscuro.",
+    "Dentro hay una media luna dorada que rodea la mitad inferior, enmarcada en verde.",
+    "El centro es un hueco redondo y oscuro con una pequeña cruz azul y verde."
+  ],
+  "Doomstower 2": [
+    "Una torre redonda de rojo oscuro con la parte superior ancha y redonda, que se alza desde un montículo ancho y dentado, de rojo oscuro.",
+    "El montículo se extiende por ambos lados, de rojo oscuro con marcas azules a lo largo de sus bordes.",
+    "La torre está iluminada en su lado izquierdo con bandas doradas y amarillo pálido.",
+    "Su parte media es verde y está cruzada por finas líneas azules, y su lado derecho es de rojo oscuro con manchas azules.",
+    "La parte superior redonda es más ancha que la torre, con un borde almenado de azul, verde y rojo oscuro.",
+    "Dentro hay una media luna dorada y gruesa que rodea la mitad inferior.",
+    "El centro es un conjunto de anillos oscuros y azules alrededor de un pequeño centro dorado y verde."
+  ],
+  "Doomstower 3": [
+    "Una torre alta y redonda de rojo oscuro con la parte superior ancha y redonda, que se alza desde un montículo ancho y dentado, de rojo oscuro.",
+    "El montículo se extiende mucho, de rojo oscuro con marcas azules y pequeñas manchas doradas.",
+    "La torre está iluminada en su lado izquierdo con bandas doradas y amarillo pálido.",
+    "Su parte media es verde y está cruzada por líneas azules, con una abertura oscura a media altura en el frente.",
+    "Su lado derecho es de rojo oscuro con manchas azules.",
+    "La parte superior redonda es más ancha que la torre, con un borde almenado de azul, verde y rojo oscuro.",
+    "Dentro hay una media luna dorada y gruesa que rodea anillos oscuros y azules.",
+    "Lo que parece una llama de amarillo pálido y dorado sube desde el centro hacia la parte trasera de la parte superior."
+  ],
+  "Dragon's Den 1": [
+    "Un montículo ancho y escarpado de roca azul que sube hasta una cima cerca de la parte superior central.",
+    "El lado izquierdo está en sombra, de azul marino oscuro con hondonadas profundas, la más grande cerca de abajo a la izquierda.",
+    "Por el medio, la roca se rompe en losas angulosas de azul medio y gris azulado.",
+    "El lado derecho está iluminado, con caras de gris azulado pálido y casi blancas.",
+    "Una pequeña piedra de azul pizarra yace en el suelo, abajo a la izquierda."
+  ],
+  "Dragon's Den 2": [
+    "Un montículo alto y escarpado de roca azul con la cima un poco a la derecha del centro.",
+    "El lado izquierdo está en sombra, de azul marino oscuro con hondonadas profundas, la más grande cerca de abajo.",
+    "Por el medio, la roca se rompe en losas angulosas de azul medio y gris azulado.",
+    "El lado derecho está iluminado, con caras de gris azulado pálido y blanco intenso que bajan desde la cima hasta la base.",
+    "Pequeñas piedras de azul pizarra yacen en el suelo, abajo a la izquierda y abajo a la derecha."
+  ],
+  "Dragon's Den 3": [
+    "Una masa alta y estrecha de roca azul con dos cimas ásperas arriba.",
+    "El lado izquierdo está en sombra, de azul marino oscuro, con una gran hondonada oscura cerca de la parte inferior.",
+    "Por el medio, la roca se rompe en losas angulosas de azul medio y gris azulado.",
+    "El lado derecho está iluminado, con caras de gris azulado pálido y blanco intenso de arriba abajo.",
+    "Una roca pequeña de azul pizarra con la parte superior de azul pálido está en el suelo a cada lado de la base."
+  ],
+  "Farm 1": [
+    "Cuatro pequeñas parcelas de tierra gris en forma de rombo, dispuestas en un rombo mayor, con tres postes oscuros alrededor.",
+    "Cada parcela es de gris pizarra con el borde azul oscuro, con brotes verdes en forma de V repartidos por ella.",
+    "Trozos cortos de valla oscura están atrás a la izquierda, atrás a la derecha y en la esquina delantera.",
+    "Un poste oscuro y corto está detrás de la parcela trasera, con un remate de azul pálido marcado con puntas de azul intenso.",
+    "Postes oscuros más altos están en el extremo izquierdo y en el derecho, cada uno con una cara de verde grisáceo.",
+    "Sus remates inclinados son de azul pálido con puntas de azul intenso."
+  ],
+  "Farm 2": [
+    "Tres franjas largas de tierra gris, colocadas una junto a otra en un campo en forma de rombo, con tres torres oscuras alrededor.",
+    "Las franjas van de atrás a la izquierda hacia delante a la derecha, de gris pizarra con los bordes azul oscuro.",
+    "Pequeños puntos verdes de plantas las cubren en grupos.",
+    "Trozos de valla oscura recorren el borde trasero izquierdo.",
+    "La torre más grande está a la izquierda, un bloque oscuro y ancho con manchas de verde grisáceo y un remate inclinado de azul pálido marcado con puntas de azul intenso.",
+    "Una torre más estrecha está detrás del campo, y otra a la derecha.",
+    "Las dos tienen el frente de verde grisáceo y el remate de azul pálido con puntas de azul intenso."
+  ],
+  "Farm 3": [
+    "Un molino de viento en medio de un único campo grande de tierra gris en forma de rombo.",
+    "La tierra es de gris pizarra con el borde azul oscuro, con matas de hierba verde cerca de la izquierda, la derecha y el frente.",
+    "Trozos de valla oscura están en las esquinas izquierda, derecha y trasera derecha.",
+    "El molino es de gris verdoso oscuro, ancho abajo y cada vez más estrecho al subir.",
+    "Cerca de su parte superior, cuatro aspas oscuras se abren en forma de X.",
+    "Un disco redondo de azul pálido con puntos de azul intenso está en su lado superior izquierdo, cerca de donde se cruzan las aspas."
+  ],
+  "Flametower 1": [
+    "Una torre cuadrada, baja y oscura, vista desde una esquina, con la parte superior plana y gris y tres pequeñas piezas redondas en la base.",
+    "Las paredes son de marrón oscuro, con una línea gris que baja por la esquina delantera.",
+    "Manchas más oscuras marcan las paredes inferiores.",
+    "Una pieza está en cada esquina inferior: izquierda, delantera y derecha.",
+    "Cada una es un pequeño anillo gris con un brillo de color crema pálido.",
+    "La parte superior plana es un rombo gris con un dibujo de cruz oscura."
+  ],
+  "Flametower 2": [
+    "Una torre cuadrada, alta y oscura, vista desde una esquina, con la parte superior plana y con dibujo y tres piezas redondas en la base.",
+    "Una pieza está en cada esquina inferior: izquierda, delantera y derecha.",
+    "Cada una es un anillo gris con un brillo de color crema pálido.",
+    "Las paredes son de marrón oscuro, con una línea gris que baja por la esquina delantera.",
+    "Dos bandas grises rodean la torre, una a media altura y otra cerca de la parte superior.",
+    "La parte superior plana es un rombo gris con un dibujo de cruz oscura, con el borde de líneas de color crema pálido."
+  ],
+  "Flametower 3": [
+    "Una torre cuadrada, alta y oscura, vista desde una esquina, con muchas bandas alrededor de su mitad superior y tres piezas redondas en la base.",
+    "Las piezas de las esquinas izquierda, delantera y derecha son anillos anchos y oscuros con el borde gris y brillos de color crema.",
+    "Las paredes son de marrón oscuro.",
+    "Una línea de color crema pálido sube por la esquina delantera y otra por el borde izquierdo.",
+    "Filas de bandas grises rodean muy juntas la mitad superior, con extremos de color crema que sobresalen a la derecha.",
+    "La parte superior plana es un rombo de rayas grises y de color crema con un dibujo de cruz oscura."
+  ],
+  "Forest 1": [
+    "Un terreno en forma de rombo visto desde arriba, con un claro abierto en el medio y matas de hojas alrededor de los bordes.",
+    "El claro es de verde claro, salpicado de pequeñas motas de un verde más oscuro.",
+    "Matas redondeadas de follaje verde azulado están atrás, a la izquierda, a la derecha y en las esquinas delanteras.",
+    "Sus copas están iluminadas de verde pálido.",
+    "Vegetación de un verde más oscuro con sombras profundas llena los huecos entre las matas y el claro.",
+    "Un borde fino de verde oscuro recorre la parte inferior del terreno."
+  ],
+  "Forest 2": [
+    "Un terreno en forma de rombo de follaje espeso, verde azulado, visto desde arriba, con un claro de verde claro en el medio.",
+    "El claro está algo elevado, rodeado de sombra oscura.",
+    "El follaje que lo rodea es verde azulado con manchas de un verde más claro y hondonadas de verde oscuro.",
+    "Unas diez florecitas de amarillo intenso, cada una con cuatro pétalos, están repartidas por el follaje.",
+    "Un borde fino de verde oscuro recorre la parte inferior del terreno."
+  ],
+  "Forest 3": [
+    "Un terreno en forma de rombo de follaje espeso, verde azulado, visto desde arriba, con un pequeño estanque en un claro central.",
+    "El claro es de verde claro y está rodeado de sombra oscura.",
+    "El estanque ocupa su mitad izquierda, de cian intenso con los bordes de azul pálido.",
+    "El follaje que lo rodea es verde azulado con manchas de un verde más claro y hondonadas de verde oscuro.",
+    "Más de una docena de florecitas están repartidas por él, cada una con pétalos de verde pálido alrededor de un centro amarillo.",
+    "Un borde fino de verde oscuro recorre la parte inferior del terreno."
+  ],
+  "Gacha 1": [
+    "Un globo verde grande encajado en la parte superior de una base cuadrada y baja, vista desde una esquina, de modo que la base termina en una punta abajo.",
+    "El globo ocupa la mitad superior.",
+    "Pequeñas motas doradas y tiras doradas cortas rodean su borde superior, con una marca dorada en lo más alto.",
+    "Trozos de verde amarillento pálido se ven a lo largo de su borde inferior, donde se une a la base.",
+    "Franjas rodean la base y bajan en forma de V en su esquina delantera.",
+    "La franja superior es azul oscuro, luego viene una franja de verde amarillento pálido y después una ancha, dorada.",
+    "Un borde fino y verde recorre la parte inferior en punta."
+  ],
+  "Gacha 2": [
+    "Un globo verde grande sobre una base cuadrada y alta, vista desde una esquina, redondeada arriba y en punta abajo.",
+    "Un borde dorado y fino rodea el globo, con unas pocas tiras doradas por la parte superior.",
+    "El borde se ensancha a la izquierda y a la derecha, donde el globo se une a la base.",
+    "Franjas rodean la base y bajan en forma de V en su esquina delantera.",
+    "Primero viene una banda azul oscuro y luego una franja de verde amarillento pálido.",
+    "La parte más baja y más grande es dorada, cruzada por finas líneas verdes en forma de V, y se estrecha hasta una punta abajo."
+  ],
+  "Gacha 3": [
+    "Un globo verde grande encima de una base cuadrada y alta, vista desde una esquina, de modo que la base se estrecha hasta una punta abajo.",
+    "Un borde dorado rodea el globo, más ancho en la parte baja de los lados, con unas pocas tiras doradas por la parte superior.",
+    "Una línea fina de azul oscuro baja por la esquina delantera de la base hasta la punta de abajo.",
+    "La cara izquierda tiene una banda ancha de verde amarillento pálido que baja inclinada hacia la esquina, con azul oscuro encima y dorado liso debajo.",
+    "La cara derecha es de azul oscuro, cubierta de un dibujo de cuadros hecho de pequeños cuadrados dorados.",
+    "Un ribete de verde amarillento pálido sube por el borde izquierdo exterior y rodea la base del globo."
+  ],
+  "Gacha_Broken 1": [
+    "Lo que parece un globo verde roto encima de una base cuadrada y alta, vista desde una esquina, de modo que la base se estrecha hasta una punta abajo.",
+    "Solo queda la parte de abajo del globo.",
+    "Puntas irregulares de verde y dorado se alzan desde su borde roto, y la más alta, la del medio, es verde.",
+    "Debajo de ellas, una franja de verde amarillento pálido se extiende por la parte superior de la base.",
+    "Una línea fina de azul oscuro baja por la esquina delantera de la base hasta la punta de abajo.",
+    "La cara izquierda tiene una banda ancha de verde amarillento pálido que baja inclinada hacia la esquina, con dorado liso debajo.",
+    "La cara derecha es de azul oscuro con un dibujo de cuadros hecho de pequeños cuadrados dorados."
+  ],
+  "Great Hall 1": [
+    "Un pequeño trono dorado entre cuatro columnas redondas y delgadas, sin paredes ni techo.",
+    "El trono está en el centro, sobre un pequeño trozo de suelo azul oscuro y verde.",
+    "Su respaldo alto se alza a la izquierda, enmarcado en color crema pálido, con un panel dorado y un ribete verde por dentro.",
+    "El asiento sobresale hacia abajo a la derecha sobre patas doradas y cortas.",
+    "Dos columnas están a la izquierda, una delante de la otra, y otras dos arriba a la derecha.",
+    "Cada columna es verde en su mitad izquierda y dorada en la derecha, con la parte superior de color crema pálido.",
+    "Todas las partes tienen el contorno de un marrón rojizo oscuro."
+  ],
+  "Great Hall 2": [
+    "Un trono dorado sobre una alfombra azul oscuro en forma de rombo, con tres columnas a su alrededor.",
+    "La alfombra tiene un borde verde en zigzag y se extiende a la derecha y por debajo del trono.",
+    "El respaldo alto del trono se alza a la izquierda, enmarcado en color crema pálido, con un panel dorado ribeteado de verde.",
+    "Su asiento sobresale hacia abajo a la derecha sobre patas doradas.",
+    "Una columna está en el extremo izquierdo, otra en el extremo derecho y una más alta se alza detrás del trono.",
+    "Cada columna es redonda, verde en el lado izquierdo y dorada en el derecho.",
+    "Cada una tiene un capitel ancho de color crema pálido arriba y un pie ensanchado, verde y dorado.",
+    "Líneas de un marrón rojizo oscuro marcan el contorno de todo."
+  ],
+  "Great Hall 3": [
+    "Un trono dorado sobre una alfombra azul oscuro en forma de rombo, entre tres columnas cuadradas y gruesas.",
+    "La alfombra tiene un borde verde en zigzag y se extiende a ambos lados por debajo del trono.",
+    "El respaldo alto del trono se alza a la izquierda, enmarcado en color crema pálido, con un panel dorado ribeteado de verde.",
+    "Su asiento sobresale hacia abajo a la derecha sobre patas doradas.",
+    "Una columna está en el extremo izquierdo, otra en el extremo derecho y una más alta se alza detrás del trono.",
+    "Cada columna tiene la parte superior plana, de color crema pálido y en forma de rombo.",
+    "Sus lados son verdes a la izquierda y dorados a la derecha, cortados por surcos oscuros, y se apoya en una base escalonada.",
+    "Líneas de un marrón rojizo oscuro marcan el contorno de todo."
+  ],
+  "Hourglass 1": [
+    "Un reloj de arena morado sobre un pedestal cuadrado y oscuro.",
+    "El pedestal es casi negro, con la parte superior escalonada.",
+    "Unas pocas franjas moradas bajan por su lado derecho, junto a una puerta oscura con arco abajo.",
+    "El reloj de arena descansa sobre él entre dos postes oscuros.",
+    "Su bulbo inferior es de morado claro arriba y de morado más oscuro abajo.",
+    "El bulbo superior es de morado claro y se estrecha hacia abajo hasta un cuello oscuro donde se unen las dos mitades.",
+    "Una tapa ancha y redonda de morado claro con marcas de morado más oscuro cubre la parte superior.",
+    "Todo tiene el contorno de un morado amarronado muy oscuro."
+  ],
+  "Hourglass 2": [
+    "Un reloj de arena morado y alto con los bulbos brillantes, sobre un pedestal cuadrado y oscuro.",
+    "El pedestal es casi negro, con bordes morados a lo largo de la parte superior escalonada.",
+    "Líneas moradas y cortas cruzan su cara izquierda.",
+    "Surcos bajan por su cara derecha, junto a una puerta oscura con arco abajo.",
+    "El reloj de arena está en una base redonda y morada, sujeto entre dos postes de morado oscuro.",
+    "Los dos bulbos de vidrio brillan en blanco y rosa pálido, con remolinos de morado claro, y se estrechan hasta un cuello angosto en el medio.",
+    "Una tapa ancha y redonda de morado claro con un anillo más oscuro cubre la parte superior."
+  ],
+  "Hourglass 3": [
+    "Un reloj de arena morado con los bulbos brillantes, sobre un pedestal cuadrado, ancho y bajo.",
+    "El pedestal es un bloque de morado oscuro con un borde elevado alrededor de la parte superior plana, ribeteado de morado claro.",
+    "Líneas horizontales cortas marcan su lado izquierdo.",
+    "En su lado derecho, dos surcos estrechos bajan junto a una puerta oscura con arco.",
+    "El reloj de arena está en una base redonda sobre el pedestal, sujeto entre postes finos y oscuros.",
+    "Sus dos bulbos de vidrio brillan en blanco y rosa pálido, con vetas de morado claro, y se estrechan hasta un cuello angosto en el medio.",
+    "Una tapa ancha y redonda de morado claro con un anillo más oscuro cubre la parte superior."
+  ],
+  "Library 1": [
+    "Cuatro estanterías separadas dispuestas en un arco poco pronunciado, con tres alfombras pequeñas en el suelo delante.",
+    "Dos estanterías altas están atrás, en el centro, inclinadas una hacia la otra.",
+    "Una más baja está en el extremo izquierdo y otra en el extremo derecho.",
+    "Cada estantería es de marrón oscuro, llena de lomos finos de libros de marrón rojizo.",
+    "Unas pocas manchas moradas y de lavanda pálido están a lo largo del borde superior de cada una.",
+    "Una alfombra en forma de rombo está delante de la pareja central, y otra delante de cada estantería exterior.",
+    "Las alfombras son magenta, con un pequeño dibujo de cuadros de morado más oscuro."
+  ],
+  "Library 2": [
+    "Dos largas paredes de estanterías que se unen en una esquina al fondo, formando una V abierta hacia el frente.",
+    "Una pared baja hacia la izquierda y la otra hacia la derecha.",
+    "Las dos son altas y de marrón oscuro, llenas de lomos finos de libros de marrón rojizo en filas desiguales.",
+    "Un poste de marrón más claro marca la esquina donde se unen.",
+    "Unas pocas manchas moradas y de lavanda pálido están a lo largo del borde superior de cada pared.",
+    "Una alfombra larga y magenta sigue el pie de las dos paredes con la misma forma de V.",
+    "Tiene los bordes de rosa pálido y una franja de morado más oscuro por el medio."
+  ],
+  "Library 3": [
+    "La esquina de una sala: dos paredes de estanterías que se unen al fondo, con una gran alfombra en el suelo delante.",
+    "Juntas forman un contorno de seis lados.",
+    "Las dos paredes son de marrón oscuro, llenas de filas de lomos finos de libros de marrón rojizo.",
+    "Una línea de balda de marrón más claro cruza cada pared a media altura.",
+    "Unos pocos lomos morados están repartidos por las dos paredes, y manchas de lavanda pálido están a lo largo de sus bordes superiores.",
+    "La alfombra es un gran rombo magenta que llena el suelo entre las paredes.",
+    "Su dibujo de morado más oscuro tiene un anillo en el centro, con cuatro brazos que llegan hacia sus esquinas y pequeñas marcas entre ellos."
+  ],
+  "Mangler 1": [
+    "Una máquina negra, baja y redonda, con un embudo rojo ancho arriba y un surtidor abajo a la izquierda.",
+    "El cuerpo es negro, con unas pocas franjas de rojo oscuro por el frente y un panel ancho de rojo oscuro en su lado derecho.",
+    "El embudo de arriba es de rojo intenso con sombreado de un rojo más oscuro.",
+    "Dentro de su abertura hay barras negras separadas por franjas naranjas y de naranja pálido.",
+    "En la parte baja del lado izquierdo, un surtidor redondo y corto sobresale hacia abajo a la izquierda.",
+    "Su extremo abierto es un agujero negro rodeado de naranja y naranja pálido."
+  ],
+  "Mangler 2": [
+    "Una máquina baja y ancha, negra y de rojo oscuro, con un embudo rojo arriba, un tambor a la izquierda y una carcasa negra y abultada a la derecha.",
+    "El cuerpo central tiene paneles de rojo oscuro y marrón oscuro, divididos por líneas negras que bajan por el frente.",
+    "El embudo de arriba es de rojo intenso, con una abertura negra y profunda y un resplandor de naranja pálido a lo largo de su borde delantero.",
+    "Abajo a la izquierda hay un tambor más bajo con la parte superior roja.",
+    "Su cara delantera tiene una abertura negra y redonda rodeada de naranja, con pequeños cuadrados de rojo oscuro debajo.",
+    "A la derecha sobresale la carcasa negra, tachonada de placas de rojo intenso y una sola luz naranja."
+  ],
+  "Mangler 3": [
+    "Una máquina grande, negra y roja, con un embudo ancho arriba, un tambor grande a la izquierda y una carcasa negra y abultada a la derecha.",
+    "El centro es de marrón oscuro con costuras negras, y una pequeña cruz de rojo intenso está cerca del medio.",
+    "El embudo tiene el interior de un rojo profundo y un resplandor de naranja pálido a lo largo de su borde delantero.",
+    "A la izquierda, un tambor redondo yace de lado, con la parte superior roja y naranja.",
+    "Su cara delantera tiene un anillo naranja alrededor de un centro brillante, rojo y naranja.",
+    "La carcasa negra de la derecha está tachonada de placas de rojo intenso y luces naranjas.",
+    "Termina abajo a la derecha en una abertura negra y redonda rodeada de naranja."
+  ],
+  "Mothership 1": [
+    "Una estructura de piedra marrón oscura con la parte superior en punta, entre dos torres redondas y bajas, sobre una sombra oscura y ovalada.",
+    "La parte principal se eleva en una cima áspera, agrietada por líneas de color melocotón pálido.",
+    "Una banda ancha de verde menta intenso la cruza por el medio, y vetas finas de verde menta bajan por el frente desde ella.",
+    "La parte inferior se estrecha hasta una punta oscura.",
+    "Una torre redonda y baja está a cada lado, de marrón oscuro con rayas de color melocotón por el frente.",
+    "Cada torre tiene una pequeña marca de verde menta cerca de la parte superior.",
+    "Motas de marrón anaranjado están repartidas por la piedra."
+  ],
+  "Mothership 2": [
+    "Una pirámide de piedra marrón oscura sobre un bloque cuadrado y ancho, con tres torres redondas y bajas en las esquinas y una sombra oscura y ovalada debajo.",
+    "Una banda de verde menta intenso bordea el borde superior del bloque, y vetas finas de verde menta gotean por sus paredes.",
+    "Líneas de color melocotón pálido cruzan las paredes en una cuadrícula de grietas.",
+    "Una torre está en la esquina izquierda, una en la derecha y una delante, cada una con bandas de color melocotón.",
+    "La pirámide se alza desde el centro del bloque, con las caras marcadas con líneas de color melocotón.",
+    "Un pequeño punto de verde menta está en su punta, con un pequeño marco cuadrado de color melocotón justo debajo."
+  ],
+  "Mothership 3": [
+    "Una pirámide de piedra marrón oscura sobre un bloque cuadrado, rodeada de cinco torres redondas, cada una rematada con una bola brillante de verde menta.",
+    "Una banda de verde menta intenso recorre el borde superior del bloque, con vetas finas de verde menta que gotean por sus paredes.",
+    "Líneas de color melocotón pálido cruzan la piedra.",
+    "Tres torres bajas están en las esquinas izquierda, derecha y delantera.",
+    "Dos torres más altas se alzan detrás de la pirámide, arriba a la izquierda y arriba a la derecha.",
+    "Cada torre es de marrón oscuro con rayas de color melocotón y una bola de verde menta arriba.",
+    "Cada una de las dos caras delanteras de la pirámide tiene un marco de color melocotón en forma de rombo con un cuadrado de verde menta dentro.",
+    "Un pequeño punto de verde menta marca la punta."
+  ],
+  "Mothership 4": [
+    "Una pirámide alta de piedra marrón oscura sobre un bloque cuadrado de dos niveles, con torres redondas y bajas en tres esquinas.",
+    "El nivel inferior es ancho, y arcos de color melocotón enmarcan paneles oscuros a lo largo de sus paredes.",
+    "Una torre baja está en sus esquinas izquierda, derecha y delantera, cada una rematada con una bola brillante de verde menta.",
+    "El nivel superior es más estrecho.",
+    "Una banda de verde menta intenso recorre el borde superior de cada nivel, con vetas finas de verde menta que gotean por las paredes.",
+    "La pirámide se alza desde el nivel superior, con las caras rayadas por líneas cortas de color melocotón.",
+    "Cerca de su punta hay un pequeño marco cuadrado de color melocotón, y un punto de verde menta marca lo más alto."
+  ],
+  "Orchard 1": [
+    "El tronco retorcido y oscuro de un árbol con unas pocas ramas finas, rodeado de hebras curvas y sueltas que yacen en el suelo.",
+    "El tronco se abulta abajo y se curva hacia arriba y hacia atrás, a la izquierda, formando un gancho.",
+    "Es casi negro, con vetas de verde oscuro y verde medio por la parte baja del frente y por toda la curva de arriba.",
+    "Ramas finas y oscuras salen hacia arriba desde lo alto del tronco, arriba a la izquierda.",
+    "Varias hebras curvas, finas y de verde oscuro yacen a su alrededor, separadas del tronco: una a la izquierda, dos a la derecha y una debajo."
+  ],
+  "Orchard 2": [
+    "El tronco grueso y retorcido de un árbol oscuro con ramas que se abren, rodeado de hebras curvas que yacen en el suelo.",
+    "El tronco se abulta abajo y se retuerce hacia arriba, hacia la izquierda.",
+    "Es casi negro, con vetas de verde intenso por la parte baja del frente y por la curva de arriba.",
+    "Arriba, varias ramas finas se bifurcan hacia arriba a la izquierda y arriba a la derecha.",
+    "Una rama lateral corta sobresale hacia la derecha cerca de abajo.",
+    "Hebras curvas y finas de verde oscuro yacen separadas del tronco, a la izquierda, a la derecha y debajo."
+  ],
+  "Orchard 3": [
+    "El tronco grueso y retorcido de un árbol oscuro con ramas anchas, rodeado de hebras curvas y brillantes.",
+    "El tronco se abulta abajo y se retuerce hacia arriba.",
+    "Es casi negro, con vetas de verde intenso por la parte baja del frente y a lo largo de la curva de arriba, y unos pocos brillos blancos.",
+    "Arriba, ramas finas se bifurcan muy lejos hacia arriba a la izquierda y arriba a la derecha.",
+    "Alrededor yacen varias hebras curvas que brillan en blanco con los bordes de verde intenso.",
+    "Dos se curvan por el lado izquierdo, una sube a la derecha y dos cortas están debajo del tronco."
+  ],
+  "Pagoda 1": [
+    "Una torre de rojo oscuro con tres tejados apilados, cada uno con las esquinas curvadas hacia arriba.",
+    "Los tejados son cada vez más anchos de arriba abajo, y la sección inferior se estrecha hasta una punta abajo.",
+    "La torre es de un rojo tan oscuro que es casi negro, con un rojo más vivo en los lados que miran a la derecha.",
+    "Líneas naranjas y cortas recorren los bordes de cada tejado.",
+    "Pequeñas manchas de color melocotón pálido marcan la esquina delantera de cada tejado.",
+    "Una franja roja y fina baja por el lado derecho de la sección más baja.",
+    "Una pequeña púa bifurcada con la punta naranja está en lo más alto."
+  ],
+  "Pagoda 2": [
+    "Una torre de rojo oscuro con tres tejados apilados y un mástil alto arriba.",
+    "El tejado inferior es muy ancho, con las esquinas curvadas hacia arriba en los extremos izquierdo y derecho.",
+    "Encima suben dos tejados más pequeños, cada uno con las esquinas curvadas hacia arriba.",
+    "La torre es de un rojo casi negro, con un rojo más vivo en los lados que miran a la derecha y líneas naranjas y cortas a lo largo de los bordes de los tejados.",
+    "Pequeñas manchas de color melocotón pálido marcan la esquina delantera de cada tejado.",
+    "La sección más baja se estrecha hasta una punta abajo, con una franja roja y fina por su lado derecho.",
+    "Arriba, un mástil oscuro sostiene un banderín oscuro que ondea hacia la derecha y termina en una cola bifurcada."
+  ],
+  "Pagoda 3": [
+    "Una torre alta y estrecha de rojo oscuro con cinco tejados apilados, cada uno con las esquinas curvadas hacia arriba.",
+    "Los tejados se van haciendo más pequeños desde la base ancha hasta una pequeña cima arriba.",
+    "La torre es de un rojo casi negro, con un rojo más vivo en los lados que miran a la derecha.",
+    "Líneas naranjas y cortas recorren los bordes de los tejados, y pequeñas manchas de color melocotón pálido marcan la esquina delantera de cada tejado.",
+    "Una franja roja y fina baja por el lado derecho de la sección más baja, que se estrecha hasta una punta abajo.",
+    "Una sola púa fina se alza desde el tejado superior."
+  ],
+  "Pagoda 4": [
+    "Un templo grande de rojo oscuro: una torre central alta con cuatro tejados apilados y una bandera arriba, entre dos edificios laterales más pequeños.",
+    "Los tejados de la torre central tienen las esquinas curvadas hacia arriba y son más anchos hacia abajo.",
+    "Un edificio más pequeño, con su propio tejado inclinado, se apoya contra el lado izquierdo, y otro contra el derecho.",
+    "Todo es de un rojo casi negro, con un rojo más vivo en las vertientes de los tejados que miran a la derecha.",
+    "Filas de líneas naranjas recorren los tejados, y pequeñas manchas de color melocotón pálido marcan las esquinas delanteras de varios tejados.",
+    "La parte inferior se estrecha hasta una punta.",
+    "Arriba, un mástil corto sostiene un banderín rojo que ondea hacia la derecha."
+  ],
+  "Palace 1": [
+    "Un salón marrón, bajo y en forma de caja, con el tejado inclinado y una puerta enmarcada en dorado en su esquina delantera derecha.",
+    "La cumbrera del tejado sube de izquierda a derecha, y sus extremos se curvan hacia arriba en puntas finas arriba y arriba a la derecha.",
+    "Las paredes y el tejado son de marrón oscuro con los bordes de marrón anaranjado, divididos en paneles por líneas casi negras.",
+    "Una marca de amarillo intenso está en el lado derecho del tejado.",
+    "Adornos amarillos y curvos están en la pared izquierda, uno arriba y otro abajo.",
+    "Delante a la derecha, una puerta oscura con arco está enmarcada por postes amarillos y dorados bajo un remate dorado."
+  ],
+  "Palace 2": [
+    "Un salón marrón, largo y bajo, con el tejado inclinado, que se extiende desde la izquierda hasta una puerta enmarcada en dorado en el extremo derecho.",
+    "El tejado es de marrón oscuro, con puntas finas que se curvan hacia arriba en sus extremos superior e izquierdo.",
+    "En su vertiente izquierda hay dos adornos dorados en forma de rombo, uno junto a otro.",
+    "Una pieza dorada con la punta enroscada está en el extremo derecho del tejado.",
+    "La pared larga de la izquierda está rayada con bandas de marrón anaranjado y marrón oscuro que bajan inclinadas.",
+    "Un ribete dorado recorre los bordes del tejado sobre la esquina delantera, y un pequeño adorno dorado está al pie de esa esquina.",
+    "En el extremo derecho, una puerta oscura con arco está enmarcada en amarillo intenso y dorado."
+  ],
+  "Palace 3": [
+    "Un salón marrón con el tejado inclinado y alto, una puerta enmarcada en dorado y dos pilares dorados rayados fuera.",
+    "La cumbrera del tejado sube de izquierda a derecha, y sus esquinas se curvan hacia arriba en puntas finas, en forma de cuerno, a la izquierda, arriba y a la derecha.",
+    "Las paredes son marrones, divididas por bandas de marrón anaranjado y casi negras.",
+    "Un adorno amarillo y curvo está en la esquina izquierda del tejado.",
+    "Delante a la derecha, una puerta oscura con arco está enmarcada en amarillo intenso y dorado, con una cresta dorada encima.",
+    "Un pilar está en la esquina delantera y otro en el lado derecho.",
+    "Cada uno está hecho de bandas doradas y amarillas apiladas, con la parte superior en punta y en forma de rombo."
+  ],
+  "Palace 4": [
+    "Un salón marrón grande con un tejado largo y alto, una puerta enmarcada en dorado y cuatro pilares dorados rayados a su alrededor.",
+    "La cumbrera del tejado sube de izquierda a derecha, con el borde dorado, y sus extremos se curvan hacia arriba en puntas finas a la izquierda, arriba y a la derecha.",
+    "Las paredes son paneles de marrón más claro enmarcados por bandas más oscuras.",
+    "Un adorno amarillo y curvo está en la esquina izquierda del tejado.",
+    "Delante a la derecha, una puerta oscura con arco está enmarcada en amarillo y dorado, bajo una cresta dorada.",
+    "Un pilar está en la esquina izquierda, dos juntos en la esquina delantera y uno a la derecha.",
+    "Cada uno está hecho de bandas doradas y amarillas apiladas."
+  ],
+  "Portal 1": [
+    "Un arco morado a medio construir entre dos marcos oscuros, con dos flechas en el suelo.",
+    "El arco es una banda gruesa y curva que sube desde una base baja de morado oscuro.",
+    "Su lado izquierdo sube alto hasta una punta irregular y rota, y su lado derecho llega solo a la mitad de esa altura.",
+    "El arco es de violeta intenso a lo largo de su borde interior y de morado más oscuro en el resto.",
+    "Una escalera fina y oscura se alza vertical detrás de su extremo derecho.",
+    "A la izquierda, un marco oscuro y alto con filas de aberturas cuadradas descansa en el suelo.",
+    "A la derecha, un marco oscuro más bajo está en parte relleno de piedra morada.",
+    "Dos flechas oscuras yacen en el suelo, abajo a la izquierda y abajo a la derecha, las dos apuntando hacia arriba a la derecha."
+  ],
+  "Portal 2": [
+    "Un anillo morado y alto, de canto, sobre una plataforma de piedra baja y plana.",
+    "La plataforma es una losa rectangular y ancha con los lados oscuros y la parte superior morada, marcada con una cuadrícula de líneas finas.",
+    "El anillo se alza desde el centro de la losa, una banda gruesa y curva que casi se cierra en un círculo.",
+    "Una abertura lo interrumpe a la derecha, donde los dos extremos terminan en bordes irregulares, uno cerca de la parte superior y otro más o menos a la mitad.",
+    "El centro del anillo está vacío.",
+    "La banda es de rosa pálido y violeta a lo largo de su lado exterior izquierdo y de morado más oscuro hacia el interior, con el contorno casi negro."
+  ],
+  "Portal 3": [
+    "Un anillo morado, alto y ovalado, de canto, sobre una plataforma de piedra baja y plana, con una superficie brillante que llena su centro.",
+    "La plataforma es una losa rectangular y ancha con los lados oscuros y la parte superior morada, marcada con una cuadrícula de líneas finas.",
+    "El anillo se alza desde el centro de la losa como una banda gruesa y continua.",
+    "Es de rosa pálido y violeta en su lado izquierdo y de morado más oscuro en el resto, con el contorno casi negro.",
+    "Dentro del anillo brilla una superficie de lavanda pálido.",
+    "Tres vetas blancas y curvas giran en espiral alrededor de su centro, y unas pocas marcas pequeñas de violeta están justo debajo del centro."
+  ],
+  "Quarry 1": [
+    "Trozos de piedra gris rotos, esparcidos por el suelo, con dos picos pequeños entre ellos.",
+    "El trozo más grande es un bloque cuadrado y grueso a la derecha, con la parte superior de gris pálido cortada por grietas oscuras y los lados casi negros.",
+    "A la izquierda hay varias losas y muñones de piedra en posición vertical, de gris pálido arriba y oscuros a los lados.",
+    "La más alta se alza arriba a la izquierda, con un trozo roto a su lado, en el extremo izquierdo.",
+    "Cada pico tiene la cabeza curva y oscura y un mango fino y oscuro, con una mancha verde donde se unen.",
+    "El que está cerca de arriba a la izquierda tiene el mango inclinado hacia abajo a la derecha.",
+    "El del medio tiene el mango inclinado hacia abajo a la izquierda."
+  ],
+  "Quarry 2": [
+    "Un grupo de grandes bloques de piedra gris, partidos por una hendidura profunda y oscura en el medio.",
+    "A la izquierda hay un bloque ancho con la parte superior de gris pálido y los lados oscuros, con un bloque más pequeño apilado detrás.",
+    "A la derecha se alza un bloque más alto y más largo, con la parte superior pálida cruzada por grietas oscuras y su lado largo de gris oscuro.",
+    "Entre las dos mitades, una losa estrecha se inclina por detrás, y un pequeño bloque plano está delante de la mitad derecha.",
+    "La hendidura entre ellas cae en una sombra casi negra.",
+    "Un pequeño pico oscuro descansa sobre la parte superior del bloque trasero izquierdo, con una mancha verde donde la cabeza se une al mango."
+  ],
+  "Quarry 3": [
+    "Una gran masa de bloques de piedra gris alrededor de una hendidura oscura central, con escombros oscuros amontonados detrás.",
+    "Delante a la izquierda, un bloque ancho con la parte superior de gris pálido cortada por marcas oscuras está ante un bloque más alto, atrás a la izquierda.",
+    "A la derecha, un bloque largo y alto se extiende hacia atrás, con un bloque de parte superior plana delante.",
+    "La hendidura está llena de una sombra casi negra, y los escombros de gris oscuro se elevan sobre ella, atrás.",
+    "Tres pequeños picos oscuros descansan sobre las piedras: uno en el bloque trasero izquierdo, uno en los escombros y uno en el bloque trasero derecho.",
+    "Cada uno tiene una pequeña mancha verde y una pequeña mancha morada donde la cabeza se une al mango."
+  ],
+  "Reactor 1": [
+    "Una jaula redonda de bandas de metal cruzadas alrededor de un pequeño resplandor blanco, sobre una base de rojo oscuro.",
+    "La base es un cuenco redondeado de rojo oscuro con una banda fina de azul oscuro a lo largo de su borde inferior curvo y un poste azul y corto que sube desde el medio.",
+    "Sobre el poste está la jaula, una bola de bandas curvas de azul oscuro, verde y dorado que se cruzan unas sobre otras.",
+    "Varias bandas están rotas cerca de la parte superior y arriba a la izquierda, dejando huecos y extremos sueltos.",
+    "Una banda dorada y gruesa cruza el medio, y un anillo dorado se curva alrededor del centro.",
+    "En el centro hay un pequeño núcleo semicircular, dorado en la parte superior y de un blanco brillante debajo."
+  ],
+  "Reactor 2": [
+    "Una jaula redonda de bandas de metal cruzadas alrededor de un núcleo blanco y brillante, sobre una base de rojo oscuro.",
+    "La base es un cuenco redondeado de rojo oscuro con una banda fina de azul oscuro a lo largo de su borde inferior curvo y un poste azul y corto que sube desde el medio.",
+    "Sobre el poste está la jaula, una bola de bandas curvas de azul oscuro, verde y dorado que se cruzan unas sobre otras.",
+    "Solo se ven unas pocas roturas pequeñas a lo largo de su borde superior.",
+    "Una banda dorada y gruesa cruza el medio, y dos anillos dorados se curvan alrededor del centro.",
+    "El núcleo es una forma blanca y brillante, ancha arriba y en punta abajo, rodeada de pequeños puntos dorados."
+  ],
+  "Reactor 3": [
+    "Una jaula redonda de bandas metálicas cruzadas alrededor de un gran núcleo blanco brillante, sobre una base rojo oscuro.",
+    "La base es un cuenco redondeado rojo oscuro, con una banda fina azul oscuro a lo largo de su borde inferior curvo y un poste corto azul que sale de su centro.",
+    "Sobre el poste se asienta la jaula, una bola cerrada de bandas curvas azul oscuro, verdes y doradas que se cruzan unas sobre otras.",
+    "Un anillo dorado continuo recorre todo su borde exterior, y una banda dorada gruesa cruza la parte central.",
+    "El núcleo es una forma grande y blanca brillante, redondeada y algo abultada, con el dorado asomando por sus bordes."
+  ],
+  "Recycler 1": [
+    "Una plataforma marrón cuadrada y baja con un solo brazo mecánico al fondo y un trozo pequeño de chatarra oscura en el suelo a cada lado.",
+    "La plataforma está puesta sobre una esquina, con los lados marrones y la parte de arriba marrón cruzada por líneas oscuras.",
+    "Unas rayas naranjas recorren algunos bordes de la parte superior.",
+    "Al fondo, un poste marrón alto se levanta de la plataforma con una tira naranja por delante.",
+    "Junto a él, un brazo sube inclinado hacia la derecha y termina en una garra abierta en forma de C con las puntas naranjas.",
+    "En el extremo izquierdo hay un bulto redondo oscuro y macizo, y en el extremo derecho un aro oscuro con una pequeña mancha marrón dentro."
+  ],
+  "Recycler 2": [
+    "Una plataforma marrón ancha con dos brazos con garra al fondo, un saco a la izquierda y aros oscuros en el suelo.",
+    "La plataforma está puesta sobre una esquina, con los lados marrones y rayas naranjas a lo largo de los bordes delanteros de la parte superior.",
+    "Al fondo se levantan dos postes, cada uno con una tira naranja por delante.",
+    "Desde lo alto de cada uno sale un brazo que termina en una garra abierta en forma de C con las puntas naranjas, una mirando a la izquierda y otra a la derecha.",
+    "Un saco marrón redondo, con el cuello atado y abierto en abanico, está apoyado contra el lado izquierdo.",
+    "Un aro oscuro yace a la derecha y otro debajo de la esquina delantera, cada uno con una pequeña muesca triangular en su borde interior superior."
+  ],
+  "Recycler 3": [
+    "Una plataforma marrón grande con una máquina alta en forma de caja al fondo, sacos a los dos lados y aros oscuros en el suelo por delante.",
+    "La plataforma está puesta sobre una esquina, con los lados marrones y una larga raya naranja que cruza la parte superior.",
+    "Al fondo se alza un bloque marrón alto con la parte de arriba inclinada y bordeada de naranja.",
+    "Hay marcas redondas naranjas en sus costados, y una garra abierta en forma de C con las puntas naranjas sale de su parte superior derecha.",
+    "Un saco marrón redondo descansa contra el lado izquierdo y otro contra el derecho.",
+    "Delante de la plataforma hay dos aros oscuros, cada uno con una pequeña muesca triangular en su borde interior superior, y un bulto redondo oscuro y macizo."
+  ],
+  "Reflector 1": [
+    "Probablemente un espejo ovalado vertical, en un marco irregular y dentado, con el cristal verde liso.",
+    "El borde exterior del marco es rojo oscuro, roto en pequeñas puntas y muescas por todo el contorno.",
+    "Dentro de ese borde, el marco es una banda de verde y azul oscuro mezclados.",
+    "El cristal del centro es verde liso, con un trazo dorado corto que lo cruza en diagonal por la parte superior izquierda.",
+    "Hacia abajo, el cristal se rompe en pequeños cuadros azules y verdes que se funden con el marco."
+  ],
+  "Reflector 2": [
+    "Un marco ovalado vertical de borde irregular y dentado, que contiene un espejo dorado.",
+    "El borde exterior es rojo oscuro, roto en pequeñas puntas y muescas por todo el contorno.",
+    "Dentro, el marco es una banda verde con pequeñas manchas azul oscuro.",
+    "El espejo ocupa la parte superior central del óvalo en dorado brillante, con un trazo amarillo verdoso pálido a lo largo de su borde superior izquierdo.",
+    "Hacia la parte inferior derecha, el dorado se rompe en motas doradas dispersas sobre verde."
+  ],
+  "Reflector 3": [
+    "Un espejo ovalado dorado en un marco verde irregular, montado sobre un pedestal corto rojo oscuro.",
+    "El pedestal tiene un pie ancho y acampanado y un cuerpo recto rayado con líneas finas verticales azul oscuro y verdes.",
+    "Un collarín estrecho en su parte alta sostiene el espejo.",
+    "El marco es una banda de manchas verdes y azul oscuro con un borde exterior rojo oscuro dentado.",
+    "El espejo llena casi todo el óvalo en dorado brillante, con un trazo ancho amarillo verdoso pálido que cruza su parte superior izquierda.",
+    "A lo largo de su borde inferior derecho, el dorado se rompe en una fila de cuadros dorados y verdes."
+  ],
+  "Scout Tower 1": [
+    "Una torre cuadrada y baja en tonos azul oscuro con un tejado bajo en punta, sujeta por dos cuerdas clavadas al suelo.",
+    "La parte inferior es una caja cerrada, con una cara lisa gris pizarra oscuro a la izquierda y una cara turquesa cruzada por finos travesaños a la derecha.",
+    "Encima hay un nivel abierto con postes oscuros en las esquinas y paneles turquesa en sus dos caras delanteras, con huecos entre los postes.",
+    "El tejado es una pirámide baja y ancha de tablas irregulares azul oscuro y gris azulado pálido.",
+    "Una cuerda fina y oscura baja de cada lado del nivel abierto hasta una pequeña estaca cuadrada en el suelo.",
+    "Toda la torre tiene un contorno casi negro."
+  ],
+  "Scout Tower 2": [
+    "Una torre cuadrada, alta y estrecha, en tonos azul oscuro, rematada por un tejado piramidal empinado y una pequeña veleta.",
+    "Los muros inferiores son listones verticales oscuros con finas vetas turquesa.",
+    "Su cara inferior derecha está abierta y deja ver el interior gris pizarra oscuro.",
+    "Encima hay un nivel abierto con postes oscuros en las esquinas y paneles turquesa en sus dos caras delanteras.",
+    "El tejado sube hasta una punta afilada, oscuro en el lado derecho y con manchas turquesa en el izquierdo.",
+    "En la cima hay una varilla oscura y delgada con pequeños travesaños y una punta de flecha arriba a la derecha.",
+    "La torre tiene un contorno casi negro."
+  ],
+  "Scout Tower 3": [
+    "Una torre alta y compacta de piedra azul oscuro, vista de frente, con cuatro torreones cuadrados en lo alto y ventanas azules brillantes.",
+    "La base es ancha, con un escalón ancho delante y un panel elevado encima.",
+    "Más arriba hay una puerta oscura en el centro de la fachada, con una marca azul brillante encima y otra debajo.",
+    "A ambos lados sobresalen bloques gruesos, rematados con piedra gris azulado pálido a la altura de los hombros.",
+    "Más arriba, la fachada se estrecha en un bloque con dos ventanas azules brillantes y una rendija oscura entre ellas.",
+    "Cada uno de los dos torreones exteriores tiene una ventana azul brillante cerca de su parte alta, y los cuatro torreones tienen remates de piedra gris azulado pálido."
+  ],
+  "Shrine 1": [
+    "Un pequeño santuario de dos bloques cuadrados y un soporte estrecho, en rojo oscuro, verde, azul y dorado.",
+    "Delante a la izquierda hay un bloque con las caras verdes bordeadas de azul oscuro, rematado por una forma dorada plana de cuatro puntas.",
+    "Un bloque igual está detrás a la derecha.",
+    "Entre ellos se levanta un soporte estrecho rojo oscuro con ribetes azul oscuro.",
+    "Sobre él hay dos triángulos amarillo verdoso pálido con la punta hacia abajo, uno encima del otro, con un pequeño bloque blanco brillante entre ellos.",
+    "Una tapa redondeada rojo oscuro cubre la parte de arriba."
+  ],
+  "Shrine 2": [
+    "Un santuario largo y bajo puesto sobre una esquina, con una barra al frente, dos bloques cuadrados y un soporte estrecho al fondo.",
+    "La barra delantera va de abajo a la izquierda hacia la derecha, con los lados verdes y azules y una larga tira dorada en su parte superior.",
+    "Detrás hay un bloque a la izquierda y otro más alto al fondo a la derecha, cada uno con las caras verdes bordeadas de azul oscuro y una cima dorada plana de cuatro puntas.",
+    "Entre ellos se levanta un soporte estrecho rojo oscuro con ribetes azul oscuro.",
+    "Sobre él hay dos triángulos amarillo verdoso pálido con la punta hacia abajo, uno encima del otro, con un pequeño bloque blanco brillante entre ellos.",
+    "Una tapa redondeada rojo oscuro cubre la parte de arriba."
+  ],
+  "Shrine 3": [
+    "Un santuario grande y escalonado de bloques cuadrados apilados, en rojo oscuro, verde, azul y dorado.",
+    "Al frente, un bloque alto con caras verdes y azul oscuro se levanta sobre una base ancha rojo oscuro, rematado por una forma dorada plana.",
+    "Otros tres bloques con remate dorado están a su alrededor y detrás, a la izquierda, a la derecha y al fondo a la derecha.",
+    "El lado derecho del santuario está cubierto por una cuadrícula de pequeños paneles verdes y azules.",
+    "Al fondo, un soporte estrecho rojo oscuro con ribetes azul oscuro es lo más alto.",
+    "Sobre él hay dos triángulos amarillo verdoso pálido con la punta hacia abajo, uno encima del otro, con un pequeño bloque blanco brillante entre ellos.",
+    "Una tapa redondeada rojo oscuro cubre la parte de arriba."
+  ],
+  "Spire 1": [
+    "Una torre morada oscura, alta y estrecha, con una base ancha y acampanada y una bola azul oscuro en lo alto.",
+    "La base se abre en un montículo bajo y redondeado, con manchas malva pálido por el frente.",
+    "De ella sube un cuello delgado que atraviesa un anillo malva pálido y un collarín acanalado.",
+    "Una varilla fina se alza sobre el collarín y sostiene la bola.",
+    "La bola es azul marino oscuro, con un brillo azul claro arriba a la izquierda y una media luna violeta abajo a la derecha."
+  ],
+  "Spire 2": [
+    "Una torre morada oscura con una base ancha y acampanada y una gran bola azul oscuro apoyada en una copa en lo alto.",
+    "La base se abre en un montículo bajo y redondeado, con manchas malva pálido por el frente.",
+    "Tres pequeñas piedras azules están colocadas alrededor de su borde, una a la izquierda, una a la derecha y una delante.",
+    "De ella sube un cuello grueso, con una banda malva pálido cerca de la parte inferior y un collarín acanalado encima.",
+    "Sobre el collarín hay una copa ancha y poco profunda que sostiene la bola.",
+    "La bola es azul marino oscuro, con un brillo azul claro arriba a la izquierda y una media luna violeta abajo a la derecha."
+  ],
+  "Spire 3": [
+    "Una torre morada oscura con una base acampanada y una gran bola azul oscuro encima, rodeada por cuatro aros oscuros.",
+    "La base se abre en un montículo bajo y redondeado, con manchas malva pálido por el frente.",
+    "Seis pequeñas piedras azules bordean su parte delantera.",
+    "De ella sube un cuello grueso con una banda malva pálido y un collarín acanalado.",
+    "Sobre el collarín hay una copa ancha y poco profunda que sostiene la bola.",
+    "Los cuatro aros finos sobresalen de la copa formando una X, dos subiendo junto a la bola y dos inclinados hacia abajo a los lados.",
+    "La bola es azul marino oscuro, con un brillo azul claro arriba a la izquierda y una media luna violeta abajo a la derecha."
+  ],
+  "Spore 1": [
+    "Un pequeño grupo de cuatro setas verdes, una de tamaño mediano al fondo y tres pequeñas a su alrededor.",
+    "Cada una tiene un pie corto casi negro y un sombrero verde redondeado.",
+    "La seta del medio tiene un sombrero ancho moteado de verde oscuro y oliva, con una mancha verde claro brillante por delante.",
+    "Las tres pequeñas están separadas, a la izquierda, a la derecha y delante a la izquierda.",
+    "Sus sombreros son verde oscuro, con manchas oliva a lo largo del borde superior."
+  ],
+  "Spore 2": [
+    "Un grupo de cuatro setas verdes: dos grandes lado a lado al fondo, una mediana delante entre ellas y una pequeña delante a la izquierda.",
+    "Cada una tiene un pie corto casi negro y un sombrero redondeado.",
+    "Los dos sombreros grandes son anchos y verde oscuro, con tres lóbulos verde claro brillante por delante en cada uno, separados por crestas oliva y verde oscuro.",
+    "Sus gruesos pies están juntos debajo.",
+    "La seta mediana tiene un sombrero más pequeño moteado de oliva y una mancha verde claro brillante en su parte delantera.",
+    "La pequeña tiene un sombrero verde oscuro con manchas oliva."
+  ],
+  "Spore 3": [
+    "Una seta grande con un pie grueso casi negro, en medio de un círculo de seis más pequeñas.",
+    "Su sombrero se abre ancho sobre el pie, casi negro y acanalado en la parte alta.",
+    "Por el frente del sombrero hay tres lóbulos verde brillante entre bandas oliva, uno grande en el centro y uno más pequeño a cada lado.",
+    "Tres setas medianas están arriba a la izquierda, abajo a la izquierda y a la derecha, cada una con un sombrero redondeado que es verde claro brillante por delante.",
+    "Tres pequeñas con sombrero verde oscuro están en el extremo derecho, junto al pie grande por delante y bajo el borde izquierdo del sombrero grande.",
+    "Todos los pies de las pequeñas son casi negros."
+  ],
+  "Stronghold 1": [
+    "Un fuerte de piedra cuadrado y bajo puesto sobre una esquina, con largos muros que se extienden a la izquierda y a la derecha.",
+    "Los muros son de piedra gris oscuro colocada en hileras, con contorno rojo oscuro.",
+    "En la esquina delantera, un pilar cuadrado gris baja hasta el suelo, con bandas de piedra más oscura cerca del pie.",
+    "En la cara derecha del bloque principal, un arco gris enmarca una puerta oscura.",
+    "El tejado plano y gris está bordeado por todas partes con un reborde crema, con muescas en forma de pequeñas almenas.",
+    "Una banda crema recorre la parte superior de cada muro lateral."
+  ],
+  "Stronghold 2": [
+    "Un fuerte de piedra cuadrado puesto sobre una esquina, con largos muros que se extienden a la izquierda y a la derecha y un bloque bajo sobre el tejado.",
+    "Los muros son de piedra gris oscuro colocada en hileras, con contorno rojo oscuro.",
+    "En la esquina delantera, un pilar cuadrado gris baja hasta el suelo, con bandas de piedra más oscura cerca del pie.",
+    "En la cara derecha, un arco gris enmarca una puerta oscura.",
+    "El tejado es plano y gris, con almenas crema a lo largo de sus bordes exteriores.",
+    "En el centro se levanta un bloque cuadrado y bajo de piedra oscura, con la parte de arriba gris y ribeteada de crema."
+  ],
+  "Stronghold 3": [
+    "Un fuerte de piedra cuadrado y alto puesto sobre una esquina, con una torre cuadrada que se levanta del tejado y largos muros que se extienden a la izquierda y a la derecha.",
+    "Los muros son de piedra gris oscuro colocada en hileras, con contorno rojo oscuro.",
+    "En la esquina delantera, un pilar cuadrado gris baja hasta el suelo, marcado con bandas más oscuras.",
+    "En la cara derecha del bloque principal, un arco gris alto enmarca una puerta oscura.",
+    "Unas almenas crema recorren los bordes del tejado y la parte superior de los muros laterales.",
+    "La torre del centro tiene muros de piedra oscura y una abertura alta, oscura y en arco en su cara derecha.",
+    "Su parte superior plana y gris está rodeada de almenas crema."
+  ],
+  "Stronghold 4": [
+    "Un fuerte de piedra cuadrado y alto puesto sobre una esquina, con una torre cuadrada elevada sobre el tejado y muros cortos a la izquierda y a la derecha.",
+    "Los muros son de piedra gris oscuro colocada en hileras, con contorno rojo oscuro.",
+    "En la esquina delantera, un pilar gris ancho baja desde el tejado hasta el suelo, hecho de bloques de piedra pálida.",
+    "En la cara derecha, un arco gris enmarca una puerta alta y oscura.",
+    "Unas almenas crema recorren todos los bordes del tejado.",
+    "La torre sube mucho desde el centro del tejado, con muros de piedra oscura y una abertura en arco enmarcada en gris en su cara derecha.",
+    "Su parte superior plana y gris está rodeada de almenas crema."
+  ],
+  "Stronghold Tower 1": [
+    "Una torre redonda de piedra oscura vista desde arriba en ángulo, con la parte superior plana.",
+    "La parte superior es un óvalo gris pálido cruzado por dos líneas oscuras que forman una X.",
+    "Debajo, el muro redondo baja hasta un borde inferior curvo.",
+    "La mitad izquierda del muro es gris oscuro y la derecha es más oscura, casi marrón negruzco.",
+    "Cinco pequeñas ventanas cuadradas están repartidas por el muro, cada una oscura y con una tira gris pálido encima.",
+    "Unas pocas piedras gris pálido sobresalen del muro, y una sale más allá de su borde izquierdo."
+  ],
+  "Stronghold Tower 2": [
+    "Una torre redonda de piedra oscura vista desde arriba en ángulo, con la parte superior plana.",
+    "La parte superior es un óvalo gris pálido cruzado por una X oscura.",
+    "Unas piedras crema bordean su canto por delante, por detrás y por los dos lados.",
+    "Debajo, el muro redondo tiene la mitad izquierda gris oscuro y la derecha más oscura, casi marrón negruzco.",
+    "Varias ventanas pequeñas y oscuras con bordes escalonados están repartidas por el muro, cada una con un saliente gris pálido encima.",
+    "Unas piedras gris pálido sobresalen a ambos lados, y dos piedras crema sobresalen a la izquierda.",
+    "El muro termina en un borde inferior curvo."
+  ],
+  "Stronghold Tower 3": [
+    "Una torre redonda de piedra oscura vista desde arriba en ángulo, con la parte superior plana.",
+    "La parte superior es un óvalo gris pálido cruzado por una X oscura, con muchas piedras crema colocadas alrededor de su canto y por toda su superficie.",
+    "Justo debajo del canto, unas muescas oscuras cortan el muro a ambos lados.",
+    "El muro tiene la mitad izquierda gris oscuro y la derecha más oscura, casi marrón negruzco.",
+    "Lo cubren muchas ventanas pequeñas y oscuras con bordes escalonados, cada una con un saliente gris pálido encima.",
+    "Unas piedras gris pálido sobresalen a ambos lados, y dos piedras crema sobresalen a la izquierda.",
+    "El muro termina en un borde inferior curvo."
+  ],
+  "Temple 1": [
+    "Una pirámide ancha vista desde arriba en ángulo, con una esquina apuntando hacia quien mira.",
+    "Su cima es un rombo verde plano con borde azul oscuro.",
+    "La cara izquierda es rojo oscuro, cruzada por cortas líneas azul oscuro en hileras inclinadas.",
+    "La cara derecha es azul oscuro, con pequeños bloques verdes dispuestos en escalones en su parte alta.",
+    "En la parte baja de la cara derecha hay una abertura rojo oscuro enmarcada por finos postes verdes.",
+    "Una viga amarillo verdoso pálido cruza en diagonal la parte superior de la abertura.",
+    "Unas manchas rojo oscuro marcan el borde inferior derecho de la pirámide."
+  ],
+  "Temple 2": [
+    "Una pirámide ancha vista desde arriba en ángulo, con una esquina apuntando hacia quien mira.",
+    "En la cima hay un pequeño rombo amarillo verdoso pálido con borde verde.",
+    "Debajo, una banda verde ancha cruza la parte alta formando una V, con rojo oscuro entre la banda y la cima.",
+    "La cara izquierda es rojo oscuro, cruzada por cortas líneas azul oscuro en hileras inclinadas.",
+    "La cara derecha es azul oscuro, con pequeños bloques verdes dispuestos en escalones.",
+    "En la parte baja de la cara derecha hay una abertura rojo oscuro enmarcada por finos postes verdes.",
+    "Una viga ancha amarillo verdoso pálido cruza en diagonal la parte superior de la abertura.",
+    "Unas manchas rojo oscuro marcan el borde inferior derecho de la pirámide."
+  ],
+  "Temple 3": [
+    "Una pirámide ancha vista desde arriba en ángulo, con una esquina apuntando hacia quien mira.",
+    "Un cuadrado grande, plano y amarillo verdoso pálido está colocado inclinado en la cima, cruzado por hileras de puntos dorados.",
+    "Debajo, una banda verde ancha cruza la parte alta formando una V.",
+    "La cara izquierda es rojo oscuro con cortas líneas azul oscuro en hileras inclinadas, y en su centro hay un pequeño anillo azul oscuro con el centro rojo oscuro.",
+    "La cara derecha es azul oscuro, con pequeños bloques verdes dispuestos en escalones.",
+    "En su parte baja hay una abertura rojo oscuro enmarcada por finos postes verdes.",
+    "Una viga amarillo verdoso pálido con puntos dorados cruza en diagonal su parte superior, y dos pilares amarillo verdoso pálido están dentro de ella."
+  ],
+  "Trashmaker 1": [
+    "Un edificio bajo y ancho visto desde arriba en ángulo, con el tejado inclinado y un ala baja y pequeña en su esquina delantera derecha.",
+    "El tejado está cubierto de tejas a cuadros verdes y azules.",
+    "En su cumbrera se alza una pequeña torre rojo oscuro de remate puntiagudo, y un panel verde en el frente de la torre tiene una ventana dorada.",
+    "El muro izquierdo es azul oscuro, con pequeñas ventanas doradas en hileras inclinadas.",
+    "El muro derecho es rojo oscuro.",
+    "Tiene una ventana dorada alta, enmarcada en verde y partida por el centro con una barra verde.",
+    "El ala baja tiene un muro azul y un tejado de cuadros verdes y rojo oscuro que baja inclinado hacia la parte inferior derecha."
+  ],
+  "Trashmaker 2": [
+    "Un edificio alto visto desde arriba en ángulo: un bloque trasero elevado, un bloque delantero más bajo y un ala delantera pequeña a la derecha.",
+    "Los dos bloques tienen tejados de tejas a cuadros verdes y azules.",
+    "En el bloque trasero se alza una pequeña torre rojo oscuro de remate puntiagudo, con un panel verde que contiene una ventana dorada.",
+    "Un panel verde igual, con una ventana dorada, está en el tejado más bajo.",
+    "El muro izquierdo del bloque delantero es azul oscuro, con pequeñas ventanas doradas en hileras inclinadas.",
+    "Su muro derecho es rojo oscuro, salpicado de pequeños cuadrados azules, y tiene una ventana dorada alta enmarcada en verde.",
+    "El ala baja tiene un muro azul y un tejado de cuadros verdes y rojo oscuro."
+  ],
+  "Trashmaker 3": [
+    "Un conjunto ancho de tres edificios: un bloque alto en el medio y un ala más baja a cada lado, vistos desde arriba en ángulo.",
+    "Sus tejados son de tejas a cuadros verdes y azules.",
+    "Seis pequeñas torres rojo oscuro de remate puntiagudo se alzan sobre los tejados, cada una con una ventana dorada en un panel verde.",
+    "Tres están en el bloque central, dos en el ala izquierda y una en la derecha.",
+    "El bloque central tiene la fachada rojo oscuro con hileras de rendijas azules estrechas.",
+    "Unas grandes ventanas doradas enmarcadas en verde están abajo a la izquierda y a la derecha.",
+    "El muro azul del ala izquierda tiene pequeñas ventanas doradas en hileras inclinadas.",
+    "Dos rampas de cuadros verdes y rojo oscuro bajan desde el frente."
+  ],
+  "Treant 1": [
+    "Un árbol bajo y ancho de raíces y madera oscuras y enredadas, coronado por hojas verde brillante.",
+    "Las hojas forman cinco masas redondeadas: una arriba, dos en una fila central y dos debajo, con manchas verde oliva entre ellas.",
+    "Debajo de las hojas, el tronco es casi negro, con vetas verde oscuro y verde brillante que lo atraviesan.",
+    "Unas raíces gruesas se abren desde la base hacia la izquierda, la derecha y abajo, con pequeños huecos entre ellas."
+  ],
+  "Treant 2": [
+    "Un tronco oscuro y alto de madera enredada, coronado por un grupo de hojas verde brillante.",
+    "Las hojas forman cinco masas redondeadas: una pequeña arriba, dos a los lados en la parte alta y dos más grandes debajo, con manchas verde oliva entre ellas.",
+    "El tronco de debajo es casi negro y retorcido, con vetas verdes y unas pocas manchas verde oliva y verde brillante.",
+    "Unas raíces se enroscan desde su base.",
+    "Una larga sale hacia la izquierda, y otras se abren hacia abajo y hacia la derecha."
+  ],
+  "Treant 3": [
+    "Un tronco oscuro y ancho bajo una copa verde abombada, con largas raíces que se extienden a ambos lados.",
+    "La copa está hecha de cuatro grandes placas verdes curvas alrededor de un pequeño botón verde en lo alto.",
+    "Unas líneas oscuras corren entre las placas, y manchas verde oliva bordean sus cantos.",
+    "Bajo la copa, el tronco es casi negro, con una mancha verde oliva cerca de la parte alta.",
+    "Líneas verde brillante y verde oscuro bajan curvas por su frente.",
+    "En la base, unas raíces oscuras y finas se extienden muy lejos hacia la izquierda y la derecha y se tienden a lo largo de la parte inferior."
+  ],
+  "Treant 4": [
+    "Un tronco oscuro y alto bajo una copa verde abombada, con raíces que se enroscan en la parte inferior.",
+    "La copa está hecha de cuatro placas verdes curvas alrededor de un botón redondo verde menta pálido en lo alto, marcado con motas de un verde más oscuro.",
+    "Manchas verde oliva bordean los cantos de las placas.",
+    "Bajo la copa, el tronco es largo y casi negro, con finas líneas verdes que bajan rectas por él.",
+    "Cerca de la base, las líneas se abren y se curvan hacia fuera.",
+    "Unas raíces oscuras y finas se enroscan hacia la izquierda y la derecha, y una baja en bucle desde el centro de la parte inferior."
+  ],
+  "Trebuchet 1": [
+    "Una máquina de vigas de color beige pálido en dos partes: un brazo largo arriba y una base pequeña debajo.",
+    "El brazo es una viga larga beige pálido con contorno oscuro, que baja inclinada desde arriba a la izquierda hacia la derecha.",
+    "Cerca de su extremo derecho, un bloque oscuro con dos aberturas está fijado debajo.",
+    "De su extremo superior izquierdo cuelga una varilla corta y pálida que sostiene tres bolas redondas beige pálido, una grande y dos pequeñas.",
+    "Debajo del brazo y separado de él, un solo poste pálido se inclina hacia arriba desde la base, con un panel triangular gris detrás.",
+    "La base se apoya sobre un rombo de losas de piedra gris oscuro."
+  ],
+  "Trebuchet 2": [
+    "Una máquina de vigas de color beige pálido en dos partes: un brazo largo arriba y una base con armazón debajo.",
+    "El brazo es una viga larga beige pálido con contorno oscuro, que baja inclinada desde arriba a la izquierda hacia la derecha.",
+    "Cerca de su extremo derecho, un bloque oscuro con dos aberturas está fijado debajo.",
+    "De su extremo superior izquierdo cuelga una varilla corta y pálida que sostiene tres bolas redondas beige pálido, una grande y dos pequeñas.",
+    "La base es un armazón oscuro con dos postes beige pálido que se cruzan en X por delante.",
+    "A su izquierda hay un bloque redondeado beige pálido con sombreado gris.",
+    "La base se apoya sobre un rombo de losas de piedra gris oscuro."
+  ],
+  "Trebuchet 3": [
+    "Una máquina de vigas de color beige pálido en dos partes: un brazo largo arriba y una base grande con armazón debajo.",
+    "El brazo es una viga beige pálido con contorno oscuro, que baja inclinada desde arriba a la izquierda hacia la derecha.",
+    "De su extremo izquierdo cuelga una varilla corta que sostiene tres bolas redondas beige pálido, una grande y dos pequeñas.",
+    "De su extremo derecho cae una correa oscura y curva hasta el suelo, abajo a la derecha, y termina en una malla entrecruzada.",
+    "La base es un armazón oscuro con dos postes beige pálido que se cruzan en X por delante.",
+    "Detrás hay un gran bloque ovalado beige pálido, con sombreado gris en un lado.",
+    "Todo se apoya sobre anchas losas de piedra gris oscuro."
+  ],
+  "Vault 1": [
+    "Un edificio irregular dorado y marrón visto desde arriba en ángulo, formado por varias partes en forma de caja de distintas alturas.",
+    "A la izquierda hay un bloque bajo con muros marrón oscuro y la parte superior dorada y plana, y un fino gancho dorado se enrosca hacia arriba desde su esquina del extremo izquierdo.",
+    "En el medio, una sección delantera más baja tiene un tejado dorado con manchas amarillo brillante.",
+    "A la derecha se alza un bloque dorado más alto con una puerta oscura en el frente y una franja amarillo brillante por su borde derecho.",
+    "Un gancho amarillo brillante se enrosca hacia arriba desde su esquina superior derecha.",
+    "Detrás del medio, un bloque marrón oscuro y alto con la parte superior naranja y dorada es lo más alto."
+  ],
+  "Vault 2": [
+    "Un cubo dorado visto desde arriba en ángulo, con una esquina apuntando hacia quien mira y un tejado bajo en punta.",
+    "El tejado es dorado, con un rombo amarillo brillante en el centro y una banda amarillo brillante a lo largo de sus dos bordes delanteros.",
+    "Un pequeño pincho sale de la cima, y unos ganchos finos se enroscan hacia arriba desde las esquinas izquierda y derecha.",
+    "El muro izquierdo es marrón anaranjado y está en sombra.",
+    "El muro derecho es dorado, con una pequeña ventana oscura cerca de la parte alta y una puerta oscura y alta debajo.",
+    "Unas líneas amarillo brillante bajan por la esquina delantera y por el borde derecho.",
+    "A lo largo de la parte inferior, un borde a cuadros marrón oscuro y dorado forma un escalón bajo."
+  ],
+  "Vault 3": [
+    "Un edificio dorado largo y bajo visto desde arriba en ángulo, bajo un ancho tejado marrón oscuro.",
+    "El tejado sube hasta una parte superior plana, y cuatro ganchos finos y oscuros se enroscan hacia arriba desde sus bordes, el más alto en la cima.",
+    "Unos cuadros dorados y amarillo brillante adornan el borde delantero derecho del tejado.",
+    "En el extremo izquierdo, el muro dorado tiene una puerta oscura y alta con marco dorado.",
+    "El largo muro delantero tiene cuatro aberturas oscuras en arco en una fila, separadas por pilares amarillo brillante.",
+    "Una tira amarillo brillante recorre la base del frente, y una plataforma amarillo brillante sobresale en la esquina inferior derecha.",
+    "Unos escalones marrón oscuro bordean la parte inferior."
+  ],
+  "WallMaker 1": [
+    "Una torre de piedra rota vista desde arriba en ángulo, con materiales de construcción tirados a su alrededor.",
+    "La parte superior de la torre es un hueco gris oscuro dentro de un borde irregular gris pálido.",
+    "Su frente es gris oscuro, con vetas verticales oscuras.",
+    "Abajo a la izquierda hay tres troncos oscuros uno junto a otro, con los extremos cortados redondos y gris pálido, mirando hacia abajo a la izquierda.",
+    "A la derecha se alza un pilar oscuro roto, con dos astillas puntiagudas gris pálido que sobresalen de su parte alta.",
+    "Delante hay dos barras finas y oscuras tendidas en diagonal en el suelo.",
+    "Entre ellas descansa un pequeño pico oscuro con una mancha verde donde la cabeza se une al mango.",
+    "Una segunda mota verde diminuta está entre los troncos y la torre."
+  ],
+  "WallMaker 2": [
+    "Una torre de piedra cuadrada vista desde arriba en ángulo, con una esquina apuntando hacia quien mira y un bloque bajo a cada lado.",
+    "La parte superior plana de la torre es gris, con un borde gris pálido.",
+    "Sus muros están hechos de bloques de piedra gris oscuro y casi negra.",
+    "En su esquina delantera sobresale abajo un escalón oscuro y corto.",
+    "Los bloques bajos de la izquierda y de la derecha son casi negros, y cada uno tiene dos piedras gris pálido encima.",
+    "Un muro corto gris oscuro une la torre con el bloque de la derecha.",
+    "Más allá del bloque izquierdo, un pequeño cuadrado oscuro y un bulto redondo oscuro están apartados del resto."
+  ],
+  "WallMaker 3": [
+    "Una torre de piedra cuadrada y alta vista desde arriba en ángulo, con un largo muro que sale de cada lado hacia el fondo.",
+    "La parte superior plana de la torre es un cuadrado gris pálido dentro de un borde oscuro.",
+    "Sus muros son de ladrillo gris oscuro con vetas gris pálido, y una puerta oscura en arco está en la parte baja de su cara derecha.",
+    "Una ancha base de piedra gris oscuro se extiende bajo su frente.",
+    "El muro izquierdo se alarga hacia arriba a la izquierda, y el derecho hacia arriba a la derecha.",
+    "Los dos son de ladrillo oscuro con hileras de vetas gris pálido.",
+    "Unos remates redondos color crema están en fila a lo largo de la parte superior de cada muro, cinco a la izquierda y cuatro a la derecha."
+  ],
+  "Warehouse 1": [
+    "Un edificio en forma de caja visto desde arriba en ángulo, con una esquina hacia quien mira, bajo un tejado alto y puntiagudo.",
+    "El tejado está cubierto de pequeños cuadros rojo oscuro, verdes y azul oscuro, con un borde verde.",
+    "Una línea dorada va desde la cima por el borde derecho del tejado, sigue por su borde delantero y baja recta por la esquina delantera del muro.",
+    "Una tira amarillo verdoso pálido recorre la parte baja del borde derecho del tejado.",
+    "Los muros son rojo oscuro, con finas rayas verticales azul oscuro y verdes.",
+    "Unas tiras inclinadas y cortas de cuadros azul oscuro y rojo oscuro están en el suelo, dos a la izquierda del edificio y una a la derecha."
+  ],
+  "Warehouse 2": [
+    "Un edificio alto en forma de caja visto desde arriba en ángulo, con una esquina hacia quien mira, bajo un tejado empinado.",
+    "El tejado está cubierto de pequeños cuadros rojo oscuro, verdes y azul oscuro, y lo bordea un ribete dorado que baja en V por el frente.",
+    "Una tira amarillo verdoso pálido baja por su borde derecho.",
+    "Los muros son rojo oscuro con finas rayas verticales azul oscuro, verdes y doradas.",
+    "Una gran puerta rojo oscuro ocupa buena parte del muro derecho.",
+    "En la esquina inferior izquierda, un panel de rayas verdes, doradas y azules está apoyado contra el muro.",
+    "Unas tiras de cuadros azul oscuro y rojo oscuro están en el suelo, delante a la izquierda y delante a la derecha."
+  ],
+  "Warehouse 3": [
+    "Un edificio en forma de caja con el tejado empinado, visto desde arriba en ángulo, con lo que parecen tres barriles cortos alrededor.",
+    "El tejado está cubierto de pequeños cuadros rojo oscuro, verdes y azul oscuro, bordeado de dorado, con una V dorada por el frente.",
+    "Los muros son rojo oscuro con finas rayas azules, verdes y doradas, enmarcados en dorado.",
+    "Una gran puerta oscura está en lo alto del muro izquierdo y otra en el derecho.",
+    "Una tira de cuadros azul oscuro y rojo oscuro está abajo a la derecha.",
+    "Dos barriles están abajo a la izquierda y uno a la derecha.",
+    "Cada uno tiene seis lados, rayas azules, verdes y doradas, y una estrella rojo oscuro de cuatro puntas sobre su tapa azul."
+  ]
+}

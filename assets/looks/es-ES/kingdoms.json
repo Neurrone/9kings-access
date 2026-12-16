@@ -1,0 +1,100 @@
+{
+  "Map_KingOfNothing": [
+    "Un amplio prado verde visto desde arriba, rodeado de pinos.",
+    "La hierba es de un verde suave con tenues manchas más oscuras, y el centro está despejado.",
+    "A lo largo de la parte de arriba corre un grueso muro de piedras grises.",
+    "Sube desde el borde izquierdo hasta arriba, baja hasta una punta arriba a la derecha y luego vuelve a subir hasta el borde derecho.",
+    "Pinos verde oscuro se agolpan en el lado izquierdo y por toda la parte de abajo.",
+    "Más pinos forman un grupo suelto a la derecha y al pie del muro, con unos pocos arbustos bajos y redondos entre los árboles.",
+    "Abajo a la izquierda hay un lago azul con la orilla marrón rojiza, y una roca grande gris se alza en el borde izquierdo.",
+    "La luz es suave y verde, con pequeñas motas amarillas flotando en el aire."
+  ],
+  "Map_KingOfSpells": [
+    "Un campo morado azulado oscuro de noche, con una amplia zona de pavimento pálido en el centro.",
+    "El pavimento es de piedra gris lila, agrietada y rota en los bordes, con pequeños mechones de hierba entre las losas.",
+    "Alrededor, el suelo está cubierto de hierba azul violáceo oscuro.",
+    "Racimos de cristales altos de un azul brillante se alzan alrededor de los bordes del campo: varios a la izquierda, una fila arriba, tres grandes a la derecha y unos pocos abajo.",
+    "Pequeñas plantas rizadas crecen en la hierba, la mayoría de color verde azulado y unas pocas rojo oscuro.",
+    "En las esquinas superior izquierda y superior derecha, muros de piedra oscura con finas grietas azules recorren los bordes, y más allá hay un suelo llano gris amarronado.",
+    "La luz es tenue y fría, en azul intenso y morado."
+  ],
+  "Map_KingOfGreed": [
+    "Una extensión amplia y despejada de arena dorada marcada con filas de líneas onduladas naranjas.",
+    "Dos muros largos y bajos de piedra color canela recorren los bordes superior izquierdo y superior derecho.",
+    "Cada uno tiene una fila de aberturas en arco y un paso plano arriba con remate verde oliva.",
+    "La esquina de un tercer muro entra desde el borde izquierdo, más abajo.",
+    "Unas pocas rocas marrones yacen medio hundidas en la arena.",
+    "A la izquierda, una gran figura corpulenta del color de la arena está hundida hasta el pecho, con la cara redonda y una mano abierta alzada de la arena a cada lado.",
+    "Cerca de abajo, una sola mano sobresale de la arena, y abajo a la derecha una segunda figura medio enterrada yace inclinada de lado.",
+    "La luz es cálida y dorada, más intensa en el centro."
+  ],
+  "Map_KingOfBlood": [
+    "Una llanura árida de tierra marrón rojiza con una gran zona de baldosas de piedra rotas en el centro.",
+    "Las baldosas son marrón rojizo oscuro, agrietadas y desiguales en los bordes, con pequeños mechones secos de hierba naranja entre ellas.",
+    "Unas pocas grietas abajo a la izquierda brillan en rojo anaranjado.",
+    "Alrededor se alzan árboles retorcidos y sin hojas, con troncos oscuros veteados de rojo brillante.",
+    "Hay cuatro por el lado izquierdo, una fila por arriba, dos arriba a la derecha y un grupo por abajo.",
+    "Manchas rojo oscuro salpicadas de naranja cubren el suelo cerca de arriba y en el borde derecho, y un pequeño hoyo redondo está a la izquierda.",
+    "En las esquinas superior izquierda y superior derecha corren muros de piedra rojo oscuro con pequeñas calaveras entre las piedras.",
+    "La luz es tenue y roja, y el lugar es seco y muerto."
+  ],
+  "Map_KingOfNature": [
+    "Un claro con niebla en un bosque antiguo, con una amplia extensión de musgo azul verdoso pálido en el centro.",
+    "Hierba verde más oscura crece en los bordes del claro.",
+    "Grandes árboles se alzan a su alrededor, con gruesos troncos gris azulado marcados con bandas y raíces que se extienden por el suelo.",
+    "Pequeñas caras redondas y pálidas con ojos oscuros están incrustadas en la corteza de muchos troncos.",
+    "Cada árbol tiene una copa plana y extendida de hojas verde brillante.",
+    "Los árboles se agolpan por arriba y por el lado izquierdo, con un árbol alto y delgado un poco por delante de ellos.",
+    "Varios más se alzan arriba a la derecha, y una fila de ellos recorre la parte de abajo.",
+    "La luz es tenue y azul verdosa, y el lugar es tranquilo."
+  ],
+  "Map_KingOfNomads": [
+    "Una llanura amplia y pálida de suelo helado, salpicada de grandes rocas oscuras.",
+    "El suelo es gris azulado pálido, marcado con tenues ventiscas y rayas.",
+    "Las rocas son gris verdoso oscuro, con dibujos en espiral tallados en ellas y una capa de escarcha encima.",
+    "Las grandes están arriba a la izquierda, en la parte de arriba, arriba a la derecha y en el borde derecho.",
+    "Las más pequeñas y redondeadas están a la izquierda del centro, abajo a la izquierda y por la parte de abajo, con una grande y plana en el centro de abajo.",
+    "Una roca fina y puntiaguda se alza a la derecha del centro, hacia arriba.",
+    "En el borde izquierdo, agua verde azulado oscuro entra en dos puntos, con franjas pálidas a lo largo de su orilla.",
+    "La luz es fría y pálida, más intensa en el centro, y pequeñas motas brillantes flotan en el aire."
+  ],
+  "Map_KingOfStone": [
+    "Una llanura amplia de color gris pálido, de suelo polvoriento, despejada en el centro.",
+    "Rocas gris oscuro yacen dispersas sobre ella, redondeadas y planas por arriba, la mayoría hacia los bordes.",
+    "Aquí y allá hay manchas de hierba seca y espinosa gris amarronada, algunas alrededor de una roca.",
+    "Cerca de arriba, un poco a la derecha del centro, hay una cúpula baja y redonda de piedra oscura con anillos escalonados.",
+    "En el borde derecho, tres piedras redondas de cara plana forman un grupo unido.",
+    "Más allá de la llanura, en las esquinas superior izquierda y superior derecha y abajo a la izquierda, hay montones de rocas grandes, oscuras y redondeadas, borrosas y tenues.",
+    "La luz es apagada y gris, y el lugar es desnudo y tranquilo."
+  ],
+  "Map_KingOfProgress": [
+    "Una llanura polvorienta naranja con una gran zona en forma de rombo de suelo rosa pálido en el centro.",
+    "La zona está rayada con finas líneas rosas y crema.",
+    "Alrededor hay pequeñas piedras marrones y guijarros pálidos.",
+    "Montones de sacos y cajas marrones se alzan en las dos esquinas de arriba, abajo a la izquierda y por la parte de abajo.",
+    "Pilas de lo que parecen grandes tuercas de metal marrón están arriba a la izquierda y a la derecha.",
+    "Arriba a la derecha hay lo que parece un montón redondo de rocas: una gran piedra gris pálido rodeada de piedras más pequeñas naranja tostado.",
+    "Brazos de máquina doblados con garras entran arriba a la izquierda, junto a ese montón y en el borde izquierdo.",
+    "Abajo a la izquierda, una máquina excavadora oscura entera se alza sobre una plataforma rayada.",
+    "La luz es cálida y de un naranja brumoso."
+  ],
+  "Map_KingOfTime": [
+    "Un suelo elevado de baldosas moradas pálidas en una fina cuadrícula, despejado en el centro.",
+    "Su borde cercano cruza la parte inferior izquierda, donde un muro de cuadrados oscuros en cuadrícula cae hacia el negro.",
+    "Su borde lejano recorre la parte superior derecha, y más allá hay un cielo morado oscuro con tenues nubes.",
+    "Grandes bloques morados se alzan por todo el centro despejado, cada uno con contorno blanco y salpicado de pequeños destellos.",
+    "Varios están por arriba, uno a la derecha, unos pocos a la izquierda y dos cerca del borde delantero.",
+    "En el borde izquierdo y a lo largo del frente, unas cajas altas y estrechas de color morado oscuro con la parte superior en punta se inclinan en distintos ángulos.",
+    "Cada una tiene en su cara un panel blanco brillante, con un resplandor rosa alrededor.",
+    "La luz es tenue y morada, más intensa en el centro."
+  ],
+  "Map_MultiplayerEnd": [
+    "Un suelo llano de piedra gris pálida y lisa, elevado sobre un vacío negro.",
+    "A lo largo de la parte superior izquierda, un escalón largo sube a un nivel más alto, con el lateral revestido de ladrillos grises.",
+    "A lo largo de la parte superior derecha, un borde bajo y elevado recorre todo el extremo lejano, con negro más allá.",
+    "El borde cercano cruza la parte inferior izquierda, donde el suelo acaba en una franja oscura sobre el negro.",
+    "Cerca de los bordes, finas baldosas cuadradas sobresalen del suelo, algunas con pequeñas grietas, y hay hoyos cuadrados hundidos en él, a menudo uno junto a otro.",
+    "El centro despejado es liso y desnudo.",
+    "La luz es pálida y fría, más intensa en el centro y se apaga hasta gris oscuro en los bordes."
+  ]
+}

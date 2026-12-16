@@ -1,0 +1,789 @@
+{
+  "Archer 1": [
+    "Un arquero diminuto de pie a la izquierda, mirando a la derecha, con un arco pequeño sostenido al frente.",
+    "La cabeza es lisa, de tono medio y sin rostro, sobre un cuerpo más ancho.",
+    "Un pequeño saliente asoma arriba a la izquierda, junto a la cabeza, probablemente el codo del brazo que tensa o una aljaba.",
+    "Dos piernas oscuras se apoyan en pies pálidos.",
+    "El arco es una curva corta que se abomba hacia la derecha, con las puntas dobladas hacia el arquero.",
+    "Una flecha cruza el arco por el medio, apuntando a la derecha."
+  ],
+  "Archer 2": [
+    "Un arquero diminuto de pie a la izquierda, mirando a la derecha, con un arco sostenido al frente.",
+    "Una punta muy pálida remata la cabeza, probablemente un gorro.",
+    "Una mancha oscura marca la parte delantera de la cara, y un pequeño saliente asoma a la izquierda de la cabeza, probablemente el codo del brazo que tensa o una aljaba.",
+    "Debajo, un cuerpo más ancho se apoya en dos piernas oscuras con pies pálidos.",
+    "El arco es una curva que se abomba hacia la derecha, con las puntas claras arriba y abajo.",
+    "Una flecha cruza el arco por el medio, apuntando a la derecha."
+  ],
+  "Archer 3": [
+    "Un arquero diminuto de pie a la izquierda, mirando a la derecha, con un arco alto sostenido al frente.",
+    "Tres cuadrados muy pálidos forman un pico sobre la cabeza, probablemente una capucha o un gorro.",
+    "Una mancha oscura marca la parte delantera de la cara, y un pequeño saliente asoma a la izquierda de la cabeza.",
+    "Debajo, un cuerpo más ancho se apoya en dos piernas oscuras con pies pálidos.",
+    "El arco es más alto que el arquero y se abomba hacia la derecha.",
+    "Una flecha cruza el arco por el medio, con la punta muy pálida junto al arco."
+  ],
+  "Ballista 1": [
+    "Una pequeña máquina de guerra sobre un soporte, vista de lado, probablemente una ballesta grande montada.",
+    "Su parte principal es una viga larga y pálida que baja en pendiente desde arriba a la izquierda hasta el borde derecho, con la parte inferior oscura.",
+    "Una tapa oscura cubre el extremo superior izquierdo de la viga, y debajo sobresale una pieza pálida y corta.",
+    "Un poste grueso y oscuro se levanta cerca del extremo derecho.",
+    "Bajo el centro, una pata pálida baja hasta una base oscura."
+  ],
+  "Ballista 2": [
+    "Una pequeña máquina de guerra sobre un soporte, vista de lado, probablemente una ballesta grande montada.",
+    "Su parte principal es una viga larga y pálida que baja en pendiente desde arriba a la izquierda hasta el borde derecho, con la parte inferior oscura.",
+    "Una tapa oscura cubre el extremo superior izquierdo, y debajo sobresale una pieza pálida y corta.",
+    "Un poste alto y oscuro se levanta en el extremo derecho, con toda la altura de la máquina.",
+    "Bajo el centro, una pata pálida baja hasta una base muy oscura."
+  ],
+  "Ballista 3": [
+    "Una máquina de guerra pesada sobre un soporte, vista de lado, probablemente una ballesta grande montada.",
+    "Su parte principal es una viga larga y pálida que baja en pendiente desde arriba a la izquierda hasta el borde derecho.",
+    "Bordes oscuros recorren su parte superior y su parte inferior, y la hacen gruesa.",
+    "Una pieza pálida y corta sobresale abajo a la izquierda.",
+    "Un poste alto y oscuro se levanta en el extremo derecho, con toda la altura de la máquina.",
+    "Bajo el centro, una pata pálida baja hasta una base larga, ancha y muy oscura."
+  ],
+  "Boar Enemy 1": [
+    "Un verraco robusto de tono medio, sobre cuatro patas cortas, visto de lado y mirando a la derecha.",
+    "El lomo sube en escalones desde una grupa baja hasta un hombro y una cabeza altos.",
+    "La cabeza tiene un ojo oscuro, y un colmillo pálido asoma en la parte delantera del hocico, debajo del ojo.",
+    "Una cola corta se levanta desde la grupa, arriba a la izquierda.",
+    "La barriga es una franja pálida a lo largo de la parte inferior del cuerpo.",
+    "Las cuatro patas son pálidas arriba y sombreadas en las pezuñas, y están separadas, a media zancada."
+  ],
+  "Boar Enemy 2": [
+    "Un verraco largo y bajo, de tono medio, sobre cuatro patas cortas, visto de lado y mirando a la derecha.",
+    "El lomo sube en escalones desde la grupa hasta una cabeza alta, con una cresta más clara a lo largo de la parte superior.",
+    "La cabeza tiene un ojo oscuro y una franja pálida que baja por la parte delantera de la cara.",
+    "Dos colmillos cortos y pálidos asoman del hocico, uno arriba y otro abajo.",
+    "Una cola fina se inclina hacia arriba desde la grupa, arriba a la izquierda.",
+    "La barriga es una franja pálida, y las patas son pálidas arriba y sombreadas en las pezuñas, separadas, a media zancada."
+  ],
+  "Boar Enemy 3": [
+    "Un verraco largo y bajo, de tono medio, sobre cuatro patas cortas, visto de lado y mirando a la derecha.",
+    "Dos púas pálidas se levantan sobre su cabeza, y una tercera púa pálida sobresale por encima del centro del lomo.",
+    "El lomo sube en escalones desde la grupa hasta la cabeza.",
+    "La cabeza tiene un ojo oscuro y una franja pálida que baja por la parte delantera de la cara.",
+    "Dos colmillos largos y pálidos apuntan hacia delante desde el hocico, uno arriba y otro abajo.",
+    "Una cola fina se inclina hacia arriba desde la grupa, y las cuatro patas son pálidas con las pezuñas sombreadas."
+  ],
+  "Bomber 1": [
+    "Una figura estrecha y muy oscura, de pie y erguida, con los brazos extendidos rectos hacia los lados.",
+    "La cabeza sube hasta una capucha en punta, con un escalón hacia la derecha debajo de la punta.",
+    "El cuerpo es una columna alta y oscura.",
+    "De la mano derecha sube hacia arriba y hacia la derecha un rizo pálido, probablemente humo.",
+    "Dos piernas cortas y oscuras se apoyan en pies pálidos."
+  ],
+  "Bomber 2": [
+    "Una figura estrecha y muy oscura, de pie y erguida, con los brazos extendidos rectos hacia los lados.",
+    "La cabeza sube hasta una capucha en punta, con un escalón hacia la derecha debajo de la punta, y un pequeño cuadrado oscuro flota en el aire arriba a su derecha.",
+    "El cuerpo es una columna alta y oscura.",
+    "En cada mano, un rizo pálido en forma de gancho sube y se aleja del cuerpo, probablemente humo.",
+    "Dos piernas cortas y oscuras se apoyan en pies pálidos."
+  ],
+  "Bomber 3": [
+    "Una figura estrecha y muy oscura, de pie y erguida, con los brazos extendidos rectos hacia los lados.",
+    "La cabeza tiene una pequeña punta arriba, y debajo se abren unos hombros anchos y oscuros.",
+    "El cuerpo es una columna alta y oscura.",
+    "En cada mano, un rizo pálido en forma de gancho sube y se aleja del cuerpo, probablemente humo.",
+    "Un pequeño cuadrado pálido flota en el aire sobre cada rizo.",
+    "Dos piernas cortas y oscuras se apoyan en pies pálidos."
+  ],
+  "Defender 1": [
+    "Un caballero bajo y ancho, visto de frente, con un escudo alto y oscuro a cada lado.",
+    "El casco es oscuro, con una cara a cuadros de tono claro y medio dentro, y una barbilla oscura protegida debajo.",
+    "Unos brazos claros salen a la altura de los hombros por encima de los escudos.",
+    "El cuerpo es claro, con el pecho sombreado.",
+    "Debajo hay dos piernas cortas y oscuras.",
+    "El escudo de la izquierda se apoya contra el cuerpo, y el de la derecha está un poco separado."
+  ],
+  "Defender 2": [
+    "Un caballero bajo y ancho, visto de frente, con un escudo oscuro a cada lado.",
+    "El casco tiene los lados oscuros, una cara a cuadros de tono claro y medio, y una barbilla oscura protegida debajo de la cara.",
+    "Unos brazos claros salen a la altura de los hombros por encima de los escudos.",
+    "El cuerpo es claro, con el pecho sombreado y un cinturón muy oscuro en la cintura.",
+    "Debajo hay dos piernas cortas y oscuras.",
+    "El escudo de la derecha es más ancho que el de la izquierda."
+  ],
+  "Defender 3": [
+    "Un caballero bajo y ancho, visto de frente, con un escudo alto y muy oscuro a cada lado.",
+    "El casco tiene los lados muy oscuros, una cara a cuadros y una barbilla muy oscura protegida debajo de la cara.",
+    "Unos brazos claros salen a la altura de los hombros por encima de los escudos.",
+    "El cuerpo es claro, con el pecho sombreado.",
+    "Un cinturón ancho y muy oscuro cruza la cintura y se une al escudo de la izquierda.",
+    "Debajo hay dos piernas cortas y oscuras, y los dos escudos llegan hasta el suelo."
+  ],
+  "Demon 1": [
+    "Un demonio muy oscuro visto de frente, de pie y erguido, con unas alas anchas abiertas hacia los dos lados.",
+    "Dos cuernos rectos y oscuros se levantan de la parte superior de la cabeza, con una franja clara entre ellos.",
+    "El cuerpo es una columna oscura y estrecha en el centro.",
+    "Cada ala sube en escalones hasta una punta elevada arriba y tiene un borde muy oscuro, con paneles sombreados y claros dentro.",
+    "Debajo hay dos piernas finas y oscuras, con un par de pequeñas manchas pálidas junto a la de la izquierda."
+  ],
+  "Dragon 1": [
+    "Un dragón en vuelo, con el cuerpo inclinado desde arriba a la izquierda hacia abajo a la derecha.",
+    "Un cuello largo lleva a la cabeza pequeña, abajo a la derecha, que tiene un ojo oscuro y una púa fina y clara que se levanta detrás.",
+    "Dos alas grandes de tono medio se abren, una subiendo hacia arriba a la derecha y otra extendida hacia la izquierda.",
+    "Un gancho muy oscuro se sitúa en la parte delantera del ala de arriba.",
+    "Una pata fina cuelga debajo del cuerpo.",
+    "La cola oscura se aleja hacia arriba a la izquierda, con una hilera de púas cortas a lo largo de su parte superior."
+  ],
+  "Dwarf 1": [
+    "Un enano bajo y ancho, visto de frente, de pie con los brazos abiertos a los lados.",
+    "El casco tiene un cuerno que se curva hacia arriba a cada lado y una protección clara en el medio, entre dos ojos oscuros.",
+    "Una barba corta de tono medio termina en punta sobre el pecho.",
+    "El cuerpo es muy oscuro, con correas sombreadas sobre los hombros y hombreras oscuras encima.",
+    "Los brazos sombreados terminan en manos claras.",
+    "La mano derecha sostiene un martillo muy oscuro, con el mango horizontal y la cabeza en vertical.",
+    "Debajo hay dos piernas sombreadas."
+  ],
+  "Dwarf 2": [
+    "Un enano bajo y ancho, visto de frente, de pie con los brazos abiertos a los lados.",
+    "El casco tiene un cuerno que se curva hacia arriba a cada lado y una protección clara en el medio, entre dos ojos oscuros.",
+    "Una barba ancha de tono medio cubre la mayor parte del pecho y termina en punta cerca de la cintura.",
+    "El cuerpo es muy oscuro, con correas sombreadas y grandes hombreras oscuras.",
+    "Los brazos sombreados terminan en manos claras.",
+    "La mano derecha sostiene un martillo muy oscuro, con el mango horizontal y la cabeza en vertical.",
+    "Debajo hay dos piernas sombreadas."
+  ],
+  "Dwarf 3": [
+    "Un enano bajo y ancho, visto de frente, de pie con los brazos abiertos a los lados.",
+    "El casco tiene un cuerno alto que se levanta a cada lado y una cresta clara arriba.",
+    "Una protección clara baja por el medio entre dos ojos oscuros.",
+    "Una barba grande de tono medio cubre todo el pecho y llega hasta la cintura.",
+    "El cuerpo es muy oscuro, con correas sombreadas y grandes hombreras oscuras rematadas con pequeñas puntas más claras.",
+    "Los brazos sombreados terminan en manos claras, y la mano derecha sostiene un martillo alto y muy oscuro.",
+    "Debajo hay dos piernas sombreadas."
+  ],
+  "Elf 1": [
+    "Un arquero alto y delgado, en tonos medios y claros, de pie y erguido, con un arco alto y oscuro sostenido a la derecha.",
+    "La cabeza es larga y estrecha y termina en una sola punta arriba, probablemente una capucha.",
+    "Una pieza oscura y corta cuelga a la izquierda del cuerpo, probablemente una aljaba.",
+    "Dos piernas finas se separan debajo del cuerpo.",
+    "Una flecha va desde el pecho hasta el arco.",
+    "El arco tiene la altura completa del arquero, y sus puntas oscuras se curvan hacia él arriba y abajo."
+  ],
+  "Elf 2": [
+    "Un arquero alto y delgado, en tonos medios y claros, de pie y erguido, con un arco alto y oscuro sostenido a la derecha.",
+    "La cabeza es larga y estrecha y termina en una sola punta arriba, probablemente una capucha.",
+    "Unos hombros se abren a ambos lados debajo de la cabeza, y una pieza oscura y corta cuelga a la izquierda del cuerpo, probablemente una aljaba.",
+    "Dos piernas finas se separan debajo del cuerpo.",
+    "Una flecha va desde el pecho hasta el arco.",
+    "El arco es oscuro, con las puntas más claras curvadas hacia el arquero."
+  ],
+  "Elf 3": [
+    "Un arquero alto y delgado, en tonos claros y oscuros, de pie y erguido, con un arco alto y rayado sostenido a la derecha.",
+    "La cabeza es larga, estrecha y muy pálida, y termina en una sola punta arriba, probablemente una capucha.",
+    "Una pieza oscura se dobla alrededor de la parte inferior izquierda del cuerpo, probablemente una aljaba, y unas líneas oscuras cruzan el pecho.",
+    "Dos piernas oscuras se separan debajo del cuerpo.",
+    "Una flecha va desde el pecho hasta el arco.",
+    "El arco tiene rayas oscuras y más claras a lo largo, con las puntas más claras curvadas hacia el arquero."
+  ],
+  "Executioner 1": [
+    "Una figura encapuchada vista de frente, que sostiene un arma larga y muy oscura en horizontal a la altura de la cintura.",
+    "La capucha es alta y clara, con una tira muy pálida en la parte baja, donde se ve la cara.",
+    "Debajo, el pecho es oscuro, y unos brazos claros se abren desde los hombros.",
+    "El brazo de la izquierda cuelga a lo largo del costado.",
+    "El arma es una barra larga y pesada que se extiende hacia la derecha, probablemente una hoja, con un mango corto debajo de su extremo izquierdo.",
+    "Dos piernas oscuras terminan en pies claros, y la de la derecha es más corta."
+  ],
+  "Executioner 2": [
+    "Una figura encapuchada vista de frente, que sostiene un arma larga y muy oscura en horizontal a la altura de la cintura.",
+    "La capucha es alta y clara, con una tira muy pálida en la parte baja, donde se ve la cara.",
+    "Debajo, el pecho es oscuro, con brazos claros y hombreras oscuras en cada extremo.",
+    "El brazo de la izquierda, oscuro, cuelga a lo largo del costado.",
+    "El arma es una barra muy larga y pesada que se extiende mucho hacia la derecha, probablemente una hoja, con un mango corto debajo de su extremo izquierdo.",
+    "Dos piernas largas y oscuras se separan debajo."
+  ],
+  "Executioner 3": [
+    "Una figura encapuchada vista de frente, que sostiene un arma larga y muy oscura en horizontal a la altura del pecho.",
+    "La capucha, alta y clara, se ensancha por abajo, con una tira muy pálida donde se ve la cara.",
+    "Debajo, el pecho es oscuro, con hombreras oscuras que sobresalen a ambos lados.",
+    "El arma es una barra larga que se extiende mucho hacia la derecha, donde su extremo gira recto hacia arriba, probablemente la hoja de un hacha.",
+    "Un mango corto cuelga debajo de su extremo izquierdo, junto a una mano clara.",
+    "Dos piernas oscuras se separan debajo, y la de la izquierda es más larga."
+  ],
+  "Frog 1": [
+    "Una rana diminuta y baja, vista de frente, más ancha que alta.",
+    "El cuerpo es un cuadrado ancho y oscuro en el centro.",
+    "Dos ojos pequeños y pálidos sobresalen de la parte superior del cuerpo, uno cerca de cada esquina, con un hueco entre ellos.",
+    "Una pata de tono medio baja por cada lado, desde la mitad de la altura del cuerpo hasta por debajo de él.",
+    "El espacio bajo el cuerpo, entre las patas, está abierto."
+  ],
+  "Garrison 1": [
+    "Una figura pequeña y robusta, de frente, bajo un casco ancho y abovedado.",
+    "El casco claro cubre la mitad superior de la figura y es más ancho en el borde.",
+    "Dos cuadrados pálidos están a lo largo del borde con un cuadrado más oscuro entre ellos, y debajo se ve una cara estrecha.",
+    "Un asta pálida cruza el cuerpo en diagonal, desde la parte inferior izquierda del pecho hasta pasar el hombro derecho, donde sobresale hacia la derecha.",
+    "El cuerpo es de tono medio, con una pequeña mano a cada lado y dos pies pálidos debajo."
+  ],
+  "Ghost 1": [
+    "Un fantasma pequeño y muy pálido, más alto que ancho, con la parte superior redondeada.",
+    "Dos ojos cuadrados más oscuros están uno al lado del otro cerca de la parte superior de la cabeza.",
+    "Debajo, el cuerpo baja recto y luego se ensancha cerca del final.",
+    "El borde inferior es irregular, partido por huecos en tiras desiguales que cuelgan.",
+    "El lado derecho del cuerpo está ligeramente sombreado.",
+    "No se ven brazos ni piernas."
+  ],
+  "Gigafunghi 1": [
+    "Una criatura alta y oscura en forma de seta, en niveles que se ensanchan hacia abajo.",
+    "Arriba hay un sombrero en punta con dos manchas claras grandes, y su extremo se enrosca en espiral arriba a la derecha.",
+    "Debajo del ala ancha del sombrero hay un nivel más redondo con una mancha clara a cada lado.",
+    "El centro se estrecha alrededor de una abertura alta y muy oscura, bordeada de finas líneas claras.",
+    "Debajo, el cuerpo se abre en una base ancha con manchas claras.",
+    "Unas raíces finas y oscuras se enroscan en espirales a ambos lados en la parte inferior, y otras cortas cuelgan hacia abajo."
+  ],
+  "Golem 1": [
+    "Una figura ancha y pesada, casi cuadrada, de frente, sobre dos piernas cortas y oscuras.",
+    "Una cabeza pequeña, cuadrada y de tono medio se apoya arriba, con una franja oscura en la frente y dos ojos brillantes debajo.",
+    "Unos hombros anchos de tono medio se abren a ambos lados de la cabeza, y cada uno termina en una esquina oscura.",
+    "El pecho y la barriga son muy oscuros.",
+    "Unos brazos gruesos y oscuros cuelgan a lo largo del cuerpo hasta unos puños grandes, cuadrados y de tono medio, a la altura de la cadera."
+  ],
+  "Golem 2": [
+    "Una figura ancha y pesada, más ancha que alta, de frente, sobre dos piernas cortas y oscuras.",
+    "Una cabeza pequeña, cuadrada y de tono medio se apoya arriba, con una franja oscura en la frente y dos ojos brillantes debajo.",
+    "Unos hombros anchos se abren a ambos lados de la cabeza, y en el extremo de cada uno sobresale hacia arriba y hacia fuera una punta brillante.",
+    "El pecho y la barriga son muy oscuros.",
+    "Unos brazos gruesos y oscuros cuelgan a lo largo del cuerpo hasta unos puños grandes, cuadrados y de tono medio, a la altura de la cadera."
+  ],
+  "Golem 3": [
+    "Una figura ancha, pesada y casi cuadrada, de frente, sobre dos piernas finas y oscuras muy separadas.",
+    "Una cabeza pequeña, cuadrada y de tono medio se apoya arriba, con una franja oscura en la frente y dos ojos brillantes debajo.",
+    "Unos hombros anchos se abren a ambos lados de la cabeza, y cada uno está rematado en su extremo exterior por una gran mancha brillante en escalones.",
+    "El pecho y la barriga son muy oscuros.",
+    "Unos brazos gruesos y oscuros cuelgan hasta unos puños grandes y cuadrados, cada uno con una tira brillante en su lado exterior."
+  ],
+  "Hound 1": [
+    "Un perro pequeño y oscuro, de costado y mirando a la derecha, con la cabeza alta.",
+    "Una sola oreja puntiaguda se levanta sobre la cabeza, y debajo hay un ojo muy oscuro.",
+    "El hocico sobresale hacia la derecha, con una mancha clara debajo.",
+    "El cuerpo es corto y horizontal, y una cola corta se levanta atrás, a la izquierda.",
+    "Se ven tres patas, de tono medio con las pezuñas oscuras: dos bajo la mitad trasera y una bajo el pecho."
+  ],
+  "Hound 2": [
+    "Un perro largo, bajo y oscuro, de costado y mirando a la derecha.",
+    "Una oreja alta y puntiaguda se levanta en la parte trasera de la cabeza, con un ojo muy oscuro delante.",
+    "Una raya clara baja en diagonal por la parte delantera de la cabeza hasta el hocico, y una mancha clara está debajo del ojo.",
+    "El cuerpo es largo y horizontal, con una cola corta que se levanta atrás, a la izquierda.",
+    "Cuatro patas finas de tono medio lo sostienen, y tres de ellas tienen las pezuñas oscuras."
+  ],
+  "Hound 3": [
+    "Un perro largo, bajo y oscuro, de costado y mirando a la derecha, con una raya de tono medio a lo largo del lomo, desde la cola hasta el cuello.",
+    "La cabeza es casi toda clara, con un ojo muy oscuro en el centro y una oreja oscura levantada detrás.",
+    "Un borde de tono medio baja por la parte trasera de la oreja hasta el cuello, con una raya clara al lado.",
+    "Una cola corta de tono medio se levanta atrás, a la izquierda.",
+    "Cuatro patas finas lo sostienen debajo del cuerpo, y tres de ellas tienen las pezuñas oscuras."
+  ],
+  "Imp 1": [
+    "Una criatura pequeña, muy oscura y con cuernos, de pie y erguida, que agarra un palo alto y oscuro a su derecha.",
+    "La cabeza cuadrada está arriba a la izquierda, con un cuerno corto que se levanta de su parte superior.",
+    "Un brazo oscuro cruza recto por debajo de la cabeza hacia el palo.",
+    "El palo sube hasta arriba, con un gancho corto que sobresale hacia la derecha cerca de su extremo superior, probablemente una horca o una lanza.",
+    "Debajo del brazo, la parte inferior del cuerpo es clara, con dos piernas cortas y oscuras y un pie ancho y oscuro a lo largo de la base, a la izquierda."
+  ],
+  "Imp 2": [
+    "Una criatura pequeña, muy oscura y con cuernos, de pie y erguida, que agarra un palo alto y oscuro a su derecha.",
+    "La cabeza cuadrada está arriba a la izquierda, con un cuerno alto y claro a lo largo de su lado izquierdo y un cuerno corto y claro arriba a la derecha.",
+    "Un brazo oscuro cruza recto por debajo de la cabeza hasta el palo, que tiene un gancho corto cerca de su extremo superior, probablemente una horca o una lanza.",
+    "Debajo del brazo, la parte inferior del cuerpo es clara, con dos piernas cortas y oscuras y un pie ancho y oscuro a lo largo de la base, a la izquierda."
+  ],
+  "Imp 3": [
+    "Una criatura pequeña, muy oscura y con cuernos, de pie y erguida, que agarra un palo alto y oscuro a su derecha.",
+    "Tres puntas claras y altas se levantan a lo largo de la parte superior.",
+    "Las dos primeras son cuernos, uno a lo largo del lado izquierdo de la cabeza cuadrada y otro arriba a su derecha, y la tercera remata el palo.",
+    "Un brazo oscuro cruza recto por debajo de la cabeza hasta el palo, que tiene un gancho corto cerca de su extremo superior, probablemente una horca o una lanza.",
+    "Debajo del brazo, la parte inferior del cuerpo es clara, con un pie ancho y oscuro a lo largo de la base, a la izquierda."
+  ],
+  "Lab Rat 1": [
+    "Un animal pequeño, largo y bajo, de tono claro, de costado y mirando a la derecha.",
+    "El lomo forma una suave joroba en el medio y baja en pendiente hacia los dos extremos.",
+    "En el extremo derecho, la cabeza tiene un ojo muy oscuro, una oreja clara levantada encima y la punta de la nariz oscura.",
+    "La punta de una cola corta y oscura sobresale en el extremo izquierdo.",
+    "Dos patas cortas y oscuras se apoyan bajo el cuerpo, una cerca del medio y otra cerca del frente."
+  ],
+  "Leech 1": [
+    "Una criatura gorda y sin patas, con el cuerpo bajo y redondeado y una boca redonda que mira a la derecha.",
+    "El cuerpo es claro arriba y de tono medio abajo.",
+    "Un borde muy oscuro se curva a lo largo de su extremo trasero, a la izquierda, y una tira oscura recorre su parte inferior.",
+    "En el extremo derecho, la boca tiene forma de cruz muy oscura, con un diente pálido en cada una de sus cuatro esquinas."
+  ],
+  "Leech 2": [
+    "Una criatura gorda y sin patas, con el cuerpo largo, bajo y redondeado y una boca redonda que mira a la derecha.",
+    "El cuerpo es claro arriba y de tono medio abajo.",
+    "Un borde muy oscuro se curva a lo largo de su extremo trasero, a la izquierda, y una tira oscura recorre su parte inferior.",
+    "En el extremo derecho, la boca tiene forma de cruz muy oscura, rodeada por ocho dientes pálidos.",
+    "Hay un diente en cada esquina de la cruz y uno en la punta de cada brazo."
+  ],
+  "Leech 3": [
+    "Una criatura grande, gorda y sin patas, con el cuerpo largo, bajo y redondeado y una boca ancha y redonda que mira a la derecha.",
+    "El cuerpo es claro arriba y de tono medio abajo.",
+    "Un borde muy oscuro se curva a lo largo de su extremo trasero, a la izquierda, y una tira oscura recorre su parte inferior.",
+    "En el extremo derecho, la boca es un disco ancho y muy oscuro.",
+    "Unos dientes pálidos rodean su borde, y otros cuatro forman un cuadrado dentro, alrededor del centro."
+  ],
+  "MeatTroll 1": [
+    "Una criatura robusta hecha de carne roja y cruda, de frente, sin cuello y sin una cara clara.",
+    "La cabeza es una cúpula redondeada que baja directa hasta unos hombros anchos e inclinados.",
+    "El frente está moteado de manchas rojo rosado y vetas rojo oscuro.",
+    "Un brazo delgado cuelga de cada hombro, separado del cuerpo y terminado en una punta más oscura.",
+    "Debajo de los hombros el cuerpo se estrecha en un tronco corto y grueso sobre dos piernas achaparradas.",
+    "Una franja roja más clara baja por el lado exterior de cada pierna."
+  ],
+  "Mercenary 1": [
+    "Un soldado pequeño, de frente, con un escudo cuadrado a la izquierda y un palo alto, muy oscuro y erguido a la derecha, probablemente una lanza.",
+    "La cabeza tiene la parte superior oscura, la cara de tono medio y la barbilla muy oscura.",
+    "El pecho es claro, con una hombrera oscura a la izquierda.",
+    "El brazo derecho se extiende para agarrar la lanza.",
+    "El escudo es de tono medio con el centro oscuro y cubre la parte inferior del cuerpo, a la izquierda.",
+    "Dos piernas oscuras terminan en pies claros."
+  ],
+  "Mercenary 2": [
+    "Un soldado pequeño, de frente, con un escudo cuadrado a la izquierda y un palo alto y muy oscuro a la derecha, probablemente una lanza.",
+    "La cabeza tiene la cara de tono medio, con un casco oscuro que cubre la parte superior y el lado derecho, y la barbilla muy oscura.",
+    "Una hombrera grande y oscura cubre el hombro izquierdo, y el pecho es claro.",
+    "El brazo derecho agarra la lanza, que se levanta con toda la altura del soldado.",
+    "El escudo tiene el centro oscuro y una esquina inferior clara, y cubre la parte inferior del cuerpo.",
+    "Dos piernas oscuras terminan en pies oscuros."
+  ],
+  "Mercenary 3": [
+    "Un soldado pequeño y ancho, de frente, con un escudo cuadrado a la izquierda y un palo alto y muy oscuro a la derecha, probablemente una lanza.",
+    "Un casco muy oscuro cubre la parte superior y el lado derecho de la cabeza, y deja una pequeña cara de tono medio a la izquierda.",
+    "Unas hombreras anchas y oscuras se abren hacia la izquierda, y el pecho es claro.",
+    "El brazo derecho agarra la lanza, que se levanta con toda la altura del soldado.",
+    "El escudo tiene el centro oscuro, con manchas claras alrededor.",
+    "Dos piernas oscuras terminan en pies muy oscuros."
+  ],
+  "Mob 1": [
+    "Una persona pequeña, de tono claro, de frente, con los dos brazos extendidos.",
+    "Desde la parte superior de la cabeza hasta el pecho, la mitad izquierda es de tono medio y la derecha, clara.",
+    "La mano izquierda sostiene en vertical un palo corto y oscuro.",
+    "La mano derecha agarra una herramienta alta y oscura, con la cabeza de una pieza de tono medio y la punta oscura inclinada hacia arriba a la izquierda.",
+    "Un cinturón pálido cruza en diagonal la parte inferior del cuerpo, y dos piernas se separan debajo."
+  ],
+  "Mob 2": [
+    "Una persona pequeña, de tono claro, de frente, con los dos brazos extendidos.",
+    "Pelo oscuro o un gorro oscuro cubre la parte superior de la cabeza.",
+    "Debajo, hasta el pecho, la mitad izquierda es de tono medio y la derecha, clara.",
+    "La mano izquierda sostiene en vertical un palo corto y oscuro.",
+    "La mano derecha agarra en vertical una horca alta y oscura, con dos púas arriba.",
+    "Un cinturón pálido cruza en diagonal la parte inferior del cuerpo, y dos piernas se separan debajo."
+  ],
+  "Mob 3": [
+    "Una persona pequeña, de tono claro, de frente, que sostiene en vertical una herramienta alta en cada mano.",
+    "Pelo oscuro o un gorro oscuro cubre la parte superior de la cabeza, y debajo la mitad izquierda es de tono medio y la derecha, clara.",
+    "La mano izquierda agarra un palo oscuro rematado por una pieza de tono medio y una punta oscura inclinada hacia arriba a la izquierda, probablemente una azada o un hacha.",
+    "La mano derecha agarra una horca alta y oscura con dos púas.",
+    "Un cinturón pálido cruza en diagonal la parte inferior del cuerpo, y dos piernas se separan debajo."
+  ],
+  "Ogre 1": [
+    "Un bruto grande y pesado, de frente, con el cuerpo ancho y muy oscuro y la cabeza pequeña y de tono medio.",
+    "La cabeza tiene dos ojos oscuros, una nariz clara entre ellos, una boca oscura debajo y una mancha oscura arriba.",
+    "Una pequeña oreja puntiaguda sobresale a cada lado.",
+    "Los hombros oscuros se abren mucho, y unos brazos cortos y gruesos salen rectos a la altura del pecho, muy oscuros por arriba y oscuros por debajo.",
+    "El cuerpo se apoya en dos piernas finas y oscuras en sus bordes exteriores."
+  ],
+  "Ogre 2": [
+    "Un bruto grande y alto, de frente, con el cuerpo ancho y muy oscuro y la cabeza pequeña y de tono medio.",
+    "La cabeza tiene dos ojos oscuros, una nariz larga y clara entre ellos, una boca oscura debajo y una mancha oscura arriba.",
+    "Una pequeña oreja puntiaguda sobresale a cada lado.",
+    "Los hombros oscuros se abren mucho, y unos brazos gruesos salen hacia los lados.",
+    "Cada brazo es muy oscuro arriba y oscuro debajo, con un puño de tono medio colgando en su extremo.",
+    "El cuerpo se apoya en dos piernas finas y oscuras en sus bordes exteriores."
+  ],
+  "Ogre 3": [
+    "Un bruto grande y ancho, de frente, con el cuerpo amplio y muy oscuro y la cabeza de tono medio.",
+    "La cabeza tiene dos ojos oscuros, una nariz ancha y clara entre ellos, una boca oscura debajo y una mandíbula ancha.",
+    "Una pequeña oreja puntiaguda sobresale a cada lado.",
+    "Los hombros oscuros se abren mucho, y cada uno termina en una punta más clara.",
+    "Unos brazos gruesos salen hacia los lados, muy oscuros arriba y oscuros debajo, cada uno con un gran puño de tono medio.",
+    "El cuerpo se apoya en dos piernas finas y oscuras en sus bordes exteriores."
+  ],
+  "Orbiter 1": [
+    "Una figura diminuta y erguida, con las dos manos levantadas y una barra corta flotando a cada lado.",
+    "Su cabeza es un pequeño cuadrado claro con una raya oscura que baja por el medio.",
+    "Debajo de la cabeza, una mano muy oscura apunta hacia arriba a cada lado, con un hueco entre ellas.",
+    "El cuerpo bajo las manos es muy oscuro, con un extremo claro a cada lado y un borde inferior claro.",
+    "Dos pies cuadrados y oscuros se separan debajo, sin unirse al cuerpo.",
+    "Las dos barras oscuras y estrechas flotan a la altura de la parte inferior del cuerpo, sin tocarlo."
+  ],
+  "Orbiter 2": [
+    "Una figura diminuta y erguida, con las dos manos levantadas y una barra oscura flotando a cada lado.",
+    "Su cabeza es un pequeño cuadrado claro con una raya muy oscura que baja por el medio.",
+    "Debajo de la cabeza, una mano muy oscura apunta hacia arriba a cada lado, con un hueco entre ellas.",
+    "El cuerpo bajo las manos es muy oscuro, con un extremo oscuro a cada lado y un borde inferior oscuro.",
+    "Dos pies cuadrados y oscuros se separan debajo.",
+    "La barra de la izquierda es corta, y la de la derecha llega a la altura de la parte superior del cuerpo."
+  ],
+  "Orbiter 3": [
+    "Una figura diminuta y erguida, en tonos oscuros, con las dos manos levantadas y una barra flotando a cada lado.",
+    "Su cabeza es un cuadrado muy oscuro con una pequeña muesca de tono medio en el centro de la parte superior.",
+    "Debajo de la cabeza, una mano muy oscura apunta hacia arriba a cada lado, con un hueco entre ellas.",
+    "El cuerpo bajo las manos es muy oscuro, con los extremos oscuros y un borde inferior oscuro.",
+    "Dos pies cuadrados se separan debajo, oscuros por arriba y muy oscuros por debajo.",
+    "La barra de la izquierda es corta, y la de la derecha, más alta, tiene la parte superior muy oscura."
+  ],
+  "Paladin 1": [
+    "Un caballero pequeño con armadura, mirando a la derecha, detrás de un escudo alto.",
+    "Su cabeza es lisa y clara, sin rostro.",
+    "Una hombrera oscura cubre el hombro izquierdo y baja en escalón hacia atrás.",
+    "El cuerpo es claro, con un borde de tono medio a la izquierda.",
+    "El escudo cubre el lado derecho, con un borde de tono medio, la cara clara y un escalón arriba a la izquierda.",
+    "Una espada larga y oscura, sostenida en horizontal, cruza la parte inferior del cuerpo desde el borde izquierdo hasta el escudo.",
+    "Debajo hay un pie pequeño y otro más ancho."
+  ],
+  "Paladin 2": [
+    "Un caballero pequeño con armadura, mirando a la derecha, detrás de un escudo alto.",
+    "La cabeza es un casco oscuro con una abertura clara abajo, en la parte delantera.",
+    "Una raya oscura baja desde el casco por el lado izquierdo hasta la cintura.",
+    "El cuerpo es claro, con el lado izquierdo de tono medio.",
+    "El escudo cubre el lado derecho, con un borde de tono medio, la cara clara y un escalón arriba a la izquierda.",
+    "Una espada larga y oscura, sostenida en horizontal, cruza la parte inferior del cuerpo hasta el escudo.",
+    "Debajo hay un pie pequeño y otro más ancho."
+  ],
+  "Paladin 3": [
+    "Un caballero pequeño con armadura, mirando a la derecha, detrás de un escudo alto.",
+    "La cabeza es un casco alto y oscuro con una ranura cuadrada muy oscura cerca de la parte delantera.",
+    "Una raya oscura baja por el lado izquierdo del cuerpo.",
+    "El cuerpo es claro, con el lado izquierdo de tono medio.",
+    "El escudo cubre el lado derecho, con un borde de tono medio, la cara clara y un escalón arriba a la izquierda.",
+    "Una espada larga y oscura, sostenida en horizontal, cruza la parte inferior del cuerpo y sobresale por la parte de atrás.",
+    "Debajo hay un pie pequeño y otro más ancho."
+  ],
+  "Raptor 1": [
+    "Un pequeño reptil de dos patas que corre hacia la derecha, con el cuerpo inclinado hacia arriba desde la cola hasta la cabeza.",
+    "La cabeza, arriba a la derecha, es larga y baja, con un ojo oscuro cerca de la parte delantera.",
+    "Una raya oscura recorre la parte superior del cuello y la parte alta de la espalda.",
+    "El cuerpo es de tono medio, con un pequeño brazo claro que se extiende hacia delante bajo el cuello.",
+    "Una cola larga se estrecha hacia abajo a la izquierda, con la punta pálida.",
+    "Dos patas finas y oscuras salen por debajo, una doblada hacia atrás y otra dando un paso adelante."
+  ],
+  "Raptor 2": [
+    "Un pequeño reptil de dos patas que corre hacia la derecha, con el cuerpo inclinado hacia arriba desde la cola hasta la cabeza.",
+    "Una cresta oscura de dos bloques corona la cabeza, que tiene un ojo oscuro cerca de la parte delantera.",
+    "Una raya oscura y ancha recorre la parte superior del cuello y la espalda.",
+    "El cuerpo de tono medio tiene un pequeño brazo claro bajo el cuello y una mancha oscura en el pecho.",
+    "Una cola larga se estrecha hacia abajo a la izquierda, con la punta pálida.",
+    "Dos patas largas, finas y oscuras se extienden hacia atrás y dan un paso adelante."
+  ],
+  "Raptor 3": [
+    "Un pequeño reptil de dos patas que corre hacia la derecha, con el cuerpo inclinado hacia arriba desde la cola hasta la cabeza.",
+    "Una cresta oscura de dos bloques corona la cabeza.",
+    "El hocico tiene la punta oscura y un ojo oscuro, y la mandíbula inferior oscura sostiene un bloque pálido.",
+    "Unas rayas oscuras cruzan en diagonal el cuello y la espalda.",
+    "Un brazo claro se extiende hacia delante bajo el cuello.",
+    "Una cola larga se estrecha hacia abajo a la izquierda, con la punta pálida.",
+    "Dos patas gruesas, claras por delante y oscuras por detrás, se extienden hacia atrás y dan un paso adelante."
+  ],
+  "Replicator 1": [
+    "Una figura pequeña y cuadrada, de pie y erguida, con los brazos extendidos hacia los lados.",
+    "Su cabeza cuadrada es a cuadros, con las esquinas claras, un cuadrado oscuro en el centro de cada lado y el centro claro.",
+    "El cuerpo tiene rayas verticales oscuras y muy oscuras, y las dos rayas exteriores siguen hacia abajo como piernas.",
+    "Un brazo corto y muy oscuro sobresale a la izquierda.",
+    "A la derecha, un brazo muy oscuro se extiende hasta una mano oscura en su extremo.",
+    "Las dos piernas oscuras se separan."
+  ],
+  "Replicator 2": [
+    "Una figura pequeña y cuadrada, de pie y erguida, con los brazos extendidos hacia los lados.",
+    "Su cabeza cuadrada es a cuadros, con las esquinas claras, un cuadrado oscuro en el centro de cada lado y el centro claro.",
+    "El cuerpo ancho tiene rayas verticales oscuras y muy oscuras, y las dos rayas exteriores siguen hacia abajo como piernas.",
+    "Un brazo muy oscuro, de dos cuadrados de alto, sobresale a la izquierda.",
+    "A la derecha, un brazo corto y oscuro apunta hacia fuera, con una mano oscura colgando debajo de donde se une al cuerpo."
+  ],
+  "Replicator 3": [
+    "Una figura pequeña y cuadrada, de pie y erguida.",
+    "Su cabeza cuadrada tiene las esquinas claras y el centro claro, cruzada por un signo más oscuro.",
+    "Los brazos del signo más sobresalen de la cabeza, un cuadrado hacia arriba y un cuadrado hacia fuera a cada lado.",
+    "El cuerpo ancho y alto tiene rayas verticales oscuras y muy oscuras, y las dos rayas exteriores siguen hacia abajo como piernas.",
+    "A la derecha, un brazo corto y oscuro apunta hacia fuera, con una mano oscura colgando debajo de donde se une al cuerpo."
+  ],
+  "Scapegoat 1": [
+    "Un animal pequeño de cuatro patas, con el cuerpo largo y bajo, que camina hacia la derecha.",
+    "La cabeza se levanta sobre un cuello corto en el extremo derecho, con un ojo oscuro y una mancha pálida en la parte delantera inferior de la cara.",
+    "Un cuerno plano va recto hacia atrás desde la parte superior de la cabeza.",
+    "El lomo es de tono medio y la barriga, pálida.",
+    "La pata trasera se abre en ángulo hacia atrás y una pata del medio baja recta, las dos con pezuñas oscuras, y las otras dos son muñones oscuros."
+  ],
+  "Scapegoat 2": [
+    "Un animal pequeño de cuatro patas, con el cuerpo largo y bajo, que camina hacia la derecha.",
+    "La cabeza se levanta sobre un cuello corto en el extremo derecho, con un ojo oscuro y una mancha pálida en su parte delantera inferior.",
+    "Un cuerno va hacia atrás desde la cabeza y termina en una pequeña punta curvada hacia arriba.",
+    "El lomo forma una joroba baja, de tono medio con manchas más claras, y la barriga es pálida.",
+    "La pata trasera se abre en ángulo hacia atrás y una pata del medio baja recta, las dos con pezuñas oscuras, y las otras dos son muñones oscuros."
+  ],
+  "Scapegoat 3": [
+    "Un animal pequeño de cuatro patas, con el cuerpo largo y plano, que camina hacia la derecha.",
+    "La cabeza, en el extremo derecho, tiene un ojo oscuro y una mancha pálida debajo.",
+    "Un cuerno largo y claro va hacia atrás desde la cabeza y se curva hacia arriba en la punta.",
+    "Un pequeño bloque pálido está justo delante y debajo de la barbilla.",
+    "El lomo es de tono medio con manchas más claras, y la barriga es pálida.",
+    "La pata trasera se abre en ángulo hacia atrás y una pata del medio baja recta, las dos con pezuñas oscuras, y las otras dos son muñones oscuros."
+  ],
+  "Shaman 1": [
+    "Una pequeña figura con túnica y una capucha alta y en punta, con un brazo levantado hacia la derecha.",
+    "La capucha es pálida, con una abertura oscura y estrecha en la parte delantera y una mancha de tono medio en el pecho, debajo.",
+    "La túnica es clara a la derecha y pálida a la izquierda, donde se abre en escalones hasta un bajo ancho.",
+    "Una franja oscura cruza la parte inferior de la túnica.",
+    "Un brazo oscuro sale del lado derecho y se dobla hacia arriba."
+  ],
+  "Shaman 2": [
+    "Una pequeña figura con túnica y una capucha alta y en punta, con un brazo levantado hacia la derecha.",
+    "Dos pequeños cuadrados oscuros flotan arriba, uno a cada lado de la punta de la capucha.",
+    "La capucha es pálida, con una abertura oscura y estrecha en la parte delantera y una mancha de tono medio en el pecho.",
+    "La túnica es clara a la derecha y pálida a la izquierda, donde se abre en escalones hasta un bajo largo.",
+    "Una franja oscura cruza la parte inferior de la túnica.",
+    "Un brazo oscuro sale del lado derecho y se dobla hacia arriba."
+  ],
+  "Shaman 3": [
+    "Una pequeña figura con túnica y una capucha alta y en punta, con un brazo levantado hacia la derecha.",
+    "Una pequeña pieza oscura con forma de L está a cada lado de la punta de la capucha, sin tocarla, con el pie vuelto hacia fuera.",
+    "La capucha es pálida, con una abertura oscura y estrecha en la parte delantera y una mancha de tono medio en el pecho.",
+    "La túnica es clara a la derecha y pálida a la izquierda, donde se extiende en escalones hasta un bajo largo.",
+    "Un cinturón oscuro cruza la parte inferior de la túnica.",
+    "Un brazo oscuro sale del lado derecho y se dobla hacia arriba."
+  ],
+  "Skeleton 1": [
+    "Lo que parece un esqueleto diminuto, de frente, hecho de huesos separados, claros y pálidos, con huecos entre ellos.",
+    "El cráneo es una barra ancha y clara arriba, con un cuadrado pálido bajo su centro, probablemente la mandíbula.",
+    "Debajo, dos cuadrados claros están uno al lado del otro como hombros, con un solo cuadrado bajo el hueco para la columna.",
+    "Una barra ancha y pálida cruza el medio, probablemente la cadera.",
+    "Debajo, un cuadrado claro cuelga en el centro, con una mano clara a cada lado.",
+    "Dos pies pálidos se separan en la parte inferior."
+  ],
+  "Slime 1": [
+    "Un cieno bajo y liso, con la parte superior redondeada y la inferior plana, más ancho que alto.",
+    "No tiene cara ni extremidades.",
+    "El cuerpo es de un solo tono medio y sube en escalones desde un centro ancho hasta una parte superior estrecha.",
+    "Un borde claro baja por su lado superior derecho.",
+    "Las esquinas inferiores están recortadas, así que la base es algo más estrecha que el centro."
+  ],
+  "SmallSlime 1": [
+    "Un cieno pequeño y liso, con la parte superior abovedada y la inferior plana, más ancho que alto.",
+    "No tiene cara ni extremidades.",
+    "El cuerpo es de un solo tono medio y se estrecha en escalones hasta una parte superior corta y estrecha.",
+    "Un borde claro baja por su lado superior derecho.",
+    "Las esquinas inferiores están recortadas, así que la base es algo más estrecha que el centro."
+  ],
+  "Soldier 1": [
+    "Un soldado diminuto, de pie y erguido, con un arma larga a su lado derecho, probablemente una lanza.",
+    "Su cabeza es lisa y de tono medio, sin rostro, sobre un cuerpo más ancho.",
+    "Dos piernas oscuras se apoyan en pies pálidos.",
+    "La lanza no toca al soldado.",
+    "Está vertical en su extremo inferior y luego se inclina hacia arriba y a la derecha, con la punta a la altura de la parte superior de la cabeza."
+  ],
+  "Soldier 2": [
+    "Un soldado diminuto, de pie y erguido, mirando a la derecha, con un arma larga a su lado derecho, probablemente una lanza.",
+    "Una cresta pálida cruza la parte superior de la cabeza, hacia atrás.",
+    "La cabeza es de tono medio, con una mancha oscura en la parte delantera inferior.",
+    "Una raya clara cruza la parte superior del cuerpo, probablemente un brazo.",
+    "Dos piernas oscuras se apoyan en pies pálidos.",
+    "La lanza está vertical en su extremo inferior y luego se inclina hacia arriba y a la derecha, con la punta a la altura de la cabeza."
+  ],
+  "Soldier 3": [
+    "Un soldado diminuto, de pie y erguido, mirando a la derecha, con un arma larga a su lado derecho, probablemente una lanza.",
+    "Un penacho pálido se levanta de la parte superior de la cabeza y va hacia atrás, arriba a la izquierda, en zigzag.",
+    "La cabeza es de tono medio, con una mancha oscura en la parte delantera inferior.",
+    "Una raya clara cruza la parte superior del cuerpo, probablemente un brazo.",
+    "Dos piernas oscuras se apoyan en pies pálidos.",
+    "La lanza está vertical en su extremo inferior y luego se inclina hacia arriba y a la derecha, con un borde pálido a lo largo de la parte inclinada."
+  ],
+  "Thief 1": [
+    "Una pequeña figura agachada, con las piernas abiertas, con lo que parecen dos dagas pálidas, una en cada mano.",
+    "Su cabeza es lisa y clara, arriba a la derecha, sin rostro.",
+    "Un cuerpo oscuro se encorva detrás y debajo de la cabeza.",
+    "El brazo izquierdo se extiende hacia la izquierda, y su daga apunta recta hacia arriba, justo encima y más allá de la mano.",
+    "El brazo derecho se estira en horizontal, y su daga cuelga recta hacia abajo desde la mano.",
+    "Dos piernas finas se separan debajo, con pies pálidos."
+  ],
+  "Thief 2": [
+    "Una pequeña figura agachada, con las piernas abiertas, con lo que parecen dos dagas pálidas, una en cada mano.",
+    "La cabeza está arriba a la derecha, clara en la parte superior, con una máscara oscura que cubre la parte delantera inferior.",
+    "Un cuerpo oscuro se encorva detrás y debajo de la cabeza.",
+    "El brazo izquierdo se extiende hacia la izquierda, y su daga apunta recta hacia arriba, justo encima y más allá de la mano.",
+    "El brazo derecho se estira en horizontal, y su daga cuelga recta hacia abajo desde la mano.",
+    "Dos piernas finas y oscuras se separan debajo, con pies pálidos."
+  ],
+  "Thief 3": [
+    "Una pequeña figura erguida con las piernas abiertas, con lo que parecen dos dagas pálidas, una en cada mano.",
+    "La cabeza tiene un gorro oscuro arriba, una cara clara debajo y una máscara oscura que cruza la parte inferior de la cara.",
+    "Una correa pálida cruza en diagonal el pecho oscuro.",
+    "El brazo izquierdo se extiende, y su daga apunta recta hacia arriba, justo encima y más allá de la mano.",
+    "El brazo derecho se estira en horizontal, y su daga cuelga recta hacia abajo desde la mano.",
+    "Dos piernas largas y oscuras se separan debajo."
+  ],
+  "Trapper 1": [
+    "Una pequeña figura de pie, vista de frente, con las manos extendidas abajo y las piernas muy separadas.",
+    "Un sombrero oscuro y puntiagudo cubre la cabeza, con la punta levantada a la izquierda.",
+    "Debajo del sombrero hay una cara clara, algo más sombreada en su mitad derecha.",
+    "Una banda ancha y oscura cruza los hombros.",
+    "Debajo, el cuerpo claro tiene una mano clara a cada lado, con un hueco entre ellas.",
+    "Dos piernas de tono medio se separan y llegan hasta abajo."
+  ],
+  "Trapper 2": [
+    "Una pequeña figura de pie, vista de frente, con las manos extendidas abajo y las piernas muy separadas.",
+    "Un sombrero oscuro y puntiagudo cubre la cabeza, con la punta levantada a la izquierda.",
+    "El sombrero baja sobre la mitad izquierda de la cara, y solo se ve la mitad derecha, de tono medio.",
+    "Una banda ancha y oscura cruza los hombros.",
+    "Debajo, el cuerpo claro tiene una mano oscura a cada lado, con un hueco entre ellas.",
+    "Dos piernas de tono medio terminan en botas oscuras."
+  ],
+  "Trapper 3": [
+    "Una pequeña figura de pie, en tonos muy oscuros, vista de frente, con las manos extendidas abajo y las piernas muy separadas.",
+    "Un sombrero muy oscuro y puntiagudo cubre la cabeza, con la punta levantada a la izquierda.",
+    "Debajo del sombrero, la cara es oscura en la mitad izquierda y de tono medio en la derecha.",
+    "Una banda ancha y muy oscura cruza los hombros.",
+    "Debajo, el cuerpo oscuro tiene una mano oscura a cada lado, con un hueco entre ellas.",
+    "Dos piernas de tono medio terminan en botas oscuras."
+  ],
+  "Walls 1": [
+    "Un objeto erguido de color granate muy oscuro, con forma de huevo y la parte superior en punta.",
+    "Cerca de la parte superior hay una mancha redondeada de gris cálido con los bordes de gris más oscuro.",
+    "Desde la parte inferior de esa mancha, una tira fina de gris oscuro baja casi hasta el borde inferior.",
+    "Una mancha más ancha de gris oscuro se extiende junto a la tira, a su izquierda, con dos pequeñas manchas de gris más claro a lo largo de su lado izquierdo.",
+    "La mitad derecha del objeto es de un granate oscuro liso."
+  ],
+  "Walls 2": [
+    "Un objeto erguido de color granate muy oscuro, alto, con los lados rectos y la parte superior e inferior redondeadas.",
+    "Cerca de la parte superior hay una cruz de gris cálido, con los brazos bordeados de gris más oscuro.",
+    "Por la mitad izquierda baja una columna de tres escalones de gris oscuro, uno debajo de otro.",
+    "Cada escalón baja desde su parte superior izquierda hasta su parte inferior derecha.",
+    "La mitad derecha del objeto es de un granate oscuro liso."
+  ],
+  "Walls 3": [
+    "Un objeto erguido de color granate muy oscuro, alto y estrecho, con los lados rectos y la parte superior e inferior redondeadas.",
+    "Arriba hay una mancha ancha de gris cálido, con las esquinas superiores de gris oscuro y las inferiores de gris rosado pálido.",
+    "Dos cuadrados de gris rosado pálido cuelgan de su borde inferior.",
+    "Por la mitad izquierda baja una columna de tres pares de cuadrados escalonados, uno de gris rosado pálido y otro de gris oscuro, que bajan hacia la derecha.",
+    "La mitad derecha del objeto es de un granate oscuro liso."
+  ],
+  "Warlock 1": [
+    "Una pequeña figura de pie, vista de frente, que sostiene un bastón alto de tono medio a la derecha.",
+    "Un pequeño gorro de tono medio cubre la cabeza, con una banda oscura debajo.",
+    "La cara tiene una mancha oscura en el lado izquierdo y la barbilla oscura.",
+    "Un brazo del cuerpo de tono medio baja a la izquierda.",
+    "El otro se estira recto hasta el bastón, que va desde la altura de la cabeza casi hasta el suelo.",
+    "Las piernas oscuras se separan dentro de un bajo claro que se ensancha abajo."
+  ],
+  "Warlock 2": [
+    "Una pequeña figura de pie, vista de frente, que sostiene un bastón alto de tono medio a la derecha.",
+    "El sombrero tiene una parte superior ancha y plana sobre una copa más estrecha.",
+    "Debajo, la cara es oscura.",
+    "Un brazo del cuerpo de tono medio baja a la izquierda, y un pequeño cuadrado brillante resplandece en su mano.",
+    "El otro se estira recto hasta el bastón, que tiene la punta brillante y llega casi hasta el suelo.",
+    "Las piernas oscuras se separan dentro de un bajo claro que se ensancha abajo."
+  ],
+  "Warlock 3": [
+    "Una pequeña figura de pie, vista de frente, que sostiene un bastón alto a la derecha.",
+    "Un arco pálido y brillante se curva sobre la cabeza de tono medio, con sus dos lados bajando a ambos costados.",
+    "La cara y la barbilla, debajo, son oscuras.",
+    "Un brazo del cuerpo baja a la izquierda y sostiene una pequeña chispa brillante, hecha de tres cuadrados pálidos en zigzag.",
+    "El otro se estira recto hasta el bastón, que es brillante en su extremo superior y de tono medio debajo.",
+    "Las piernas oscuras se separan dentro de un bajo claro en la parte inferior."
+  ],
+  "Warlord 1": [
+    "Un jinete sobre un animal de cuatro patas al galope, mirando a la derecha.",
+    "El jinete, hacia atrás, tiene un gorro plano y muy oscuro sobre una cabeza de tono medio.",
+    "Un brazo se levanta hacia arriba a la izquierda, y una pierna oscura cuelga hacia abajo.",
+    "El cuerpo del animal, de tono medio, es largo y horizontal.",
+    "Su cabeza se levanta arriba a la derecha, con bordes oscuros delante y detrás y una oreja clara encima.",
+    "Una cola pálida baja en ángulo hacia abajo a la izquierda.",
+    "Cuatro patas oscuras se abren debajo."
+  ],
+  "Warlord 2": [
+    "Un jinete sobre un animal de cuatro patas al galope, mirando a la derecha.",
+    "El jinete, hacia atrás, tiene un gorro puntiagudo muy oscuro sobre una cabeza de tono medio.",
+    "Una raya muy oscura baja desde la cara y cruza el pecho.",
+    "Un brazo se levanta hacia arriba a la izquierda, y una pierna oscura cuelga hacia abajo.",
+    "El cuerpo del animal es largo y horizontal.",
+    "Su cabeza, arriba a la derecha, es oscura, con una oreja clara y un hocico de tono medio.",
+    "Una cola pálida baja en ángulo hacia abajo a la izquierda.",
+    "Cuatro patas oscuras se abren debajo."
+  ],
+  "Warlord 3": [
+    "Un jinete sobre un animal de cuatro patas al galope, mirando a la derecha.",
+    "El jinete, hacia atrás, lleva un gorro puntiagudo muy oscuro que cubre el lado izquierdo de la cabeza y deja la cara clara.",
+    "Un brazo muy oscuro se levanta hacia arriba a la izquierda, y una pierna oscura cuelga hacia abajo.",
+    "El cuerpo del animal es largo y horizontal.",
+    "Su cabeza, arriba a la derecha, es oscura, con una oreja clara y un hocico de tono medio.",
+    "Una cola pálida baja en ángulo hacia abajo a la izquierda.",
+    "Cuatro patas oscuras se abren debajo."
+  ],
+  "Warlord 4": [
+    "Un jinete sobre un animal de cuatro patas al galope, mirando a la derecha.",
+    "El jinete, hacia atrás, lleva un casco muy oscuro con una cresta corta, cuyos lados enmarcan una pequeña cara clara.",
+    "Un brazo muy oscuro se dobla con el antebrazo levantado recto hacia arriba, y una pierna oscura cuelga hacia abajo.",
+    "El cuerpo del animal es largo y horizontal.",
+    "Su cabeza, arriba a la derecha, es oscura, con un borde de tono claro a lo largo de la parte superior y delantera.",
+    "Una cola pálida baja en ángulo hacia abajo a la izquierda.",
+    "Cuatro patas oscuras se abren debajo."
+  ],
+  "Warper 1": [
+    "Una figura delgada de pie, vista de frente, con un sombrero oscuro, hombros anchos y oscuros y un cuerpo largo.",
+    "El sombrero tiene una copa corta y cuadrada y un ala ancha.",
+    "Debajo hay una cara clara, con una banda oscura en la barbilla.",
+    "Unos hombros anchos y oscuros se abren a ambos lados de un pecho de tono medio.",
+    "Un brazo corto y oscuro cuelga bajo cada hombro, y una pequeña mano oscura está más afuera, en cada borde.",
+    "Una columna lisa de tono medio va desde el pecho hasta abajo, sin piernas separadas."
+  ],
+  "Warper 2": [
+    "Una figura delgada de pie, vista de frente, con un sombrero oscuro y alto, hombros anchos y oscuros y un cuerpo largo.",
+    "El sombrero tiene una copa alta y cuadrada y un ala ancha.",
+    "Debajo hay una cara clara, con una banda oscura en la barbilla.",
+    "Unos hombros anchos y oscuros se abren a ambos lados de un pecho de tono medio.",
+    "Un brazo corto y oscuro cuelga bajo cada hombro, y una mano larga y oscura cuelga más afuera, en cada borde.",
+    "Una columna lisa de tono medio va desde el pecho hasta abajo, sin piernas separadas."
+  ],
+  "Warper 3": [
+    "Una figura delgada de pie, vista de frente, con un sombrero oscuro muy alto, hombros anchos y oscuros y un cuerpo largo.",
+    "El sombrero tiene una copa cuadrada muy alta y un ala ancha.",
+    "Debajo hay una cara clara, con una banda oscura en la barbilla.",
+    "Los hombros se abren alrededor de un pecho pequeño de tono medio, y una banda oscura cruza la cintura.",
+    "Un brazo corto y oscuro cuelga bajo cada hombro, y una mano larga y oscura cuelga más afuera, en cada borde.",
+    "Una columna lisa de tono medio va desde la cintura hasta abajo."
+  ],
+  "WarperMinnion 1": [
+    "Una criatura oscura, baja y ancha, vista de frente, con brazos finos y dos piernas cortas.",
+    "Su cuerpo sube en escalones por ambos lados hasta una parte superior plana.",
+    "En el centro del cuerpo hay un pequeño cuadrado a cuadros de tonos claros y medios.",
+    "Unos brazos finos bajan en ángulo desde los lados del cuerpo hasta una pequeña mano oscura en cada borde exterior.",
+    "Una tira oscura corre bajo el cuadrado a cuadros, y dos piernas cortas y oscuras se separan debajo."
+  ],
+  "WarperMinnion 2": [
+    "Una pequeña criatura oscura, con el cuerpo alto y cuadrado y las piernas cortas, vista de frente.",
+    "Una tira oscura y estrecha cruza la parte superior del cuerpo.",
+    "El frente del cuerpo es un gran cuadrado claro y liso, con los lados oscuros.",
+    "Un brazo muy oscuro sobresale de cada lado cerca de la parte inferior del cuerpo, con una pequeña mano oscura debajo y más allá.",
+    "Una tira oscura corre bajo el cuadrado claro, y dos piernas oscuras se separan debajo."
+  ],
+  "WarperMinnion 3": [
+    "Una criatura baja y ancha, vista de frente, con brazos y dos piernas cortas.",
+    "Su cuerpo oscuro sube en escalones por ambos lados hasta una parte superior plana y estrecha.",
+    "El centro del cuerpo es claro, cruzado por una línea muy oscura y quebrada que baja desde arriba y luego gira hacia la derecha.",
+    "Unos brazos oscuros bajan en pendiente a cada lado hasta una pequeña mano oscura en cada borde exterior.",
+    "Debajo del cuerpo, dos piernas cortas y oscuras se separan."
+  ],
+  "Wizard 1": [
+    "Una pequeña figura con túnica bajo un sombrero grande y torcido, con un bastón corto a la derecha.",
+    "El sombrero de tono medio se dobla, con la punta hacia arriba a la izquierda y una segunda punta corta a su derecha.",
+    "El ala se extiende hacia la izquierda.",
+    "Bajo el ala hay una cara oscura, con una barba de tono medio debajo.",
+    "La túnica oscura tiene los brazos oscuros colgando a ambos lados y un bajo pálido partido por pliegues oscuros.",
+    "Sobre la mano derecha se levanta una vara corta con la punta brillante."
+  ],
+  "Wizard 2": [
+    "Una pequeña figura con túnica bajo un sombrero grande y torcido, con un bastón largo a la derecha.",
+    "El sombrero de tono medio se dobla, con la punta hacia arriba a la izquierda y una segunda punta corta a su derecha.",
+    "Bajo el ala hay una cara oscura y ancha, con una barba de tono medio debajo.",
+    "La túnica oscura tiene los hombros más claros, los brazos oscuros colgando a ambos lados y un bajo pálido partido por pliegues oscuros.",
+    "Junto a la mano derecha hay un bastón largo con la punta brillante, que llega hasta el suelo."
+  ],
+  "Wizard 3": [
+    "Una pequeña figura con túnica bajo un sombrero alto y torcido, con un bastón largo a la derecha.",
+    "El sombrero de tono medio se dobla en escalones, con la punta llegando a la esquina superior izquierda y una segunda punta a su derecha.",
+    "Bajo el ala hay una cara oscura y ancha, con una barba de tono medio debajo.",
+    "La túnica oscura tiene los hombros pálidos, los brazos oscuros a ambos lados y un bajo pálido partido por pliegues oscuros.",
+    "Un bastón largo está junto a la mano derecha, rematado por una estrella pálida de cuatro puntas con el centro brillante."
+  ]
+}
