@@ -39,6 +39,9 @@ namespace NineKingsAccess
                 // generation's patches if an old Dispose ever ran late.
                 _harmony = new Harmony("NineKingsAccess.gen" + Modularity.ModuleLoader.Generation);
                 _harmony.PatchAll(Assembly.GetExecutingAssembly());
+#if IL2CPP
+                GameScreens.Gameplay.TroopDamageDetour.Install(); // a native detour, not a patch; see there
+#endif
                 RegisterInput();
                 // Settings tree (the mod menu's tabs are its top-level categories). Built before load so
                 // saved config overrides the defaults.
@@ -71,6 +74,9 @@ namespace NineKingsAccess
             try { FocusMode.Set(false); } catch (Exception e) { Log?.Error("[dispose] focus: " + e); }
             try { Speech.SpeechManager.Shutdown(); } catch (Exception e) { Log?.Error("[dispose] speech: " + e); }
             try { _harmony?.UnpatchSelf(); } catch (Exception e) { Log?.Error("[dispose] harmony: " + e); }
+#if IL2CPP
+            try { GameScreens.Gameplay.TroopDamageDetour.Uninstall(); } catch (Exception e) { Log?.Error("[dispose] damage detour: " + e); }
+#endif
             _harmony = null;
 #if DEBUG
             try { Dev.DevModuleRoutes.Unregister(); } catch (Exception e) { Log?.Error("[dispose] dev routes: " + e); }
