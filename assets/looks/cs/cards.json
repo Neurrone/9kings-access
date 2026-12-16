@@ -1,0 +1,1070 @@
+{
+ "Accumulator": [
+  "Tmavě modrá bedna se zeleným vrchem, ovinutá světlým žlutozeleným bleskem, na tmavě červeném pozadí.",
+  "Bedna je krychle viděná od rohu a nakloněná, její pravá strana je osvětlená oranžově.",
+  "Horní stěna je zelená, přes ni vedou tmavší zelené čáry.",
+  "Blesky světlé žlutozelené barvy, lemované zelenou a tmavě modrou, vedou přes přední stranu bedny a rozvětvují se od ní.",
+  "Tenké rozdvojené blesky sahají vlevo nahoru, vpravo nahoru, doprava a vlevo dolů.",
+  "Podél spodku vede široký pás tmavě modré a zelené, který stoupá doprava."
+ ],
+ "Adrenaline": [
+  "Tmavě fialová hlava s rameny, viděná zepředu, před růžovými plameny.",
+  "Vlasy trčí v hrotech podél temene hlavy.",
+  "V tmavém obličeji jsou dvě úzké světlé oči, pod každým krátká fialová značka, a níž malá fialová ústa.",
+  "Ramena pokrývají jasně purpurové tvary.",
+  "Hlavu obklopuje bílá záře a po obou stranách scény stoupají růžové a fialové plameny."
+ ],
+ "Amplifier": [
+  "Kulatá purpurová miska na tmavém sloupku, nakloněná vzhůru doprava nahoru.",
+  "Sloupek vyrůstá z pruhu tmavě fialové země podél spodního okraje.",
+  "Miska má uprostřed malý světlý hrot a přes pravou horní část bílý odlesk.",
+  "Kolem ní se v obloucích rozbíhají široké bílé kruhy, jeden uvnitř druhého, na růžovém pozadí."
+ ],
+ "Archer": [
+  "Malá postava v tmavě zeleném napíná obrovský zakřivený zelený luk pod zataženou oblohou.",
+  "Postava stojí vlevo, má špičatou zelenou kápi a tmavý obličej.",
+  "Bílý šíp vede od jejího ramene šikmo dolů doprava, do středu luku.",
+  "Luk stojí vpravo a nahoře se stáčí v hák, vedle něj je bílý záblesk.",
+  "Šedé mraky pokrývají světle modrou oblohu a dole je tráva."
+ ],
+ "Balance": [
+  "Zlaté rovnoramenné váhy na tmavě červeném pozadí.",
+  "Ze stupňovitého podstavce dole uprostřed vyrůstá tlustý zlatý sloup.",
+  "Na něm spočívá dlouhé příčné břevno s bílými odlesky, jeho konce jsou zahnuté nahoru.",
+  "Z každého konce visí trojúhelník ze zlatých tyčí k široké mělké zlaté misce, jedna vlevo a jedna vpravo.",
+  "Za nimi vedou po obou stranách nahoru tmavě modré pruhy, podél levého a pravého horního okraje se zelenou."
+ ],
+ "Ballista": [
+  "Velký krémový hrot střely se šedými brky letí šikmo dolů doleva přes tmavě hnědočerné pozadí.",
+  "Špičatý hrot je vlevo dole, míří dolů doleva a za ním se rozbíhají šedá brka.",
+  "Šedý dřík střely vede od hrotu šikmo nahoru doprava.",
+  "Nad dříkem se z horního středu stáčí dolů tenká krémová čára, nejspíš lano, a ve velkém oblouku se rozbíhá doprava přes dřík.",
+  "Tmavě šedé zakřivené pruhy vedou podél levého okraje a spodku."
+ ],
+ "Bastion": [
+  "Průčelí vysoké růžovofialové budovy, viděné přímo zepředu, před světlými a růžovými paprsky.",
+  "Přes vrch vede plochý pás se třemi světle růžovými panely.",
+  "Pod ním je bílý ciferník se dvěma fialovými ručičkami, mezi dvěma menšími bílými ozubenými tvary.",
+  "Dole uprostřed vyplňuje prostor vysoký tmavý obloukovitý vchod, po každé straně se štíhlým světlým pilířem.",
+  "Po každé straně stojí užší tmavé obloukovité okno.",
+  "Podél spodku leží tmavě fialová země."
+ ],
+ "Beacon": [
+  "Vysoká tmavá věž stojící před nebem plným ohně.",
+  "Její vrchol se dělí ve dva úzké hroty s mezerou mezi nimi, kterou dolů prosvítá jasně žluté světlo.",
+  "Uprostřed vedou dolů malé oranžové okenní štěrbiny.",
+  "Věž se dolů rozšiřuje a stojí na tmavém kopci.",
+  "Za ní vyplňují oblohu oranžové a žluté mraky, které uprostřed v širokém pruhu přecházejí v bílou a jasně žlutou.",
+  "Horní rohy jsou tmavě hnědé."
+ ],
+ "Blacksmith": [
+  "Tmavá kovadlina s kladivem ležícím vedle ní, na tmavě modrozeleném pozadí.",
+  "Kovadlina stojí vpravo, má plochý vrch, bílý odlesk podél horního okraje, vlevo špičatý roh a těžký podstavec.",
+  "Kladivo leží vlevo.",
+  "Jeho hlava je tmavý čtvercový blok s šedým obrysem a bílým odleskem podél vrchu.",
+  "Násada, dvě tenké rovnoběžné tyče, vede od hlavy šikmo dolů doprava, pod roh kovadliny.",
+  "Světle modrošedé paprsky míří dovnitř z rohů a z horního středu."
+ ],
+ "Boar": [
+  "Zelený kanec běží šikmo vzhůru doprava přes tmavé pozadí.",
+  "Tělo je na hřbetě jasně zelené a níž tmavší, s olivovými skvrnami a bílým odleskem podél horní části hřbetu.",
+  "Hlava je vpravo nahoře, má malé tmavé oko a bílý kel, který se zakřivuje nahoru vedle tlamy.",
+  "Úplně vpředu je plochý světle žlutohnědý rypák s tmavou nozdrou.",
+  "Přední nohy sahají dolů pod ním.",
+  "Tmavě zelené pruhy procházejí pozadím šikmo a dlouhá zelená čára stoupá od spodku doprava."
+ ],
+ "Bomber": [
+  "Černé rohaté stvoření dřepí na tmavé zemi před červeným pozadím a v každé ruce drží bombu.",
+  "Má dvě vysoké špičaté uši a dvě malé oranžové oči, jeho černé tělo je uvnitř stínované tmavě červeně.",
+  "Paže na levé straně je zvednutá vlevo nahoře a drží kulatou černou kouli, z jejíhož vrcholu tryskají oranžové, světle žluté a fialové jiskry, nejspíš druhou bombu.",
+  "Vpravo drží druhá ruka kulatou černou bombu s oranžovým kroužkem.",
+  "Oranžové, světle žluté a fialové jiskry tryskají z krátké zápalné šňůry nahoře na ní.",
+  "Nohy má pokrčené pod sebou vlevo dole.",
+  "Červené pozadí je kropenaté, k rohům tmavší."
+ ],
+ "BonePile": [
+  "Nízká hromada tmavě červených kostí na jednolitě černém pozadí.",
+  "Hromada vyplňuje spodní polovinu scény.",
+  "Dlouhé tenké kosti s hrbolatými konci stojí svisle nebo leží šikmo přes sebe.",
+  "Mezi nimi leží několik kulatých kroužků, největší vlevo dole a uprostřed.",
+  "Kosti jsou tmavě červené s tmavším stínováním.",
+  "Jasně oranžové odlesky označují okraje některých kostí, nejvíc uprostřed a vpravo dole.",
+  "Horní polovina je prázdná černá."
+ ],
+ "Camp": [
+  "Světle modrý stan v noci, na tmavě námořnicky modrém pozadí.",
+  "Má vysokou špičatou střechu s vlnitým lemem kolem dolního okraje.",
+  "Pod lemem se mezi dvěma světlými šikmými stěnami otvírá tmavý úzký vchod.",
+  "Pravá strana je ve stínu, vede po ní dolů bílý kůl.",
+  "Tenká lana se táhnou od stanu doleva a doprava.",
+  "V horních rozích plují malé modré mraky a kolem základny rostou modré chomáče trávy."
+ ],
+ "Carnage": [
+  "Shrbený, svalnatý oranžový surovec viděný od hrudi nahoru, před víry oranžové a tmavě červené, nejspíš plameny.",
+  "Jeho velká holá hlava je obtažená černou a přes střed obličeje má těžké černé obočí.",
+  "Pod obočím jsou dvě malé oči, levé oranžové a pravé fialové se světlou skvrnou.",
+  "Pod očima jsou široká ústa v tmavě červené a černé, v nichž je vidět něco, co vypadá jako vycenité zuby.",
+  "Mohutná ramena a paže vyplňují spodek scény.",
+  "Pravá strana hlavy a těla je v černém stínu.",
+  "Světle žluté flíčky posypávají víry kolem něj."
+ ],
+ "Castle": [
+  "Tmavě šedý kamenný hrad na zelené trávě pod šedou zataženou oblohou.",
+  "Nahoře stoupá prostřední věž se špičatou střechou a žerdí s malou červenou vlajkou.",
+  "Vlevo a vpravo stojí dvě menší věže se špičatými střechami.",
+  "Mezi nimi je široká zaoblená zeď s úzkými okny osvětlenými modře.",
+  "Dole uprostřed je klenutá brána se světle šedými dveřmi.",
+  "Po obou stranách dole je vidět světle modrá obloha."
+ ],
+ "Cauldron": [
+  "Velký kulatý černý kotel viděný zepředu, na tmavě šedém pozadí.",
+  "Těsně pod okrajem vyčnívají po stranách dvě malá ucha.",
+  "Uvnitř šedého okraje je hladina jasně růžové tekutiny se světle žlutými bublinami.",
+  "Ze středu hladiny stoupá světle žlutý cákanec a nad ním malá světlá kapka.",
+  "Kotel má tlustý tmavý obrys a matný odlesk na levé straně.",
+  "Pozadí pokrývají tmavěji šedé kruhy různých velikostí, jeden z nich je kroužek vpravo nahoře."
+ ],
+ "Cemetery": [
+  "Holé černé větve a černá země pod tmavě červenou oblohou, ze země vyčnívají dvě věci.",
+  "Větve vyrůstají z levého okraje a rozbíhají se doprava přes horní polovinu.",
+  "Vpravo od středu létají na obloze dva malí černí netopýři.",
+  "Vlevo dole se ze země zvedá malá černá ruka s jasně červeným lemem, prsty míří nahoru.",
+  "Vpravo dole stojí něco většího, obtažené oranžovou a světle žlutou, se dvěma zaoblenými vrchy vedle sebe, nejspíš dva náhrobky.",
+  "Podél spodku leží černá země."
+ ],
+ "ChaosClone": [
+  "Dvojitá šroubovice stojící svisle uprostřed břidlicově modrého pozadí: dvě černá vlákna, která se kolem sebe stáčejí.",
+  "Vlákna mají šedomodré odlesky a kříží se nahoře, uprostřed a dole.",
+  "Mezi křižovatkami je spojují krátké světlé příčky.",
+  "Podél jednoho vlákna vede hnědočervený pruh, v horní polovině vpravo a v dolní vlevo.",
+  "Vlevo a vpravo vyplňují pozadí sloupce menších světlých šedomodrých šroubovic, které jsou na okrajích oříznuté."
+ ],
+ "ChaosEarthworks": [
+  "Rozbité, zubaté desky tmavé břidlicově modré, rozdělené širokými světlými šedomodrými trhlinami.",
+  "Desky vyplňují levý horní roh, horní okraj, pravou stranu a spodek.",
+  "Trhliny vedou od horního středu dolů doleva a přes střed.",
+  "Hnědočervené čáry lemují desky podél trhlin.",
+  "V trhlinách vlevo, uprostřed a vpravo nahoře se otevírají černé díry.",
+  "Nejtmavší desky leží v levém horním a pravém dolním rohu."
+ ],
+ "ChaosMigration": [
+  "Zástup černých postav se špičatýma ušima, stojících na břidlicově modré a světle šedomodré zemi.",
+  "Jejich obrysy jsou lemované hnědočervenou.",
+  "Největší stojí uprostřed, má široké tělo a hlavu.",
+  "Menší, štíhlejší postavy stojí za ní vlevo a vpravo.",
+  "Velká tmavá postava vyplňuje pravý dolní roh.",
+  "Nahoře uprostřed roztahuje obě křídla něco, co vypadá jako černý netopýr.",
+  "Tenké černé tyče vedou šikmo přes horní rohy a levý dolní roh."
+ ],
+ "ChaosMortgage": [
+  "Něco, co vypadá jako tmavá kamenná budova, rozbitá a bortící se, uprostřed černého pozadí.",
+  "Nahoře má plochou šedou střechu s řadou krátkých světlých hrotů visících pod ní.",
+  "Průčelí je popraskané na tmavé a světle šedé desky a dole je širší.",
+  "Hnědočervený pruh vede přes něj zleva nahoře doprava dolů.",
+  "Hnědočervená suť se pod ní rozprostírá na obě strany.",
+  "Za ní se od rohu k rohu kříží do tvaru X dva široké tmavé trámy, na koncích pruhované hnědočerveně."
+ ],
+ "ChaosOblation": [
+  "Bílý magický kruh s mnohacípou hvězdou uvnitř, na černém pozadí, a vychází z něj zubatý bílý blesk.",
+  "Kruh je nakreslený bílými čarami.",
+  "Uvnitř se kříží rovné bílé čáry a tvoří hvězdu, kolem jejího středu jsou menší zakřivené čáry.",
+  "Mezery mezi čarami vyplňují břidlicově modré značky.",
+  "Z horní části kruhu stoupá k hornímu okraji zubatý bílý blesk se světle modrošedým lemem.",
+  "Hnědočervené skvrny leží kolem vnější strany kruhu, vlevo nahoře, vpravo nahoře, vlevo, vlevo dole a vpravo dole.",
+  "Mezi nimi jsou roztroušené malé hnědočervené křížky."
+ ],
+ "ChaosOffering": [
+  "Tmavý obličej podobný lebce uprostřed výbuchu šedomodrých kamenných kusů, na černém pozadí.",
+  "Obličej má dvě malé světlé oči a vyceněnou řadu světlých zubů.",
+  "Kamenné kusy z něj létají na všechny strany.",
+  "Zakřivená hnědočervená chapadla se kolem kusů vinou ve víru.",
+  "Malé hnědočervené kousky létají do černé kolem nich.",
+  "Tenké tmavé čáry míří dovnitř ke středu ze všech čtyř rohů, s hnědočervenými pruhy podél nich."
+ ],
+ "ChaosOverhaul": [
+  "Tři tmavá stvoření s kapucemi, namačkaná na černém pozadí a obtažená hnědočervenou.",
+  "To vlevo má světlý obličej se šikmýma, rozzlobenýma očima a řadou dlouhých tenkých zubů.",
+  "Nahoře uprostřed vyčnívá větší tmavá hlava s hnědočervenými hroty nahoře a dvěma velkými světlými kulatými skvrnami.",
+  "To vpravo je menší, s kulatýma tmavýma očima a řadou zubů.",
+  "Řady tenkých světlých čar, nejspíš žeber, procházejí jejich tmavými těly.",
+  "Kolem nich se vznášejí malé tmavé čtverečky."
+ ],
+ "ChaosOverinvest": [
+  "Velké tmavé stvoření viděné zepředu, v černé, břidlicově šedé a tmavě hnědé, se dvěma dlouhými pažemi sahajícími dolů k drápatým rukám v dolních rozích.",
+  "Jeho hlava vyplňuje horní střed, má dvě jasně bílé šikmé oči.",
+  "Mezi jeho rukama, dole uprostřed, je v malém tmavém kroužku bílá čtyřcípá hvězda.",
+  "Po obou stranách hvězdy je malá tmavě hnědá hlava se dvěma špičatýma ušima.",
+  "V horních rozích je vidět světlá šedomodrá."
+ ],
+ "ChaosProcreate": [
+  "Něco, co vypadá jako vytesaná kamenná truhla stojící svisle, se světlými větvemi vyrůstajícími z víka, na černém pozadí.",
+  "Za ní se rozbíhají tenké tmavé námořnicky modré čáry.",
+  "Truhla je světlá šedomodrá, pokrytá tmavými vinoucími se řezbami, s malým hnědým kosočtvercem uprostřed průčelí.",
+  "Po obou jejích stranách vede dolů tmavě hnědý okraj.",
+  "Ze středu jejího víka stoupá světlý kmen, který se rozděluje ve větve rozbíhající se nahoru a ven, lemované hnědou."
+ ],
+ "ChaosRegression": [
+  "Velký kulatý ciferník v tmavě hnědé a břidlicově šedé, který vyplňuje většinu scény na černém pozadí.",
+  "Bílé značky stojí kolem jeho okraje na místech hodin.",
+  "Dvě bílé ručičky se setkávají uprostřed, dlouhá míří vlevo nahoru a krátká vpravo nahoru.",
+  "Za hodinami se kříží tmavé tyče, jejich konce jsou vidět ve čtyřech rozích."
+ ],
+ "ChaosRewind": [
+  "Světle šedá postava na černém pozadí, držící obě ruce u hlavy, s prsty roztaženými přes horní část obličeje.",
+  "Paže jí stoupají zespodu podél obou stran hlavy.",
+  "Pod prsty je její obličej tmavý, s kostkovaným vzorem.",
+  "Kolem ní se vznášejí karty: světlé s vytištěnými tmavými obličeji vpravo nahoře a vlevo dole a jednolité tmavě šedé vlevo a vpravo."
+ ],
+ "ChaosSacrifice": [
+  "Něco, co vypadá jako velký černý meč zapíchnutý hrotem dolů do skalnatého vrcholu, s lebkou ležící vlevo dole.",
+  "Meč je obtažený tmavě hnědou, nahoře má krátkou rovnou záštitu a nad ní malý knoflík.",
+  "Čepel vede rovně dolů do vrcholu, který je z hnědé skály popraskané tmavými čarami.",
+  "Za ním prosvítá vpravo nahoře světlé šedomodré světlo mezi tmavými pruhy mraků.",
+  "Vlevo dole leží velká šedá lebka, napůl ve stínu, s tmavými očnicemi a řadou zubů."
+ ],
+ "ChaosShields": [
+  "Velký popraskaný štít, světlý šedomodrý, nakloněný doleva na černém pozadí.",
+  "Jeho líc je nahoře světlejší a dolů tmavší.",
+  "Černá trhlina vede přes něj úhlopříčně zleva nahoře doprava dolů.",
+  "Tmavě hnědé odštěpky a tenké hnědé praskliny lemují jeho okraje.",
+  "Pod ním visí menší tmavě šedý kus, nejspíš ulomený dolní hrot štítu.",
+  "Za ním se kříží dvě tmavé tyče, jejich konce jsou vidět ve čtyřech rozích.",
+  "Vpravo nahoře je malá kulatá hnědá skvrna."
+ ],
+ "ChaosSwords": [
+  "Něco, co vypadá jako široká čepel meče, světlá šedomodrá a rozpadající se, vede úhlopříčně zleva dole doprava nahoru na černém pozadí.",
+  "Poblíž dolního konce přes čepel vede tmavá trhlina.",
+  "Zubaté tmavě hnědé třísky vyčnívají kolem jejího středu a dolního konce.",
+  "Tmavé pruhy se táhnou od jejího horního konce.",
+  "Za ní se kříží dvě tmavé tyče, jejich konce jsou vidět ve čtyřech rozích."
+ ],
+ "ChaosWildcard": [
+  "Něco, co vypadá jako stočené šedomodré stvoření obtažené tmavě hnědou, vyplňuje střed černého pozadí.",
+  "Jedno světlé oko je těsně vpravo od jeho středu.",
+  "Vlevo nahoře vyrůstá z jeho hřbetu na tenké stopce malý zaoblený knoflík.",
+  "Tělo se vlevo dole stáčí kolem do zahnuté špičky.",
+  "Nad jeho vrškem se vznášejí malé zakroucené šedé značky.",
+  "Za ním se kříží dvě tmavé tyče, jejich konce jsou vidět ve čtyřech rozích."
+ ],
+ "Citadel": [
+  "Tmavě fialový hrad v noci, stojící na světlém levandulovém oblaku.",
+  "Uprostřed stoupá věž se zaobleným vrcholem a po každé straně je kulatá kupole.",
+  "Úzká okna přes průčelí září světle modře.",
+  "Vchod dole uprostřed je označen jasně modrými a světlými tvary.",
+  "Podél levého a pravého okraje stoupají jasně modré plameny.",
+  "Nad věží visí na tmavě námořnicky modré obloze mezi malými bílými hvězdami dva zakřivené modré tahy."
+ ],
+ "Clone": [
+  "Dvojitá šroubovice stojící svisle uprostřed zeleného pozadí: dvě vlákna, jedno bílé a jedno tmavě zelené, které se kolem sebe stáčejí.",
+  "Mezi vlákny se z jedné strany na druhou kříží krátké bílé příčky s tmavě zeleným obrysem.",
+  "Vlevo a vpravo vyplňují pozadí větší bílé tvary šroubovic, které jsou na okrajích oříznuté."
+ ],
+ "Codex": [
+  "Otevřená kniha viděná zepředu, osvětlená světlým paprskem shora, mezi zakřivenými pruhy na tmavě červeném pozadí.",
+  "Paprsek je světle žlutozelený a vede od horního okraje dolů ke knize.",
+  "Otevřené stránky jsou světle žlutozelené, uprostřed s tenkou čárou a na každé stránce s řadami krátkých zlatých čárek.",
+  "Pod stránkami tvoří zelená vazba V míří dolů do tmavě červené plochy dole.",
+  "Široké zlaté, zelené, modré a tmavě červené pruhy se zakřivují dolů po obou stranách, levá strana je zrcadlem pravé."
+ ],
+ "Codex_Broken": [
+  "Otevřená kniha viděná zepředu, osvětlená světlým paprskem shora a rozdělená trhlinou, mezi zakřivenými pruhy na tmavě červeném pozadí.",
+  "Paprsek je světle žlutozelený a vede od horního okraje dolů ke knize.",
+  "Široká tmavě červená klikatá trhlina se zlatým lemem rozděluje paprsek i knihu odshora dolů.",
+  "Otevřené stránky jsou světle žlutozelené, poseté zelenými skvrnami a tmavě červenými značkami.",
+  "Pod knihou vyplňuje spodní střed tmavě červená plocha.",
+  "Široké zelené, modré a tmavě červené pruhy se zakřivují dolů po obou stranách, levá strana je zrcadlem pravé."
+ ],
+ "Combustion": [
+  "Světlá levandulová postava stojící s rozkročenýma nohama mezi dvěma vysokými světlými plameny, na tmavě námořnicky modrém pozadí.",
+  "Má malou kulatou hlavu a široká ramena, přes hruď jí vedou jasně modré čáry.",
+  "Jasně modré pruhy vedou od jejích ramen nahoru k hornímu okraji.",
+  "Po každé straně se zdola ke špičce poblíž vrcholu zakřivuje světlý levandulový plamen s bílým vnitřním okrajem.",
+  "Boční okraje lemuje tmavě fialová kostkovaná skála."
+ ],
+ "Concabulator": [
+  "Vysoká oranžová kapsle se zaobleným vrcholem, stojící svisle na tmavém podstavci v tmavě hnědé místnosti.",
+  "Vrch má lemovaný světle broskvovou barvou a mátově zelená světla září na její špičce a po obou stranách dolů.",
+  "Její přední strana je tmavý panel, uprostřed přes něj vede černý pás s oranžovým kosočtvercem.",
+  "Z podstavce po každé straně vyčnívají malé oranžové knoflíky.",
+  "Za ní stojí vysoké tmavě hnědé pilíře."
+ ],
+ "Concabulator_Broken": [
+  "Vysoká oranžová kapsle s ulomeným vrcholem, stojící svisle na tmavém podstavci v tmavě hnědé místnosti.",
+  "Její horní okraj je zubatý, vlevo z něj trčí špičatý kus.",
+  "Přes její tmavý přední panel vedou černé praskliny.",
+  "Mátově zelená světla září po obou stranách dolů.",
+  "Z podstavce po každé straně vyčnívají malé oranžové knoflíky.",
+  "Za ní stojí vysoké tmavě hnědé pilíře."
+ ],
+ "Converter": [
+  "Malý záblesk světla s dlouhými mátově zelenými paprsky a něco, co vypadá jako dvě oranžové oči, na tmavě hnědém pozadí.",
+  "Záblesk je světle broskvová skvrna vlevo od středu.",
+  "Jeho mátově zelené paprsky vedou od něj k levému okraji, vlevo dolů a ke spodku.",
+  "Oči jsou vpravo, jedno poblíž horního středu a jedno vpravo dole.",
+  "Každé je kulatý oranžový kroužek s tmavým středem a malým světlým odleskem, se zakřiveným oranžovým víčkem rozbíhajícím se doprava.",
+  "Přes hnědé pozadí vedou tenké tmavé čáry."
+ ],
+ "Defender": [
+  "Kroutící se tmavě hnědá větev vede úhlopříčně od levého dolního rohu nahoru k hornímu středu, na tmavém pozadí.",
+  "Menší větve se od ní oddělují po obou stranách, posázené krátkými oranžovými trny tvaru V.",
+  "Na jejím horním konci sedí kulatá koule, broskvová a oranžová, s mátově zeleným středem.",
+  "Vlevo nahoře je vidět zakřivený broskvový hák.",
+  "Pravý horní roh vyplňuje tmavá kostkovaná plocha."
+ ],
+ "Demon's Altar": [
+  "Červené schodiště vedoucí vzhůru k výbuchu oranžového plamene, s malou černou postavou v plamenech, na černém pozadí.",
+  "Plameny se nahoře široce rozbíhají na obě strany.",
+  "Uprostřed nich stojí úzká černá postava s červeným lemem a se dvěma hroty na hlavě, nejspíš rohy.",
+  "Pod ní vedou středem schody, tmavě červené stupně mezi dvěma jasně červenými bočními zdmi.",
+  "Tmavě červené stupňovité zdi vyčnívají vlevo a vpravo, od vrcholu schodiště dolů."
+ ],
+ "Diffract": [
+  "Zářící záblesk uprostřed tmavě červeného pozadí, v kruzích světle žluté, zlaté, zelené a modré od středu ven.",
+  "Dlouhý paprsek pruhovaný stejnými barvami vede od něj k pravému okraji a tenčí k levému.",
+  "Kolem záblesku se vznášejí malé zelené body s modrým kroužkem.",
+  "Tenké modré čáry a čárky se zakřivují kolem okrajů a rohů."
+ ],
+ "Dispenser": [
+  "Detail děla se třemi hlavněmi, na jasně žlutém a oranžovém pozadí.",
+  "Hlavně míří doleva, svázané do trojúhelníku, jedna nahoře a dvě pod ní.",
+  "Každá končí tmavým oválným otvorem a jasně žluté odlesky vedou podél jejich vrchu.",
+  "Za nimi se hlavně spojují v kulaté tmavě hnědé tělo.",
+  "Na jeho pravé straně stojí velký svislý ovál s jasně žlutým lemem, nejspíš kolo.",
+  "Spodní část děla je tmavě hnědá a vyplňuje spodek scény."
+ ],
+ "Doomstower": [
+  "Něco, co vypadá jako vysoká špičatá věž viděná zepředu, v modré, zelené a zlaté na tmavě červeném pozadí, její levá strana je zrcadlem pravé.",
+  "Její střed je špičatý oblouk s tmavým otvorem, pruhovaný zlatou a světle žlutou.",
+  "Dole se rozšiřuje ve stupňovitý podstavec, přes který vedou zlaté a zelené tyče.",
+  "Podél jejích šikmých stran vyčnívají malé zelené hroty.",
+  "Nad obloukem končí příčné břevno po každé straně zlatým a zeleným hákem zahnutým nahoru a nahoře uprostřed se stáčejí nahoru dva menší háky.",
+  "Horní rohy vyplňují modré skvrny."
+ ],
+ "Dragon's Den": [
+  "Bílý drak letící nad tmavě modrými horskými vrcholky pod světlou šedomodrou oblohou.",
+  "Jeho tělo vede přes střed scény, hlava je vpravo a míří doprava.",
+  "Dlouhé bílé křídlo sahá od jeho hřbetu nahoru vlevo.",
+  "Nad jeho hřbetem stoupá tmavé námořnicky modré špičaté křídlo, nejspíš vzdálenější křídlo ve stínu.",
+  "Jeho dlouhý ocas se stáčí dolů doleva.",
+  "Modré čárky vedou šikmo přes oblohu vpravo nahoře.",
+  "Dole vyplňují spodek modré a tmavě námořnicky modré horské svahy."
+ ],
+ "Dwarf": [
+  "Trpaslík v kulaté přilbě, který máchá něčím, co vypadá jako krumpáč, šikmo dolů doprava, na tmavě červeném pozadí.",
+  "Přilba je vzorovaná zlatou a zelenou, pod ní jsou na obličeji světlé skvrny.",
+  "Široké zlaté skvrny pod obličejem jsou nejspíš vousy.",
+  "Zelená a zlatá paže sahá vlevo nahoru.",
+  "Vpravo dole míří světlá zakřivená čepel krumpáče nahoru doprava.",
+  "Záblesky zlaté a zelené vyplňují spodek kolem čepele, nejspíš jiskry nebo létající hlína.",
+  "Kostkované modré skvrny pokrývají levou stranu a modrá vyplňuje pravý okraj."
+ ],
+ "Earthworks": [
+  "Šedá skalnatá země rozpůlená jasnými krémově bílými trhlinami.",
+  "Nejširší trhlina je klín těsně vlevo od středu.",
+  "Od ní vede klikatá trhlina nahoru vlevo, rovná šikmo nahoru vpravo, tenká doprava k okraji a další dolů vlevo.",
+  "Vedle trhlin se vlevo dole a vpravo nahoře otevírají černé mezery.",
+  "Skála je ze světle a tmavě šedých desek."
+ ],
+ "Echoform": [
+  "Modrý rohatý obličej, viděný přímo zepředu před tmavě červeným pozadím.",
+  "Tenké světle žluté rohy vyrůstají po obou stranách světle žluté a zelené kupole nahoře.",
+  "Jeho velké oči jsou světle žluté, se spodními oranžovými okraji.",
+  "Pod nimi visí otevřená ústa, kulatá tmavá díra se zeleným lemem, po každé straně se světle žlutým špičákem.",
+  "Ostnaté modré a zelené pruhy se rozbíhají na obě strany."
+ ],
+ "Elf": [
+  "Tmavá postava s kapucí stojí uprostřed na bílém pozadí, jedna paže zvednutá vpravo nahoru.",
+  "Její vysoká špičatá kápě je podél levé strany osvětlená jasně zeleně.",
+  "Zvednutá ruka drží krátký tmavý předmět se zeleným lemem.",
+  "Zelené pruhy se táhnou vpravo od jejího dolního těla.",
+  "Z horních rohů visí tmavé listovité tvary se zeleným lemem a řady tmavých a zelených čárek vedou šikmo dolů podél obou bočních okrajů."
+ ],
+ "Executioner": [
+  "Tmavá postava s kapucí se předklání a strká dlouhou světle žlutohnědou tyč doprava.",
+  "Vysoká špičatá kápě je obtažená světle broskvovou.",
+  "Uvnitř je vidět tmavý obličej se šedým kroužkem a světle broskvovou bradou.",
+  "Vlevo od těla visí zakřivená šedá smyčka.",
+  "Na vzdáleném konci tyče vyplňuje pravý okraj velký mátově zelený záblesk se zubatými okraji.",
+  "Pozadí je tmavě hnědé."
+ ],
+ "Extraction": [
+  "Vinoucí se úponky, nejspíš chapadla, visí po obou stranách přes zářící zlatý pahorek, na tmavě červeném pozadí.",
+  "Levá strana je zrcadlem pravé.",
+  "Úponky jsou modré, zelené a světle žluté, ve smyčkách se vinou dolů po obou stranách, mezi nimi jsou zlaté skvrny.",
+  "Nahoře uprostřed se dvě kudrliny zahýbají k sobě a mezi nimi vede středem dolů úzký modrý a zelený stonek.",
+  "Dole uprostřed stoupá široký pahorek ze zlaté a světle žluté, obklopený zelenou a modrou."
+ ],
+ "Farm": [
+  "Tmavě zelený větrný mlýn na travnatém kopci pod šedomodrou oblohou.",
+  "Stojí vlevo, na úzké věži má čtyři široké lopatky ve tvaru X.",
+  "Kopec se vpravo svažuje k šedomodré zemi.",
+  "Daleko vpravo stojí ve světlé mlze dva menší světle zelené větrné mlýny.",
+  "Dva malí tmavě modří ptáci létají vpravo od středu a tenké šedé pruhy vedou šikmo nahoru přes oblohu."
+ ],
+ "Flametower": [
+  "Dlouhá šedá hlaveň leží přes střed tmavé scény v šedých a krémových tónech, z jejího otevřeného levého konce tryskají krémově bílé plameny.",
+  "Hlaveň je obepnutá pásy a vpravo se zužuje do tmavého hrotu.",
+  "Plameny se vlevo rozbíhají v dlouhých špičatých jazycích.",
+  "Za ní stoupá k hornímu okraji vysoká šedá tyč a visí z ní doprava pruhovaná tmavě šedá vlajka.",
+  "Tmavě šedá zeď vyplňuje pravý dolní roh."
+ ],
+ "Forest": [
+  "Tmavá mezera mezi hustým zeleným listím.",
+  "Jasně zelené chomáče listí vyplňují čtyři rohy.",
+  "Tmavší olivové listí leží mezi nimi, kolem velkého černozeleného prostoru uprostřed.",
+  "Ten prostor je nejširší poblíž spodku a nahoru k hornímu okraji se zužuje."
+ ],
+ "Freeze": [
+  "Něco, co vypadá jako velký modrý měsíc, vyplňující většinu scény před tmavě námořnicky modrým pozadím.",
+  "Skrz něj vede od horního středu kolem pravé strany dolů vlevo široký světle bílý srpek, lemovaný tenkými tmavě modrými čarami.",
+  "Malé světlé kroužky, nejspíš krátery, posetí srpek.",
+  "Na modré vlevo od něj je tmavý kruh s bílou jiskrou vedle něj.",
+  "Kulaté bílé koule jsou vlevo nahoře, vpravo a největší vpravo dole."
+ ],
+ "Gacha": [
+  "Truhla s pokladem s obličejem, viděná pod úhlem, na tmavě červeném pozadí.",
+  "Její zlaté víko je nahoře nakloněně otevřené, se zeleným lemem podél dolního okraje.",
+  "Uvnitř otvoru jsou dvě kulaté modré oči se zelenými a zlatými středy a malým bílým odleskem vedle levého.",
+  "Pod očima vede podél přední strany dlouhá zakřivená řada zlatých čárek, nejspíš zuby v širokém úsměvu.",
+  "Spodní část truhly je modrá, pruhovaná zelenou a zlatou.",
+  "Dlouhé pruhy zlaté, zelené, modré a bílé vedou dolů podél levého a pravého okraje."
+ ],
+ "Gacha_Broken": [
+  "Truhla s pokladem s obličejem, viděná pod úhlem, s bílými prasklinami přes oči, na tmavě červeném pozadí.",
+  "Její modré víko je nahoře nakloněně otevřené, se zeleným lemem podél dolního okraje.",
+  "Uvnitř otvoru jsou dvě modré oči.",
+  "Přes vršek levého oka vede bílý šrám a přes pravé oko zubatá bílá trhlina.",
+  "Pod očima vede podél přední strany dlouhá zakřivená řada zelených a modrých čárek, nejspíš zuby v širokém úsměvu.",
+  "Spodní část truhly je modrá.",
+  "Dlouhé pruhy modré a zelené vedou dolů podél levého a pravého okraje."
+ ],
+ "Gigantify": [
+  "Široká, svalnatá tmavě červená postava čelem dopředu před světle žlutozeleným pozadím.",
+  "Malá hlava je nahoře uprostřed.",
+  "Pod ní ukazují široká ramena a hruď se světlými a zlatými skvrnami velké svaly.",
+  "Obě paže jsou široce roztažené do stran, skvrnité zelenou a zlatou.",
+  "Velké zelené tvary se zlatým lemem se rozbíhají na obě strany dolní části těla.",
+  "Tenké zlaté čáry vedou k ní šikmo z horních rohů."
+ ],
+ "Golem": [
+  "Obrovité stvoření z hrubých bloků modré, zelené a zlaté, shrbené před tmavě červeným pozadím.",
+  "Hlavu má vlevo nahoře, se dvěma malými bílými očima ve tvaru kříže.",
+  "Vpravo od hlavy se zvedá hrb zad s velkou zlatou skvrnou nahoře.",
+  "Uprostřed visí dolů dvě tlusté zlaté a zelené paže a další sahá dolů po pravé straně.",
+  "Spodek vyplňují modré a zelené bloky."
+ ],
+ "Great Hall": [
+  "Prázdný trůn uprostřed záblesku paprsků na tmavě červeném pozadí.",
+  "Jeho vysoké opěradlo je tmavě červené s modrým obrysem.",
+  "Sedadlo má zlatý přední okraj a zlaté sloupky po obou stranách a spočívá na zeleném stupni.",
+  "Za vrcholem trůnu stoupá světle žlutozelená záře se zlatými hroty podél horního okraje.",
+  "Paprsky světle žluté, zelené a zlaté se rozbíhají k horním rohům, níž jsou modré paprsky."
+ ],
+ "Haste": [
+  "Dlouhé pruhy na zlatém pozadí.",
+  "Široký tmavě červený pruh vede od levého horního rohu dolů ke spodnímu středu a pak se stáčí doprava podél spodku.",
+  "Jeho okraje lemuje zelená a světle žlutá.",
+  "Vpravo od něj vyplňuje pravý střed velká zelená skvrna se světle žlutými pruhy.",
+  "Ploché modré pruhy vedou přes pravý horní roh a tenká modrá čára šikmo klesá podél levého dolního okraje."
+ ],
+ "Hound": [
+  "Huňatý chrt stojící na zelené trávě, s hlavou zvednutou k velkému zlatému měsíci, na tmavě červeném pozadí.",
+  "Měsíc vyplňuje levý horní roh, je zlatý se světle žlutým středem.",
+  "Hlava chrta je nahoře a míří vlevo k měsíci.",
+  "Jeho srst je modrá a zelená, na hřbetu ostnatá, se zlatými pruhy vedoucími dolů po hrudi a předních nohách.",
+  "Tělo a modrá srst se rozbíhají dolů po pravé straně.",
+  "Tlapy stojí na pruhu zelené trávy podél spodku, pod ním je modrá."
+ ],
+ "Hourglass": [
+  "Velké přesýpací hodiny stojící na vrcholu tmavě fialové kamenné věže pod fialovou a růžovou oblohou.",
+  "Hodiny jsou nahoře uprostřed, mají tmavě fialový rám a světle růžové sklo, které se uprostřed zužuje.",
+  "Věž pod nimi se směrem dolů rozšiřuje, její kameny jsou stínované světlejší fialovou.",
+  "U její paty září široký obloukový vchod světle růžově a bíle.",
+  "Za ní vedou šikmo nahoru doprava pruhy fialových a růžových mraků, které se u pravého okraje mění ve světle růžovou a bílou."
+ ],
+ "Imp": [
+  "Hlava červeného rohatého stvoření, zblízka, s černými vidlemi vyčnívajícími za ní vpravo nahoru.",
+  "Z temene hlavy se zakřivují nahoru dva velké oranžové rohy, jeden sahá vlevo nahoru a druhý k hornímu okraji.",
+  "Má dvě malé hranaté oči s černým obtažením a široká černá ústa.",
+  "Z úst vede dolů oranžový pruh.",
+  "Tělo pod hlavou je černé a tmavě červené.",
+  "Podél spodního okraje jsou černé spirálovité kudrlinky."
+ ],
+ "Lab Rat": [
+  "Malé hnědé stvoření se zářícíma mátově zelenýma očima uprostřed tmavé scény.",
+  "Jeho hlava je kropenatá hnědá a oranžová, po každé straně má stočený oranžový tvar.",
+  "Pod jeho tělem visí tenká oranžová křivka.",
+  "Kolem něj jsou hnědé skvrny ve tvaru hvězd, některé s mátově zelenými flíčky.",
+  "Vlevo a vpravo dole stoupá hrubá hnědá země, po každé straně s oranžovou kopulí."
+ ],
+ "Leech": [
+  "Velký tmavě červený červ, jeho kulatá tlama míří ven z horního středu a tělo se stáčí pryč doprava dolů.",
+  "Tlama je široký tmavý kruh vroubený malými zuby modré, světle žluté a zlaté barvy.",
+  "Jeho tlusté tělo má po boku modré skvrny.",
+  "Dole vede přes spodek v nestejných pruzích tmavě červená a zelená země.",
+  "Pozadí nahoře je zelené, s tenkými plochými zlatými pruhy vlevo a vpravo."
+ ],
+ "Library": [
+  "Vysoká knihovna viděná zespodu, její strany se k vrcholu naklánějí dovnitř, na tmavě námořnicky modrém pozadí.",
+  "Dva boční sloupky jsou světle fialové s jasně bílým okrajem a stoupají z dolních rohů k hornímu středu.",
+  "Mezi nimi stojí ve třech řadách fialové knihy, svisle nebo nakloněné.",
+  "Dolní dvě řady spočívají na zakřivených fialových policích, každá má uprostřed jasně bílý bod.",
+  "Horní řada knih je tmavě fialová."
+ ],
+ "Mangler": [
+  "Vír červených a černých křivek.",
+  "Tlusté černé a červené pásy se kolem scény zakřivují v kruzích.",
+  "Vlevo dole leží kulatý kruh oranžové a světle žluté, posetý fialovými tečkami.",
+  "Vpravo, v černé skvrně, míří doleva tenká fialová a červená zakřivená značka.",
+  "Krátké pruhy oranžové a světle žluté procházejí středem.",
+  "Podél horního okraje vedou tenké světle žluté a oranžové čáry s fialovými tečkami."
+ ],
+ "Mantra": [
+  "Postava sedící se zkříženýma nohama uprostřed záblesku modrých a zelených paprsků, na tmavě červeném pozadí.",
+  "Její hlava je kulatý světle žlutý kotouč obtažený zlatou, nad ním je menší zlatý kruh.",
+  "Tělo je obtažené světle žlutou a zlatou a paže vedou dolů k rukám spočívajícím na kolenou.",
+  "Zkřížené nohy jsou zlaté a zelené.",
+  "Pod ní leží nízká modrá plošina."
+ ],
+ "MeatTroll": [
+  "Malé podsadité stvoření z hrbolatých červených bloků, stojící samo, za ním nic není.",
+  "Zaoblená hlava a tělo tvoří jeden celek, kropenatý tmavě červenou a narůžovělou červenou.",
+  "Nemá obličej.",
+  "Po stranách mu visí dolů dvě krátké paže.",
+  "Drží ho dvě krátké tlusté nohy s mezerou mezi nimi."
+ ],
+ "Mercenary": [
+  "Mohutný bojovník v těžké zbroji, viděný zezadu a z boku, celý v tmavě hnědé, oranžové a jasně žluté.",
+  "Temeno hlavy nebo přilby je lemované hroty a velký kulatý chránič sedí na jeho rameni vlevo nahoře.",
+  "Jeho paže sahá doprava, kde až k okraji karty vystřeluje široký záblesk jasně žluté a oranžové.",
+  "Tmavé pruhy vedou šikmo přes pozadí za ním, zprava nahoře."
+ ],
+ "Midas Touch": [
+  "Něco, co vypadá jako velká zlatá ruka, viděná z boku, sahající doprava na tmavém kaštanově hnědém pozadí.",
+  "Ruka je oranžová, obtažená jasně žlutou a bílou, a její zápěstí se u levého okraje stáčí v hák.",
+  "Ukazováček vede nahoru a doprava a končí bílou špičkou prstu poblíž pravého horního rohu.",
+  "Její spodní okraj se zakřivuje podél spodku k druhé bílé špičce těsně vpravo od středu, nejspíš palci.",
+  "Napravo od ruky jsou další dva prsty nakreslené jen jako tenké zakroucené obrysy ve žluté a oranžové.",
+  "Dlouhé pruhy oranžové a zlaté se táhnou zpět doleva přes horní i dolní část."
+ ],
+ "Migration": [
+  "Tmavě námořnicky modré postavy, vidět jen jako plné tvary, kráčejí přes světle modrou krajinu.",
+  "Největší stojí uprostřed, s kulatou hlavou a těžkým tělem.",
+  "Další kráčí vlevo a dvě malé, tenké stojí dál vzadu.",
+  "Vpravo nahoře drží jedna postava obě paže široce rozpažené.",
+  "Vysoká postava v dlouhém hávu je oříznutá vpravo dole.",
+  "Malé kostkované plochy značí zem, která je světle a tmavěji modrá pod světle modrou oblohou."
+ ],
+ "Mob": [
+  "Zástup postav v noci, v tmavě námořnicky modré a odstínech modré.",
+  "Uprostřed stojí postava s kapucí, se světle modrým obličejem, dvěma tmavýma očima a shrbeným světle modrým pláštěm.",
+  "Nad ní vlevo nahoře hoří na vztyčené tyči bílý plamen.",
+  "Vlevo stojí modrá postava v klobouku se širokou krempou pod vidlemi.",
+  "Vpravo stojí slabší postava v klobouku se širokou krempou pod dalšími vidlemi."
+ ],
+ "Mortgage": [
+  "Dlouhý zlatý svitek, ležící rozvinutý, viděný pod úhlem, takže se k vzdálenějšímu konci nahoře zužuje.",
+  "Svitek je jasně zlatý a obtažený bílou a jeho bližší okraj podél spodku je vlnitý.",
+  "Přes jeho střed vedou tři řádky bílého písma, každý je rovný tah s krátkými tahy visícími pod ním.",
+  "Blízko pravého dolního rohu sedí kulatá červená vosková pečeť.",
+  "Nahoře je vzdálenější konec svitku svinutý do plochého oranžového válce nad tmavě hnědou mezerou.",
+  "Za ním se na obě strany rozbíhají oranžové pruhy před tmavě kaštanovým pozadím."
+ ],
+ "Mothership": [
+  "Tmavá postava s mnoha pažemi vystupující ze široké mísy, mezi vysokými oranžovými pilíři.",
+  "Její malá hlava má jednu mátově zelenou skvrnu a nahoře dva krátké rozvětvené rohy.",
+  "Z těla vedou čtyři tenké paže, dvě na každé straně, zakřivené nahoru ke světle žlutohnědým hrotům.",
+  "Mísa je tmavě hnědá, se širokým plochým okrajem, který na obou koncích vyčnívá, a s tmavými kapkami visícími dole.",
+  "Podél spodku vede řada malých tmavých čtverečků."
+ ],
+ "Offering": [
+  "Něco, co vypadá jako velký fialový květ nebo hromada fialových krystalů, viděné shora, uprostřed tmavě námořnicky modrého pozadí.",
+  "Je kulatý a hrbolatý, sestavený z mnoha hranatých kusů ve světlé a střední fialové, s jasně modrými kousky mezi nimi.",
+  "Uprostřed se zakřivuje bílý srpek otevřený vpravo nahoru.",
+  "Tenké zakřivené čáry v tmavě fialové a jasně modré sahají od něj ke čtyřem rohům a k levé a pravé straně."
+ ],
+ "Ogre": [
+  "Obrovský shrbený zelený zlobr, viděný od pasu nahoru, s tmavě červeným pláštěm rozprostřeným za ním.",
+  "Jeho malá hlava je nahoře uprostřed, světle žlutozelená s tmavě modrými stíny, a vpravo z ní vyčnívá špičaté ucho.",
+  "Pod ní se vydouvají velká zaoblená ramena, široká hruď a kulaté břicho, vše nahoře osvětlené světle.",
+  "Jeho ruka vlevo svírá něco, co vypadá jako tlustý kyj, jehož široký konec je zvednutý k levému okraji.",
+  "Druhá paže mu visí podél pravé strany a končí kulatou pěstí.",
+  "Plášť se za ním rozprostírá na obě strany pod tmavě modrou oblohou nahoře."
+ ],
+ "Orbiter": [
+  "Kapesní hodinky uprostřed, nad širokým světle růžovým a bílým pásem, který se pod nimi zakřivuje.",
+  "Hodinky mají nahoře knoflík a tmavý ciferník s bílými ručičkami.",
+  "Pás tvoří široké U, které vlevo a vpravo stoupá.",
+  "Fialové bloky vyplňují dolní rohy.",
+  "V tmavě fialovém pozadí se vznášejí slabé fialové ciferníky, největší vpravo nahoře."
+ ],
+ "Orchard": [
+  "Holý tmavý strom s tlustým kmenem, stojící uprostřed olivově zeleného pole.",
+  "Jeho větve se rozbíhají nahoru a na obě strany.",
+  "Dva zakřivené bílé a zelené pruhy vedou dolů kolem něj.",
+  "Jeden se zakřivuje zleva dolů k patě kmene.",
+  "Druhý stoupá od paty k bílé srpkovité špičce vpravo.",
+  "Podél spodku leží tmavá země a obloha je světle zelená s tenkými olivovými pásy."
+ ],
+ "Osmosis": [
+  "Dva symboly atomů spojené rovnou tyčí, na tmavě červeném a modrém pozadí.",
+  "Každý atom je malá oranžová tečka uprostřed, obkroužená třemi křížícími se oválnými kruhy ve zlaté, bílé a zelené.",
+  "Jeden atom je vpravo nahoře a druhý vlevo dole.",
+  "Zlatá a bílá tyč vede úhlopříčně mezi nimi přes velkou plochu tmavě modré.",
+  "Slabší atomy, nakreslené tenkými zelenými čarami, vyplňují levý horní a pravý dolní roh."
+ ],
+ "OverInvest": [
+  "Obrovská zlatá postava viděná zepředu, vyplňující scénu od jedné strany ke druhé.",
+  "Její malá hlava je nahoře uprostřed.",
+  "Pod ní nesou široká ramena a těžká hruď dvě zářivé bílé skvrny.",
+  "Paže jí visí po obou stranách a končí drápatýma rukama v dolních rozích.",
+  "Pod hrudí vysílá bílý záblesk ve tvaru hvězdy tenké zlaté čáry dolů ke spodku.",
+  "Tmavě kaštanová barva vyplňuje prostor mezi tělem a pažemi."
+ ],
+ "Overhaul": [
+  "Dvě tmavá shrbená stvoření, nejspíš z kamene, stojící vedle sebe na tmavě hnědém pozadí.",
+  "Každé má dvě malé zářící mátově zelené oči.",
+  "To vlevo má místo hlavy nahoře uprostřed velkou hromadu světle žlutohnědých a oranžových kulatých kamenů, jeho oči jsou těsně pod levým koncem.",
+  "To vpravo je šedohnědé, jeho oči jsou vedle sebe pod zaobleným vrcholem.",
+  "Mezi nimi vyrůstá ze spodku těsně vlevo od středu špičatý oranžový kámen.",
+  "Kolem nich leží menší kulaté kameny a nahoře ve vzduchu se vznášejí malé tmavě hnědé čtverečky."
+ ],
+ "Pagoda": [
+  "Černá věž stojící uvnitř velké hvězdy nakreslené oranžovými čarami, na červeném pozadí.",
+  "Hvězda má pět cípů a je uvnitř kruhu, oba jsou nakreslené oranžovou a světle žlutou, s malými fialovými tečkami podél čar.",
+  "Věž je vysoká a tenká, postavená ze stupňů nad sebou, uprostřed a dole širší, zakončená tenkou špicí.",
+  "Stojí na širokém černém podstavci se schody.",
+  "Tmavší červené skvrny vyplňují rohy."
+ ],
+ "Palace": [
+  "Zlatá budova se zářícím obloukovým vchodem, na tmavě kaštanovém pozadí.",
+  "Oblouk je jasně žlutý, s tmavým otvorem.",
+  "Nad ním vedou šikmo ke vrcholu dvě zlaté čáry, zakončené malou zlatou vlajkou.",
+  "Po každé straně stojí nižší oranžové křídlo, jehož zlatý okraj střechy se na vnějším konci zakřivuje do špičky.",
+  "Spodek vyplňuje vrstvená hnědá země a od vchodu vede dolů cesta."
+ ],
+ "Paladin": [
+  "Rytíř v černé zbroji stojící vedle vysokého štítu se zeleným lemem.",
+  "Jeho přilba má plochý vrch a přes hledí vedou modrozelené značky.",
+  "Velká zaoblená podložka mu kryje rameno, posetá modrozelenými tečkami.",
+  "Štít stojí vpravo a sahá odshora dolů.",
+  "Jeho líc je šedý, rozdělený zelenou čarou, která se rozvětvuje do tvaru Y.",
+  "Za nimi je obloha světle modrošedá a vlevo dole stoupají tmavě šedé skály."
+ ],
+ "Patronage": [
+  "Svatyně v tmavě červené, modré, zelené a zlaté, po obou stranách stejná.",
+  "Vlevo a vpravo stojí dva vysoké pilíře, zelené s modrým obrysem a zlatými pruhy.",
+  "Na vrcholu každého stoupá vpravo nahoru zakřivený zlatý tvar.",
+  "Uprostřed je malý modrý vchod.",
+  "Uvnitř něj drží modrý zaoblený pahorek zlatý tvar, který se šikmo svažuje doprava dolů.",
+  "Nad vchodem jsou dva modré oblouky, z nichž visí tenké modré čáry."
+ ],
+ "PiercingDemon": [
+  "Něco, co vypadá jako tmavý svalnatý démon viděný zblízka zepředu, jeho černé tělo je osvětlené bílou a světle šedomodrou.",
+  "Jeho hlava nahoře uprostřed září jasně bílě.",
+  "Rameno vlevo je světle šedomodré, dole lemované bílou, a rameno vpravo je kulatý bílý odlesk.",
+  "Středem těla vedou bílé a šedomodré ovály, které ukazují svaly hrudi a břicha, s hlubokými černými čarami mezi nimi.",
+  "Tmavě hnědá s úhlopříčnými černými pruhy vyplňuje levý a pravý okraj."
+ ],
+ "Portal": [
+  "Velký kulatý portál obklopený tlustým tmavě fialovým kruhem, stojící na tmavém podstavci.",
+  "Uvnitř kruhu se ke středu stahují kruhy světle růžové a bílé.",
+  "Každý kruh označují krátké purpurové čárky a přesně uprostřed je malý purpurový bod.",
+  "Podstavec je široký tmavý blok dole.",
+  "Za ním je pozadí růžové a fialové, s tenkými vodorovnými pruhy vlevo a vpravo."
+ ],
+ "Precision": [
+  "Obličej s modrou kůží, zblízka, s párem kulatých brýlí, na tmavě červeném pozadí.",
+  "Huňaté zelené vlasy se zlatými pruhy pokrývají temeno hlavy a vlevo visí dolů.",
+  "Brýle sedí přes střed obličeje, spojené tam, kde se setkávají.",
+  "Levé sklo je tmavě červené, s malým zlatým křížkem uprostřed, obklopeným zlatou a světle žlutou.",
+  "Pravé sklo je větší a vyplněné zlatou a zelenou.",
+  "Pod brýlemi je poblíž spodku, vlevo od středu, malá tmavě červená ústa.",
+  "Úhlopříčné pruhy světle žluté, zlaté a zelené vyplňují pravé rohy."
+ ],
+ "Procreate": [
+  "Strom s bílým kmenem a zelenými listy, jehož bílé kořeny se dole rozbíhají ve čtvercovém vzoru.",
+  "Zelené listí pokrývá vrch, s odděleným chomáčem vlevo.",
+  "Bílý kmen stoupá středem a poblíž vrcholu se dělí ve větve.",
+  "Níže se rozšiřuje ve vodorovnou bílou tyč.",
+  "Pod tyčí vedou kořeny dolů v bílých čarách, které se v pravých úhlech lámou do čtvercových smyček, vlevo i vpravo stejně, se zelenou mezi nimi.",
+  "Pozadí je tmavě námořnicky modré, po stranách s tmavě zelenými pruhy."
+ ],
+ "Quarry": [
+  "Široká jáma tvaru kosočtverce v tmavě šedé zemi, viděná shora pod úhlem.",
+  "Šedé čáry ji obkreslují a ve spodním hrotu přecházejí do světle krémové.",
+  "Uvnitř vedou po stupních úhlopříčně řady krátkých tmavých čárek.",
+  "Vpravo nahoře stojí na tenkém sloupku šedý klín se světle krémovým okrajem.",
+  "Vlevo stojí šedý sloupek tvaru T, jeho příčka je nahoře osvětlená světle krémově.",
+  "Jámu obklopuje tmavě hnědá barva."
+ ],
+ "Randomfy": [
+  "Velký zelený otazník na kulatém bílém kotouči, na tmavě červeném pozadí.",
+  "Kotouč je obtažený zlatou, kolem dokola z něj vyčnívají krátké zlaté hroty.",
+  "Háček otazníku se stáčí přes kotouč a jeho tečka je malý modrý čtvereček poblíž spodku.",
+  "Dlouhé zakroucené čáry modré a zelené sahají z kotouče na všechny strany.",
+  "Dvě z nich končí zlatými kudrlinami, jedna vpravo nahoře a jedna vlevo dole.",
+  "V mezerách mezi nimi se vznášejí menší modré kudrliny, některé ve tvaru otazníků."
+ ],
+ "Raptor": [
+  "Hlava a krk raptora v tmavě námořnicky modré a modré, obrácené doprava.",
+  "Jeho dlouhý čenich míří doprava, čelisti jsou lehce otevřené a vidět jsou bílé zuby.",
+  "Uprostřed hlavy sedí velké oko obtažené bílou.",
+  "Světle modrá a bílá pera se od temene hlavy proudí dozadu vlevo nahoru.",
+  "Tlustý krk vede dolů vlevo.",
+  "Pozadí je světle modré, s malými slabými kroužky."
+ ],
+ "Razing": [
+  "Hrad v tmavě červené a námořnicky modré pod zlatou oblohou plnou světlého kouře.",
+  "Vlevo od středu stoupá vysoká věž s tmavými okny po celé délce průčelí.",
+  "Napravo od ní stojí hlavní sál s řadami oken a vpravo nižší budova.",
+  "Zelené skvrny pokrývají některé střechy.",
+  "Za hradem stoupají velké světle žlutozelené mraky, protkané zakřivenými bílými pruhy.",
+  "Podél spodku leží zlatá země."
+ ],
+ "Reactor": [
+  "Jasně bílá koule světla uvnitř kulatého modrého rámu, na tmavě červeném pozadí.",
+  "Koule sedí uprostřed, obtažená oranžovou.",
+  "Kolem ní vede nakloněný kruh zelených a oranžových kroužků.",
+  "Modrý rám je velký prstenec s rovnou modrou tyčí vedoucí středem dolů a zakřivené modré čáry se klenou kolem zeleného kruhu.",
+  "Zubaté bílé blesky s oranžovým lemem vedou dolů po levé a pravé straně a přes horní i dolní část.",
+  "Čtyři rohy jsou modré, protkané zakřivenými oranžovými a bílými čarami."
+ ],
+ "Recycler": [
+  "Něco, co vypadá jako stroj visící mezi tmavě hnědými zdmi, v hnědé, oranžové a mátově zelené na téměř černém pozadí.",
+  "Jeho prostřední část je vysoká, úzká, oranžová a míří dolů, na spodní špičce září malý mátově zelený křížek.",
+  "Po každé straně se tenké oranžové rameno zakřivuje ven a dolů a končí mátově zeleným světlem.",
+  "Pod prostřední částí sedí vedle sebe dva malé oranžové háky.",
+  "Podél spodního okraje leží nízká hromada oranžových a mátově zelených kousků.",
+  "Hnědé pruhy vedou dolů po zdech po obou stranách."
+ ],
+ "Reflector": [
+  "Velká kulatá planeta uprostřed tmavě červené oblohy.",
+  "Je pruhovaná v úhlopříčných pásech: vlevo nahoře světle žlutá, pak oranžová, pak zelená a vpravo dole modrá.",
+  "Tenký světle žlutý kruh vyčnívá z její levé strany a pravé horní části.",
+  "Kolem ní je rozedraná modrá mlha.",
+  "Oranžové a zelené kruhy a srpky jsou ve všech čtyřech rozích a oblohu posetá malé modré hvězdy ve tvaru kříže."
+ ],
+ "Regression": [
+  "Velký kulatý ciferník v tmavě fialové, s měkkými rozmazanými okraji.",
+  "Světle růžové značky stojí na místech hodin kolem jeho okraje, nahoře a dole s dvojitou značkou.",
+  "Z jeho středu vycházejí dvě bílé ručičky.",
+  "Delší míří nahoru a doleva a končí hrotem šipky, kratší míří nahoru a doprava.",
+  "Kruhy jasnější fialové obkličují ciferník a rohy jsou tmavé."
+ ],
+ "Reinforce": [
+  "Tmavá místnost osvětlená třemi mátově zelenými záři.",
+  "Vlevo a vpravo stojí dva hnědé pilíře, každý zakončený oranžovou ozdobou a mátově zelenou září.",
+  "Od každé záře vede šikmo dolů ke středu tečkovaná čára.",
+  "Uprostřed visí ze třetí záře tenká mátově zelená čára.",
+  "Na jejím dolním konci je malá světle žlutohnědá postava se zdviženýma rukama ve tvaru V.",
+  "Podél spodku vede hrubá hnědá země."
+ ],
+ "Replicator": [
+  "Šklebící se postava v modrém klobouku se širokou krempou, na tmavě červeném pozadí se vznášejícími se ciferníky.",
+  "Klobouk má zaoblenou modrou kopuli a zelenou krempu s oranžovou špičkou vlevo.",
+  "Pod krempou září dvě světle žluté oči nad širokým světle žlutým úsměvem.",
+  "Modrá a zelená paže sahá k levému okraji.",
+  "Světle žlutá koule sedí dole uprostřed, před jeho tělem, a velký oranžový čtverec vpravo dole.",
+  "Kolem něj se vznášejí kulaté modré a zelené ciferníky s ručičkami a malé modré spirály."
+ ],
+ "Rewind": [
+  "Něco, co vypadá jako otevřená bílá ruka sahající vzhůru doprava nahoru, na tmavě fialovém pozadí.",
+  "Dlaň míří dopředu a středem jí vede dolů růžová a fialová záře.",
+  "Prsty se roztahují nahoře a vpravo, s fialovými záhyby přes ně, a palec vyčnívá vlevo.",
+  "Kolem ní se vlevo, vpravo a vpravo dole vznášejí malé růžové čtverečky.",
+  "Bílé karty s fialovými značkami jsou v levém horním, pravém horním a levém dolním rohu.",
+  "Celá scéna je měkká a lehce rozmazaná."
+ ],
+ "Sacrifice": [
+  "Černá postava s oranžovým obrysem před červeným pozadím.",
+  "Stojí vpravo, má malou kulatou hlavu, za ní jasně červenou záři a obě paže roztažené do stran.",
+  "Dlouhý černý hábit padá dolů a doleva, lemovaný oranžovou a světle žlutou, s malými fialovými tečkami podél okrajů.",
+  "Dlouhá úhlopříčná černá čára se světle žlutými a fialovými tečkami vede podél levého horního rohu.",
+  "Spodek vyplňuje tmavá země."
+ ],
+ "Scapegoat": [
+  "Hlava kozla, čelem dopředu a skloněná dolů, na světle žlutozeleném pozadí.",
+  "Dva vysoké žebrované rohy v zelené a oranžové stoupají z hlavy k hornímu okraji.",
+  "Obličej je oranžový se zeleným stínováním a ve středu se dolů zužuje v úzký čenich.",
+  "Na pravé straně obličeje je vidět světlé oko.",
+  "Tmavě červené chlupy, nejspíš vous, visí z brady dole uprostřed.",
+  "Vpravo dole za hlavou se rozprostírá velký tmavě červený tvar s velkým modrým oválem uvnitř.",
+  "Oranžové pruhy se po obou stranách rozbíhají přes pozadí."
+ ],
+ "Scout Tower": [
+  "Tmavá věž nakloněná doleva, pod zataženou šedomodrou oblohou.",
+  "Její střecha je šikmá a pruhovaná modrou a šedou, z horních rohů trčí dva tmavé hroty.",
+  "Pod střechou vedou přes tmavý rám světlé úhlopříčné vzpěry.",
+  "Vlevo dole vyplňuje prostor zelený svah.",
+  "Vpravo dole vede dolů do rohu dlouhý tmavý trám se světle modrým okrajem."
+ ],
+ "Shaman": [
+  "Postava s kapucí ve fialové, držící velkou zářící kouli, na tmavě námořnicky modrém podkladu.",
+  "Pod kapucí září dvě malé bílé oči a nad ní stoupá vysoká pokrývka hlavy z nad sebou složených fialových tyčí.",
+  "Vpředu vpravo září velká bílá a světle fialová koule s jasně modrými křivkami kolem okrajů.",
+  "Vlevo nahoře stoupá hůl s bílým zakřiveným tvarem na konci.",
+  "Hábit vyplňuje spodek scény."
+ ],
+ "Shields": [
+  "Velký zaoblený štít ve světle modré, nakloněný doleva, na tmavě námořnicky modrém podkladu.",
+  "Jasně bílá skvrna se leskne vlevo nahoře a vpravo dole je hlubší modrá.",
+  "Obklopuje ho tmavý okraj s tenkými světle modrými hranami.",
+  "Z jeho levé dolní strany vedou dlouhé světle modré pruhy.",
+  "V pozadí ho obkličují slabé tmavé kruhy a vpravo nahoře a vlevo dole jsou malé kulaté světle modré skvrny."
+ ],
+ "Shrine": [
+  "Tmavě červená kamenná svatyně na kopci, před vlnitými pásy oranžové, zelené a světle žluté.",
+  "Na jejím vrcholu sedí bílý kruh s oranžovým středem, v modrém rámu.",
+  "Pod ním jsou malé oranžové okno a větší světlý otvor se zeleným lemem.",
+  "Širší základna má na průčelí dva modré rámy.",
+  "Svatyně stojí na tmavě červeném pahorku, po obou stranách s modrým pásem podél země."
+ ],
+ "Singularity": [
+  "Malá tmavě červená koule nahoře uprostřed, pod ní tryskají pruhy světla.",
+  "Nad ní se vlevo a vpravo rozbíhají přes tmavě červenou oblohu široké oranžové paprsky.",
+  "Pod koulí se dolů rozprostírá široký tmavě červený vějíř, jeho spodní okraj je lemovaný zelenou.",
+  "Níže na modrém podkladu vystřelují tenké světle žluté pruhy dolů a na všechny strany.",
+  "Nejjasnější, krémově bílý, vede přímo dolů od koule ke spodku scény."
+ ],
+ "Skeleton": [
+  "Vysoký detail lebky kostlivce v oranžové, tmavě červené a černé.",
+  "Její zaoblený vrch vyplňuje horní polovinu, se světle žlutým odleskem podél levého horního okraje.",
+  "Uprostřed jsou dvě černé očnice.",
+  "Levá očnice drží malou oranžovou záři a pravá fialovou a světle žlutohnědou.",
+  "Pod nimi je malý černý otvor nosu a čelist s černými čarami mezi zuby.",
+  "Pravá strana lebky je v hlubokém černém stínu.",
+  "Pod čelistí vedou přes spodek zakřivené pruhy oranžové a tmavě červené, nejspíš žebra."
+ ],
+ "Slime": [
+  "Kulaté slizy s obličeji, namačkané na tmavě červeném pozadí s kulatými modrými tečkami.",
+  "Dva zelené slizy sedí vedle sebe poblíž horního okraje, každý má šikmé, rozzlobené oči a malá modrá ústa.",
+  "Mezi nimi a za nimi je tmavě modrý sliz se dvěma tmavými důlky očí.",
+  "Vpředu dole uprostřed sedí větší sliz ve světle žluté, oranžové a zelené.",
+  "Má dvě kulatá oči obtažená modrou a malá modrá ústa.",
+  "Každý sliz je zaoblená kopule se světlými odlesky podél okrajů."
+ ],
+ "Smite": [
+  "Zubatý blesk modré a zelené energie zasahuje shora vpravo dolů do jasného záblesku vlevo dole, na tmavě červeném pozadí.",
+  "Záblesk je světle žlutý, ve tvaru hvězdy, s oranžovým a zeleným lemem.",
+  "Blesk se směrem k pravému hornímu rohu rozšiřuje.",
+  "Tenké modré čáry se od blesku a záblesku větví na všechny strany.",
+  "Široké modré úhlopříčné pruhy procházejí levým horním a pravým dolním rohem."
+ ],
+ "Soldier": [
+  "Tmavý obrněný bojovník skáče doleva zataženou šedomodrou oblohou.",
+  "Od přilby vlaje dozadu doprava červený šátek.",
+  "Hledí označuje světlý odlesk.",
+  "Paže vlevo je natažená a drží dlouhý černý meč s malou bílou jiskrou na hrotu.",
+  "Jedna noha se pod tělem ohýbá dolů.",
+  "Pozadí vyplňují vířící šedé a světle modré mraky a vpravo dole stoupá zelený svah."
+ ],
+ "SpareChange": [
+  "Hromada oranžových truhel s pokladem ležících v různých úhlech na tmavě hnědé zemi.",
+  "Nejzřetelnější sedí nahoře uprostřed, čelem dopředu, s kulatým zlatým zámkem na přední straně.",
+  "Další, nakloněná, leží vpravo dole se stejným zámkem.",
+  "Vlevo dole leží nakloněná truhla a vpravo sedí menší oranžový zaoblený tvar se zlatými okraji.",
+  "Slabé tmavě hnědé truhly vyplňují mezery mezi nimi."
+ ],
+ "Spire": [
+  "Vysoká kamenná věž viděná zespodu, stoupající vpravo nahoru, na tmavě fialovém pozadí.",
+  "Věž je světle fialová, po stranách s tmavšími kameny, a jak stoupá, zužuje se.",
+  "Na jejím vrcholu sedí koruna ostrých hrotů s bílým a jasně modrým lemem, uprostřed s malým bílým světlem.",
+  "Kolem vrcholu se klenou dvě tenké bílé a modré zakřivené čáry, jedna vlevo nahoře a jedna vpravo.",
+  "Tmavě fialové mraky víří přes levou stranu a vyplňují pravý dolní roh."
+ ],
+ "Spore": [
+  "Zářící zelené houby na tmavé zemi v noci.",
+  "Dole vpředu sedí dva velké klobouky hub, jeden vlevo dole a větší vpravo, každý jasně zelený s olivovou skvrnou nahoře.",
+  "Mezi nimi sedí malá kulatá zelená houba.",
+  "Za nimi stoupají do tmy tmavší houby na tenkých, zakřivených třenech, nejvyšší vpravo nahoře.",
+  "Zelené jiskry s bílým středem se vznášejí v tmavém vzduchu a tečkují klobouky."
+ ],
+ "Static": [
+  "Tři světle levandulové postavy zářící proti tmavě námořnicky modré noci, spojené zubatou čárou blesku.",
+  "Největší vyplňuje levý dolní roh, jeho kulatá hlava a ramena jsou nahoře a jedna paže sahá ke středu.",
+  "Vpravo stojí druhá postava s kulatou hlavou a jednou pokrčenou paží.",
+  "Blesk klikatě prochází středem od ruky postavy vlevo k postavě vpravo.",
+  "Pod ním visí malá postava s roztaženými pažemi a nohama.",
+  "Vpravo dole stoupá fialová země a přes vrch se táhnou fialové mraky."
+ ],
+ "Steel Coat": [
+  "Šestiboký obrys krychle ve světle modré a bílé, na tmavě námořnicky modrém podkladu.",
+  "Uvnitř se ve středu stýkají tři čáry, které vedou do levého horního rohu, pravého horního rohu a dolů.",
+  "V několika rozích jsou malé zelené značky.",
+  "Uvnitř něj i kolem něj se lesknou malé modré čtyřcípé jiskry.",
+  "Od jeho rohů k okrajům vedou tenké světlé čáry.",
+  "Pozadí vyplňují zaoblené tmavé skvrny."
+ ],
+ "Stronghold": [
+  "Šedý kamenný hrad viděný zepředu, mezi vysokými zdmi.",
+  "Nahoře uprostřed stojí malá čtvercová věž s vroubkovaným vrcholem.",
+  "Dvě široké šedé zdi s vroubkovaným světle krémovým okrajem od ní šikmo stoupají k horním rohům.",
+  "Níže se přes celou šířku zakřivuje dlouhá vroubkovaná světlá zeď.",
+  "Pod ní má průčelí hradu tři tmavá obloukovitá okna a dole uprostřed tmavý obloukovitý vchod.",
+  "Po obou stranách stojí věže z tmavšího kamene."
+ ],
+ "Surge": [
+  "Něco, co vypadá jako velké modré kladivo se světle žlutozeleným obrysem, uprostřed záblesku zlatých a zelených paprsků.",
+  "Jeho hlava vede od místa těsně nad středem dolů doleva.",
+  "Horní konec hlavy je čtvercový blok a dolní konec se široce rozšiřuje, na jeho ploché straně jsou tmavě červená políčka.",
+  "Dlouhá násada vede od středu dolů k pravému okraji.",
+  "Široké zlaté paprsky se rozbíhají zpoza něj ke všem okrajům, mezi nimi jsou zelené paprsky.",
+  "Rohy vyplňuje tmavě červená."
+ ],
+ "Swords": [
+  "Něco, co vypadá jako široká čepel meče, viděná zblízka, šikmo stoupající zleva dole vpravo nahoru.",
+  "Její dolní konec je jasně bílý a směrem k užšímu hornímu konci přechází do světle modré.",
+  "Její horní hrana je tmavě modrý pruh.",
+  "Kolem ní jsou rozptýlené malé modré kapky, většina vlevo.",
+  "Pozadí je tmavě námořnicky modré, se slabým tmavším kruhem obkličujícím celou scénu."
+ ],
+ "TempNull": [
+  "Něco, co vypadá jako bílá a růžová ruka rozpadající se na rozedrané kusy, na tmavě fialovém pozadí.",
+  "Stoupá ze spodního středu k hornímu okraji, je bílá s růžovými okraji a dolním středem jí prochází fialové pruhy.",
+  "Roztrhané bílé a růžové kusy se od ní vznášejí doleva a kolem ní jsou malé růžové trojúhelníky.",
+  "Plný fialový čtverec vyplňuje pravý horní roh.",
+  "V obou dolních rozích tvoří malé bílé, růžové a fialové dlaždice kostkovaný vzor."
+ ],
+ "Temple": [
+  "Vysoký stupňovitý chrám z tmavě modrého kamene.",
+  "Jeho strany se k vrcholu svažují dovnitř a jsou pokryté zelenou.",
+  "Nahoře sedí široká modrá střecha se zahnutými špičkami nad tmavě červeným otvorem lemovaným malými žlutými čtverečky.",
+  "V půli výšky přes průčelí vede světlá římsa nad velkým tmavě červeným vchodem.",
+  "Dole vyplňuje prostor široký modrý podstavec, s tmavě červenou sutí v dolních rozích.",
+  "Za ním stoupají pod oranžovou oblohou světlé kopce."
+ ],
+ "Thief": [
+  "Postava s kapucí v hnědé a oranžové, viděná od pasu nahoru.",
+  "Žluté světlo dopadá na vrch kapuce.",
+  "Obličej je ve stínu, s jedním malým žlutým okem a osvětleným nosem.",
+  "Paže vlevo je zvednutá a drží tenkou zakřivenou čepel, která míří nahoru podél levého okraje.",
+  "Druhá paže visí dolů vpravo a přes pas vede opasek s přezkou.",
+  "Pozadí je zlatě oranžové s jasně žlutými svislými pruhy."
+ ],
+ "Trapper": [
+  "Velký tmavý obličej vyplňující scénu, v černohnědé a šedé.",
+  "Poblíž horních rohů sedí dvě kulaté oči, světle šedé s tmavými středy a krémovými odlesky.",
+  "Mezi nimi vyčnívá šikmý špičatý tvar pruhovaný krémovou a šedou.",
+  "Pod ním tvoří zakřivená čára zaoblená ústa, s šedým oválem uvnitř vlevo.",
+  "Podél spodního okraje vede široký světle šedý pás."
+ ],
+ "Trash": [
+  "Hrbolatá hromada tmavě modrozelené suti uprostřed, před světle zeleným výbuchem.",
+  "Hromada je rozbitá na mnoho malých kusů, s bílým a světle levandulovým leskem na okrajích.",
+  "Černé skvrny stínují její horní i dolní část.",
+  "Na její levé straně leží světle šedý kruh.",
+  "Za hromadou se světle zelený výbuch rozbíhá ve špičatých hrotech ke všem okrajům.",
+  "Pozadí kolem je tmavě modrozelené."
+ ],
+ "Trashmaker": [
+  "Dvě velká zelená ozubená kola, jejichž zuby do sebe zapadají, na tmavě červeném a modrém pozadí.",
+  "Jedno kolo vyplňuje levou stranu a druhé pravý horní roh.",
+  "Každé má uprostřed velký kulatý tmavě červený otvor s modrým kruhem kolem a po celém obvodu hranaté zuby.",
+  "Oranžové šrouby, každý s malým modrým čtvercem, jsou na kolech vedle otvorů.",
+  "Dvě tenké bílé zakřivené čáry vedou středem dolů podél okrajů kol.",
+  "Mezi koly se vine mezera, kterou prosvítá tmavě červená a modrá."
+ ],
+ "Treant": [
+  "Velké tmavé stvoření, které hledí dopředu, v černé a sytě zelené barvě.",
+  "Blízko středu nahoře svítí dvě malé bílé oči.",
+  "Nad nimi stoupají z temene hlavy tenké rozvětvené větve.",
+  "Pod očima obrysují světle zelené čáry ústa.",
+  "Níž uprostřed těla je zářící světle zelená skvrna a kolem ní se ohýbají tenké zelené čáry.",
+  "Široké tmavé tvary se rozšiřují na obě strany, s jasně zelenými okraji úplně vlevo a vpravo."
+ ],
+ "Trebuchet": [
+  "Tmavě šedý dřevěný rám zblízka na tmavě hnědém pozadí.",
+  "Přes horní část vede trám, jehož horní hrana je krémově bílá.",
+  "Dlouhá šedá tyč vede od středu dolů do pravého dolního rohu.",
+  "Vedle jejího horního konce visí zaoblený šedý tvar s krémovým obrysem, nahoře široký a dole úzký.",
+  "Tenká šedá čára vede dolů po levé straně a tmavě šedé hmoty vyplňují dolní rohy."
+ ],
+ "Unify": [
+  "Vysoká úzká modrá věž na široké stupňovité základně, na obou stranách stejná.",
+  "Věž se skládá z modrých sloupů s oranžovými okraji kolem tmavě červeného a zeleného středu, který se zužuje do tenkého hrotu.",
+  "Základna klesá po stupních v modrých a zelených vrstvách s oranžovými okraji.",
+  "Dole na každé straně stojí něco, co vypadá jako velká postava s kápí v tmavě červeném rouchu, s modrou barvou nahoře na kápi.",
+  "Vzadu se po světle žlutozeleném nebi rozbíhají oranžové paprsky."
+ ],
+ "Vampirism": [
+  "Kruh s pěticípou hvězdou uvnitř, nakreslený oranžově a tmavě červeně na černém pozadí.",
+  "Oranžový prstenec obkružuje většinu výjevu.",
+  "Uvnitř něj tvoří hvězdu oranžové čáry.",
+  "Mezery mezi čarami vyplňují malé tmavě červené symboly.",
+  "Vlnitá světle oranžová čára vede od horního okraje dolů do středu kruhu.",
+  "Tmavě červené cákance se rozlévají vně prstence v horních rozích a po dolních stranách."
+ ],
+ "Vault": [
+  "Zlatá budova se špičatou střechou, v oranžové a tmavě hnědé barvě.",
+  "Pod vrcholem stojí po obou stranách středového vchodu vysoké sloupy.",
+  "Ve vchodu září jasně žlutý znak dolaru.",
+  "Nižší křídla s plochými střechami se táhnou doleva a doprava.",
+  "Podél základny běží řada jasně žlutých světel a od dveří vedou schody dolů na oranžovou zem.",
+  "Vzadu se po hnědém pozadí rozbíhají tmavé paprsky."
+ ],
+ "Venom": [
+  "Kulatý tmavě břidlicový kotouč s bleděmodrou lahvičkou uprostřed.",
+  "Lahvička má nahoře úzké hrdlo a širokou zaoblenou spodní část.",
+  "Spodní část zdobí drobné tmavé tečky a tři krátké tmavé proužky vedle sebe.",
+  "Okraj kotouče je vpravo nahoře a vlevo dole světlejší šedý.",
+  "Podél jeho dolního okraje vede černý stín."
+ ],
+ "WallMaker": [
+  "Zblízka pohled na roh kamenné zdi pod tmavou zataženou oblohou.",
+  "Vysoká hrana věže stoupá od středu dole, na pravé straně jasně krémová, a nahoře má dva malé zářezy.",
+  "Vlevo od ní vede k levému okraji nižší zeď ze šedých cihel s bleděšedým vrchem.",
+  "Tmavě šedé mraky vyplňují horní část a pravou stranu a vlevo nahoře je vidět tmavě hnědá obloha."
+ ],
+ "Warehouse": [
+  "Vysoká konstrukce budovy se špičatou střechou, ze sítě tmavě červených trámů na modré obloze.",
+  "Bledé žlutozelené čáry vedou po levém svahu střechy, po obou vnějších stranách a podél jednoho sloupku blízko středu.",
+  "Zelené a oranžové skvrny vyplňují některé mezery, většinou nahoře uprostřed.",
+  "Dole je tmavě červená zem s tenkými modrými čarami a oblouky."
+ ],
+ "Warlock": [
+  "Postava s kápí v tmavě fialové barvě, vidět od hrudi nahoru na tmavě námořnicky modrém pozadí, sahá nahoru k zářícímu kruhu.",
+  "Obličej je ve stínu pod kápí a svítí z něj dvě šikmé modrobílé oči.",
+  "Vlevo nahoře, za hlavou, se ohýbá jasně modrý srpek s vnějším okrajem osvětleným do běla, pravděpodobně měsíc.",
+  "Vpravo nahoře sahá zvednutá ruka k modrobílému kruhu s tečkou uprostřed.",
+  "Jasně modrý pruh vede po přední straně roucha od středu dole doprava."
+ ],
+ "Warlord": [
+  "Řada tmavých obrněných lučištníků, vidět z boku, natahuje luky doprava na bledě modré obloze.",
+  "Jasně bílý blesk vede od středu nahoře dolů mezi nimi.",
+  "Lučištník vlevo se naklání dopředu a ti vedle něj stojí o něco výš.",
+  "Dlouhý tenký tmavý luk se ohýbá od pravého horního rohu dolů podél pravé strany a tenké bledé čáry znázorňují tětivy a šípy.",
+  "Další tmavé obrněné postavy se tlačí podél dolního okraje.",
+  "Pruhy tmavší modři přecházejí přes horní část oblohy."
+ ],
+ "Warper": [
+  "Řada pěti postav ve vysokých cylindrech, stojících vedle sebe ve fialové a černé barvě na tmavě fialovém pozadí.",
+  "Ta uprostřed je jasně růžová a fialová, s kulatými ramenními pláty a bílou skvrnou na hrudi.",
+  "Ostatní čtyři jsou tmavě šedé, po dvou na každé straně.",
+  "Každá má vysoký tmavý cylindr s tenkým fialovým pruhem po jedné straně.",
+  "Pod krempou každého klobouku značí oči malá bílá čárka a pod ní je široký bílý úsměv.",
+  "Jejich dlouhá těla sahají dolů až k dolnímu okraji."
+ ],
+ "Wildcard": [
+  "Kulaté šedomodré stvoření na tmavě břidlicovém pozadí.",
+  "Velká bledě modrá skvrna pokrývá jeho přední stranu a protíná ji široká tmavá zakřivená tlama.",
+  "Blízko pravého horního rohu je jedno oko se zeleným okrajem.",
+  "Z jeho vrchu vybíhají dvě tenké stopky, každá zakončená bledým kulatým knoflíkem.",
+  "Stočený ocas visí z jeho levé strany a podél okrajů přední strany jsou malé zelené tečky.",
+  "Ve všech čtyřech rozích jsou bledé ozdoby."
+ ],
+ "Wizard": [
+  "Fialová postava pod širokým kloboukem, s jasnými zakřivenými pruhy vlevo.",
+  "Bílé a modré pruhy se rozbíhají z jednoho bodu vlevo uprostřed.",
+  "Vpravo stojí tenká levandulová postava.",
+  "Její široký tmavě fialový klobouk má jasně modrý pás a pod krempou svítí malá bílá čtyřcípá hvězda.",
+  "Tmavě fialový plášť se rozlévá doprava a podél dolního okraje leží levandulové skvrny."
+ ],
+ "XRay": [
+  "Velké zlaté X na tmavě červeném pozadí.",
+  "Středem každého ramene X vede zelený pruh a okraje lemuje krémově bílá čára.",
+  "V rozích a uprostřed nahoře a dole jsou zubaté krémově bílé pruhy.",
+  "Tmavě modré zubaté tvary jsou na levém a pravém okraji a ten vlevo má uvnitř zelenou skvrnu.",
+  "Menší tmavě modré značky leží blízko horního a dolního okraje."
+ ]
+}
