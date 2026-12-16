@@ -1,0 +1,789 @@
+{
+  "Archer 1": [
+    "Seorang pemanah kecil berdiri di sebelah kiri, menghadap ke kanan, dengan busur kecil dihulurkan ke hadapan.",
+    "Kepalanya licin dan berwarna sederhana, tanpa muka, di atas badan yang lebih lebar.",
+    "Satu tonjolan kecil keluar di sebelah kiri atas, di tepi kepala, mungkin siku yang menarik tali busur atau tabung anak panah.",
+    "Dua kaki gelap berdiri pada tapak kaki yang pucat.",
+    "Busur itu lengkung pendek yang melengkung keluar ke kanan, hujungnya berpusing kembali ke arah pemanah.",
+    "Sebatang anak panah terletak melintang di tengahnya, menuju ke kanan."
+  ],
+  "Archer 2": [
+    "Seorang pemanah kecil berdiri di sebelah kiri, menghadap ke kanan, dengan busur dihulurkan ke hadapan.",
+    "Satu hujung yang sangat pucat berada di atas kepala, mungkin topi.",
+    "Satu titik gelap berada di bahagian depan muka, dan satu tonjolan kecil keluar di sebelah kiri kepala, mungkin siku yang menarik tali busur atau tabung anak panah.",
+    "Di bawahnya, badan yang lebih lebar berdiri di atas dua kaki gelap dengan tapak kaki pucat.",
+    "Busur itu lengkung yang melengkung keluar ke kanan, dengan hujung cerah di atas dan di bawah.",
+    "Sebatang anak panah terletak melintang di tengahnya, menuju ke kanan."
+  ],
+  "Archer 3": [
+    "Seorang pemanah kecil berdiri di sebelah kiri, menghadap ke kanan, dengan busur tinggi dihulurkan ke hadapan.",
+    "Tiga petak yang sangat pucat membentuk puncak runcing di atas kepala, mungkin tudung atau topi.",
+    "Satu titik gelap berada di bahagian depan muka, dan satu tonjolan kecil keluar di sebelah kiri kepala.",
+    "Di bawahnya, badan yang lebih lebar berdiri di atas dua kaki gelap dengan tapak kaki pucat.",
+    "Busur itu lebih tinggi daripada pemanah dan melengkung keluar ke kanan.",
+    "Sebatang anak panah terletak melintang di tengahnya, mata panahnya yang sangat pucat berada di busur."
+  ],
+  "Ballista 1": [
+    "Sebuah mesin perang kecil di atas penyangga, dilihat dari sisi, mungkin busur silang besar yang dipasang tetap.",
+    "Bahagian utamanya ialah alang panjang yang pucat, condong ke bawah dari kiri atas ke tepi kanan, dengan bahagian bawah yang gelap.",
+    "Penutup gelap menutup hujung kiri atas alang itu, dan satu bahagian pucat yang pendek keluar di bawahnya.",
+    "Satu tiang gelap yang tebal berdiri tegak berhampiran hujung kanan.",
+    "Di bawah bahagian tengah, satu kaki pucat menurun ke tapak yang gelap."
+  ],
+  "Ballista 2": [
+    "Sebuah mesin perang kecil di atas penyangga, dilihat dari sisi, mungkin busur silang besar yang dipasang tetap.",
+    "Bahagian utamanya ialah alang panjang yang pucat, condong ke bawah dari kiri atas ke tepi kanan, dengan bahagian bawah yang gelap.",
+    "Penutup gelap menutup hujung kiri atas, dan satu bahagian pucat yang pendek keluar di bawahnya.",
+    "Satu tiang gelap yang tinggi naik setinggi seluruh mesin di hujung kanan.",
+    "Di bawah bahagian tengah, satu kaki pucat menurun ke tapak yang sangat gelap."
+  ],
+  "Ballista 3": [
+    "Sebuah mesin perang yang berat di atas penyangga, dilihat dari sisi, mungkin busur silang besar yang dipasang tetap.",
+    "Bahagian utamanya ialah alang panjang yang pucat, condong ke bawah dari kiri atas ke tepi kanan.",
+    "Tepi gelap terdapat di sepanjang bahagian atas dan bawahnya, menjadikannya tebal.",
+    "Satu bahagian pucat yang pendek keluar di kiri bawah.",
+    "Satu tiang gelap yang tinggi naik setinggi seluruh mesin di hujung kanan.",
+    "Di bawah bahagian tengah, satu kaki pucat menurun ke tapak yang panjang, lebar dan sangat gelap."
+  ],
+  "Boar Enemy 1": [
+    "Seekor babi hutan yang gempal berwarna sederhana, berdiri di atas empat kaki pendek, dilihat dari sisi dan menghadap ke kanan.",
+    "Belakangnya naik berperingkat dari punggung yang rendah ke bahu dan kepala yang tinggi.",
+    "Kepalanya mempunyai satu mata gelap, dan satu gading pucat berada di hadapan muncung di bawahnya.",
+    "Satu ekor pendek terjulur ke atas dari punggung di sebelah kiri atas.",
+    "Perutnya ialah jalur pucat di sepanjang bahagian bawah badan.",
+    "Keempat-empat kakinya pucat di atas dan berbayang di tapak kaki, terkangkang, sedang melangkah."
+  ],
+  "Boar Enemy 2": [
+    "Seekor babi hutan yang panjang dan rendah berwarna sederhana, berdiri di atas empat kaki pendek, dilihat dari sisi dan menghadap ke kanan.",
+    "Belakangnya naik berperingkat dari punggung ke kepala yang tinggi, dengan rabung yang lebih cerah di sepanjang bahagian atas.",
+    "Kepalanya mempunyai satu mata gelap dan jalur pucat di sepanjang bahagian depan muka.",
+    "Dua gading pendek yang pucat keluar dari muncung, satu di atas dan satu di bawah.",
+    "Satu ekor nipis condong ke atas dari punggung di sebelah kiri atas.",
+    "Perutnya ialah jalur pucat, dan kakinya pucat di atas serta berbayang di tapak kaki, terkangkang, sedang melangkah."
+  ],
+  "Boar Enemy 3": [
+    "Seekor babi hutan yang panjang dan rendah berwarna sederhana, berdiri di atas empat kaki pendek, dilihat dari sisi dan menghadap ke kanan.",
+    "Dua duri pucat berdiri di atas kepalanya, dan duri pucat ketiga naik di atas bahagian tengah belakangnya.",
+    "Belakangnya naik berperingkat dari punggung ke kepala.",
+    "Kepalanya mempunyai satu mata gelap dan jalur pucat di sepanjang bahagian depan muka.",
+    "Dua gading pucat yang panjang menuju ke hadapan dari muncung, satu di atas dan satu di bawah.",
+    "Satu ekor nipis condong ke atas dari punggung, dan keempat-empat kakinya pucat dengan tapak kaki berbayang."
+  ],
+  "Bomber 1": [
+    "Satu sosok yang sempit dan sangat gelap berdiri tegak dengan kedua-dua lengan dihulurkan lurus ke sisi.",
+    "Kepalanya naik menjadi tudung runcing, dengan satu anjakan ke kanan di bawah hujung runcing itu.",
+    "Badannya ialah tiang gelap yang tinggi.",
+    "Dari tangan kanan, satu gelung pucat naik ke atas dan ke kanan, mungkin asap.",
+    "Dua kaki gelap yang pendek berdiri pada tapak kaki pucat."
+  ],
+  "Bomber 2": [
+    "Satu sosok yang sempit dan sangat gelap berdiri tegak dengan kedua-dua lengan dihulurkan lurus ke sisi.",
+    "Kepalanya naik menjadi tudung runcing, dengan satu anjakan ke kanan di bawah hujung runcing itu, dan satu petak gelap kecil terapung di udara di sebelah kanan atasnya.",
+    "Badannya ialah tiang gelap yang tinggi.",
+    "Pada setiap tangan, satu gelung pucat yang berpaut naik ke atas dan menjauhi badan, mungkin asap.",
+    "Dua kaki gelap yang pendek berdiri pada tapak kaki pucat."
+  ],
+  "Bomber 3": [
+    "Satu sosok yang sempit dan sangat gelap berdiri tegak dengan kedua-dua lengan dihulurkan lurus ke sisi.",
+    "Kepalanya mempunyai satu hujung runcing yang kecil di atas, dan bahu gelap yang lebar terbentang di bawahnya.",
+    "Badannya ialah tiang gelap yang tinggi.",
+    "Pada setiap tangan, satu gelung pucat yang berpaut naik ke atas dan menjauhi badan, mungkin asap.",
+    "Satu petak pucat kecil terapung di udara di atas setiap gelung.",
+    "Dua kaki gelap yang pendek berdiri pada tapak kaki pucat."
+  ],
+  "Defender 1": [
+    "Seorang kesatria yang pendek dan lebar dilihat dari hadapan, memegang perisai gelap yang tinggi di setiap sisi.",
+    "Topi keledarnya gelap, dengan muka berpetak-petak cerah dan sederhana di dalamnya serta pelindung dagu gelap di bawah.",
+    "Lengan yang cerah dihulurkan di bahu, melepasi bahagian atas perisai.",
+    "Badannya cerah, dengan dada yang berbayang.",
+    "Dua kaki gelap yang pendek berdiri di bawah.",
+    "Perisai di sebelah kiri bersandar pada badan, dan perisai di sebelah kanan berdiri agak berjauhan."
+  ],
+  "Defender 2": [
+    "Seorang kesatria yang pendek dan lebar dilihat dari hadapan, memegang perisai gelap di setiap sisi.",
+    "Topi keledarnya mempunyai sisi gelap, muka berpetak-petak cerah dan sederhana, serta pelindung dagu gelap di bawah muka.",
+    "Lengan yang cerah dihulurkan di bahu, melepasi bahagian atas perisai.",
+    "Badannya cerah, dengan dada yang berbayang dan tali pinggang sangat gelap melintang di pinggang.",
+    "Dua kaki gelap yang pendek berdiri di bawah.",
+    "Perisai di sebelah kanan lebih lebar daripada perisai di sebelah kiri."
+  ],
+  "Defender 3": [
+    "Seorang kesatria yang pendek dan lebar dilihat dari hadapan, memegang perisai yang tinggi dan sangat gelap di setiap sisi.",
+    "Topi keledarnya mempunyai sisi yang sangat gelap, muka berpetak-petak, dan pelindung dagu yang sangat gelap di bawah muka.",
+    "Lengan yang cerah dihulurkan di bahu, melepasi bahagian atas perisai.",
+    "Badannya cerah, dengan dada yang berbayang.",
+    "Tali pinggang yang lebar dan sangat gelap melintang di pinggang dan bercantum dengan perisai di sebelah kiri.",
+    "Dua kaki gelap yang pendek berdiri di bawah, dan kedua-dua perisai sampai ke tanah."
+  ],
+  "Demon 1": [
+    "Seekor syaitan yang sangat gelap dilihat dari hadapan, berdiri tegak dengan sayap lebar terbentang ke kedua-dua sisi.",
+    "Dua tanduk gelap yang lurus naik dari atas kepalanya, dengan jalur cerah di antara keduanya.",
+    "Badannya ialah tiang gelap yang sempit di tengah.",
+    "Setiap sayap naik berperingkat ke hujung yang tinggi di atas dan mempunyai tepi yang sangat gelap, dengan panel berbayang dan panel cerah di dalamnya.",
+    "Dua kaki gelap yang nipis berdiri di bawah, dengan beberapa titik pucat kecil di sebelah kaki kiri."
+  ],
+  "Dragon 1": [
+    "Seekor naga sedang terbang, badannya condong dari kiri atas ke kanan bawah.",
+    "Leher yang panjang menuju ke kepala kecil di kanan bawah, yang mempunyai satu mata gelap dan satu duri cerah yang nipis naik di belakangnya.",
+    "Dua sayap besar berwarna sederhana terbentang, satu naik ke kanan atas dan satu menjulur ke kiri.",
+    "Satu cangkuk yang sangat gelap berada di hadapan sayap atas.",
+    "Satu kaki nipis tergantung di bawah badan.",
+    "Ekor gelap menjulur ke kiri atas, dengan satu baris duri pendek di sepanjang bahagian atasnya."
+  ],
+  "Dwarf 1": [
+    "Seorang kerdil yang pendek dan tegap dilihat dari hadapan, berdiri dengan lengan dihulurkan ke sisi.",
+    "Topi keledarnya mempunyai satu tanduk yang melengkung ke atas di setiap sisi dan pelindung cerah di tengah, di antara dua mata gelap.",
+    "Janggut pendek berwarna sederhana menjadi runcing di dada.",
+    "Badannya sangat gelap, dengan tali berbayang di atas bahu dan pelindung bahu gelap di atasnya.",
+    "Lengan berbayang berakhir pada tangan yang cerah.",
+    "Tangan kanan memegang tukul besi yang sangat gelap, pemegangnya mendatar dan kepalanya berdiri tegak.",
+    "Dua kaki berbayang berdiri di bawah."
+  ],
+  "Dwarf 2": [
+    "Seorang kerdil yang pendek dan tegap dilihat dari hadapan, berdiri dengan lengan dihulurkan ke sisi.",
+    "Topi keledarnya mempunyai satu tanduk yang melengkung ke atas di setiap sisi dan pelindung cerah di tengah, di antara dua mata gelap.",
+    "Janggut lebar berwarna sederhana menutupi kebanyakan dada dan menjadi runcing berhampiran pinggang.",
+    "Badannya sangat gelap, dengan tali berbayang dan pelindung bahu gelap yang besar.",
+    "Lengan berbayang berakhir pada tangan yang cerah.",
+    "Tangan kanan memegang tukul besi yang sangat gelap, pemegangnya mendatar dan kepalanya berdiri tegak.",
+    "Dua kaki berbayang berdiri di bawah."
+  ],
+  "Dwarf 3": [
+    "Seorang kerdil yang pendek dan tegap dilihat dari hadapan, berdiri dengan lengan dihulurkan ke sisi.",
+    "Topi keledarnya mempunyai satu tanduk tinggi yang naik di setiap sisi dan jambul cerah di atas.",
+    "Satu pelindung cerah turun di tengah, di antara dua mata gelap.",
+    "Janggut besar berwarna sederhana menutupi seluruh dada dan sampai ke pinggang.",
+    "Badannya sangat gelap, dengan tali berbayang dan pelindung bahu gelap yang besar, hujungnya mempunyai titik runcing kecil yang lebih cerah.",
+    "Lengan berbayang berakhir pada tangan yang cerah, dan tangan kanan memegang tukul besi yang tinggi dan sangat gelap.",
+    "Dua kaki berbayang berdiri di bawah."
+  ],
+  "Elf 1": [
+    "Seorang pemanah yang tinggi dan kurus dalam warna sederhana dan cerah, berdiri tegak, dengan busur gelap yang tinggi dipegang di sebelah kanan.",
+    "Kepalanya panjang dan sempit serta naik menjadi satu hujung runcing di atas, mungkin tudung.",
+    "Satu bahagian gelap yang pendek tergantung di sebelah kiri badan, mungkin tabung anak panah.",
+    "Dua kaki nipis berdiri berjauhan di bawah badan.",
+    "Sebatang anak panah membentang dari dada ke busur.",
+    "Busur itu setinggi pemanah, dan hujungnya yang gelap melengkung kembali ke arahnya di atas dan di bawah."
+  ],
+  "Elf 2": [
+    "Seorang pemanah yang tinggi dan kurus dalam warna sederhana dan cerah, berdiri tegak, dengan busur gelap yang tinggi dipegang di sebelah kanan.",
+    "Kepalanya panjang dan sempit serta naik menjadi satu hujung runcing di atas, mungkin tudung.",
+    "Bahu terbentang ke kedua-dua sisi di bawah kepala, dan satu bahagian gelap yang pendek tergantung di sebelah kiri badan, mungkin tabung anak panah.",
+    "Dua kaki nipis berdiri berjauhan di bawah badan.",
+    "Sebatang anak panah membentang dari dada ke busur.",
+    "Busur itu gelap, dengan hujung yang lebih cerah melengkung kembali ke arah pemanah."
+  ],
+  "Elf 3": [
+    "Seorang pemanah yang tinggi dan kurus dalam warna cerah dan gelap, berdiri tegak, dengan busur berjalur yang tinggi dipegang di sebelah kanan.",
+    "Kepalanya panjang, sempit dan sangat pucat, serta naik menjadi satu hujung runcing di atas, mungkin tudung.",
+    "Satu bahagian gelap melengkung di sekeliling kiri bawah badan, mungkin tabung anak panah, dan garisan gelap melintang di dada.",
+    "Dua kaki gelap berdiri berjauhan di bawah badan.",
+    "Sebatang anak panah membentang dari dada ke busur.",
+    "Busur itu mempunyai jalur gelap dan jalur yang lebih cerah di sepanjangnya, dengan hujung yang lebih cerah melengkung kembali ke arah pemanah."
+  ],
+  "Executioner 1": [
+    "Satu sosok bertudung dilihat dari hadapan, memegang senjata panjang yang sangat gelap secara mendatar di pinggang.",
+    "Tudungnya tinggi dan cerah, dengan jalur yang sangat pucat melintang di bahagian bawahnya tempat muka kelihatan.",
+    "Di bawahnya, dada berwarna gelap, dan lengan yang cerah terbentang dari bahu.",
+    "Lengan kiri terjuntai ke bawah di sisi.",
+    "Senjata itu ialah palang panjang yang berat menjulur ke kanan, mungkin bilah, dengan pemegang pendek di bawah hujung kirinya.",
+    "Dua kaki gelap berakhir pada tapak kaki cerah, kaki kanan lebih pendek."
+  ],
+  "Executioner 2": [
+    "Satu sosok bertudung dilihat dari hadapan, memegang senjata panjang yang sangat gelap secara mendatar di pinggang.",
+    "Tudungnya tinggi dan cerah, dengan jalur yang sangat pucat melintang di bahagian bawahnya tempat muka kelihatan.",
+    "Di bawahnya, dada berwarna gelap, dengan lengan cerah dan pelindung bahu gelap di kedua-dua hujung.",
+    "Lengan kiri yang gelap terjuntai ke bawah di sisi.",
+    "Senjata itu ialah palang yang sangat panjang dan berat menjulur jauh ke kanan, mungkin bilah, dengan pemegang pendek di bawah hujung kirinya.",
+    "Dua kaki gelap yang panjang berdiri berjauhan di bawah."
+  ],
+  "Executioner 3": [
+    "Satu sosok bertudung dilihat dari hadapan, memegang senjata panjang yang sangat gelap secara mendatar di dada.",
+    "Tudung yang tinggi dan cerah itu menjadi lebih lebar di bahagian bawah, dengan jalur yang sangat pucat melintang padanya tempat muka kelihatan.",
+    "Di bawahnya, dada berwarna gelap, dengan pelindung bahu gelap yang terjulur di kedua-dua sisi.",
+    "Senjata itu ialah palang panjang yang menjulur jauh ke kanan, tempat hujungnya membelok lurus ke atas, mungkin kepala kapak.",
+    "Satu pemegang pendek tergantung di bawah hujung kirinya, di sebelah tangan yang cerah.",
+    "Dua kaki gelap berdiri berjauhan di bawah, kaki kiri lebih panjang."
+  ],
+  "Frog 1": [
+    "Seekor katak yang kecil dan rendah dilihat dari hadapan, lebih lebar daripada tinggi.",
+    "Badannya ialah petak gelap yang lebar di tengah.",
+    "Dua biji mata kecil yang pucat terjulur ke atas dari bahagian atas badan, satu berhampiran setiap sudut, dengan ruang kosong di antara keduanya.",
+    "Satu kaki berwarna sederhana turun di setiap sisi, bermula separuh tinggi badan dan sampai ke bawahnya.",
+    "Ruang di bawah badan, di antara kaki, terbuka."
+  ],
+  "Garrison 1": [
+    "Satu sosok kecil yang gempal menghadap ke hadapan di bawah topi keledar yang lebar dan berkubah.",
+    "Topi keledar yang cerah itu menutupi separuh atas sosok tersebut dan paling lebar di bahagian tepinya.",
+    "Dua petak pucat berada di sepanjang tepi dengan satu petak yang lebih gelap di antara keduanya, dan muka yang sempit kelihatan di bawah.",
+    "Satu batang pucat melintang di badan secara condong, dari kiri bawah dada naik melepasi bahu kanan, tempat ia terjulur ke kanan.",
+    "Badannya berwarna sederhana, dengan satu tangan kecil di setiap sisi dan dua tapak kaki pucat di bawah."
+  ],
+  "Ghost 1": [
+    "Sebuah hantu kecil yang sangat pucat, lebih tinggi daripada lebar, dengan bahagian atas yang bulat.",
+    "Dua mata segi empat yang lebih gelap berada bersebelahan berhampiran bahagian atas kepalanya.",
+    "Di bawahnya badan turun lurus, kemudian menjadi lebih lebar berhampiran bahagian bawah.",
+    "Tepi bawahnya bergerigi, dipecahkan oleh celah menjadi jalur tidak sekata yang tergantung ke bawah.",
+    "Sebelah kanan badan sedikit berbayang.",
+    "Tiada lengan atau kaki kelihatan."
+  ],
+  "Gigafunghi 1": [
+    "Makhluk cendawan yang tinggi dan gelap dalam beberapa peringkat yang semakin lebar ke bawah.",
+    "Di atas terdapat tudung runcing dengan dua bintik cerah yang besar, hujungnya berpusing menjadi lingkaran di kanan atas.",
+    "Di bawah tepi lebar tudung itu terdapat peringkat yang lebih bulat dengan satu bintik cerah di setiap sisi.",
+    "Bahagian tengah menyempit di sekeliling satu lubang yang tinggi dan sangat gelap, bertepikan garisan cerah yang nipis.",
+    "Di bawah, badan melebar menjadi tapak yang lebar dengan tompok cerah.",
+    "Akar gelap yang nipis berpusing menjadi lingkaran di kedua-dua sisi di bahagian bawah, dan akar pendek tergantung ke bawah."
+  ],
+  "Golem 1": [
+    "Satu sosok yang lebar dan berat, hampir segi empat sama, menghadap ke hadapan di atas dua kaki gelap yang pendek.",
+    "Satu kepala segi empat kecil berwarna sederhana berada di atas, dengan jalur gelap melintang di dahi dan dua mata yang terang di bawahnya.",
+    "Bahu lebar berwarna sederhana terbentang dari kedua-dua sisi kepala, setiap satu berakhir pada sudut gelap.",
+    "Dada dan perut sangat gelap.",
+    "Lengan gelap yang tebal terjuntai di sepanjang badan sampai ke penumbuk segi empat yang besar dan berwarna sederhana pada paras pinggul."
+  ],
+  "Golem 2": [
+    "Satu sosok yang lebar dan berat, lebih lebar daripada tinggi, menghadap ke hadapan di atas dua kaki gelap yang pendek.",
+    "Satu kepala segi empat kecil berwarna sederhana berada di atas, dengan jalur gelap melintang di dahi dan dua mata yang terang di bawahnya.",
+    "Bahu lebar terbentang dari kedua-dua sisi kepala, setiap satu dengan satu hujung terang yang terjulur ke atas dan ke luar di hujungnya.",
+    "Dada dan perut sangat gelap.",
+    "Lengan gelap yang tebal terjuntai di sepanjang badan sampai ke penumbuk segi empat yang besar dan berwarna sederhana pada paras pinggul."
+  ],
+  "Golem 3": [
+    "Satu sosok yang lebar, berat dan hampir segi empat sama, menghadap ke hadapan di atas dua kaki gelap yang nipis dan jauh terpisah.",
+    "Satu kepala segi empat kecil berwarna sederhana berada di atas, dengan jalur gelap melintang di dahi dan dua mata yang terang di bawahnya.",
+    "Bahu lebar terbentang dari kedua-dua sisi kepala, setiap satu ditutup di hujung luarnya oleh tompok terang yang besar dan berperingkat.",
+    "Dada dan perut sangat gelap.",
+    "Lengan gelap yang tebal terjuntai ke penumbuk segi empat yang besar, setiap satu dengan jalur terang di sepanjang sisi luarnya."
+  ],
+  "Hound 1": [
+    "Seekor anjing kecil yang gelap berdiri mengiring, menghadap ke kanan, dengan kepala diangkat tinggi.",
+    "Satu telinga runcing berdiri di atas kepala, dan satu mata yang sangat gelap berada di bawahnya.",
+    "Muncungnya terjulur ke kanan, dengan tompok cerah di bawahnya.",
+    "Badannya pendek dan mendatar, dan satu ekor pendek terjulur ke atas di belakang, di sebelah kiri.",
+    "Tiga kaki kelihatan, berwarna sederhana dengan tapak kaki gelap: dua di bawah separuh belakang dan satu di bawah dada."
+  ],
+  "Hound 2": [
+    "Seekor anjing yang panjang, rendah dan gelap berdiri mengiring, menghadap ke kanan.",
+    "Satu telinga runcing yang tinggi berdiri di belakang kepala, dengan satu mata yang sangat gelap di hadapannya.",
+    "Satu jalur cerah condong ke bawah di bahagian depan kepala sampai ke muncung, dan satu tompok cerah berada di bawah mata.",
+    "Badannya panjang dan mendatar, dengan ekor pendek terjulur ke atas di belakang, di sebelah kiri.",
+    "Empat kaki nipis berwarna sederhana berdiri di bawahnya, tiga daripadanya dengan tapak kaki gelap."
+  ],
+  "Hound 3": [
+    "Seekor anjing yang panjang, rendah dan gelap berdiri mengiring, menghadap ke kanan, dengan jalur berwarna sederhana di sepanjang belakangnya dari ekor ke leher.",
+    "Kepalanya kebanyakannya cerah, dengan satu mata yang sangat gelap di tengah dan satu telinga gelap yang berdiri di belakangnya.",
+    "Satu tepi berwarna sederhana turun di belakang telinga sampai ke leher, dengan jalur cerah di sebelahnya.",
+    "Satu ekor pendek berwarna sederhana terjulur ke atas di belakang, di sebelah kiri.",
+    "Empat kaki nipis berdiri di bawah badan, tiga daripadanya dengan tapak kaki gelap."
+  ],
+  "Imp 1": [
+    "Satu makhluk kecil bertanduk yang sangat gelap berdiri tegak, memegang tiang gelap yang tinggi di sebelah kanannya.",
+    "Kepala segi empat berada di kiri atas, dengan satu tanduk pendek naik dari atasnya.",
+    "Satu lengan gelap melintang lurus di bawah kepala menuju ke tiang.",
+    "Tiang itu naik sampai ke atas, dengan satu cangkuk pendek terjulur ke kanan berhampiran hujung atasnya, mungkin garpu atau lembing.",
+    "Di bawah lengan, bahagian bawah badan berwarna cerah, dengan dua kaki gelap yang pendek dan satu tapak kaki gelap yang lebar di sepanjang bahagian bawah di sebelah kiri."
+  ],
+  "Imp 2": [
+    "Satu makhluk kecil bertanduk yang sangat gelap berdiri tegak, memegang tiang gelap yang tinggi di sebelah kanannya.",
+    "Kepala segi empat berada di kiri atas, dengan satu tanduk cerah yang tinggi di sepanjang sebelah kirinya dan satu tanduk cerah yang pendek di kanan atasnya.",
+    "Satu lengan gelap melintang lurus di bawah kepala ke tiang, yang mempunyai satu cangkuk pendek berhampiran bahagian atasnya, mungkin garpu atau lembing.",
+    "Di bawah lengan, bahagian bawah badan berwarna cerah, dengan dua kaki gelap yang pendek dan satu tapak kaki gelap yang lebar di sepanjang bahagian bawah di sebelah kiri."
+  ],
+  "Imp 3": [
+    "Satu makhluk kecil bertanduk yang sangat gelap berdiri tegak, memegang tiang gelap yang tinggi di sebelah kanannya.",
+    "Tiga hujung cerah yang tinggi naik di sepanjang bahagian atas.",
+    "Dua yang pertama ialah tanduk, satu di sepanjang sebelah kiri kepala segi empat dan satu di kanan atasnya, dan yang ketiga berada di atas tiang.",
+    "Satu lengan gelap melintang lurus di bawah kepala ke tiang, yang mempunyai satu cangkuk pendek berhampiran bahagian atasnya, mungkin garpu atau lembing.",
+    "Di bawah lengan, bahagian bawah badan berwarna cerah, dengan satu tapak kaki gelap yang lebar di sepanjang bahagian bawah di sebelah kiri."
+  ],
+  "Lab Rat 1": [
+    "Seekor haiwan kecil yang panjang dan rendah berwarna cerah berdiri mengiring, menghadap ke kanan.",
+    "Belakangnya naik menjadi bonggol yang landai di tengah dan menurun ke kedua-dua hujung.",
+    "Di hujung kanan, kepalanya mempunyai satu mata yang sangat gelap, satu telinga cerah yang berdiri di atasnya, dan hujung hidung yang gelap.",
+    "Satu hujung ekor gelap yang pendek terjulur di paling kiri.",
+    "Dua kaki gelap yang pendek berdiri di bawah badan, satu berhampiran bahagian tengah dan satu berhampiran bahagian depan."
+  ],
+  "Leech 1": [
+    "Satu makhluk gemuk tanpa kaki dengan badan yang rendah dan bulat serta mulut bulat yang menghadap ke kanan.",
+    "Badannya cerah di bahagian atas dan berwarna sederhana di bawah.",
+    "Satu tepi yang sangat gelap melengkung di sepanjang hujung belakangnya di sebelah kiri, dan satu jalur gelap terbentang di sepanjang bahagian bawahnya.",
+    "Di hujung kanan, mulutnya berbentuk silang yang sangat gelap dengan satu gigi pucat di setiap empat sudutnya."
+  ],
+  "Leech 2": [
+    "Satu makhluk gemuk tanpa kaki dengan badan yang panjang, rendah dan bulat serta mulut bulat yang menghadap ke kanan.",
+    "Badannya cerah di bahagian atas dan berwarna sederhana di bawah.",
+    "Satu tepi yang sangat gelap melengkung di sepanjang hujung belakangnya di sebelah kiri, dan satu jalur gelap terbentang di sepanjang bahagian bawahnya.",
+    "Di hujung kanan, mulutnya berbentuk silang yang sangat gelap dikelilingi lapan gigi pucat.",
+    "Satu gigi berada di setiap sudut silang itu dan satu di hujung setiap lengannya."
+  ],
+  "Leech 3": [
+    "Satu makhluk besar yang gemuk tanpa kaki dengan badan yang panjang, rendah dan bulat serta mulut bulat yang lebar menghadap ke kanan.",
+    "Badannya cerah di bahagian atas dan berwarna sederhana di bawah.",
+    "Satu tepi yang sangat gelap melengkung di sepanjang hujung belakangnya di sebelah kiri, dan satu jalur gelap terbentang di sepanjang bahagian bawahnya.",
+    "Di hujung kanan, mulutnya ialah cakera yang luas dan sangat gelap.",
+    "Gigi pucat mengelilingi tepinya, dan empat lagi berada dalam bentuk segi empat sama di dalamnya, di sekeliling bahagian tengah."
+  ],
+  "MeatTroll 1": [
+    "Satu makhluk gempal yang diperbuat daripada daging mentah berwarna merah, menghadap ke hadapan, tanpa leher dan tanpa muka yang jelas.",
+    "Kepalanya ialah kubah bulat yang terus turun menjadi bahu yang lebar dan condong.",
+    "Bahagian depan berbintik-bintik dengan tompok merah jambu kemerah-merahan dan garisan merah gelap.",
+    "Satu lengan nipis tergantung dari setiap bahu, dipegang jauh dari badan dan berakhir pada hujung yang lebih gelap.",
+    "Di bawah bahu, badan menyempit menjadi batang yang pendek dan tebal di atas dua kaki yang pendek dan gemuk.",
+    "Satu jalur merah yang lebih cerah turun di sisi luar setiap kaki."
+  ],
+  "Mercenary 1": [
+    "Seorang askar kecil menghadap ke hadapan, dengan perisai segi empat sama di sebelah kiri dan tiang yang tinggi dan sangat gelap berdiri tegak di sebelah kanan, mungkin lembing.",
+    "Kepalanya mempunyai bahagian atas yang gelap, muka berwarna sederhana dan dagu yang sangat gelap.",
+    "Dadanya cerah, dengan pelindung bahu gelap di sebelah kiri.",
+    "Lengan kanan dihulurkan untuk memegang lembing.",
+    "Perisai itu berwarna sederhana dengan bahagian tengah yang gelap dan menutupi bahagian bawah badan di sebelah kiri.",
+    "Dua kaki gelap berakhir pada tapak kaki cerah."
+  ],
+  "Mercenary 2": [
+    "Seorang askar kecil menghadap ke hadapan, dengan perisai segi empat sama di sebelah kiri dan tiang yang tinggi dan sangat gelap di sebelah kanan, mungkin lembing.",
+    "Mukanya berwarna sederhana, dengan topi keledar gelap menutupi bahagian atas dan sisi kanannya, dan dagunya sangat gelap.",
+    "Pelindung bahu gelap yang besar menutupi bahu kiri, dan dadanya cerah.",
+    "Lengan kanan memegang lembing, yang naik setinggi seluruh askar itu.",
+    "Perisai itu mempunyai bahagian tengah yang gelap dan satu sudut bawah yang cerah, dan menutupi bahagian bawah badan.",
+    "Dua kaki gelap berakhir pada tapak kaki gelap."
+  ],
+  "Mercenary 3": [
+    "Seorang askar kecil yang tegap menghadap ke hadapan, dengan perisai segi empat sama di sebelah kiri dan tiang yang tinggi dan sangat gelap di sebelah kanan, mungkin lembing.",
+    "Topi keledar yang sangat gelap menutupi bahagian atas dan sisi kanan kepala, meninggalkan muka kecil berwarna sederhana di sebelah kiri.",
+    "Pelindung bahu gelap yang lebar terbentang ke kiri, dan dadanya cerah.",
+    "Lengan kanan memegang lembing, yang naik setinggi seluruh askar itu.",
+    "Perisai itu mempunyai bahagian tengah yang gelap dengan bintik cerah di sekelilingnya.",
+    "Dua kaki gelap berakhir pada tapak kaki yang sangat gelap."
+  ],
+  "Mob 1": [
+    "Seorang yang kecil dan berwarna cerah berdiri menghadap ke hadapan, dengan kedua-dua lengan dihulurkan.",
+    "Dari atas kepala sampai ke dada, separuh kiri berwarna sederhana dan separuh kanan cerah.",
+    "Tangan kiri memegang kayu gelap yang pendek secara tegak.",
+    "Tangan kanan memegang alat gelap yang tinggi, kepalanya ialah bahagian berwarna sederhana dengan hujung gelap yang condong ke kiri atas.",
+    "Satu tali pinggang pucat melintang di bahagian bawah badan secara condong, dan dua kaki berdiri berjauhan di bawah."
+  ],
+  "Mob 2": [
+    "Seorang yang kecil dan berwarna cerah berdiri menghadap ke hadapan, dengan kedua-dua lengan dihulurkan.",
+    "Rambut gelap atau topi gelap menutupi bahagian atas kepala.",
+    "Di bawahnya, sampai ke dada, separuh kiri berwarna sederhana dan separuh kanan cerah.",
+    "Tangan kiri memegang kayu gelap yang pendek secara tegak.",
+    "Tangan kanan memegang garpu gelap yang tinggi dan berdiri tegak, dengan dua mata di atas.",
+    "Satu tali pinggang pucat melintang di bahagian bawah badan secara condong, dan dua kaki berdiri berjauhan di bawah."
+  ],
+  "Mob 3": [
+    "Seorang yang kecil dan berwarna cerah berdiri menghadap ke hadapan, memegang alat tinggi secara tegak di setiap tangan.",
+    "Rambut gelap atau topi gelap menutupi bahagian atas kepala, dan di bawahnya separuh kiri berwarna sederhana dan separuh kanan cerah.",
+    "Tangan kiri memegang kayu gelap yang di atasnya ada bahagian berwarna sederhana dan hujung gelap yang condong ke kiri atas, mungkin cangkul atau kapak.",
+    "Tangan kanan memegang garpu gelap yang tinggi dengan dua mata.",
+    "Satu tali pinggang pucat melintang di bahagian bawah badan secara condong, dan dua kaki berdiri berjauhan di bawah."
+  ],
+  "Ogre 1": [
+    "Seekor raksasa yang besar dan berat dengan badan yang lebar dan sangat gelap serta kepala kecil berwarna sederhana, menghadap ke hadapan.",
+    "Kepalanya mempunyai dua mata gelap, hidung cerah di antaranya, mulut gelap di bawah dan satu titik gelap di atas.",
+    "Satu telinga runcing yang kecil terjulur di setiap sisi.",
+    "Bahunya yang gelap terbentang lebar, dan lengan yang pendek dan tebal terjulur lurus ke sisi pada paras dada, sangat gelap di atas dan gelap di bawah.",
+    "Badan itu berdiri di atas dua kaki gelap yang nipis di tepi luarnya."
+  ],
+  "Ogre 2": [
+    "Seekor raksasa yang besar dan tinggi dengan badan yang lebar dan sangat gelap serta kepala kecil berwarna sederhana, menghadap ke hadapan.",
+    "Kepalanya mempunyai dua mata gelap, hidung cerah yang panjang di antaranya, mulut gelap di bawah dan satu titik gelap di atas.",
+    "Satu telinga runcing yang kecil terjulur di setiap sisi.",
+    "Bahunya yang gelap terbentang lebar, dan lengan yang tebal terjulur ke sisi.",
+    "Setiap lengan sangat gelap di atas dan gelap di bawah, dengan penumbuk berwarna sederhana tergantung di hujungnya.",
+    "Badan itu berdiri di atas dua kaki gelap yang nipis di tepi luarnya."
+  ],
+  "Ogre 3": [
+    "Seekor raksasa yang besar dan lebar dengan badan yang luas dan sangat gelap serta kepala berwarna sederhana, menghadap ke hadapan.",
+    "Kepalanya mempunyai dua mata gelap, hidung cerah yang lebar di antaranya, mulut gelap di bawah dan rahang yang lebar.",
+    "Satu telinga runcing yang kecil terjulur di setiap sisi.",
+    "Bahunya yang gelap terbentang lebar, setiap satu berakhir pada hujung runcing yang lebih cerah.",
+    "Lengan yang tebal terjulur ke sisi, sangat gelap di atas dan gelap di bawah, setiap satu dengan penumbuk besar berwarna sederhana.",
+    "Badan itu berdiri di atas dua kaki gelap yang nipis di tepi luarnya."
+  ],
+  "Orbiter 1": [
+    "Satu sosok kecil yang tegak dengan kedua-dua tangan diangkat dan satu palang pendek terapung di setiap sisi.",
+    "Kepalanya ialah petak cerah yang kecil dengan jalur gelap di tengah.",
+    "Di bawah kepala, satu tangan yang sangat gelap menghala ke atas di setiap sisi, dengan ruang kosong di antara keduanya.",
+    "Badan di bawah tangan sangat gelap, dengan hujung yang cerah di setiap sisi dan tepi bawah yang cerah.",
+    "Dua tapak kaki segi empat sama yang gelap berdiri berjauhan di bawah, tidak bersambung dengan badan.",
+    "Dua palang gelap yang sempit terapung sejajar dengan bahagian bawah badan, tanpa menyentuhnya."
+  ],
+  "Orbiter 2": [
+    "Satu sosok kecil yang tegak dengan kedua-dua tangan diangkat dan satu palang gelap terapung di setiap sisi.",
+    "Kepalanya ialah petak cerah yang kecil dengan jalur yang sangat gelap di tengah.",
+    "Di bawah kepala, satu tangan yang sangat gelap menghala ke atas di setiap sisi, dengan ruang kosong di antara keduanya.",
+    "Badan di bawah tangan sangat gelap, dengan hujung gelap di setiap sisi dan tepi bawah yang gelap.",
+    "Dua tapak kaki segi empat sama yang gelap berdiri berjauhan di bawah.",
+    "Palang di sebelah kiri pendek, dan palang di sebelah kanan sampai ke bahagian atas badan."
+  ],
+  "Orbiter 3": [
+    "Satu sosok kecil yang tegak dalam warna gelap dengan kedua-dua tangan diangkat dan satu palang terapung di setiap sisi.",
+    "Kepalanya ialah petak yang sangat gelap dengan satu takuk kecil berwarna sederhana di tengah bahagian atas.",
+    "Di bawah kepala, satu tangan yang sangat gelap menghala ke atas di setiap sisi, dengan ruang kosong di antara keduanya.",
+    "Badan di bawah tangan sangat gelap, dengan hujung gelap dan tepi bawah yang gelap.",
+    "Dua tapak kaki segi empat sama berdiri berjauhan di bawah, gelap di atas dan sangat gelap di bawahnya.",
+    "Palang di sebelah kiri pendek, dan palang kanan yang lebih tinggi mempunyai bahagian atas yang sangat gelap."
+  ],
+  "Paladin 1": [
+    "Seorang kesatria berperisai besi yang kecil menghadap ke kanan di belakang perisai yang tinggi.",
+    "Kepalanya licin dan cerah, tanpa muka.",
+    "Pelindung bahu gelap menutupi bahu kiri dan turun berperingkat ke arah belakang.",
+    "Badannya cerah, dengan tepi berwarna sederhana di sebelah kiri.",
+    "Perisai itu menutupi sebelah kanan, dengan bingkai berwarna sederhana, permukaan cerah, dan satu anjakan di kiri atasnya.",
+    "Sebilah pedang gelap yang panjang, dipegang mendatar, melintang di bahagian bawah badan dari tepi kiri ke perisai.",
+    "Di bawah, berdiri satu kaki yang kecil dan satu kaki yang lebih lebar."
+  ],
+  "Paladin 2": [
+    "Seorang kesatria berperisai besi yang kecil menghadap ke kanan di belakang perisai yang tinggi.",
+    "Kepalanya ialah topi keledar gelap dengan satu bukaan cerah di bahagian depan bawahnya.",
+    "Satu jalur gelap turun dari topi keledar di sebelah kiri sampai ke pinggang.",
+    "Badannya cerah, dengan sebelah kiri berwarna sederhana.",
+    "Perisai itu menutupi sebelah kanan, dengan bingkai berwarna sederhana, permukaan cerah, dan satu anjakan di kiri atasnya.",
+    "Sebilah pedang gelap yang panjang, dipegang mendatar, melintang di bahagian bawah badan sampai ke perisai.",
+    "Di bawah, berdiri satu kaki yang kecil dan satu kaki yang lebih lebar."
+  ],
+  "Paladin 3": [
+    "Seorang kesatria berperisai besi yang kecil menghadap ke kanan di belakang perisai yang tinggi.",
+    "Kepalanya ialah topi keledar gelap yang tinggi dengan satu celah segi empat yang sangat gelap berhampiran bahagian depannya.",
+    "Satu jalur gelap turun di sebelah kiri badan.",
+    "Badannya cerah, dengan sebelah kiri berwarna sederhana.",
+    "Perisai itu menutupi sebelah kanan, dengan bingkai berwarna sederhana, permukaan cerah, dan satu anjakan di kiri atasnya.",
+    "Sebilah pedang gelap yang panjang, dipegang mendatar, melintang di bahagian bawah badan dan terjulur melepasi bahagian belakang.",
+    "Di bawah, berdiri satu kaki yang kecil dan satu kaki yang lebih lebar."
+  ],
+  "Raptor 1": [
+    "Seekor reptilia kecil berkaki dua sedang berlari ke kanan, badannya condong ke atas dari ekor ke kepala.",
+    "Kepalanya, di kanan atas, panjang dan rendah, dengan satu mata gelap berhampiran bahagian depannya.",
+    "Satu jalur gelap terbentang di sepanjang bahagian atas leher dan belakang atas.",
+    "Badannya berwarna sederhana, dengan satu lengan cerah yang kecil menghulur ke hadapan di bawah leher.",
+    "Ekor yang panjang mengecil ke kiri bawah, pucat di hujungnya.",
+    "Dua kaki gelap yang nipis terjulur di bawah, satu bengkok ke belakang dan satu melangkah ke hadapan."
+  ],
+  "Raptor 2": [
+    "Seekor reptilia kecil berkaki dua sedang berlari ke kanan, badannya condong ke atas dari ekor ke kepala.",
+    "Jambul gelap yang terdiri daripada dua blok berada di atas kepala, yang mempunyai satu mata gelap berhampiran bahagian depannya.",
+    "Satu jalur gelap yang lebar terbentang di sepanjang bahagian atas leher dan belakang.",
+    "Badan yang berwarna sederhana itu mempunyai satu lengan cerah yang kecil di bawah leher dan satu tompok gelap di dada.",
+    "Ekor yang panjang mengecil ke kiri bawah, pucat di hujungnya.",
+    "Dua kaki gelap yang panjang dan nipis menjulur ke belakang dan melangkah ke hadapan."
+  ],
+  "Raptor 3": [
+    "Seekor reptilia kecil berkaki dua sedang berlari ke kanan, badannya condong ke atas dari ekor ke kepala.",
+    "Jambul gelap yang terdiri daripada dua blok berada di atas kepala.",
+    "Muncungnya mempunyai hujung gelap dan satu mata gelap, dan rahang bawah yang gelap memegang satu blok pucat.",
+    "Jalur gelap melintang di leher dan belakang secara condong.",
+    "Satu lengan cerah menghulur ke hadapan di bawah leher.",
+    "Ekor yang panjang mengecil ke kiri bawah, pucat di hujungnya.",
+    "Dua kaki yang tebal, cerah di hadapan dan gelap di belakang, menjulur ke belakang dan melangkah ke hadapan."
+  ],
+  "Replicator 1": [
+    "Satu sosok kecil berbentuk segi empat berdiri tegak dengan lengan dihulurkan ke sisi.",
+    "Kepalanya yang segi empat berpetak-petak, dengan sudut cerah, satu petak gelap di tengah setiap sisi, dan bahagian tengah yang cerah.",
+    "Badannya mempunyai jalur tegak yang gelap dan sangat gelap, dan dua jalur paling luar terus turun menjadi kaki.",
+    "Satu lengan yang pendek dan sangat gelap terjulur ke kiri.",
+    "Di sebelah kanan, satu lengan yang sangat gelap menghulur ke tangan gelap di hujungnya.",
+    "Dua kaki gelap berdiri berjauhan."
+  ],
+  "Replicator 2": [
+    "Satu sosok kecil berbentuk segi empat berdiri tegak dengan lengan dihulurkan ke sisi.",
+    "Kepalanya yang segi empat berpetak-petak, dengan sudut cerah, satu petak gelap di tengah setiap sisi, dan bahagian tengah yang cerah.",
+    "Badannya yang lebar mempunyai jalur tegak yang gelap dan sangat gelap, dan dua jalur paling luar terus turun menjadi kaki.",
+    "Satu lengan yang sangat gelap, setinggi dua petak, terjulur ke kiri.",
+    "Di sebelah kanan, satu lengan gelap yang pendek menghala ke luar, dengan tangan gelap tergantung di bawah tempat ia bertemu badan."
+  ],
+  "Replicator 3": [
+    "Satu sosok kecil berbentuk segi empat berdiri tegak.",
+    "Kepalanya yang segi empat mempunyai sudut cerah dan bahagian tengah yang cerah, dilintasi tanda tambah yang gelap.",
+    "Lengan tanda tambah itu terjulur melepasi kepala, satu petak ke atas dan satu petak ke luar di setiap sisi.",
+    "Badannya yang lebar dan tinggi mempunyai jalur tegak yang gelap dan sangat gelap, dan dua jalur paling luar terus turun menjadi kaki.",
+    "Di sebelah kanan, satu lengan gelap yang pendek menghala ke luar, dengan tangan gelap tergantung di bawah tempat ia bertemu badan."
+  ],
+  "Scapegoat 1": [
+    "Seekor haiwan kecil berkaki empat dengan badan yang panjang dan rendah, sedang berjalan ke kanan.",
+    "Kepalanya naik pada leher yang pendek di hujung kanan, dengan satu mata gelap dan satu tompok pucat di bahagian depan bawah muka.",
+    "Satu tanduk yang rata menjulur lurus ke belakang dari atas kepala.",
+    "Belakangnya berwarna sederhana dan perutnya pucat.",
+    "Kaki belakang menyendeng ke belakang dan satu kaki tengah menurun ke bawah, kedua-duanya dengan kuku gelap, dan dua lagi ialah tunggul gelap."
+  ],
+  "Scapegoat 2": [
+    "Seekor haiwan kecil berkaki empat dengan badan yang panjang dan rendah, sedang berjalan ke kanan.",
+    "Kepalanya naik pada leher yang pendek di hujung kanan, dengan satu mata gelap dan satu tompok pucat di bahagian depan bawahnya.",
+    "Satu tanduk menjulur ke belakang dari kepala dan berakhir dengan hujung kecil yang melengkung ke atas.",
+    "Belakangnya naik menjadi bonggol yang rendah, berwarna sederhana dengan tompok yang lebih cerah, dan perutnya pucat.",
+    "Kaki belakang menyendeng ke belakang dan satu kaki tengah menurun ke bawah, kedua-duanya dengan kuku gelap, dan dua lagi ialah tunggul gelap."
+  ],
+  "Scapegoat 3": [
+    "Seekor haiwan kecil berkaki empat dengan badan yang panjang dan rata, sedang berjalan ke kanan.",
+    "Kepala di hujung kanan mempunyai satu mata gelap dan satu tompok pucat di bawahnya.",
+    "Satu tanduk cerah yang panjang menjulur ke belakang dari kepala dan melengkung ke atas di hujungnya.",
+    "Satu blok pucat yang kecil berada di hadapan dan di bawah dagu.",
+    "Belakangnya berwarna sederhana dengan tompok yang lebih cerah, dan perutnya pucat.",
+    "Kaki belakang menyendeng ke belakang dan satu kaki tengah menurun ke bawah, kedua-duanya dengan kuku gelap, dan dua lagi ialah tunggul gelap."
+  ],
+  "Shaman 1": [
+    "Satu sosok kecil berjubah dengan tudung tinggi yang runcing, satu lengan diangkat ke kanan.",
+    "Tudungnya pucat, dengan bukaan gelap yang sempit di hadapannya dan satu tompok berwarna sederhana di dada di bawahnya.",
+    "Jubahnya cerah di sebelah kanan dan pucat di sebelah kiri, tempat ia terbentang berperingkat sampai ke labuh yang lebar.",
+    "Satu jalur gelap melintang di bahagian bawah jubah.",
+    "Satu lengan gelap menghulur dari sebelah kanan dan membengkok ke atas."
+  ],
+  "Shaman 2": [
+    "Satu sosok kecil berjubah dengan tudung tinggi yang runcing, satu lengan diangkat ke kanan.",
+    "Dua petak gelap yang kecil terapung di atas, satu di setiap sisi hujung tudung.",
+    "Tudungnya pucat, dengan bukaan gelap yang sempit di hadapannya dan satu tompok berwarna sederhana di dada.",
+    "Jubahnya cerah di sebelah kanan dan pucat di sebelah kiri, tempat ia terbentang berperingkat sampai ke labuh yang panjang.",
+    "Satu jalur gelap melintang di bahagian bawah jubah.",
+    "Satu lengan gelap menghulur dari sebelah kanan dan membengkok ke atas."
+  ],
+  "Shaman 3": [
+    "Satu sosok kecil berjubah dengan tudung tinggi yang runcing, satu lengan diangkat ke kanan.",
+    "Satu bahagian gelap yang kecil berbentuk L berdiri di setiap sisi hujung tudung, tanpa menyentuhnya, kakinya menghala ke luar.",
+    "Tudungnya pucat, dengan bukaan gelap yang sempit di hadapannya dan satu tompok berwarna sederhana di dada.",
+    "Jubahnya cerah di sebelah kanan dan pucat di sebelah kiri, menjulur berperingkat sampai ke labuh yang panjang.",
+    "Satu tali pinggang gelap melintang di bahagian bawah jubah.",
+    "Satu lengan gelap menghulur dari sebelah kanan dan membengkok ke atas."
+  ],
+  "Skeleton 1": [
+    "Apa yang kelihatan seperti kerangka kecil berdiri menghadap ke hadapan, terdiri daripada tulang cerah dan pucat yang berasingan dengan celah di antaranya.",
+    "Tengkoraknya ialah palang cerah yang lebar di atas, dengan satu petak pucat di bawah bahagian tengahnya, mungkin rahang.",
+    "Di bawahnya, dua petak cerah berada bersebelahan sebagai bahu, dengan satu petak di bawah celah itu untuk tulang belakang.",
+    "Satu palang pucat yang lebar melintang di bahagian tengah, mungkin pinggul.",
+    "Di bawahnya, satu petak cerah tergantung di tengah, dengan satu tangan cerah di setiap sisi.",
+    "Dua tapak kaki pucat berdiri berjauhan di bawah."
+  ],
+  "Slime 1": [
+    "Satu lendir yang rendah dan licin dengan bahagian atas yang bulat dan bahagian bawah yang rata, lebih lebar daripada tinggi.",
+    "Ia tidak mempunyai muka atau anggota badan.",
+    "Badannya satu warna sederhana, naik berperingkat dari bahagian tengah yang lebar ke bahagian atas yang sempit.",
+    "Satu tepi cerah turun di sebelah kanan atasnya.",
+    "Sudut bawahnya terpotong, jadi bahagian bawah sedikit lebih sempit daripada bahagian tengah."
+  ],
+  "SmallSlime 1": [
+    "Satu lendir yang kecil dan licin dengan bahagian atas yang berkubah dan bahagian bawah yang rata, lebih lebar daripada tinggi.",
+    "Ia tidak mempunyai muka atau anggota badan.",
+    "Badannya satu warna sederhana, menyempit berperingkat ke bahagian atas yang pendek dan sempit.",
+    "Satu tepi cerah turun di sebelah kanan atasnya.",
+    "Sudut bawahnya terpotong, jadi bahagian bawah sedikit lebih sempit daripada bahagian tengah."
+  ],
+  "Soldier 1": [
+    "Seorang askar kecil berdiri tegak, dengan senjata panjang di sebelah kanannya, mungkin lembing.",
+    "Kepalanya licin dan berwarna sederhana, tanpa muka, di atas badan yang lebih lebar.",
+    "Dua kaki gelap berdiri pada tapak kaki yang pucat.",
+    "Lembing itu tidak menyentuh askar tersebut.",
+    "Ia berdiri tegak di hujung bawahnya, kemudian condong ke kanan atas, hujung atasnya sama tinggi dengan bahagian atas kepala."
+  ],
+  "Soldier 2": [
+    "Seorang askar kecil berdiri tegak dan menghadap ke kanan, dengan senjata panjang di sebelah kanannya, mungkin lembing.",
+    "Satu jambul pucat melintang di atas kepala, ke arah belakang.",
+    "Kepalanya berwarna sederhana, dengan satu titik gelap di bahagian depan bawahnya.",
+    "Satu jalur cerah melintang di bahagian atas badan, mungkin lengan.",
+    "Dua kaki gelap berdiri pada tapak kaki yang pucat.",
+    "Lembing itu berdiri tegak di hujung bawahnya, kemudian condong ke kanan atas, hujung atasnya sama tinggi dengan kepala."
+  ],
+  "Soldier 3": [
+    "Seorang askar kecil berdiri tegak dan menghadap ke kanan, dengan senjata panjang di sebelah kanannya, mungkin lembing.",
+    "Satu bulu pucat naik dari atas kepala dan menjulur ke belakang ke kiri atas secara berliku-liku.",
+    "Kepalanya berwarna sederhana, dengan satu titik gelap di bahagian depan bawahnya.",
+    "Satu jalur cerah melintang di bahagian atas badan, mungkin lengan.",
+    "Dua kaki gelap berdiri pada tapak kaki yang pucat.",
+    "Lembing itu berdiri tegak di hujung bawahnya, kemudian condong ke kanan atas, dengan tepi pucat di sepanjang bahagian yang condong."
+  ],
+  "Thief 1": [
+    "Satu sosok kecil yang mencangkung, kaki terkangkang, dengan apa yang kelihatan seperti dua belati pucat, satu di setiap tangan.",
+    "Kepalanya licin dan cerah, di kanan atas, tanpa muka.",
+    "Badan yang gelap membongkok di belakang dan di bawah kepala.",
+    "Lengan kiri menghulur ke kiri, dan belatinya menghala lurus ke atas, tepat di atas dan di luar tangan.",
+    "Lengan kanan terbentang mendatar, dan belatinya tergantung lurus ke bawah dari tangan.",
+    "Dua kaki nipis berdiri berjauhan di bawah, dengan tapak kaki pucat."
+  ],
+  "Thief 2": [
+    "Satu sosok kecil yang mencangkung, kaki terkangkang, dengan apa yang kelihatan seperti dua belati pucat, satu di setiap tangan.",
+    "Kepalanya berada di kanan atas, cerah di atas, dengan topeng gelap menutupi bahagian depan bawahnya.",
+    "Badan yang gelap membongkok di belakang dan di bawah kepala.",
+    "Lengan kiri menghulur ke kiri, dan belatinya menghala lurus ke atas, tepat di atas dan di luar tangan.",
+    "Lengan kanan terbentang mendatar, dan belatinya tergantung lurus ke bawah dari tangan.",
+    "Dua kaki gelap yang nipis berdiri berjauhan di bawah, dengan tapak kaki pucat."
+  ],
+  "Thief 3": [
+    "Satu sosok kecil yang berdiri tegak dengan kaki terkangkang, dengan apa yang kelihatan seperti dua belati pucat, satu di setiap tangan.",
+    "Kepalanya mempunyai topi gelap di atas, muka cerah di bawahnya, dan topeng gelap melintang di bahagian bawah muka.",
+    "Satu tali pucat melintang secara condong di dada yang gelap.",
+    "Lengan kiri menghulur, dan belatinya menghala lurus ke atas, tepat di atas dan di luar tangan.",
+    "Lengan kanan terbentang mendatar, dan belatinya tergantung lurus ke bawah dari tangan.",
+    "Dua kaki gelap yang panjang berdiri berjauhan di bawah."
+  ],
+  "Trapper 1": [
+    "Satu sosok kecil yang berdiri, dilihat dari hadapan, dengan tangan dihulurkan rendah dan kaki terkangkang lebar.",
+    "Satu topi gelap yang runcing berada di atas kepala, hujungnya naik di sebelah kiri.",
+    "Di bawah topi ada muka yang cerah, sedikit lebih berbayang pada separuh kanannya.",
+    "Satu jalur gelap yang lebar melintang di bahu.",
+    "Di bawahnya, badan yang cerah mempunyai satu tangan cerah di setiap sisi, dengan ruang kosong di antaranya.",
+    "Dua kaki berwarna sederhana berdiri berjauhan dan sampai ke bahagian bawah."
+  ],
+  "Trapper 2": [
+    "Satu sosok kecil yang berdiri, dilihat dari hadapan, dengan tangan dihulurkan rendah dan kaki terkangkang lebar.",
+    "Satu topi gelap yang runcing berada di atas kepala, hujungnya naik di sebelah kiri.",
+    "Topi itu turun menutupi separuh kiri muka, dan hanya separuh kanan yang berwarna sederhana kelihatan.",
+    "Satu jalur gelap yang lebar melintang di bahu.",
+    "Di bawahnya, badan yang cerah mempunyai satu tangan gelap di setiap sisi, dengan ruang kosong di antaranya.",
+    "Dua kaki berwarna sederhana berakhir pada but gelap."
+  ],
+  "Trapper 3": [
+    "Satu sosok kecil yang berdiri dalam warna gelap yang pekat, dilihat dari hadapan, dengan tangan dihulurkan rendah dan kaki terkangkang lebar.",
+    "Satu topi yang sangat gelap dan runcing berada di atas kepala, hujungnya naik di sebelah kiri.",
+    "Di bawah topi, muka gelap di separuh kiri dan berwarna sederhana di separuh kanan.",
+    "Satu jalur yang lebar dan sangat gelap melintang di bahu.",
+    "Di bawahnya, badan yang gelap mempunyai satu tangan gelap di setiap sisi, dengan ruang kosong di antaranya.",
+    "Dua kaki berwarna sederhana berakhir pada but gelap."
+  ],
+  "Walls 1": [
+    "Satu objek tegak berwarna marun yang sangat gelap, berbentuk telur dengan bahagian atas yang runcing.",
+    "Berhampiran bahagian atas terdapat satu tompok kelabu hangat yang bulat dengan tepi kelabu yang lebih gelap.",
+    "Dari bahagian bawah tompok itu, satu jalur kelabu gelap yang nipis turun hampir sampai ke tepi bawah.",
+    "Satu tompok kelabu gelap yang lebih lebar terbentang di sebelah kiri jalur itu, dengan dua bintik kelabu yang lebih cerah di sepanjang sisi kirinya.",
+    "Separuh kanan objek itu ialah marun gelap yang licin."
+  ],
+  "Walls 2": [
+    "Satu objek tegak berwarna marun yang sangat gelap, tinggi dengan sisi lurus serta bahagian atas dan bawah yang bulat.",
+    "Berhampiran bahagian atas terdapat satu palang bersilang kelabu hangat, lengannya bertepi kelabu yang lebih gelap.",
+    "Di separuh kiri terdapat satu lajur tiga anak tangga kelabu gelap, satu di bawah yang lain.",
+    "Setiap anak tangga turun dari bahagian kiri atasnya ke bahagian kanan bawahnya.",
+    "Separuh kanan objek itu ialah marun gelap yang licin."
+  ],
+  "Walls 3": [
+    "Satu objek tegak berwarna marun yang sangat gelap, tinggi dan sempit dengan sisi lurus serta bahagian atas dan bawah yang bulat.",
+    "Di bahagian atas terdapat satu tompok kelabu hangat yang lebar, dengan sudut atas kelabu gelap dan sudut bawah kelabu merah jambu yang pucat.",
+    "Dua petak kelabu merah jambu yang pucat tergantung dari tepi bawahnya.",
+    "Di separuh kiri terdapat satu lajur tiga pasang petak yang berselang-seli, satu kelabu merah jambu yang pucat dan satu kelabu gelap, turun berperingkat ke kanan.",
+    "Separuh kanan objek itu ialah marun gelap yang licin."
+  ],
+  "Warlock 1": [
+    "Satu sosok kecil yang berdiri, dilihat dari hadapan, memegang tongkat tinggi berwarna sederhana di sebelah kanan.",
+    "Satu topi kecil berwarna sederhana berada di atas kepala, dengan jalur gelap di bawahnya.",
+    "Mukanya mempunyai satu tompok gelap di sebelah kiri dan dagu yang gelap.",
+    "Satu lengan pada badan yang berwarna sederhana itu menurun di sebelah kiri.",
+    "Lengan yang satu lagi terbentang lurus ke tongkat, yang berdiri dari paras kepala hampir sampai ke tanah.",
+    "Kaki gelap terbelah di dalam labuh cerah yang melebar di bahagian bawah."
+  ],
+  "Warlock 2": [
+    "Satu sosok kecil yang berdiri, dilihat dari hadapan, memegang tongkat tinggi berwarna sederhana di sebelah kanan.",
+    "Topinya mempunyai bahagian atas yang lebar dan rata di atas mahkota yang lebih sempit.",
+    "Di bawahnya muka berwarna gelap.",
+    "Satu lengan pada badan yang berwarna sederhana itu menurun di sebelah kiri, dan satu petak kecil yang terang bersinar di tangannya.",
+    "Lengan yang satu lagi terbentang lurus ke tongkat, yang mempunyai hujung terang dan hampir sampai ke tanah.",
+    "Kaki gelap terbelah di dalam labuh cerah yang melebar di bahagian bawah."
+  ],
+  "Warlock 3": [
+    "Satu sosok kecil yang berdiri, dilihat dari hadapan, memegang tongkat tinggi di sebelah kanan.",
+    "Satu lengkung pucat yang terang melengkung di atas kepala yang berwarna sederhana, kedua-dua sisinya turun di sebelahnya.",
+    "Muka dan dagu di bawahnya berwarna gelap.",
+    "Satu lengan pada badan menurun di sebelah kiri dan memegang satu kilauan kecil yang terang, tiga petak pucat yang tersusun berliku-liku.",
+    "Lengan yang satu lagi terbentang lurus ke tongkat, yang terang di hujung atasnya dan berwarna sederhana di bawah.",
+    "Kaki gelap terbelah di dalam labuh cerah di bahagian bawah."
+  ],
+  "Warlord 1": [
+    "Seorang penunggang di atas haiwan berkaki empat yang sedang berlari pantas, menghadap ke kanan.",
+    "Penunggang itu, ke arah belakang, memakai topi rata yang sangat gelap pada kepala berwarna sederhana.",
+    "Satu lengan naik ke kiri atas, dan satu kaki gelap tergantung ke bawah.",
+    "Badan haiwan itu yang berwarna sederhana panjang dan mendatar.",
+    "Kepalanya naik di kanan atas, dengan tepi gelap di hadapan dan belakang serta satu telinga cerah di atas.",
+    "Satu ekor pucat menyendeng ke kiri bawah.",
+    "Empat kaki gelap terkangkang di bawah."
+  ],
+  "Warlord 2": [
+    "Seorang penunggang di atas haiwan berkaki empat yang sedang berlari pantas, menghadap ke kanan.",
+    "Penunggang itu, ke arah belakang, memakai topi runcing yang sangat gelap pada kepala berwarna sederhana.",
+    "Satu jalur yang sangat gelap turun dari muka melintasi dada.",
+    "Satu lengan naik ke kiri atas, dan satu kaki gelap tergantung ke bawah.",
+    "Badan haiwan itu panjang dan mendatar.",
+    "Kepalanya di kanan atas berwarna gelap, dengan satu telinga cerah dan hidung berwarna sederhana.",
+    "Satu ekor pucat menyendeng ke kiri bawah.",
+    "Empat kaki gelap terkangkang di bawah."
+  ],
+  "Warlord 3": [
+    "Seorang penunggang di atas haiwan berkaki empat yang sedang berlari pantas, menghadap ke kanan.",
+    "Penunggang itu, ke arah belakang, memakai topi runcing yang sangat gelap yang menutupi sebelah kiri kepala dan meninggalkan muka yang cerah.",
+    "Satu lengan yang sangat gelap menghulur ke kiri atas, dan satu kaki gelap tergantung ke bawah.",
+    "Badan haiwan itu panjang dan mendatar.",
+    "Kepalanya di kanan atas berwarna gelap, dengan satu telinga cerah dan hidung berwarna sederhana.",
+    "Satu ekor pucat menyendeng ke kiri bawah.",
+    "Empat kaki gelap terkangkang di bawah."
+  ],
+  "Warlord 4": [
+    "Seorang penunggang di atas haiwan berkaki empat yang sedang berlari pantas, menghadap ke kanan.",
+    "Penunggang itu, ke arah belakang, memakai topi keledar yang sangat gelap dengan jambul pendek, sisinya mengapit muka cerah yang kecil.",
+    "Satu lengan yang sangat gelap membengkok dengan lengan bawah diangkat lurus ke atas, dan satu kaki gelap tergantung ke bawah.",
+    "Badan haiwan itu panjang dan mendatar.",
+    "Kepalanya di kanan atas berwarna gelap, bertepikan warna cerah di sepanjang bahagian atas dan depan.",
+    "Satu ekor pucat menyendeng ke kiri bawah.",
+    "Empat kaki gelap terkangkang di bawah."
+  ],
+  "Warper 1": [
+    "Satu sosok nipis yang berdiri, dilihat dari hadapan, dengan topi gelap, bahu gelap yang lebar dan badan yang panjang.",
+    "Topinya mempunyai mahkota segi empat yang pendek dan tepi yang lebar.",
+    "Di bawahnya ada muka yang cerah, dengan jalur gelap melintang di dagu.",
+    "Bahu gelap yang lebar terbentang di kedua-dua sisi dada yang berwarna sederhana.",
+    "Satu lengan gelap yang pendek tergantung di bawah setiap bahu, dan satu tangan gelap yang kecil berada lebih jauh di setiap tepi.",
+    "Satu tiang berwarna sederhana yang licin turun dari dada ke bahagian bawah, tanpa kaki yang berasingan."
+  ],
+  "Warper 2": [
+    "Satu sosok nipis yang berdiri, dilihat dari hadapan, dengan topi gelap yang tinggi, bahu gelap yang lebar dan badan yang panjang.",
+    "Topinya mempunyai mahkota segi empat yang tinggi dan tepi yang lebar.",
+    "Di bawahnya ada muka yang cerah, dengan jalur gelap melintang di dagu.",
+    "Bahu gelap yang lebar terbentang di kedua-dua sisi dada yang berwarna sederhana.",
+    "Satu lengan gelap yang pendek tergantung di bawah setiap bahu, dan satu tangan gelap yang panjang tergantung lebih jauh di setiap tepi.",
+    "Satu tiang berwarna sederhana yang licin turun dari dada ke bahagian bawah, tanpa kaki yang berasingan."
+  ],
+  "Warper 3": [
+    "Satu sosok nipis yang berdiri, dilihat dari hadapan, dengan topi gelap yang sangat tinggi, bahu gelap yang lebar dan badan yang panjang.",
+    "Topinya mempunyai mahkota segi empat yang sangat tinggi dan tepi yang lebar.",
+    "Di bawahnya ada muka yang cerah, dengan jalur gelap melintang di dagu.",
+    "Bahu terbentang di sekeliling dada kecil yang berwarna sederhana, dan satu jalur gelap melintang di pinggang.",
+    "Satu lengan gelap yang pendek tergantung di bawah setiap bahu, dan satu tangan gelap yang panjang tergantung lebih jauh di setiap tepi.",
+    "Satu tiang berwarna sederhana yang licin turun dari pinggang ke bahagian bawah."
+  ],
+  "WarperMinnion 1": [
+    "Satu makhluk gelap yang pendek dan lebar dilihat dari hadapan, dengan lengan nipis dan dua kaki pendek.",
+    "Badannya naik berperingkat di kedua-dua sisi ke bahagian atas yang rata.",
+    "Di tengah badan terdapat satu petak kecil, berpetak-petak dalam warna cerah dan sederhana.",
+    "Lengan nipis menyendeng ke bawah dari sisi badan ke satu tangan gelap yang kecil di setiap tepi yang jauh.",
+    "Satu jalur gelap terbentang di bawah petak berpetak-petak itu, dan dua kaki gelap yang pendek berdiri berjauhan di bawah."
+  ],
+  "WarperMinnion 2": [
+    "Satu makhluk gelap yang kecil dengan badan yang tinggi dan segi empat serta kaki pendek, dilihat dari hadapan.",
+    "Satu jalur gelap yang sempit melintang di bahagian atas badan.",
+    "Bahagian depan badan ialah petak cerah yang besar dan licin, dengan sisi gelap.",
+    "Satu lengan yang sangat gelap terjulur dari setiap sisi berhampiran bahagian bawah badan, dengan satu tangan gelap yang kecil di bawah dan di luarnya.",
+    "Satu jalur gelap terbentang di bawah petak cerah itu, dan dua kaki gelap berdiri berjauhan di bawah."
+  ],
+  "WarperMinnion 3": [
+    "Satu makhluk yang pendek dan lebar dilihat dari hadapan, dengan lengan dan dua kaki pendek.",
+    "Badannya yang gelap naik berperingkat di kedua-dua sisi ke bahagian atas yang rata dan sempit.",
+    "Bahagian tengah badan cerah, dilintasi garisan bengkok yang sangat gelap yang turun dari atas dan kemudian membelok ke kanan.",
+    "Lengan gelap menyendeng ke bawah di setiap sisi ke satu tangan gelap yang kecil di setiap tepi yang jauh.",
+    "Di bawah badan, dua kaki gelap yang pendek berdiri berjauhan."
+  ],
+  "Wizard 1": [
+    "Satu sosok kecil berjubah di bawah topi yang besar dan senget, dengan tongkat pendek di sebelah kanan.",
+    "Topi yang berwarna sederhana itu membengkok, hujungnya menghala ke kiri atas dan satu hujung pendek yang kedua berdiri di sebelah kanannya.",
+    "Tepinya menjulur ke kiri.",
+    "Di bawah tepi topi terdapat muka yang gelap, dengan janggut berwarna sederhana di bawahnya.",
+    "Jubah yang gelap itu mempunyai lengan gelap tergantung di kedua-dua sisi dan labuh pucat yang dibelah oleh lipatan gelap.",
+    "Di atas tangan kanan naik sebatang kayu pendek dengan hujung yang terang."
+  ],
+  "Wizard 2": [
+    "Satu sosok kecil berjubah di bawah topi yang besar dan senget, dengan tongkat panjang di sebelah kanan.",
+    "Topi yang berwarna sederhana itu membengkok, hujungnya menghala ke kiri atas dan satu hujung pendek yang kedua berdiri di sebelah kanannya.",
+    "Di bawah tepi topi terdapat muka gelap yang lebar, dengan janggut berwarna sederhana di bawahnya.",
+    "Jubah yang gelap itu mempunyai bahu yang lebih cerah, lengan gelap tergantung di kedua-dua sisi dan labuh pucat yang dibelah oleh lipatan gelap.",
+    "Di sebelah tangan kanan berdiri tongkat panjang dengan hujung yang terang, sampai ke tanah."
+  ],
+  "Wizard 3": [
+    "Satu sosok kecil berjubah di bawah topi yang tinggi dan senget, dengan tongkat panjang di sebelah kanan.",
+    "Topi yang berwarna sederhana itu membengkok berperingkat, hujungnya sampai ke sudut kiri atas, dan satu hujung yang kedua berdiri di sebelah kanannya.",
+    "Di bawah tepi topi terdapat muka gelap yang lebar, dengan janggut berwarna sederhana di bawahnya.",
+    "Jubah yang gelap itu mempunyai bahu pucat, lengan gelap di kedua-dua sisi dan labuh pucat yang dibelah oleh lipatan gelap.",
+    "Tongkat panjang berdiri di sebelah tangan kanan, di atasnya bintang pucat berempat penjuru dengan bahagian tengah yang terang."
+  ]
+}

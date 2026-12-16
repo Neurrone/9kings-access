@@ -1,0 +1,572 @@
+{
+  "Admiral": [
+    "Topi lebar berwarna coklat cerah dengan birai panjang yang rata dan puncak yang runcing.",
+    "Satu garisan melengkung nipis melintasi bahagian atasnya.",
+    "Topi itu terletak pada lencana lapan sisi coklat tua dengan tepi tembaga."
+  ],
+  "Aggressive": [
+    "Dua senjata biru cerah bersilang membentuk X.",
+    "Yang menjulur ke kanan atas mempunyai kepala yang lebar.",
+    "Kedua-duanya terletak pada lencana lapan sisi biru keluli dengan tepi biru cerah."
+  ],
+  "Agile": [
+    "Dua sudut magenta terang berbentuk V menghala ke kanan, satu di belakang yang lain.",
+    "Tiga segi empat kecil yang berongga berada di sekelilingnya.",
+    "Lencana itu lapan sisi dan berwarna ungu tua, dengan tepi magenta."
+  ],
+  "Agricultural": [
+    "Anak panah sian menghala lurus ke atas, naik dari tiga baris blok rata di atas garisan dasar yang panjang.",
+    "Lencana itu lapan sisi dan berwarna biru kehijauan yang sangat tua."
+  ],
+  "Ambitious": [
+    "Busut hijau kelabu pucat, lebar di dasar, dengan satu blok kecil yang timbul di puncaknya.",
+    "Berlian kecil bertitik berada di ruang sekelilingnya.",
+    "Lencana itu berwarna hijau kelabu tua, dengan empat bahagian bulat."
+  ],
+  "Arcane": [
+    "Satu sosok biru terang berjubah panjang, berkepala bulat dan kedua-dua tangan didepa luas.",
+    "Sinar nipis memancar keluar dari badannya ke semua arah.",
+    "Lencana itu lapan sisi dan berwarna biru tua."
+  ],
+  "Armored": [
+    "Topi keledar tembaga yang bulat dengan jeriji palang menegak di bahagian depannya.",
+    "Sorotan coklat cerah memanjang di sebelah kirinya.",
+    "Topi keledar itu terletak pada lencana lapan sisi coklat tua dengan tepi tembaga."
+  ],
+  "Authoritarian": [
+    "Berlian merah jambu yang dikelilingi titik kecil di sebelah kiri atas.",
+    "Di bawah dan ke kanan, dua garisan merah jambu nipis bersilang pada sudut tepat.",
+    "Lencana itu lapan sisi dan berwarna plum tua."
+  ],
+  "Ballisteer": [
+    "Tiang tegak kelabu pudar dengan puncak yang bulat dan kaki yang melebar.",
+    "Tiang itu berdiri di atas dua palang rata.",
+    "Lencana itu lapan sisi dan berwarna kelabu arang, dengan simbol yang samar."
+  ],
+  "Banisher": [
+    "X merah jambu yang besar.",
+    "Berlian merah jambu kecil bertaburan di sekelilingnya.",
+    "Lencana itu lapan sisi dan berwarna plum tua."
+  ],
+  "Benevolent": [
+    "Dua burung sian saling menghadap dengan sayap diangkat, masing-masing berdiri di atas pelantar kecil.",
+    "Sebuah hati kecil dan satu palang rata berada di atas kedua-duanya.",
+    "Lencana itu lapan sisi dan berwarna biru kehijauan yang sangat tua."
+  ],
+  "Blighted": [
+    "Lima segi empat merah terang yang berongga dengan saiz berbeza, bertaburan dari kiri atas ke kanan bawah.",
+    "Lencana itu lapan sisi dan berwarna merah kecoklatan tua."
+  ],
+  "Brewer": [
+    "Periuk kelabu pudar yang lebar dengan sebatang dayung panjang terletak condong melintasi bahagian atasnya.",
+    "Dua tanda silang kecil terapung di atasnya.",
+    "Lencana itu lapan sisi dan berwarna kelabu arang, dengan simbol yang samar."
+  ],
+  "Brutal": [
+    "Apa yang kelihatan seperti penumbuk magenta terang yang digenggam, dengan jari yang melengkung di kiri bawah.",
+    "Dua duri runcing naik daripadanya ke arah kiri atas dan kanan atas.",
+    "Lencana itu lapan sisi dan berwarna ungu tua, dengan tepi magenta."
+  ],
+  "Butcher": [
+    "Rune sudut berwarna merah terang.",
+    "Tiga palang menjulur ke kanan dari satu garis tegak yang tinggi, dan dua yang teratas membengkok ke bawah di hujungnya.",
+    "Lencana itu lapan sisi dan berwarna merah kecoklatan tua."
+  ],
+  "Castellan": [
+    "Istana biru cerah dengan menara runcing di tengah dan dinding lebar di kedua-dua sisi.",
+    "Sebuah pintu gerbang melengkung terbuka di dasarnya.",
+    "Lencana itu lapan sisi dan berwarna biru kelabu gelap."
+  ],
+  "Cold": [
+    "Garisan berpusar biru cerah, putus-putus dan tidak rata, melintasi permukaannya secara menyerong.",
+    "Lencana itu lapan sisi dan berwarna biru keluli, dengan tepi biru cerah."
+  ],
+  "Cultist": [
+    "Rune merah terang daripada coretan bersudut yang bertindan, dengan kotak kecil yang terbuka di atas dan palang lebar di bawah.",
+    "Lencana itu lapan sisi dan berwarna merah kecoklatan tua."
+  ],
+  "Defensive": [
+    "Apa yang kelihatan seperti perisai bulat biru cerah dengan gelang gelap di tengahnya.",
+    "Duri bergerigi berdiri di sepanjang tepi atasnya.",
+    "Lencana itu lapan sisi dan berwarna biru keluli, dengan tepi biru cerah."
+  ],
+  "Destructive": [
+    "Apa yang kelihatan seperti panahan kilat merah jambu terang yang bergerigi, berliku-liku berbentuk Z.",
+    "Dua segi empat kecil yang berongga berada di sebelahnya.",
+    "Lencana itu lapan sisi dan berwarna ungu tua, dengan tepi magenta."
+  ],
+  "Diabolical": [
+    "Gelang segi empat merah terang dengan satu segi empat kecil di tengahnya.",
+    "Dua coretan tegak naik dari bahagian atasnya, bercantum di pangkalnya.",
+    "Lencana itu lapan sisi dan berwarna merah kecoklatan tua."
+  ],
+  "Draculian": [
+    "Rune merah terang: kotak terbuka di atas dengan bentuk zigzag di dalamnya.",
+    "Tiga coretan naik di atasnya dan dua garis pendek tergantung di bawahnya.",
+    "Lencana itu lapan sisi dan berwarna merah kecoklatan tua."
+  ],
+  "Ecofriendly": [
+    "Lingkaran hijau muda di atas lengkung yang lebar.",
+    "Baris coretan hijau yang pendek dan tegak memenuhi ruang di bawahnya.",
+    "Lencana itu lapan sisi dan berwarna hijau zaitun."
+  ],
+  "Eldritch": [
+    "Tompok biru terang yang tidak sekata, bertaburan dari kiri atas ke kanan bawah.",
+    "Tepinya tidak rata.",
+    "Lencana itu lapan sisi dan berwarna biru tua."
+  ],
+  "Electric": [
+    "Coretan biru terang yang bergerigi dan bercabang, memanjang dari atas ke bawah.",
+    "Percikan kecil bertaburan di sekelilingnya.",
+    "Lencana itu lapan sisi dan berwarna biru tua."
+  ],
+  "Elevated": [
+    "Bentuk biru cerah naik dari dasar rata yang melengkung menjadi dua hujung tinggi yang melingkar.",
+    "Garis rata yang pendek menjulur keluar di kedua-dua sisi.",
+    "Lencana itu lapan sisi dan berwarna biru kelabu gelap."
+  ],
+  "Elven": [
+    "Gerbang runcing hijau muda di atas dua kaki yang tinggi.",
+    "Simpulan kecil berdaun berada di sudut atasnya.",
+    "Lencana itu lapan sisi dan berwarna hijau zaitun."
+  ],
+  "EmptyPerk": [
+    "Tanda soal biru kelabu yang malap.",
+    "Ia terletak pada lencana lapan sisi hitam pekat dengan tepi kelabu."
+  ],
+  "Entrepreneur": [
+    "Syiling lapan sisi biru cerah dengan tepi yang tebal.",
+    "Satu tanda silang menyerong terdapat pada mukanya.",
+    "Lencana itu lapan sisi dan berwarna biru kelabu gelap."
+  ],
+  "Exiler": [
+    "Segi empat merah jambu terang tersusun membentuk X, dengan gelang kecil yang berongga di tengahnya.",
+    "Lencana itu lapan sisi dan berwarna ungu tua, dengan tepi magenta."
+  ],
+  "Expander": [
+    "Bentuk bulat merah jambu dengan lubang kunci gelap di tengahnya, di dalam bingkai lapan sisi.",
+    "Anak panah kecil menghala ke kiri dan ke kanan, dan berlian kecil mengelilinginya.",
+    "Lencana itu lapan sisi dan berwarna plum tua."
+  ],
+  "Expansionism": [
+    "Bendera biru cerah pada tiang nipis, bendera itu menghala ke kanan.",
+    "Tiang itu berdiri di atas tapak rata yang pendek.",
+    "Lencana itu lapan sisi dan berwarna biru kelabu gelap."
+  ],
+  "Explosive": [
+    "Periuk bulat merah terang dengan segi empat berongga di tengahnya dan penutup di atasnya.",
+    "Tiga segi empat kecil yang berongga berada dalam bentuk lengkung di bahagian atas.",
+    "Lencana itu lapan sisi dan berwarna merah kecoklatan tua."
+  ],
+  "Farsighted": [
+    "Bentuk sian yang berpengait di sebelah kiri dan lengkung yang disilangi garis pendek di sebelah kanan.",
+    "Kedua-duanya berdiri di atas dua garis rata.",
+    "Lencana itu lapan sisi dan berwarna biru kehijauan yang sangat tua."
+  ],
+  "Fixer": [
+    "Bentuk jingga dan kuning yang dibuat daripada rusuk yang condong.",
+    "Ia terbahagi kepada dua hujung bulat di atas dan dua kaki pendek di bawah.",
+    "Lencana itu lapan sisi dan berwarna emas tua."
+  ],
+  "Fortifier": [
+    "Menara istana biru cerah dengan puncak yang bergigi.",
+    "Dua tingkap kecil yang gelap berada pada mukanya, dan pintu gerbang melengkung terbuka di dasarnya.",
+    "Lencana itu lapan sisi dan berwarna biru kelabu gelap."
+  ],
+  "Gardener": [
+    "Banyak pucuk hijau muda yang kecil bertaburan di seluruh permukaan, lebih padat ke arah bawah.",
+    "Lencana itu lapan sisi dan berwarna hijau zaitun."
+  ],
+  "Goon": [
+    "Muka jingga dan kuning yang menyeringai dengan kening serong yang marah.",
+    "Mulut lebar penuh gigi terbentang di seluruh bahagian bawahnya.",
+    "Lencana itu lapan sisi dan berwarna emas tua."
+  ],
+  "Healer": [
+    "Pokok hijau muda dengan mahkota yang berbucu dan bulat.",
+    "Batangnya yang pendek bercabang menjadi akar yang menyebar di bahagian bawah.",
+    "Lencana itu lapan sisi dan berwarna hijau zaitun."
+  ],
+  "Heir": [
+    "Mahkota jingga dan kuning dengan satu duri tinggi di tengahnya.",
+    "Satu segi empat kecil dan satu tanda berbentuk mata berada di bawahnya.",
+    "Lencana itu lapan sisi dan berwarna emas tua."
+  ],
+  "Holy": [
+    "Sosok kecil biru cerah dengan kepala bulat dan tangan didepa.",
+    "Satu gelang dengan sinar pendek di sekelilingnya naik di belakang kepala.",
+    "Lencana itu lapan sisi dan berwarna biru kelabu gelap."
+  ],
+  "Horologist": [
+    "Tanda semak merah jambu terang di tengah.",
+    "Tanda kecil merah jambu membentuk gelang di sekelilingnya.",
+    "Lencana itu lapan sisi dan berwarna ungu tua, dengan tepi magenta."
+  ],
+  "Hunter": [
+    "Satu baris lima palang kelabu pendek yang tegak di atas tiga garis rata yang panjang.",
+    "Lencana itu lapan sisi dan berwarna kelabu arang, dengan simbol yang samar."
+  ],
+  "Hurler": [
+    "Tiga batu bulat kelabu dengan saiz berbeza.",
+    "Yang kecil di atas, yang besar dan lonjong di sebelah kanan, dan yang sederhana di kiri bawah.",
+    "Lencana itu lapan sisi dan berwarna kelabu arang."
+  ],
+  "Immigrant": [
+    "Kapak biru cerah dengan kepala lebar yang melengkung di kiri atas.",
+    "Hulunya memanjang ke kanan bawah.",
+    "Lencana itu lapan sisi dan berwarna biru keluli, dengan tepi biru cerah."
+  ],
+  "Impervious": [
+    "Tiga papak kelabu yang tegak, paling tinggi di sebelah kiri dan paling pendek di sebelah kanan.",
+    "Papak itu berdiri di sudut berbentuk L.",
+    "Lencana itu lapan sisi dan berwarna kelabu arang."
+  ],
+  "Incendiary": [
+    "Api kelabu dengan beberapa hujung runcing naik dari dasar yang bulat.",
+    "Lencana itu lapan sisi dan berwarna kelabu arang, dengan simbol yang samar."
+  ],
+  "Ingenious": [
+    "Empat panel berbingkai biru cerah dalam grid dua kali dua.",
+    "Panel kiri atas mengandungi tanda semak, dan panel kanan atas mempunyai sudut yang terpotong.",
+    "Lencana itu lapan sisi dan berwarna biru kelabu gelap."
+  ],
+  "Innovator": [
+    "Mentol lampu coklat cerah dan tembaga dengan filamen gelap di dalamnya.",
+    "Dasar berusuk yang pendek berada di bawahnya, dan garisan melengkung membingkai kedua-dua sisinya.",
+    "Lencana itu lapan sisi dan berwarna coklat tua, dengan tepi tembaga."
+  ],
+  "Invoker": [
+    "Bentuk magenta terang yang bergerigi dan terpecah menjadi blok, lebih lebar di bawah daripada di atas.",
+    "Lencana itu lapan sisi dan berwarna ungu tua, dengan tepi magenta."
+  ],
+  "Jurassic": [
+    "Bentuk biru cerah yang tidak rata, dibuat daripada jalur mendatar yang terputus, lebih lebar daripada tingginya.",
+    "Lencana itu lapan sisi dan berwarna biru keluli, dengan tepi biru cerah."
+  ],
+  "Khan": [
+    "Apa yang kelihatan seperti kepala kuda biru cerah menghadap ke kiri.",
+    "Telinganya menegak di atas, dan lehernya melengkung ke kanan bawah.",
+    "Lencana itu lapan sisi dan berwarna biru keluli, dengan tepi biru cerah."
+  ],
+  "Leader": [
+    "Sepanduk biru cerah tergantung pada tiang yang tinggi.",
+    "Satu bentuk bulat yang lebih kecil berada di kanan bawah tiang itu.",
+    "Lencana itu lapan sisi dan berwarna biru keluli, dengan tepi biru cerah."
+  ],
+  "Leftist": [
+    "Kon merah jambu yang melebar dari kiri ke kanan dan berakhir pada palang tegak yang tinggi.",
+    "Titik kecil merah jambu mengelilinginya.",
+    "Lencana itu lapan sisi dan berwarna plum tua."
+  ],
+  "Lucky": [
+    "Kotak berbingkai biru cerah dengan selak kecil di bahagian depannya.",
+    "Satu blok yang lebih lebar berada di atasnya, dan segi tiga yang menghala ke bawah terletak di atas blok itu.",
+    "Lencana itu lapan sisi dan berwarna biru kelabu gelap."
+  ],
+  "Lunatic": [
+    "Garis luar berlian merah jambu dengan bentuk bulat di tengahnya, bertanda satu lengkung gelap.",
+    "Berlian kecil berada berhampiran sudutnya.",
+    "Lencana itu lapan sisi dan berwarna plum tua."
+  ],
+  "Mad": [
+    "Makhluk coklat cerah dan tembaga duduk tegak di atas tapak rata, kepalanya tertoleh ke belakang.",
+    "Garis pendek mengalir dari kepalanya ke kanan.",
+    "Lencana itu lapan sisi dan berwarna coklat tua, dengan tepi tembaga."
+  ],
+  "Manipulative": [
+    "Bentuk lengkung magenta terang dengan titisan panjang yang tergantung dari tepi bawahnya.",
+    "Dua lubang gelap berada berhampiran sebelah kirinya.",
+    "Lencana itu lapan sisi dan berwarna ungu tua, dengan tepi magenta."
+  ],
+  "Martyr": [
+    "Sosok merah terang berbentuk T, dengan kepala segi empat di atas dan tapak rata di bawah.",
+    "Titik merah kecil berada di sebelah kedua-dua lengannya.",
+    "Lencana itu lapan sisi dan berwarna merah kecoklatan tua."
+  ],
+  "Mauler": [
+    "Berlian sian yang dibuat daripada jalur mendatar, dengan jalur hijau terang melintasi bahagian tengahnya.",
+    "Lencana itu lapan sisi dan berwarna biru kehijauan yang sangat tua."
+  ],
+  "Moderate": [
+    "Apa yang kelihatan seperti neraca merah jambu yang senget.",
+    "Tiangnya berdiri di atas busut rendah, dan alangnya condong ke atas ke kanan.",
+    "Sebuah pinggan rata tergantung di bawah setiap hujung, yang sebelah kiri lebih rendah.",
+    "Lencana itu lapan sisi dan berwarna plum tua."
+  ],
+  "MultiplayerAuthoritarian": [
+    "Berlian hijau kelabu pucat di kiri atas.",
+    "Di bawah dan ke kanan, dua garisan bersilang pada sudut tepat.",
+    "Lencana itu berwarna hijau kelabu tua, dengan empat bahagian bulat."
+  ],
+  "MultiplayerExpander": [
+    "Bentuk bulat hijau kelabu pucat dengan lubang kunci gelap di tengahnya, di dalam bingkai lapan sisi.",
+    "Lencana itu berwarna hijau kelabu tua, dengan empat bahagian bulat."
+  ],
+  "MultiplayerHardy": [
+    "Kotak hijau kelabu pucat dengan jalur gelap melintasi bahagian tengahnya dan blok yang timbul di atasnya.",
+    "Lencana itu berwarna hijau kelabu tua, dengan empat bahagian bulat."
+  ],
+  "MultiplayerLeftist": [
+    "Kon hijau kelabu pucat yang melebar dari kiri ke kanan dan berakhir pada palang tegak yang tinggi.",
+    "Lencana itu berwarna hijau kelabu tua, dengan empat bahagian bulat."
+  ],
+  "MultiplayerModerate": [
+    "Apa yang kelihatan seperti neraca hijau kelabu pucat yang senget.",
+    "Tiangnya berdiri di atas busut rendah, dan alangnya condong ke atas ke kanan.",
+    "Sebuah pinggan tergantung di bawah setiap hujung.",
+    "Lencana itu berwarna hijau kelabu tua, dengan empat bahagian bulat."
+  ],
+  "MultiplayerVerticalist": [
+    "Berlian hijau kelabu pucat yang dibelah di tengah oleh satu ruang kosong.",
+    "Separuh atasnya menghala ke atas dan separuh bawahnya menghala ke bawah.",
+    "Lencana itu berwarna hijau kelabu tua, dengan empat bahagian bulat."
+  ],
+  "Mystic": [
+    "Beliung biru terang condong dari kiri bawah ke kanan atas.",
+    "Coretan berombak melingkar di sekeliling kepalanya.",
+    "Lencana itu lapan sisi dan berwarna biru tua."
+  ],
+  "Nationalist": [
+    "Segi empat tepat merah jambu dengan garis luar berlian gelap di tengahnya dan satu titik terang di dalamnya.",
+    "Tanda silang kecil merah jambu mengelilinginya.",
+    "Lencana itu lapan sisi dan berwarna plum tua."
+  ],
+  "Nurturer": [
+    "Bentuk bulat biru cerah dengan gelang bertitik di tengahnya.",
+    "Titisan tergantung dari tepi kiri bawahnya.",
+    "Lencana itu lapan sisi dan berwarna biru kelabu gelap."
+  ],
+  "Oligarch": [
+    "Sosok jingga yang besar dengan kedua-dua tangan diangkat tinggi.",
+    "Enam sosok kecil yang dilukis dengan garisan berdiri dalam dua baris di bawahnya.",
+    "Lencana itu lapan sisi dan berwarna emas tua."
+  ],
+  "Opportunist": [
+    "Muka coklat cerah dan tembaga berbingkai rambut panjang yang lurus.",
+    "Ia mempunyai mata gelap yang disipitkan dan mulut yang lurus.",
+    "Lencana itu lapan sisi dan berwarna coklat tua, dengan tepi tembaga."
+  ],
+  "Pagan": [
+    "Tangan merah terang yang terangkat dengan empat jari terbuka.",
+    "Satu alur gelap melintasi tapak tangannya, dan satu titik kecil berada di sebelah kanannya.",
+    "Lencana itu lapan sisi dan berwarna merah kecoklatan tua."
+  ],
+  "Patron": [
+    "Dua tangan jingga menyauk sekeping syiling bulat yang bertanda S.",
+    "Lencana itu lapan sisi dan berwarna emas tua."
+  ],
+  "Peddler": [
+    "Glob bulat jingga dan kuning dengan tanda gelap melintasinya.",
+    "Ia berdiri di atas pelantar pendek dengan kaki yang rata.",
+    "Lencana itu lapan sisi dan berwarna emas tua."
+  ],
+  "Persistent": [
+    "Gelung segi empat biru cerah yang dilukis dengan satu garisan.",
+    "Ia berakhir dengan mata anak panah yang menghala ke kanan di sudut kanan bawahnya.",
+    "Lencana itu lapan sisi dan berwarna biru kelabu gelap."
+  ],
+  "Physicist": [
+    "Sepasang cermin mata pelindung magenta terang dengan dua kanta segi empat.",
+    "Satu tali melengkung di atasnya.",
+    "Lencana itu lapan sisi dan berwarna ungu tua, dengan tepi magenta."
+  ],
+  "Planner": [
+    "Syiling jingga berbingkai yang bertanda S.",
+    "Ia terletak di atas dua bujur rata.",
+    "Lencana itu lapan sisi dan berwarna emas tua."
+  ],
+  "Politician": [
+    "Sosok kecil biru cerah dengan kepala bulat berdiri di belakang podium.",
+    "Podium itu terletak pada tapak lebar yang rata.",
+    "Lencana itu lapan sisi dan berwarna biru kelabu gelap."
+  ],
+  "Pollinator": [
+    "Tiga sosok kecil hijau muda dengan kepala bulat dan kaki pendek.",
+    "Yang di kiri bawah paling besar.",
+    "Lencana itu lapan sisi dan berwarna hijau zaitun."
+  ],
+  "Prodigious": [
+    "Mangkuk cetek biru cerah di atas tapak rata.",
+    "Coretan nipis yang tegak naik daripadanya.",
+    "Lencana itu lapan sisi dan berwarna biru kelabu gelap."
+  ],
+  "Progressive": [
+    "Tiga segi tiga coklat cerah dan tembaga bertindan satu di atas yang lain, semuanya menghala ke atas.",
+    "Lencana itu lapan sisi dan berwarna coklat tua, dengan tepi tembaga."
+  ],
+  "Protector": [
+    "Perisai sian dengan dua hujung di sepanjang tepi atasnya.",
+    "Jalur melintasi bahagian bawahnya.",
+    "Lencana itu lapan sisi dan berwarna biru kehijauan yang sangat tua."
+  ],
+  "Quick": [
+    "Dua bentuk bulat biru cerah condong ke atas ke kanan.",
+    "Setiap satu meninggalkan coretan pendek di sebelah kirinya.",
+    "Lencana itu lapan sisi dan berwarna biru kelabu gelap."
+  ],
+  "Ranger": [
+    "Sosok kecil coklat cerah dan tembaga berkerudung runcing, berdiri dengan kaki dikangkang.",
+    "Kedua-dua tangannya menjulur untuk memegang palang panjang melintang di hadapan badannya.",
+    "Lencana itu lapan sisi dan berwarna coklat tua, dengan tepi tembaga."
+  ],
+  "Rebellious": [
+    "Dua bilah melengkung biru cerah bersilang membentuk X, dengan hulunya di bawah.",
+    "Lencana itu lapan sisi dan berwarna biru keluli, dengan tepi biru cerah."
+  ],
+  "Recruiter": [
+    "Bentuk sian yang berpengait dan satu bilah pendek bertemu membentuk V.",
+    "Tapak kecil daripada palang berada di bawahnya.",
+    "Lencana itu lapan sisi dan berwarna biru kehijauan yang sangat tua."
+  ],
+  "Reptilian": [
+    "Kepala biru cerah menghadap ke kiri dengan puncak yang runcing dan tanda mata yang gelap.",
+    "Bintik kecil memanjang di sebelah kanannya.",
+    "Lencana itu lapan sisi dan berwarna biru keluli, dengan tepi biru cerah."
+  ],
+  "Resilient": [
+    "Piala biru cerah dengan bibir yang bergerigi.",
+    "Ia berdiri di atas batang yang pendek dan kaki yang lebar.",
+    "Lencana itu lapan sisi dan berwarna biru kelabu gelap."
+  ],
+  "Ruthless": [
+    "Serpihan biru terang yang bergerigi tersebar dari atas ke bawah, dipisahkan oleh ruang gelap.",
+    "Lencana itu lapan sisi dan berwarna biru tua."
+  ],
+  "Scavenger": [
+    "Dua blok bata biru cerah, yang di sebelah kiri lebih tinggi.",
+    "Duri tegak yang tidak sekata naik di sepanjang bahagian atasnya.",
+    "Lencana itu lapan sisi dan berwarna biru kelabu gelap."
+  ],
+  "Scholar": [
+    "Bentuk biru terang, lebar dan tidak rata di atas, mengecil menjadi hujung panjang yang runcing di bawah.",
+    "Lencana itu lapan sisi dan berwarna biru tua."
+  ],
+  "Scientific": [
+    "Apa yang kelihatan seperti tikus coklat cerah dan tembaga menghadap ke kanan, dengan dua telinga yang bulat.",
+    "Badannya terbentang ke kiri dan berakhir dengan ekor yang nipis.",
+    "Lencana itu lapan sisi dan berwarna coklat tua, dengan tepi tembaga."
+  ],
+  "Scrollmaster": [
+    "Gulungan kertas biru terang yang dibuka dengan tepi yang melingkar.",
+    "Garis tulisan gelap memenuhi mukanya.",
+    "Lencana itu lapan sisi dan berwarna biru tua."
+  ],
+  "Seasoned": [
+    "Dua segi tiga merah jambu bertindan satu di atas yang lain, masing-masing menghala ke atas dan terletak pada palang rata.",
+    "Berlian kecil mengelilinginya.",
+    "Lencana itu lapan sisi dan berwarna plum tua."
+  ],
+  "Seer": [
+    "Tompok biru terang condong dari kiri atas ke kanan bawah.",
+    "Coretan nipis meninggalkan jejak dari tepi bawahnya.",
+    "Lencana itu lapan sisi dan berwarna biru tua."
+  ],
+  "Sentinel": [
+    "Bujur sian yang dikelilingi garisan nipis.",
+    "Anak panah yang menghala ke kanan terletak di dalamnya.",
+    "Lencana itu lapan sisi dan berwarna biru kehijauan yang sangat tua."
+  ],
+  "Smuggler": [
+    "Sosok jingga dan kuning bertopi lebar dan berkot panjang.",
+    "Ia berdiri di belakang perisai kecil yang bertanda dua bentuk T.",
+    "Lencana itu lapan sisi dan berwarna emas tua."
+  ],
+  "Sorcerous": [
+    "Coretan melengkung biru terang berpusar membentuk gelang.",
+    "Satu bentuk berduri berada di tengah atas.",
+    "Lencana itu lapan sisi dan berwarna biru tua."
+  ],
+  "Spreader": [
+    "Coretan tegak dan tompok hijau muda yang tidak sekata.",
+    "Satu baris titik kecil memanjang di sepanjang bahagian bawah.",
+    "Lencana itu lapan sisi dan berwarna hijau zaitun."
+  ],
+  "Stubborn": [
+    "Tiga titik sian dalam bentuk segi tiga di sebelah kiri.",
+    "Angka 3 yang bersegi berada di sebelah kanannya.",
+    "Lencana itu lapan sisi dan berwarna biru kehijauan yang sangat tua."
+  ],
+  "Sturdy": [
+    "Dinding bata kelabu dalam baris yang bersilang-seli.",
+    "Lencana itu lapan sisi dan berwarna kelabu arang, dengan simbol yang samar."
+  ],
+  "Summoner": [
+    "Bingkai segi empat merah terang dengan dua segi empat kecil yang berongga di dalamnya.",
+    "Titisan mengalir turun dari tepi bawahnya.",
+    "Lencana itu lapan sisi dan berwarna merah kecoklatan tua."
+  ],
+  "Swift": [
+    "Bentuk bulat biru cerah di tengah dengan kait gelap di dalamnya.",
+    "Lengkung yang terputus mengelilinginya.",
+    "Lencana itu lapan sisi dan berwarna biru kelabu gelap."
+  ],
+  "Tactician": [
+    "Gelang kelabu mengelilingi lingkaran kecil di tengah.",
+    "Gelang luar terpecah menjadi lengkung.",
+    "Lencana itu lapan sisi dan berwarna kelabu arang, dengan simbol yang samar."
+  ],
+  "Tamer": [
+    "Tompok hijau muda tersebar di sekeliling gelang kecil di tengah.",
+    "Tepinya tidak rata.",
+    "Lencana itu lapan sisi dan berwarna hijau zaitun."
+  ],
+  "Tenacious": [
+    "Bentuk berblok hijau muda dalam dua baris.",
+    "Satu tanda kecil berbentuk cawan berada di kiri atas.",
+    "Lencana itu lapan sisi dan berwarna hijau zaitun."
+  ],
+  "Thorough": [
+    "Apa yang kelihatan seperti tukul biru cerah yang senget.",
+    "Kepalanya melintang di atas dari kiri atas ke kanan, dan hulunya condong ke kiri bawah.",
+    "Lencana itu lapan sisi dan berwarna biru kelabu gelap."
+  ],
+  "Toxic": [
+    "Katak hijau muda dilihat dari depan, badannya yang bulat dipenuhi bintik gelap.",
+    "Dua mata besar berbentuk gelang menonjol dari atas kepalanya.",
+    "Lencana itu lapan sisi dan berwarna hijau zaitun."
+  ],
+  "Trashy": [
+    "Longgokan coklat cerah dan tembaga yang berbonggol dengan beberapa bintik gelap.",
+    "Serpihan kecil bertaburan di sekelilingnya.",
+    "Lencana itu lapan sisi dan berwarna coklat tua, dengan tepi tembaga."
+  ],
+  "Tycoon": [
+    "Apa yang kelihatan seperti muka lelaki kaya: topi kuning yang condong pada birai lebar, kanta mata segi empat di bawahnya, dan misai jingga yang melingkar.",
+    "Sebatang tongkat nipis berdiri di sebelah kanannya.",
+    "Lencana itu lapan sisi dan berwarna emas tua."
+  ],
+  "Vain": [
+    "Bingkai bujur hijau kelabu pucat yang memuatkan muka dengan mata gelap dan mulut terbuka.",
+    "Berlian kecil bertitik mengelilinginya.",
+    "Lencana itu berwarna hijau kelabu tua, dengan empat bahagian bulat."
+  ],
+  "Valiant": [
+    "Apa yang kelihatan seperti but sian berdiri tegak, hujung depannya menghala ke kiri.",
+    "Garis mendatar yang pendek menjulur ke kanannya dan ke bawahnya.",
+    "Lencana itu lapan sisi dan berwarna biru kehijauan yang sangat tua."
+  ],
+  "Verticalist": [
+    "Berlian merah jambu yang dibelah di tengah oleh satu ruang kosong.",
+    "Separuh atasnya menghala ke atas dan separuh bawahnya menghala ke bawah, dan titik kecil mengelilinginya.",
+    "Lencana itu lapan sisi dan berwarna plum tua."
+  ],
+  "Vigilant": [
+    "Perisai bulat hijau kelabu pucat yang besar, bergaris luar titik yang lebih gelap.",
+    "Berlian kecil bertitik berada di sekelilingnya.",
+    "Lencana itu berwarna hijau kelabu tua, dengan empat bahagian bulat."
+  ],
+  "Warden": [
+    "Menara kelabu dengan puncak yang bergigi, berdiri di atas tapak lebar yang rata.",
+    "Lencana itu lapan sisi dan berwarna kelabu arang, dengan simbol yang samar."
+  ],
+  "Wise": [
+    "Bentuk bulat magenta terang dengan puncak melengkung.",
+    "Lubang segi empat kecil dipotong di dalamnya, dua berhampiran bahagian atas dan dua di bawah.",
+    "Lencana itu lapan sisi dan berwarna ungu tua, dengan tepi magenta."
+  ],
+  "Wrathful": [
+    "Burung biru cerah dengan kedua-dua sayap diangkat tinggi.",
+    "Ia berdiri di atas tapak rata yang pendek.",
+    "Lencana itu lapan sisi dan berwarna biru kelabu gelap."
+  ]
+}
