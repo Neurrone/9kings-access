@@ -1,0 +1,375 @@
+{
+ "Blood backdrop": [
+  "A barren red plain under a red sky.",
+  "Twisted, leafless black trees with dark red streaks stand scattered over brown-red ground, the largest in front at the left and right.",
+  "Behind them, a low band of dark, scrubby bushes runs the width of the scene.",
+  "Above, the sky is layered in wavy bands of cloud, bright red and orange near the horizon and darker red higher up.",
+  "At the top it turns dark brown-red, with small dark red clouds along the upper edge.",
+  "The light is hot and red, and the place is dry and lifeless."
+ ],
+ "Blood card": [
+  "A red playing card with a black K and a black diamond in the top left and bottom right corners.",
+  "In the middle stands a thin red king, bent forward and turned to the left.",
+  "His face is narrow and bony, with round black eye sockets, each holding a small orange dot.",
+  "A spiked black crown sits on his head, and long red and orange hair streams back from it to the right.",
+  "His thin arms are ringed with ridges, and his legs are black.",
+  "With both hands he grips a long pole that runs diagonally from the upper left down to the bottom of the card.",
+  "At its lower end is a large crescent blade, outlined in white, with one point hooking up toward the left.",
+  "The background is red with darker red blotches."
+ ],
+ "Blood face": [
+  "A round portrait in red and black, close in on a skull-faced king.",
+  "A spiked black crown crosses the top of the circle, tilted to the left.",
+  "Below it, the face is dark red and heavily outlined in black.",
+  "Two round black eye sockets each hold a small orange dot, and a bright orange spot sits on the left side of the face.",
+  "Orange strands of hair show at the right edge.",
+  "The background is bright red."
+ ],
+ "Blood rebellion": [
+  "A damaged dark red playing card, with round notches cut into its top edge and both sides, and a round hole near the bottom right.",
+  "The top left corner is smeared dark and its K and diamond are almost gone.",
+  "A black K and diamond remain in the bottom right corner.",
+  "In the middle stands a thin red king, bent forward and turned to the left.",
+  "Black vertical scratches run down over his spiked black crown and his face, hiding most of it.",
+  "Long red and orange hair streams back to the right.",
+  "With both hands he grips a long pole that runs diagonally down to the bottom of the card.",
+  "At its lower end is a large crescent blade outlined in pale gray.",
+  "Dark smudges stain the border and corners."
+ ],
+ "Greed backdrop": [
+  "A wide stretch of rolling bright yellow and brown ground under an amber sky.",
+  "Along the horizon runs a long row of orange stone columns under flat roofs, in four sections with gaps between them.",
+  "A bright yellow glow rises from the middle of the horizon, and pale rays fan out above it.",
+  "Thick amber clouds fill the upper corners of the sky.",
+  "Nearer, brown dunes lie behind smooth waves of bright yellow.",
+  "Gold treasure chests sit half sunk in the yellow, two at the left and one at the right.",
+  "Two open hands reach up out of it, one at the left and one just right of center.",
+  "At the lower right, a heavy, grinning man in a tall pointed crown is sunk to his chest in the yellow.",
+  "The light is warm and golden."
+ ],
+ "Greed card": [
+  "A golden orange playing card with a dark brown K and diamond in the top left and bottom right corners.",
+  "In the middle sits a large, heavy king with a wide round face, grinning.",
+  "On his head is a tall pointed crown with a round emblem at the front.",
+  "A dark cloth wraps his neck and shoulders, and a bright gold necklace hangs across his chest.",
+  "Below it his body is a broad, rounded robe.",
+  "At his side, on the right of the card, he holds a gold treasure chest outlined in white, with a small lock on the front.",
+  "He sits on a pile of dark treasure chests that fills the bottom of the card.",
+  "Faint orange rings dot the background."
+ ],
+ "Greed face": [
+  "A round portrait in orange and dark brown, close in on a heavy king's face.",
+  "He grins widely, with full cheeks and a broad nose.",
+  "Above his brow sits the lower part of a crown, with a ring-shaped emblem at the top center.",
+  "Dark folds frame his face on both sides, and a dark cloth covers his neck below his chin.",
+  "Plain orange background shows at the left."
+ ],
+ "Greed rebellion": [
+  "A damaged golden orange playing card, with jagged notches torn out of its top edge and both sides.",
+  "Dark red stains spread around the border and climb up the lower right corner.",
+  "The top left K and diamond are gone, and a dark brown K and diamond remain in the bottom right corner.",
+  "In the middle sits a large, heavy king in a tall pointed crown with a round emblem at the front.",
+  "Dark vertical lines run down over his face, hiding it, and on down his robe.",
+  "A dark cloth wraps his shoulders and a gold necklace crosses his chest.",
+  "At his side he holds a gold treasure chest outlined in pale gray, with dark red running down beneath it.",
+  "He sits on a pile of dark treasure chests.",
+  "The colors are dull and faded."
+ ],
+ "Joker backdrop": [
+  "A misty gray wasteland of ruins under a pale gray sky.",
+  "Far off, broken towers and stone arches stand in the haze, and a bright light glows low at the center of the horizon.",
+  "Playing cards float in the air: a large tilted card with a K at the left, an upright one at the right, and smaller ones scattered across the sky.",
+  "In the foreground lies a heap of rubble and checkered floor tiles.",
+  "At its left, a short stone pillar rises behind a ball with a grinning face.",
+  "In the middle lie a tilted dark frame and a large clock face.",
+  "At its right are a second grinning ball, another short pillar and a crown with ball-tipped points resting on a stone block.",
+  "A long rod lies at the lower right, beside a gear in the corner."
+ ],
+ "Joker card": [
+  "A pale gray playing card with the word JOKER in gray letters running down its left and right edges.",
+  "It has no K or suit mark.",
+  "In the middle sits a jester with both arms raised wide.",
+  "His hat has curled points on each side, each ending in a small ball.",
+  "His face is pale, with a broad, wavy mouth, and a large ruffled collar circles his neck.",
+  "Above him, nine small square pale blue cards float in an arch, each with a dot in the middle.",
+  "Below his waist lies a dark heap of objects: a large round disc, a flat box, a clock face at the lower left, a skull at the right and a small crescent moon.",
+  "Dark curving lines circle the heap."
+ ],
+ "Joker face": [
+  "A round portrait in pale gray, light blue and dark navy, close in on a jester.",
+  "His hat has curled points hanging to the left and right, each ending in a small ball, with the right side in dark shadow.",
+  "His face is pale, with a broad, wavy mouth in light blue.",
+  "Below it, a thick ruffled collar of pale and gray folds fills the bottom of the circle."
+ ],
+ "Joker rebellion": [
+  "A damaged, darkened gray playing card, with round notches cut into its top left corner, its top edge and its right side.",
+  "The word JOKER down its left and right edges is faded and partly gone.",
+  "In the middle sits a jester with both arms raised wide.",
+  "He has a hat with curled, ball-tipped points, a pale face and a large ruffled collar.",
+  "Above him, nine small square blue-gray cards float in an arch, each with a dot in the middle.",
+  "A tall, plain gray area with a pointed top covers the middle of the lower card, hiding most of a dark heap of objects below the jester.",
+  "A skull shows at its right and part of a flat box at its left.",
+  "Dark smudges cloud the border."
+ ],
+ "Nature backdrop": [
+  "A dark forest at night, seen from the edge of a grassy clearing.",
+  "A row of six round, leafy trees stands across the middle, lit green against deep shadow.",
+  "Behind and between them, thin black trunks fade into darkness under a black-green canopy.",
+  "Pairs of small white eyes glow in the dark between the trunks.",
+  "At the foot of four of the trees, small green figures stand against the trunks, each with a round glowing head and thin twig arms.",
+  "In front, a clearing of moss and grass in green and olive patches stretches to the bottom, dotted with pale blue-green tufts.",
+  "The scene is dim and quiet."
+ ],
+ "Nature card": [
+  "A green playing card with a black K and diamond in the top left and bottom right corners.",
+  "In the middle sits a king made of dark green wood, cross-legged on a mass of twisting roots.",
+  "His head is a tree trunk with a face: wide staring eyes with light green centers, a flat nose and a wide-open mouth.",
+  "Thin twigs stick up from the top of his head, and thick branches spread from behind it to both sides, forming a canopy across the top of the card.",
+  "His body is a trunk ringed with ridges.",
+  "His arms reach out to the sides and end in curved claws.",
+  "Two white curling wisps rise on either side of his crossed roots.",
+  "The background is green with olive blotches."
+ ],
+ "Nature face": [
+  "A round portrait in greens and black, close in on a face made of wood.",
+  "Two wide eyes with bright green centers stare straight out under a heavy, ridged brow.",
+  "The nose is broad and flat, and below it the mouth gapes open, wide and dark.",
+  "Deep black grooves cut through the cheeks and around the face, and dark green branches fill the top and sides."
+ ],
+ "Nature rebellion": [
+  "A damaged green playing card, with small notches torn out of its top edge and both sides.",
+  "Dark red-brown stains cover the border and spread up from the bottom right corner.",
+  "The top left K and diamond are gone, and a black K and diamond remain in the bottom right corner.",
+  "In the middle sits a king made of dark green wood, cross-legged on twisting roots.",
+  "Thick branches spread from behind his head to both sides across the top.",
+  "Black vertical streaks run down over his face, hiding most of it, and a red-brown smear stains the left side of his head.",
+  "His body is a ridged trunk, and his arms reach out to the sides and end in curved claws.",
+  "Two pale gray curling wisps rise on either side of his roots."
+ ],
+ "Nomads backdrop": [
+  "A camp on a pale, open clearing at night.",
+  "Three striped tents stand on it, one at the left and two at the right, the farther one smaller.",
+  "Each tent has dark and pale vertical stripes, a pointed roof with a pole at the tip and white scalloped trim below the roof.",
+  "Swords stand stuck in the ground near the tents.",
+  "Behind the clearing rises a long range of dark, jagged mountains.",
+  "Above them, a full moon shines in the middle of a blue night sky among dark clouds.",
+  "Small pale winged dragons fly across the sky, two at the left and one at the right.",
+  "The light is cold and blue."
+ ],
+ "Nomads card": [
+  "A blue playing card with a dark navy K and diamond in the top left and bottom right corners.",
+  "In the middle stands a bearded man with his arms crossed over his chest.",
+  "He wears a rounded helmet with a pale band across the brow, and a long pale beard falls onto his chest.",
+  "A row of short pale stripes crosses his middle above a belt with a buckle.",
+  "A long cloak falls in folds to the bottom of the card.",
+  "Behind him at the upper left, a dark dragon with open, white-edged jaws curls around his head.",
+  "At the upper right, a dark clawed hand reaches down.",
+  "Dark swirls edged in white curl through the pale blue background at the left and lower corners."
+ ],
+ "Nomads face": [
+  "A round portrait in shades of blue, close in on a man's face.",
+  "He wears a rounded helmet with a white spot at the top and a pale band across his brow, its lower edge notched.",
+  "Under the band his face is in shadow, with a small bright glint at the right.",
+  "A long pale beard with dark strands fills the bottom of the circle."
+ ],
+ "Nomads rebellion": [
+  "A damaged playing card in dull gray-blue, with small notches torn out of its top edge and both sides.",
+  "Dark red stains spread across the corners and over the figure.",
+  "The top left corner is darkened and its K is almost gone, while a dark K and diamond remain in the bottom right corner.",
+  "In the middle stands a bearded man with his arms crossed over his chest, a rounded helmet on his head and a long cloak falling in folds to the bottom.",
+  "Dark vertical streaks run down over his face, hiding most of it.",
+  "A row of short pale stripes crosses his middle above a belt.",
+  "Behind him at the upper left, a dark dragon with open jaws curls around his head, and a dark clawed hand reaches down at the upper right."
+ ],
+ "Nothing backdrop": [
+  "A green valley at the foot of three snowy mountains.",
+  "Pine trees stand on the grass along the left and right edges, large in front and smaller further back.",
+  "In the middle of the valley lies a small blue lake, with a thin stream running from it toward the front.",
+  "A few small pines stand near its shore.",
+  "Behind the lake, a dark pine forest stretches across the whole width.",
+  "Above the forest rise three gray mountains with white peaks, one at the left, one in the middle and one at the right.",
+  "Pale clouds gather around their tops.",
+  "The sky above is a flat, muted green.",
+  "The place is calm and quiet, all in soft green and teal."
+ ],
+ "Nothing card": [
+  "A pale green playing card with a dark gray K and diamond in the top left and bottom right corners.",
+  "In the middle stands a king in a long, dark teal cloak that reaches the ground.",
+  "His crown is a tall band with square notches along its top edge, outlined in pale blue.",
+  "Dark hair falls to his shoulders on both sides of his face.",
+  "A light blue clasp sits on the shoulder to the right.",
+  "In the crook of the arm on the left he holds an open book with pale blue pages, its edges outlined in white.",
+  "Behind his head and shoulders, a large gray spiral with spiky points around its rim covers the green background.",
+  "The border of the card is mottled with lighter green patches."
+ ],
+ "Nothing face": [
+  "A round portrait of a king's head and shoulders.",
+  "His crown is a tall band with square notches along its top edge, outlined in pale blue.",
+  "Dark hair hangs down both sides of a face shaded in green.",
+  "Below, a dark teal cloak covers his shoulders, with a light blue clasp on the right side.",
+  "Gray and green swirls fill the background around him."
+ ],
+ "Nothing rebellion": [
+  "A torn pale green playing card, splashed with dark red stains, with a dark gray K and diamond in the bottom right corner.",
+  "Red stains cover the top left corner.",
+  "The edges are ragged, with gaps cut into the top, left and right sides.",
+  "In the middle stands a king in a long, dark teal cloak that reaches the ground.",
+  "His crown is a tall band with square notches along its top edge, outlined in pale blue.",
+  "Dark streaks run down over his face, and a round red blot sits beside it.",
+  "In the crook of the arm on the left he holds an open book with pale blue pages.",
+  "A gray spiral with spiky points fills the space behind him.",
+  "Round red drops are spattered across his cloak, and thick red stains spread along the bottom edge."
+ ],
+ "Progress backdrop": [
+  "A dusty orange plain in front of a long heap of piled tires.",
+  "The tires are dark brown, stacked in a low wall that runs across the whole width.",
+  "In the foreground, single tires lie scattered on the dry, patchy ground.",
+  "At the left lies what looks like a round heap of rocks: a large pale gray stone ringed by smaller orange-tan stones.",
+  "At the right edge, a small dark digging machine on tracks raises a long bent arm in front of the tire pile.",
+  "The sky is pale orange, with soft clouds along the top.",
+  "The light is warm and hazy, and everything is in shades of orange and brown."
+ ],
+ "Progress card": [
+  "An orange-brown playing card with a black K and diamond in the top left and bottom right corners.",
+  "In the middle stands a muscular, bare-chested man in a dark hood and mask.",
+  "The mask has one round mint-green eye and a long, pointed beak that slants down to the right.",
+  "His chest and stomach are light tan, with large, clearly marked muscles.",
+  "A thick dark belt circles his waist.",
+  "The arm on the left is bent, with a round pad on the shoulder.",
+  "His other arm hangs down to the right, with mint-green light along the forearm and on the fist.",
+  "Two wavy tubes, dark brown edged in mint green, rise from behind his shoulders to the top of the card.",
+  "A dark tire lies at the bottom left.",
+  "The background behind him is dark brown."
+ ],
+ "Progress face": [
+  "A round portrait of a hooded, masked head on an orange background.",
+  "The hood is dark brown and covers the whole head.",
+  "In the middle of the mask is one round mint-green eye.",
+  "Below the eye, a long, pale tan beak points down to the right, with a mint-green edge along its top.",
+  "A dark tube with a mint-green edge curves down the right side.",
+  "Dark shoulders fill the bottom of the circle."
+ ],
+ "Progress rebellion": [
+  "A torn orange-brown playing card, stained with dark red, with a black K and diamond in the bottom right corner.",
+  "Red stains cover the top left corner, and the edges are ragged, with gaps cut into the top, left and right sides.",
+  "In the middle stands a muscular, bare-chested man in a dark hood and mask.",
+  "The mask has one round mint-green eye and a long, pointed beak that slants down to the right.",
+  "Dark red drips run down over his hood and his light tan chest.",
+  "A thick dark belt circles his waist.",
+  "One arm is bent, and the other hangs down to the right with mint-green light along the forearm.",
+  "Two wavy tubes edged in mint green rise behind his shoulders.",
+  "A dark tire lies at the bottom left, and red stains spread along the lower edges."
+ ],
+ "Spells backdrop": [
+  "A grassy field at night under a large full moon.",
+  "The moon sits high in the middle of the sky, pale violet and marked with craters.",
+  "Dark clouds hang in the upper left and upper right corners, with softer violet clouds lower down.",
+  "Across the middle of the field runs a long, low rocky ridge.",
+  "Large pale crystals jut up at angles from behind it, some alone and some in clusters.",
+  "Spiky dark plants grow at their bases.",
+  "In the foreground, small blue crystals stick up from the dark grass at the left and right.",
+  "Everything is in deep blue and purple, and the light is cool and quiet."
+ ],
+ "Spells card": [
+  "A blue-violet playing card with a dark navy K and diamond in the top left and bottom right corners.",
+  "In the middle sits an old king, facing forward.",
+  "He wears a tall, flat-topped crown with a small knob on top.",
+  "His eyes are small and bright blue, and a long, pale beard falls over his chest.",
+  "Behind his shoulders rise what look like two large feathered wings.",
+  "He wears a dark, heavy robe.",
+  "One hand, at his waist, grips a long staff outlined in white.",
+  "The staff runs across his body from the bottom left up to the top right, and its top is a lumpy, rounded knob."
+ ],
+ "Spells face": [
+  "A round portrait of an old king, outlined in dark red.",
+  "He wears a crown with a small spike on top.",
+  "Two small, bright blue eyes look out from under the crown.",
+  "A long, pale violet beard covers the lower half of his face, streaked with lighter lines.",
+  "A hood edged in dark red frames his head on both sides.",
+  "The background is blue-violet."
+ ],
+ "Spells rebellion": [
+  "A torn blue-violet playing card, stained with dark red, with a dark navy K and diamond in the bottom right corner.",
+  "Red stains cover the top left corner, and the edges are ragged, with gaps cut into the top, left and right sides.",
+  "In the middle sits an old king in a tall, flat-topped crown and a dark, heavy robe.",
+  "Dark red drips run down from his crown over his face and beard, hiding them.",
+  "Round red blots stain the space beside his head and the left side of his chest.",
+  "Behind his shoulders rise what look like two large feathered wings.",
+  "One hand grips a long staff outlined in white, which runs from the bottom left up to a lumpy knob at the top right.",
+  "Red stains spread along the bottom edge."
+ ],
+ "Stone backdrop": [
+  "A bleak gray plain in front of a row of tall, flat-topped rock pillars.",
+  "The pillars are dark gray, streaked with dark red that runs down their sides.",
+  "Lower, broken rocks fill the gaps between them.",
+  "In front of the pillars, a dark red line runs across the ground from side to side.",
+  "Round gray stone domes stick up from the ground at the left and right, with shallow dark red pits beside them.",
+  "At the bottom center, a dark patch of cracks spreads across the gray ground.",
+  "The sky is flat pale gray, with thin wisps of cloud along the top.",
+  "The light is dull and the place is empty."
+ ],
+ "Stone card": [
+  "A gray playing card with a dark gray K and diamond in the top left and bottom right corners.",
+  "In the middle hunches a huge, dark gray stone giant, leaning forward with very long arms.",
+  "A crown of rough stones rises from its top: a tall rounded slab with a white crack down it, small knobs and sharp spikes.",
+  "Below the crown, a small white Y-shaped crack marks the middle of its head.",
+  "Its shoulders are broad and heavy.",
+  "The arm on the left bends down to a large fist near the bottom of the card.",
+  "The other arm reaches down the right side to a hand near the bottom.",
+  "A thin white line outlines the outer edges of both arms.",
+  "Dark pointed rocks rise between its legs in the background."
+ ],
+ "Stone face": [
+  "A round close-up of a dark gray stone head.",
+  "At the top, a tall dark stone stands up with a white jagged crack down its front.",
+  "A smaller rounded stone stands at its left and a squared stone at its right.",
+  "Below them the head is made of rough, slanted slabs, with a white Y-shaped crack in the middle.",
+  "Low on the left is what looks like a round carved eye.",
+  "Pale gray background shows at the top."
+ ],
+ "Stone rebellion": [
+  "A torn gray playing card, stained with dark red, with a faint gray K in the bottom right corner.",
+  "Red stains cover the top left corner, and the edges are ragged, with gaps cut into the top, left and right sides.",
+  "In the middle hunches a huge, dark gray stone giant, leaning forward with very long arms.",
+  "A crown of rough stones and spikes rises from its top.",
+  "Dark red drips run down over its head, and round red blots stain its head and chest.",
+  "The arm on the left bends down to a large fist, and the other reaches down the right side to a hand.",
+  "A thin pale line outlines the outer edges of both arms.",
+  "Thick red stains spread along the bottom and right edges."
+ ],
+ "Time backdrop": [
+  "A flat, pale purple grid floor stretching back under a dark night sky.",
+  "Pink and purple boxes with white outlines and small sparkles stand on the floor, two large ones in front at the left and right and smaller ones behind.",
+  "Beyond the floor lies a bank of purple clouds.",
+  "Three small dark hourglasses in tilted frames float over the clouds, the sand in each glowing white.",
+  "In the dark sky above, faint circles with clock hands, small diamonds and tiny pink stars are scattered.",
+  "The light is dim and purple."
+ ],
+ "Time card": [
+  "A purple playing card with a dark K and diamond in the top left and bottom right corners.",
+  "In the middle stands a tall figure in a top hat and long coat, with a clock for a head.",
+  "The top hat is dark purple, with a pale pink band and a small crown shape on its front.",
+  "Below the brim, the head is a round pink clock face with two hands, one pointing up and one pointing left.",
+  "Pink drips hang from the bottom edge of the clock.",
+  "The dark coat has a single button and a ragged, torn hem.",
+  "In the hand on the left he holds a cane outlined in white, topped with a small clock face.",
+  "His other hand rests near his hip, and a round piece is fastened to that sleeve."
+ ],
+ "Time face": [
+  "A round close-up of a clock-faced head under a top hat.",
+  "The top hat is dark purple with a wide pale pink band.",
+  "Its wide brim crosses the middle of the circle.",
+  "Below it is a round pink clock face ringed in darker purple, with two black hands, one pointing up and one pointing left.",
+  "A dark shadow falls down the right side."
+ ],
+ "Time rebellion": [
+  "A torn purple playing card with a dark K and diamond in the bottom right corner.",
+  "Dark purple stains cover the corners, and large gaps are cut into the top, left and right edges.",
+  "In the middle stands a tall figure in a top hat and long coat, with a clock for a head.",
+  "The top hat is dark purple with a pale pink band, and dark claw scratches cut across its front.",
+  "Below the brim, the round pink clock face is slashed by dark vertical scratches, and drips hang from its bottom edge.",
+  "The dark coat has a single button and a ragged hem.",
+  "In the hand on the left he holds a cane topped with a small, scratched clock face.",
+  "His other hand rests near his hip."
+ ]
+}

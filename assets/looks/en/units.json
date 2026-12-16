@@ -1,0 +1,789 @@
+{
+  "Archer 1": [
+    "A tiny archer standing on the left, facing right, with a small bow held out in front.",
+    "The head is plain and mid-toned, with no face, above a wider body.",
+    "A small bump sticks out at the upper left, beside the head, probably the drawing elbow or a quiver.",
+    "Two dark legs stand on pale feet.",
+    "The bow is a short curve that bulges out to the right, its tips turned back toward the archer.",
+    "An arrow lies across its middle, aimed to the right."
+  ],
+  "Archer 2": [
+    "A tiny archer standing on the left, facing right, with a bow held out in front.",
+    "A very pale tip sits on top of the head, probably a cap.",
+    "A dark spot sits at the front of the face, and a small bump sticks out at the left of the head, probably the drawing elbow or a quiver.",
+    "Below, a wider body stands on two dark legs with pale feet.",
+    "The bow is a curve bulging out to the right, with light tips at top and bottom.",
+    "An arrow lies across its middle, aimed to the right."
+  ],
+  "Archer 3": [
+    "A tiny archer standing on the left, facing right, with a tall bow held out in front.",
+    "Three very pale squares make a pointed peak above the head, probably a hood or cap.",
+    "A dark spot sits at the front of the face, and a small bump sticks out at the left of the head.",
+    "Below, a wider body stands on two dark legs with pale feet.",
+    "The bow is taller than the archer and bulges out to the right.",
+    "An arrow lies across its middle, its very pale head at the bow."
+  ],
+  "Ballista 1": [
+    "A small war machine on a stand, seen from the side, probably a large mounted crossbow.",
+    "Its main part is a long pale beam that slopes down from the upper left to the right edge, with a dark underside.",
+    "A dark cap covers the upper left end of the beam, and a short pale piece sticks out below it.",
+    "A thick dark post stands upright near the right end.",
+    "Under the middle, a pale leg leads down to a dark base."
+  ],
+  "Ballista 2": [
+    "A small war machine on a stand, seen from the side, probably a large mounted crossbow.",
+    "Its main part is a long pale beam that slopes down from the upper left to the right edge, with a dark underside.",
+    "A dark cap covers the upper left end, and a short pale piece sticks out below it.",
+    "A tall dark post rises the full height of the machine at the right end.",
+    "Under the middle, a pale leg leads down to a very dark base."
+  ],
+  "Ballista 3": [
+    "A heavy war machine on a stand, seen from the side, probably a large mounted crossbow.",
+    "Its main part is a long pale beam that slopes down from the upper left to the right edge.",
+    "Dark edges run along its top and its underside, making it thick.",
+    "A short pale piece sticks out at the lower left.",
+    "A tall dark post rises the full height of the machine at the right end.",
+    "Under the middle, a pale leg leads down to a long, wide, very dark base."
+  ],
+  "Boar Enemy 1": [
+    "A stocky boar in a mid tone, on four short legs, seen from the side and facing right.",
+    "Its back rises in steps from a low rump to a high shoulder and head.",
+    "The head has a dark eye, and a pale tusk sits at the front of the snout below it.",
+    "A short tail sticks up from the rump at the upper left.",
+    "The belly is a pale band along the bottom of the body.",
+    "The four legs are pale above and shaded at the feet, spread apart mid-step."
+  ],
+  "Boar Enemy 2": [
+    "A long, low boar in a mid tone, on four short legs, seen from the side and facing right.",
+    "Its back rises in steps from the rump to a high head, with a lighter ridge along the top.",
+    "The head has a dark eye and a pale band down the front of the face.",
+    "Two short pale tusks stick out from the snout, one high and one low.",
+    "A thin tail slants up from the rump at the upper left.",
+    "The belly is a pale band, and the legs are pale above and shaded at the feet, spread mid-step."
+  ],
+  "Boar Enemy 3": [
+    "A long, low boar in a mid tone, on four short legs, seen from the side and facing right.",
+    "Two pale spikes stand on top of its head, and a third pale spike rises above the middle of its back.",
+    "Its back rises in steps from the rump to the head.",
+    "The head has a dark eye and a pale band down the front of the face.",
+    "Two long pale tusks point forward from the snout, one high and one low.",
+    "A thin tail slants up from the rump, and the four legs are pale with shaded feet."
+  ],
+  "Bomber 1": [
+    "A narrow, very dark figure standing upright with its arms stretched straight out to the sides.",
+    "Its head rises to a pointed hood, with a step out to the right below the point.",
+    "The body is a tall, dark column.",
+    "From the right hand, a pale curl rises up and out to the right, probably smoke.",
+    "Two short dark legs stand on pale feet."
+  ],
+  "Bomber 2": [
+    "A narrow, very dark figure standing upright with its arms stretched straight out to the sides.",
+    "Its head rises to a pointed hood, with a step out to the right below the point, and a small dark square hangs in the air off its upper right.",
+    "The body is a tall, dark column.",
+    "At each hand, a pale hooked curl rises up and away from the body, probably smoke.",
+    "Two short dark legs stand on pale feet."
+  ],
+  "Bomber 3": [
+    "A narrow, very dark figure standing upright with its arms stretched straight out to the sides.",
+    "The head has a small point on top, and broad dark shoulders spread out below it.",
+    "The body is a tall, dark column.",
+    "At each hand, a pale hooked curl rises up and away from the body, probably smoke.",
+    "A small pale square hangs in the air above each curl.",
+    "Two short dark legs stand on pale feet."
+  ],
+  "Defender 1": [
+    "A short, wide knight seen from the front, holding a tall dark shield at each side.",
+    "The helmet is dark, with a checkered light and mid-toned face inside it and a dark chin guard below.",
+    "Light arms reach out at the shoulders over the tops of the shields.",
+    "The body is light, with a shaded chest.",
+    "Two short dark legs stand below.",
+    "The left shield rests against the body, and the right one stands a little apart."
+  ],
+  "Defender 2": [
+    "A short, wide knight seen from the front, holding a dark shield at each side.",
+    "The helmet has dark sides, a checkered light and mid-toned face, and a dark chin guard below the face.",
+    "Light arms reach out at the shoulders over the tops of the shields.",
+    "The body is light, with a shaded chest and a very dark belt across the waist.",
+    "Two short dark legs stand below.",
+    "The right shield is wider than the left one."
+  ],
+  "Defender 3": [
+    "A short, wide knight seen from the front, holding a tall, very dark shield at each side.",
+    "The helmet has very dark sides, a checkered face, and a very dark chin guard below the face.",
+    "Light arms reach out at the shoulders over the tops of the shields.",
+    "The body is light, with a shaded chest.",
+    "A broad, very dark belt crosses the waist and joins the left shield.",
+    "Two short dark legs stand below, and both shields reach down to the ground."
+  ],
+  "Demon 1": [
+    "A very dark demon seen from the front, standing upright with wide wings spread to both sides.",
+    "Two straight dark horns rise from the top of its head, with a light band between them.",
+    "The body is a narrow dark column down the middle.",
+    "Each wing steps up to a raised tip at the top and has a very dark edge, with shaded and light panels inside.",
+    "Two thin dark legs stand below, with a couple of small pale spots beside the left one."
+  ],
+  "Dragon 1": [
+    "A dragon in flight, its body slanting from the upper left down to the lower right.",
+    "A long neck leads to the small head at the lower right, which has a dark eye and a thin light spike rising behind it.",
+    "Two large wings in a mid tone spread out, one rising to the upper right and one reaching out to the left.",
+    "A very dark hook sits at the front of the upper wing.",
+    "A thin leg hangs below the body.",
+    "The dark tail trails off to the upper left, with a row of short spikes along its top."
+  ],
+  "Dwarf 1": [
+    "A short, broad dwarf seen from the front, standing with arms out at the sides.",
+    "The helmet has a horn curving up on each side and a light guard down the middle, between two dark eyes.",
+    "A short beard in a mid tone comes to a point on the chest.",
+    "The body is very dark, with shaded straps over the shoulders and dark pads on top of them.",
+    "Shaded arms end in light hands.",
+    "The right hand holds a very dark hammer, its handle level and its head standing upright.",
+    "Two shaded legs stand below."
+  ],
+  "Dwarf 2": [
+    "A short, broad dwarf seen from the front, standing with arms out at the sides.",
+    "The helmet has a horn curving up on each side and a light guard down the middle, between two dark eyes.",
+    "A wide beard in a mid tone covers most of the chest and comes to a point near the waist.",
+    "The body is very dark, with shaded straps and large dark shoulder pads.",
+    "Shaded arms end in light hands.",
+    "The right hand holds a very dark hammer, its handle level and its head standing upright.",
+    "Two shaded legs stand below."
+  ],
+  "Dwarf 3": [
+    "A short, broad dwarf seen from the front, standing with arms out at the sides.",
+    "The helmet has a tall horn rising on each side and a light crest on top.",
+    "A light guard runs down the middle between two dark eyes.",
+    "A large beard in a mid tone covers the whole chest and reaches down to the waist.",
+    "The body is very dark, with shaded straps and large dark shoulder pads tipped with small lighter points.",
+    "Shaded arms end in light hands, and the right hand holds a tall, very dark hammer.",
+    "Two shaded legs stand below."
+  ],
+  "Elf 1": [
+    "A tall, thin archer in mid and light tones, standing upright, with a tall dark bow held at the right.",
+    "The head is long and narrow and rises to a single point on top, probably a hood.",
+    "A short dark piece hangs at the left side of the body, probably a quiver.",
+    "Two thin legs stand apart below the body.",
+    "An arrow runs from the chest across to the bow.",
+    "The bow reaches the full height of the archer, and its dark tips curve back toward it at top and bottom."
+  ],
+  "Elf 2": [
+    "A tall, thin archer in mid and light tones, standing upright, with a tall dark bow held at the right.",
+    "The head is long and narrow and rises to a single point on top, probably a hood.",
+    "Shoulders spread out to both sides below the head, and a short dark piece hangs at the left side of the body, probably a quiver.",
+    "Two thin legs stand apart below the body.",
+    "An arrow runs from the chest across to the bow.",
+    "The bow is dark, with lighter tips curving back toward the archer."
+  ],
+  "Elf 3": [
+    "A tall, thin archer in light and dark tones, standing upright, with a tall striped bow held at the right.",
+    "The head is long, narrow and very pale, and rises to a single point on top, probably a hood.",
+    "A dark piece bends around the lower left of the body, probably a quiver, and dark lines cross the chest.",
+    "Two dark legs stand apart below the body.",
+    "An arrow runs from the chest across to the bow.",
+    "The bow has dark and lighter stripes along its length, with lighter tips curving back toward the archer."
+  ],
+  "Executioner 1": [
+    "A hooded figure seen from the front, holding a long, very dark weapon level across its waist.",
+    "The hood is tall and light, with a very pale strip across its lower part where the face shows.",
+    "Below it, the chest is dark, and light arms spread out from the shoulders.",
+    "The left arm hangs down at the side.",
+    "The weapon is a long, heavy bar reaching out to the right, probably a blade, with a short handle below its left end.",
+    "Two dark legs end in light feet, the right one shorter."
+  ],
+  "Executioner 2": [
+    "A hooded figure seen from the front, holding a long, very dark weapon level across its waist.",
+    "The hood is tall and light, with a very pale strip across its lower part where the face shows.",
+    "Below it, the chest is dark, with light arms and dark shoulder guards at each end.",
+    "The left arm hangs down, dark, at the side.",
+    "The weapon is a very long, heavy bar reaching far out to the right, probably a blade, with a short handle below its left end.",
+    "Two long dark legs stand apart below."
+  ],
+  "Executioner 3": [
+    "A hooded figure seen from the front, holding a long, very dark weapon level across its chest.",
+    "The tall, light hood widens at the bottom, with a very pale strip across it where the face shows.",
+    "Below it, the chest is dark, with dark shoulder guards sticking out on both sides.",
+    "The weapon is a long bar reaching far out to the right, where its end turns straight up, probably the head of an axe.",
+    "A short handle hangs below its left end, beside a light hand.",
+    "Two dark legs stand apart below, the left one longer."
+  ],
+  "Frog 1": [
+    "A tiny, low frog seen from the front, wider than it is tall.",
+    "Its body is a wide, dark square in the middle.",
+    "Two small pale eyes stick up from the top of the body, one near each corner, with a gap between them.",
+    "A mid-toned leg runs down each side, starting halfway up the body and reaching below it.",
+    "The space under the body, between the legs, is open."
+  ],
+  "Garrison 1": [
+    "A small, stocky figure facing forward under a wide, domed helmet.",
+    "The light helmet covers the top half of the figure and is widest at its rim.",
+    "Two pale squares sit along the rim with a darker square between them, and a narrow face shows below.",
+    "A pale shaft crosses the body at a slant, from the lower left of the chest up past the right shoulder, where it sticks out to the right.",
+    "The body is mid-toned, with a small hand at each side and two pale feet below."
+  ],
+  "Ghost 1": [
+    "A small, very pale ghost, taller than it is wide, with a rounded top.",
+    "Two darker square eyes sit side by side near the top of its head.",
+    "Below them the body runs straight down, then spreads wider near the bottom.",
+    "The bottom edge is ragged, broken by gaps into uneven strips that hang down.",
+    "The right side of the body is faintly shaded.",
+    "No arms or legs show."
+  ],
+  "Gigafunghi 1": [
+    "A tall, dark mushroom creature in tiers that widen toward the bottom.",
+    "On top sits a pointed cap with two large light spots, its tip curling into a spiral at the upper right.",
+    "Below the cap's broad brim is a rounder tier with a light spot on each side.",
+    "The middle narrows around a tall, very dark opening edged with thin light lines.",
+    "Below, the body flares into a wide base with light patches.",
+    "Thin dark roots curl into spirals on both sides at the bottom, and short ones hang down."
+  ],
+  "Golem 1": [
+    "A broad, heavy figure, nearly square, facing forward on two short dark legs.",
+    "A small square mid-toned head sits on top, with a dark band across the brow and two bright eyes below it.",
+    "Wide mid-toned shoulders spread out from both sides of the head, each ending in a dark corner.",
+    "The chest and belly are very dark.",
+    "Thick dark arms hang down along the body to large, square, mid-toned fists at hip level."
+  ],
+  "Golem 2": [
+    "A broad, heavy figure, wider than it is tall, facing forward on two short dark legs.",
+    "A small square mid-toned head sits on top, with a dark band across the brow and two bright eyes below it.",
+    "Wide shoulders spread out from both sides of the head, each with a bright point sticking up and out at its end.",
+    "The chest and belly are very dark.",
+    "Thick dark arms hang down along the body to large, square, mid-toned fists at hip level."
+  ],
+  "Golem 3": [
+    "A broad, heavy, nearly square figure, facing forward on two thin dark legs set far apart.",
+    "A small square mid-toned head sits on top, with a dark band across the brow and two bright eyes below it.",
+    "Wide shoulders spread out from both sides of the head, each capped at its outer end by a large, stepped bright patch.",
+    "The chest and belly are very dark.",
+    "Thick dark arms hang down to large, square fists, each with a bright strip along its outer side."
+  ],
+  "Hound 1": [
+    "A small, dark dog standing side on, facing right, with its head held high.",
+    "A single pointed ear stands up on top of the head, and a very dark eye sits below it.",
+    "The snout sticks out to the right, with a light patch under it.",
+    "The body is short and level, and a short tail sticks up at the back, on the left.",
+    "Three legs show, mid-toned with dark feet: two under the back half and one under the chest."
+  ],
+  "Hound 2": [
+    "A long, low, dark dog standing side on, facing right.",
+    "A tall pointed ear stands up at the back of the head, with a very dark eye in front of it.",
+    "A light stripe runs at a slant down the front of the head to the snout, and a light patch sits below the eye.",
+    "The body is long and level, with a short tail sticking up at the back, on the left.",
+    "Four thin mid-toned legs stand under it, three of them with dark feet."
+  ],
+  "Hound 3": [
+    "A long, low, dark dog standing side on, facing right, with a mid-toned stripe along its back from tail to neck.",
+    "The head is mostly light, with a very dark eye in the middle and a dark ear standing up behind it.",
+    "A mid-toned edge runs down the back of the ear onto the neck, with a light stripe beside it.",
+    "A short mid-toned tail sticks up at the back, on the left.",
+    "Four thin legs stand under the body, three of them with dark feet."
+  ],
+  "Imp 1": [
+    "A small, very dark horned creature standing upright, gripping a tall dark pole at its right.",
+    "The square head sits at the upper left, with a short horn rising from its top.",
+    "A dark arm runs straight across below the head toward the pole.",
+    "The pole rises to the top, with a short hook sticking out to the right near its upper end, probably a pitchfork or spear.",
+    "Below the arm, the lower body is light, with two short dark legs and a wide dark foot along the bottom on the left."
+  ],
+  "Imp 2": [
+    "A small, very dark horned creature standing upright, gripping a tall dark pole at its right.",
+    "The square head sits at the upper left, with a tall light horn along its left side and a short light horn at its top right.",
+    "A dark arm runs straight across below the head to the pole, which has a short hook near its top, probably a pitchfork or spear.",
+    "Below the arm, the lower body is light, with two short dark legs and a wide dark foot along the bottom on the left."
+  ],
+  "Imp 3": [
+    "A small, very dark horned creature standing upright, gripping a tall dark pole at its right.",
+    "Three tall light points rise along the top.",
+    "The first two are horns, one along the left side of the square head and one at its top right, and the third tops the pole.",
+    "A dark arm runs straight across below the head to the pole, which has a short hook near its top, probably a pitchfork or spear.",
+    "Below the arm the lower body is light, with a wide dark foot along the bottom on the left."
+  ],
+  "Lab Rat 1": [
+    "A small, long, low, light-toned animal standing side on, facing right.",
+    "Its back rises into a gentle hump in the middle and slopes down toward both ends.",
+    "At the right end, the head has a very dark eye, a light ear standing up above it, and a dark tip at the nose.",
+    "A short dark tail tip sticks out at the far left.",
+    "Two short dark legs stand under the body, one near the middle and one near the front."
+  ],
+  "Leech 1": [
+    "A fat, legless creature with a low, rounded body and a round mouth facing right.",
+    "The body is light along the top and mid-toned below.",
+    "A very dark edge curves along its back end on the left, and a dark strip runs along its underside.",
+    "At the right end, the mouth is a very dark cross shape with a pale tooth in each of its four corners."
+  ],
+  "Leech 2": [
+    "A fat, legless creature with a long, low, rounded body and a round mouth facing right.",
+    "The body is light along the top and mid-toned below.",
+    "A very dark edge curves along its back end on the left, and a dark strip runs along its underside.",
+    "At the right end, the mouth is a very dark cross shape ringed by eight pale teeth.",
+    "One tooth sits in each corner of the cross and one at the tip of each arm."
+  ],
+  "Leech 3": [
+    "A large, fat, legless creature with a long, low, rounded body and a wide round mouth facing right.",
+    "The body is light along the top and mid-toned below.",
+    "A very dark edge curves along its back end on the left, and a dark strip runs along its underside.",
+    "At the right end, the mouth is a broad, very dark disk.",
+    "Pale teeth ring its edge, and four more sit in a square inside it, around the center."
+  ],
+  "MeatTroll 1": [
+    "A stocky creature made of raw red flesh, facing forward, with no neck and no clear face.",
+    "Its head is a rounded dome that runs straight down into broad, sloping shoulders.",
+    "The front is mottled with pinkish red patches and dark red streaks.",
+    "A thin arm hangs down from each shoulder, held away from the body and ending in a darker tip.",
+    "Below the shoulders the body narrows to a short, thick trunk on two stubby legs.",
+    "A lighter red stripe runs down the outer side of each leg."
+  ],
+  "Mercenary 1": [
+    "A small soldier facing forward, with a square shield on the left and a tall, very dark pole standing upright at the right, probably a spear.",
+    "The head has a dark top, a mid-toned face and a very dark chin.",
+    "The chest is light, with a dark shoulder guard on the left.",
+    "The right arm reaches out to grip the spear.",
+    "The shield is mid-toned with a dark center and covers the lower body on the left.",
+    "Two dark legs end in light feet."
+  ],
+  "Mercenary 2": [
+    "A small soldier facing forward, with a square shield on the left and a tall, very dark pole at the right, probably a spear.",
+    "The head has a mid-toned face, with a dark helmet covering its top and right side, and a very dark chin.",
+    "A large dark shoulder guard covers the left shoulder, and the chest is light.",
+    "The right arm grips the spear, which rises the full height of the soldier.",
+    "The shield has a dark center and a light bottom corner and covers the lower body.",
+    "Two dark legs end in dark feet."
+  ],
+  "Mercenary 3": [
+    "A small, broad soldier facing forward, with a square shield on the left and a tall, very dark pole at the right, probably a spear.",
+    "A very dark helmet covers the top and right side of the head, leaving a small mid-toned face at the left.",
+    "Wide dark shoulder guards spread out to the left, and the chest is light.",
+    "The right arm grips the spear, which rises the full height of the soldier.",
+    "The shield has a dark center with light spots around it.",
+    "Two dark legs end in very dark feet."
+  ],
+  "Mob 1": [
+    "A small, light-toned person standing face on, with both arms held out.",
+    "From the top of the head down to the chest, the left half is mid-toned and the right half light.",
+    "The left hand holds a short dark stick upright.",
+    "The right hand grips a tall dark tool, its head a mid-toned piece with a dark tip angled to the upper left.",
+    "A pale belt crosses the lower body at a slant, and two legs stand apart below."
+  ],
+  "Mob 2": [
+    "A small, light-toned person standing face on, with both arms held out.",
+    "Dark hair or a dark cap covers the top of the head.",
+    "Below it, down to the chest, the left half is mid-toned and the right half light.",
+    "The left hand holds a short dark stick upright.",
+    "The right hand grips a tall dark pitchfork standing upright, with two prongs at the top.",
+    "A pale belt crosses the lower body at a slant, and two legs stand apart below."
+  ],
+  "Mob 3": [
+    "A small, light-toned person standing face on, holding a tall tool upright in each hand.",
+    "Dark hair or a dark cap covers the top of the head, and below it the left half is mid-toned and the right half light.",
+    "The left hand grips a dark stick topped by a mid-toned piece and a dark tip angled to the upper left, probably a hoe or an axe.",
+    "The right hand grips a tall dark pitchfork with two prongs.",
+    "A pale belt crosses the lower body at a slant, and two legs stand apart below."
+  ],
+  "Ogre 1": [
+    "A large, heavy brute with a wide, very dark body and a small mid-toned head, facing forward.",
+    "The head has two dark eyes, a light nose between them, a dark mouth below and a dark spot on top.",
+    "A small pointed ear sticks out on each side.",
+    "Dark shoulders spread wide, and short, thick arms stick straight out at chest height, very dark on top and dark underneath.",
+    "The body stands on two thin dark legs at its outer edges."
+  ],
+  "Ogre 2": [
+    "A large, tall brute with a wide, very dark body and a small mid-toned head, facing forward.",
+    "The head has two dark eyes, a long light nose between them, a dark mouth below and a dark spot on top.",
+    "A small pointed ear sticks out on each side.",
+    "Dark shoulders spread wide, and thick arms stick out to the sides.",
+    "Each arm is very dark at the top and dark below, with a mid-toned fist hanging at its end.",
+    "The body stands on two thin dark legs at its outer edges."
+  ],
+  "Ogre 3": [
+    "A large, wide brute with a broad, very dark body and a mid-toned head, facing forward.",
+    "The head has two dark eyes, a wide light nose between them, a dark mouth below and a wide jaw.",
+    "A small pointed ear sticks out on each side.",
+    "Dark shoulders spread wide, each ending in a lighter point.",
+    "Thick arms stick out to the sides, very dark at the top and dark below, each with a big mid-toned fist.",
+    "The body stands on two thin dark legs at its outer edges."
+  ],
+  "Orbiter 1": [
+    "A tiny upright figure with both hands raised and a short bar hovering at each side.",
+    "Its head is a small light square with a dark stripe down the middle.",
+    "Below the head, a very dark hand points up at each side, with a gap between them.",
+    "The body under the hands is very dark, with a light end on each side and a light lower edge.",
+    "Two square dark feet stand apart below, not joined to the body.",
+    "The two narrow dark bars hover level with the lower body, not touching it."
+  ],
+  "Orbiter 2": [
+    "A tiny upright figure with both hands raised and a dark bar hovering at each side.",
+    "Its head is a small light square with a very dark stripe down the middle.",
+    "Below the head, a very dark hand points up at each side, with a gap between them.",
+    "The body under the hands is very dark, with a dark end on each side and a dark lower edge.",
+    "Two square dark feet stand apart below.",
+    "The left bar is short, and the right one reaches the top of the body."
+  ],
+  "Orbiter 3": [
+    "A tiny upright figure in dark tones, with both hands raised and a bar hovering at each side.",
+    "Its head is a very dark square with a small mid-toned notch at the top center.",
+    "Below the head, a very dark hand points up at each side, with a gap between them.",
+    "The body under the hands is very dark, with dark ends and a dark lower edge.",
+    "Two square feet stand apart below, dark on top and very dark underneath.",
+    "The left bar is short, and the taller right one has a very dark top."
+  ],
+  "Paladin 1": [
+    "A small armored knight facing right behind a tall shield.",
+    "Its head is plain and light, with no face.",
+    "A dark shoulder guard covers the left shoulder and steps down toward the back.",
+    "The body is light, with a mid-toned edge at the left.",
+    "The shield covers the right side, with a mid-toned rim, a light face, and a step at its upper left.",
+    "A long dark sword, held level, crosses the lower body from the left edge to the shield.",
+    "Below stand a small foot and a wider one."
+  ],
+  "Paladin 2": [
+    "A small armored knight facing right behind a tall shield.",
+    "The head is a dark helmet with a light opening at its lower front.",
+    "A dark stripe runs from the helmet down the left side to the waist.",
+    "The body is light, with a mid-toned left side.",
+    "The shield covers the right side, with a mid-toned rim, a light face, and a step at its upper left.",
+    "A long dark sword, held level, crosses the lower body to the shield.",
+    "Below stand a small foot and a wider one."
+  ],
+  "Paladin 3": [
+    "A small armored knight facing right behind a tall shield.",
+    "The head is a tall dark helmet with a very dark square slit near its front.",
+    "A dark stripe runs down the left side of the body.",
+    "The body is light, with a mid-toned left side.",
+    "The shield covers the right side, with a mid-toned rim, a light face, and a step at its upper left.",
+    "A long dark sword, held level, crosses the lower body and sticks out past the back.",
+    "Below stand a small foot and a wider one."
+  ],
+  "Raptor 1": [
+    "A small two-legged reptile running to the right, its body slanting up from tail to head.",
+    "The head, at the upper right, is long and low, with a dark eye near its front.",
+    "A dark stripe runs along the top of the neck and upper back.",
+    "The body is mid-toned, with a small light arm reaching forward under the neck.",
+    "A long tail tapers down to the left, pale at the tip.",
+    "Two thin dark legs stick out below, one bent back and one stepping forward."
+  ],
+  "Raptor 2": [
+    "A small two-legged reptile running to the right, its body slanting up from tail to head.",
+    "A dark crest of two blocks tops the head, which has a dark eye near its front.",
+    "A wide dark stripe runs along the top of the neck and back.",
+    "The mid-toned body has a small light arm under the neck and a dark patch at the chest.",
+    "A long tail tapers down to the left, pale at the tip.",
+    "Two long, thin dark legs reach back and step forward."
+  ],
+  "Raptor 3": [
+    "A small two-legged reptile running to the right, its body slanting up from tail to head.",
+    "A dark crest of two blocks tops the head.",
+    "The snout has a dark tip and a dark eye, and the dark lower jaw holds one pale block.",
+    "Dark stripes cross the neck and back at a slant.",
+    "A light arm reaches forward under the neck.",
+    "A long tail tapers down to the left, pale at the tip.",
+    "Two thick legs, light in front and dark behind, reach back and step forward."
+  ],
+  "Replicator 1": [
+    "A small, square-built figure standing upright with its arms held out to the sides.",
+    "Its square head is checkered, with light corners, a dark square at the middle of each side, and a light center.",
+    "The body has dark and very dark upright stripes, and its two outer stripes run on down as the legs.",
+    "A short, very dark arm sticks out to the left.",
+    "On the right, a very dark arm reaches out to a dark hand at its end.",
+    "The two dark legs stand apart."
+  ],
+  "Replicator 2": [
+    "A small, square-built figure standing upright with its arms held out to the sides.",
+    "Its square head is checkered, with light corners, a dark square at the middle of each side, and a light center.",
+    "The broad body has dark and very dark upright stripes, and its two outer stripes run on down as the legs.",
+    "A very dark arm, two squares tall, sticks out to the left.",
+    "On the right, a short dark arm points outward, with a dark hand hanging below where it meets the body."
+  ],
+  "Replicator 3": [
+    "A small, square-built figure standing upright.",
+    "Its square head has light corners and a light center, crossed by a dark plus sign.",
+    "The arms of the plus stick out past the head, one square up and one square out to each side.",
+    "The broad, tall body has dark and very dark upright stripes, and its two outer stripes run on down as the legs.",
+    "On the right, a short dark arm points outward, with a dark hand hanging below where it meets the body."
+  ],
+  "Scapegoat 1": [
+    "A small four-legged animal with a long, low body, walking to the right.",
+    "The head rises on a short neck at the right end, with a dark eye and a pale patch at the lower front of the face.",
+    "A flat horn runs straight back from the top of the head.",
+    "The back is mid-toned and the belly pale.",
+    "The back leg angles out behind and a middle leg reaches down, both with dark hooves, and the other two are dark stubs."
+  ],
+  "Scapegoat 2": [
+    "A small four-legged animal with a long, low body, walking to the right.",
+    "The head rises on a short neck at the right end, with a dark eye and a pale patch at its lower front.",
+    "A horn runs back from the head and ends in a small upturned tip.",
+    "The back rises in a low hump, mid-toned with lighter patches, and the belly is pale.",
+    "The back leg angles out behind and a middle leg reaches down, both with dark hooves, and the other two are dark stubs."
+  ],
+  "Scapegoat 3": [
+    "A small four-legged animal with a long, flat body, walking to the right.",
+    "The head at the right end has a dark eye and a pale patch below it.",
+    "A long light horn runs back from the head and turns up at its tip.",
+    "A small pale block sits just ahead of and below the chin.",
+    "The back is mid-toned with lighter patches, and the belly is pale.",
+    "The back leg angles out behind and a middle leg reaches down, both with dark hooves, and the other two are dark stubs."
+  ],
+  "Shaman 1": [
+    "A small robed figure in a tall pointed hood, one arm raised to the right.",
+    "The hood is pale, with a narrow dark opening down its front and a mid-toned patch at the chest below it.",
+    "The robe is light on the right and pale on the left, where it spreads out in steps to a wide hem.",
+    "A dark band crosses the lower robe.",
+    "A dark arm reaches out from the right side and bends upward."
+  ],
+  "Shaman 2": [
+    "A small robed figure in a tall pointed hood, one arm raised to the right.",
+    "Two small dark squares float above, one on each side of the hood's tip.",
+    "The hood is pale, with a narrow dark opening down its front and a mid-toned patch at the chest.",
+    "The robe is light on the right and pale on the left, where it spreads out in steps to a long hem.",
+    "A dark band crosses the lower robe.",
+    "A dark arm reaches out from the right side and bends upward."
+  ],
+  "Shaman 3": [
+    "A small robed figure in a tall pointed hood, one arm raised to the right.",
+    "A small dark piece shaped like an L stands on each side of the hood tip, not touching it, its foot turned outward.",
+    "The hood is pale, with a narrow dark opening down its front and a mid-toned patch at the chest.",
+    "The robe is light on the right and pale on the left, trailing out in steps to a long hem.",
+    "A dark belt crosses the lower robe.",
+    "A dark arm reaches out from the right side and bends upward."
+  ],
+  "Skeleton 1": [
+    "What looks like a tiny skeleton standing face on, made of separate light and pale bones with gaps between them.",
+    "The skull is a wide light bar at the top, with a pale square under its middle, probably the jaw.",
+    "Below, two light squares sit side by side as shoulders, with a single square under the gap for the spine.",
+    "A wide pale bar crosses the middle, probably the hips.",
+    "Under it, a light square hangs at the center, with a light hand out at each side.",
+    "Two pale feet stand apart at the bottom."
+  ],
+  "Slime 1": [
+    "A low, plain slime with a rounded top and a flat underside, wider than it is tall.",
+    "It has no face or limbs.",
+    "The body is a single mid tone, rising in steps from a broad middle to a narrow top.",
+    "A light edge runs down its upper right side.",
+    "The lower corners are cut off, so the bottom is a little narrower than the middle."
+  ],
+  "SmallSlime 1": [
+    "A small, plain slime with a domed top and a flat underside, wider than it is tall.",
+    "It has no face or limbs.",
+    "The body is a single mid tone, narrowing in steps to a short, narrow top.",
+    "A light edge runs down its upper right side.",
+    "The lower corners are cut off, so the bottom is a little narrower than the middle."
+  ],
+  "Soldier 1": [
+    "A tiny soldier standing upright, with a long weapon beside it on the right, probably a spear.",
+    "Its head is plain and mid-toned, with no face, on top of a broader body.",
+    "Two dark legs stand on pale feet.",
+    "The spear does not touch the soldier.",
+    "It stands upright at its lower end, then slants up to the right, its top level with the top of the head."
+  ],
+  "Soldier 2": [
+    "A tiny soldier standing upright and facing right, with a long weapon beside it on the right, probably a spear.",
+    "A pale crest lies across the top of the head, toward the back.",
+    "The head is mid-toned, with a dark spot at its lower front.",
+    "A light stripe crosses the upper body, probably an arm.",
+    "Two dark legs stand on pale feet.",
+    "The spear stands upright at its lower end, then slants up to the right, its top level with the head."
+  ],
+  "Soldier 3": [
+    "A tiny soldier standing upright and facing right, with a long weapon beside it on the right, probably a spear.",
+    "A pale plume rises from the top of the head and runs back to the upper left in a zigzag.",
+    "The head is mid-toned, with a dark spot at its lower front.",
+    "A light stripe crosses the upper body, probably an arm.",
+    "Two dark legs stand on pale feet.",
+    "The spear stands upright at its lower end, then slants up to the right, with a pale edge along the slanting part."
+  ],
+  "Thief 1": [
+    "A small, crouching figure, legs apart, with what look like two pale daggers, one in each hand.",
+    "Its head is plain and light, at the upper right, with no face.",
+    "A dark body hunches behind and below the head.",
+    "The left arm reaches out to the left, and its dagger points straight up just above and beyond the hand.",
+    "The right arm stretches out level, and its dagger hangs straight down from the hand.",
+    "Two thin legs stand apart below, with pale feet."
+  ],
+  "Thief 2": [
+    "A small, crouching figure, legs apart, with what look like two pale daggers, one in each hand.",
+    "The head sits at the upper right, light on top, with a dark mask covering its lower front.",
+    "A dark body hunches behind and below the head.",
+    "The left arm reaches out to the left, and its dagger points straight up just above and beyond the hand.",
+    "The right arm stretches out level, and its dagger hangs straight down from the hand.",
+    "Two thin dark legs stand apart below, with pale feet."
+  ],
+  "Thief 3": [
+    "A small figure standing tall with legs apart, with what look like two pale daggers, one in each hand.",
+    "The head has a dark cap on top, a light face below it, and a dark mask across the bottom of the face.",
+    "A pale strap runs at a slant across the dark chest.",
+    "The left arm reaches out, and its dagger points straight up just above and beyond the hand.",
+    "The right arm stretches out level, and its dagger hangs straight down from the hand.",
+    "Two long dark legs stand apart below."
+  ],
+  "Trapper 1": [
+    "A small standing figure, seen from the front, with its hands held out low and its legs set wide apart.",
+    "A dark pointed hat sits on the head, its tip rising on the left.",
+    "Below the hat is a light face, a little more shaded on its right half.",
+    "A broad dark band runs across the shoulders.",
+    "Under it, the light body has a light hand out at each side, with a gap between.",
+    "Two mid-toned legs stand apart and reach to the bottom."
+  ],
+  "Trapper 2": [
+    "A small standing figure, seen from the front, with its hands held out low and its legs set wide apart.",
+    "A dark pointed hat sits on the head, its tip rising on the left.",
+    "The hat comes down over the left half of the face, and only the mid-toned right half shows.",
+    "A broad dark band runs across the shoulders.",
+    "Under it, the light body has a dark hand out at each side, with a gap between.",
+    "Two mid-toned legs end in dark boots."
+  ],
+  "Trapper 3": [
+    "A small standing figure in deep, dark tones, seen from the front, with its hands held out low and its legs set wide apart.",
+    "A very dark pointed hat sits on the head, its tip rising on the left.",
+    "Below the hat, the face is dark on the left half and mid-toned on the right.",
+    "A broad, very dark band runs across the shoulders.",
+    "Under it, the dark body has a dark hand out at each side, with a gap between.",
+    "Two mid-toned legs end in dark boots."
+  ],
+  "Walls 1": [
+    "An upright, very dark maroon object, egg-shaped with a pointed top.",
+    "Near the top sits a rounded warm gray patch with darker gray edges.",
+    "From the bottom of that patch, a thin dark gray strip runs down almost to the lower edge.",
+    "A wider dark gray patch spreads beside the strip on its left, with two small lighter gray spots along its left side.",
+    "The right half of the object is plain dark maroon."
+  ],
+  "Walls 2": [
+    "An upright, very dark maroon object, tall with straight sides and a rounded top and bottom.",
+    "Near the top sits a warm gray cross, its arms edged with darker gray.",
+    "Down the left half runs a column of three dark gray steps, one under another.",
+    "Each step drops from its upper left part to its lower right part.",
+    "The right half of the object is plain dark maroon."
+  ],
+  "Walls 3": [
+    "An upright, very dark maroon object, tall and narrow with straight sides and a rounded top and bottom.",
+    "Across the top sits a wide warm gray patch, with dark gray upper corners and pale pinkish gray lower corners.",
+    "Two pale pinkish gray squares hang from its lower edge.",
+    "Down the left half runs a column of three staggered pairs of squares, one pale pinkish gray and one dark gray, stepping down to the right.",
+    "The right half of the object is plain dark maroon."
+  ],
+  "Warlock 1": [
+    "A small standing figure, seen from the front, holding a tall mid-toned staff at the right.",
+    "A small mid-toned cap sits on the head, with a dark band under it.",
+    "The face has a dark patch on its left side and a dark chin.",
+    "One arm of the mid-toned body reaches down on the left.",
+    "The other stretches straight out to the staff, which stands from head height almost to the ground.",
+    "Dark legs split apart inside a light hem that spreads at the bottom."
+  ],
+  "Warlock 2": [
+    "A small standing figure, seen from the front, holding a tall mid-toned staff at the right.",
+    "The hat has a wide flat top over a narrower crown.",
+    "Under it the face is dark.",
+    "One arm of the mid-toned body reaches down on the left, and a small bright square glows at its hand.",
+    "The other stretches straight out to the staff, which has a bright tip and reaches almost to the ground.",
+    "Dark legs split apart inside a light hem that spreads at the bottom."
+  ],
+  "Warlock 3": [
+    "A small standing figure, seen from the front, holding a tall staff at the right.",
+    "A bright pale arch curves over the mid-toned head, its two sides coming down beside it.",
+    "The face and chin below are dark.",
+    "One arm of the body reaches down on the left and holds a small bright sparkle, three pale squares set in a zigzag.",
+    "The other stretches straight out to the staff, which is bright at its upper end and mid-toned below.",
+    "Dark legs split apart inside a light hem at the bottom."
+  ],
+  "Warlord 1": [
+    "A rider on a galloping four-legged animal, facing right.",
+    "The rider, toward the back, has a flat, very dark cap on a mid-toned head.",
+    "An arm rises to the upper left, and a dark leg hangs down.",
+    "The animal's mid-toned body is long and level.",
+    "Its head rises at the upper right, with dark edges at front and back and a light ear on top.",
+    "A pale tail angles down to the lower left.",
+    "Four dark legs splay out below."
+  ],
+  "Warlord 2": [
+    "A rider on a galloping four-legged animal, facing right.",
+    "The rider, toward the back, has a very dark pointed cap on a mid-toned head.",
+    "A very dark stripe runs from the face down across the chest.",
+    "An arm rises to the upper left, and a dark leg hangs down.",
+    "The animal's body is long and level.",
+    "Its head at the upper right is dark, with a light ear and a mid-toned nose.",
+    "A pale tail angles down to the lower left.",
+    "Four dark legs splay out below."
+  ],
+  "Warlord 3": [
+    "A rider on a galloping four-legged animal, facing right.",
+    "The rider, toward the back, wears a very dark pointed cap that covers the left side of the head and leaves a light face.",
+    "A very dark arm reaches up to the upper left, and a dark leg hangs down.",
+    "The animal's body is long and level.",
+    "Its head at the upper right is dark, with a light ear and a mid-toned nose.",
+    "A pale tail angles down to the lower left.",
+    "Four dark legs splay out below."
+  ],
+  "Warlord 4": [
+    "A rider on a galloping four-legged animal, facing right.",
+    "The rider, toward the back, wears a very dark helmet with a short crest, its sides framing a small light face.",
+    "A very dark arm bends with its forearm raised straight up, and a dark leg hangs down.",
+    "The animal's body is long and level.",
+    "Its head at the upper right is dark, edged with a light tone along the top and front.",
+    "A pale tail angles down to the lower left.",
+    "Four dark legs splay out below."
+  ],
+  "Warper 1": [
+    "A thin standing figure, seen from the front, with a dark hat, wide dark shoulders and a long body.",
+    "The hat has a short square crown and a wide brim.",
+    "Below it is a light face, with a dark band across the chin.",
+    "Wide dark shoulders spread on both sides of a mid-toned chest.",
+    "A short dark arm hangs under each shoulder, and a small dark hand sits farther out at each edge.",
+    "A plain mid-toned column runs from the chest to the bottom, with no separate legs."
+  ],
+  "Warper 2": [
+    "A thin standing figure, seen from the front, with a tall dark hat, wide dark shoulders and a long body.",
+    "The hat has a tall square crown and a wide brim.",
+    "Below it is a light face, with a dark band across the chin.",
+    "Wide dark shoulders spread on both sides of a mid-toned chest.",
+    "A short dark arm hangs under each shoulder, and a long dark hand hangs farther out at each edge.",
+    "A plain mid-toned column runs from the chest to the bottom, with no separate legs."
+  ],
+  "Warper 3": [
+    "A thin standing figure, seen from the front, with a very tall dark hat, wide dark shoulders and a long body.",
+    "The hat has a very tall square crown and a wide brim.",
+    "Below it is a light face, with a dark band across the chin.",
+    "The shoulders spread around a small mid-toned chest, and a dark band crosses the waist.",
+    "A short dark arm hangs under each shoulder, and a long dark hand hangs farther out at each edge.",
+    "A plain mid-toned column runs from the waist to the bottom."
+  ],
+  "WarperMinnion 1": [
+    "A short, wide, dark creature seen from the front, with thin arms and two short legs.",
+    "Its body steps up on both sides to a flat top.",
+    "In the middle of the body sits a small square, checkered in light and mid tones.",
+    "Thin arms angle down from the sides of the body to a small dark hand at each far edge.",
+    "A dark strip runs under the checkered square, and two short dark legs stand apart below."
+  ],
+  "WarperMinnion 2": [
+    "A small dark creature with a tall, square body and short legs, seen from the front.",
+    "A narrow dark strip runs across the top of the body.",
+    "The front of the body is a large plain light square, with dark sides.",
+    "A very dark arm sticks out from each side near the bottom of the body, with a small dark hand below and beyond it.",
+    "A dark strip runs under the light square, and two dark legs stand apart below."
+  ],
+  "WarperMinnion 3": [
+    "A short, wide creature seen from the front, with arms and two short legs.",
+    "Its dark body steps up on both sides to a narrow flat top.",
+    "The middle of the body is light, crossed by a very dark bent line that runs down from the top and then turns to the right.",
+    "Dark arms slope down on each side to a small dark hand at each far edge.",
+    "Under the body, two short dark legs stand apart."
+  ],
+  "Wizard 1": [
+    "A small robed figure under a large, crooked hat, with a short staff at the right.",
+    "The mid-toned hat bends over, its tip pointing to the upper left and a second short point standing at its right.",
+    "Its brim reaches out to the left.",
+    "Under the brim sits a dark face, with a mid-toned beard below.",
+    "The dark robe has dark arms hanging at both sides and a pale hem split by dark folds.",
+    "Above the right hand rises a short rod with a bright tip."
+  ],
+  "Wizard 2": [
+    "A small robed figure under a large, crooked hat, with a long staff at the right.",
+    "The mid-toned hat bends over, its tip pointing to the upper left and a second short point standing at its right.",
+    "Under the brim is a wide dark face, with a mid-toned beard below.",
+    "The dark robe has lighter shoulders, dark arms hanging at both sides and a pale hem split by dark folds.",
+    "Beside the right hand stands a long staff with a bright tip, reaching to the ground."
+  ],
+  "Wizard 3": [
+    "A small robed figure under a tall, crooked hat, with a long staff at the right.",
+    "The mid-toned hat bends over in steps, its tip reaching the upper left corner, and a second point stands at its right.",
+    "Under the brim is a wide dark face, with a mid-toned beard below.",
+    "The dark robe has pale shoulders, dark arms at both sides and a pale hem split by dark folds.",
+    "A long staff stands beside the right hand, topped by a pale four-pointed star with a bright center."
+  ]
+}

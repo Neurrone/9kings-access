@@ -1,0 +1,18 @@
+bin/
+obj/
+*.log
+*.user
+.vs/
+
+# Decompiled game source (reference only, do not redistribute)
+game-source/
+
+# Game and Unity assemblies (do not redistribute)
+
+.claude/*
+!.claude/skills/
+.DS_Store
+build/
+external/
+Directory.Build.props
+videos/

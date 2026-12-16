@@ -1,0 +1,100 @@
+{
+  "Map_KingOfNothing": [
+    "A wide green meadow seen from above, ringed by pine trees.",
+    "The grass is soft green with faint darker patches, and the middle is open.",
+    "Along the top runs a thick wall of gray stones.",
+    "It rises from the left edge to the top, dips to a point at the upper right, then climbs to the right edge.",
+    "Dark green pines stand thick along the left side and across the bottom.",
+    "More pines stand in a loose group at the right and along the foot of the wall, with a few low, round bushes among the trees.",
+    "At the lower left lies a blue lake with a reddish-brown shore, and a gray boulder stands at the far left edge.",
+    "The light is soft and green, with small yellow specks drifting in the air."
+  ],
+  "Map_KingOfSpells": [
+    "A dark purple-blue field at night with a broad patch of pale paving in the middle.",
+    "The paving is lilac-gray stone, cracked and broken at the edges, with small tufts of grass between the slabs.",
+    "Around it, the ground is covered in dark blue-purple grass.",
+    "Clusters of tall, bright blue crystals stand around the edges of the field: several at the left, a row along the top, three large ones at the right and a few along the bottom.",
+    "Small curling plants grow in the grass, most of them teal and a few dark red.",
+    "In the upper left and upper right corners, dark stone walls with thin blue cracks run along the edges, with flat gray-brown ground beyond them.",
+    "The light is dim and cool, in deep blue and purple."
+  ],
+  "Map_KingOfGreed": [
+    "A wide, open stretch of golden sand marked with rows of wavy orange lines.",
+    "Two long, low walls of tan stone run along the upper left and upper right edges.",
+    "Each has a row of arched openings and a flat walkway on top with olive-green trim.",
+    "A corner of a third wall juts in from the left edge, lower down.",
+    "A few brown rocks lie half sunk in the sand.",
+    "At the left, a large, heavy figure the color of sand is sunk to the chest, with a round face and an open hand raised from the sand on each side.",
+    "Near the bottom, a single hand sticks up out of the sand, and at the lower right a second half-buried figure lies tilted on its side.",
+    "The light is warm and golden, brightest in the middle."
+  ],
+  "Map_KingOfBlood": [
+    "A barren plain of red-brown earth with a large patch of broken stone tiles in the middle.",
+    "The tiles are dark red-brown, cracked and uneven at the edges, with small dry orange tufts of grass between them.",
+    "A few cracks at its lower left glow orange-red.",
+    "Around it stand twisted, leafless trees with dark trunks streaked bright red.",
+    "There are four down the left side, a row across the top, two at the upper right and a group along the bottom.",
+    "Dark red stains spotted with orange lie on the ground near the top and at the right edge, and a small round pit sits at the left.",
+    "In the upper left and upper right corners run dark red stone walls with small skulls among the stones.",
+    "The light is dim and red, and the place is dry and dead."
+  ],
+  "Map_KingOfNature": [
+    "A misty clearing in an old forest, with a wide stretch of pale blue-green moss in the middle.",
+    "Darker green grass grows at the edges of the clearing.",
+    "Large trees stand around it, with thick blue-gray trunks ringed in bands and roots spreading out over the ground.",
+    "Small pale round faces with dark eyes are set into the bark of many trunks.",
+    "Each tree has a flat, spreading crown of bright green leaves.",
+    "The trees crowd along the top and down the left side, with one tall, thin tree standing a little forward of them.",
+    "Several more stand at the upper right, and a row of them runs along the bottom.",
+    "The light is dim and blue-green, and the place is quiet."
+  ],
+  "Map_KingOfNomads": [
+    "A wide, pale plain of frosty ground scattered with large dark boulders.",
+    "The ground is pale gray-blue, marked with faint drifts and streaks.",
+    "The boulders are dark gray-green with swirling patterns carved into them and a dusting of frost on top.",
+    "Large ones stand at the upper left, the top, the upper right and the right edge.",
+    "Smaller, rounded ones sit left of the middle, at the lower left and along the bottom, with a large flat one at the bottom center.",
+    "A thin, pointed rock stands right of center, toward the top.",
+    "At the left edge, dark teal water reaches in at two places, with pale bands along its shore.",
+    "The light is cold and pale, brightest in the middle, and small bright specks float in the air."
+  ],
+  "Map_KingOfStone": [
+    "A wide, pale gray plain of dusty ground, open in the middle.",
+    "Dark gray boulders lie scattered over it, rounded and flat on top, most of them toward the edges.",
+    "Patches of dry, spiky gray-brown grass lie here and there, some of them around a boulder.",
+    "Near the top, a little right of center, sits a low, round dome of dark stone with stepped rings.",
+    "At the right edge, three round, flat-topped stones are joined in a cluster.",
+    "Beyond the plain, in the top left and top right corners and at the lower left, lie heaps of large, dark, rounded rocks, blurred and dim.",
+    "The light is dull and gray, and the place is bare and quiet."
+  ],
+  "Map_KingOfProgress": [
+    "A dusty orange plain with a large diamond-shaped patch of pale pink ground in the middle.",
+    "The patch is striped with thin pink and cream lines.",
+    "Around it lie small brown stones and pale pebbles.",
+    "Heaps of brown sacks and crates stand in both top corners, at the lower left and along the bottom.",
+    "Stacks of what look like large brown metal nuts sit at the upper left and at the right.",
+    "At the top right lies what looks like a round heap of rocks: a large pale gray stone ringed by smaller orange-tan stones.",
+    "Bent machine arms with claws reach in at the upper left, beside that heap and at the left edge.",
+    "At the lower left, a whole dark digging machine stands on a striped platform.",
+    "The light is warm and hazy orange."
+  ],
+  "Map_KingOfTime": [
+    "A raised floor of pale purple tiles in a fine grid, open in the middle.",
+    "Its near edge runs across the lower left, where a wall of dark grid squares drops away into black.",
+    "Its far edge runs along the upper right, and beyond it lies a dark purple sky with faint clouds.",
+    "Large purple blocks stand all around the open middle, each outlined in white and dotted with small sparkles.",
+    "Several sit along the top, one at the right, a few at the left and two near the front edge.",
+    "At the left edge and along the front, tall, narrow, dark purple cases with pointed tops lean at angles.",
+    "Each has a glowing white panel on its face, with a pink glow around it.",
+    "The light is dim and purple, brightest in the middle."
+  ],
+  "Map_MultiplayerEnd": [
+    "A flat floor of smooth pale gray stone, raised above a black void.",
+    "Along the upper left, a long step rises to a higher level, its side faced with gray bricks.",
+    "Along the upper right, a low raised rim runs the length of the far edge, with black beyond it.",
+    "The near edge runs across the lower left, where the floor ends in a dark band over the black.",
+    "Near the edges, thin square tiles lie raised on the floor, some with small cracks, and square pits sink into it, often side by side.",
+    "The open middle is bare and smooth.",
+    "The light is pale and cold, brightest at the center and fading to dark gray at the edges."
+  ]
+}

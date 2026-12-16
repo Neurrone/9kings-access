@@ -1,0 +1,5 @@
+<Solution>
+  <Project Path="host/NineKingsAccess.csproj" />
+  <Project Path="module/NineKingsAccess.Module.csproj" />
+  <Project Path="tests/NineKingsAccess.Tests.csproj" />
+</Solution>

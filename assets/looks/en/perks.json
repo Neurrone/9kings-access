@@ -1,0 +1,572 @@
+{
+  "Admiral": [
+    "A broad tan hat with a long flat brim and a peaked crown.",
+    "A thin curved line arcs over its top.",
+    "It sits on a dark brown eight-sided badge with a copper rim."
+  ],
+  "Aggressive": [
+    "Two pale blue weapons crossed in an X.",
+    "The one reaching to the upper right has a broad head.",
+    "They lie on a steel blue eight-sided badge with a pale blue rim."
+  ],
+  "Agile": [
+    "Two bright magenta chevrons pointing right, one behind the other.",
+    "Three small hollow squares sit around them.",
+    "The badge is a dark purple eight-sided badge with a magenta rim."
+  ],
+  "Agricultural": [
+    "A cyan arrow pointing straight up, rising from three rows of flat blocks on a long base line.",
+    "The badge is a very dark teal eight-sided badge."
+  ],
+  "Ambitious": [
+    "A pale gray-green mound, wide at the base, with a small raised block on its top.",
+    "Small dotted diamonds dot the space around it.",
+    "The badge is a dark gray-green badge with four rounded lobes."
+  ],
+  "Arcane": [
+    "A bright blue figure in a long robe with a round head and arms spread wide.",
+    "Thin rays burst outward from its body in every direction.",
+    "The badge is a dark navy eight-sided badge."
+  ],
+  "Armored": [
+    "A rounded copper helmet with a grille of vertical bars across its front.",
+    "A tan highlight runs down its left side.",
+    "It sits on a dark brown eight-sided badge with a copper rim."
+  ],
+  "Authoritarian": [
+    "A pink diamond ringed by small dots at upper left.",
+    "Below and to the right, two thin pink lines cross at a right angle.",
+    "The badge is a dark plum eight-sided badge."
+  ],
+  "Ballisteer": [
+    "A dull gray upright post with a rounded top and a flared foot.",
+    "It stands on two flat bars.",
+    "The badge is a charcoal gray eight-sided badge, its symbol faint."
+  ],
+  "Banisher": [
+    "A large pink X.",
+    "Small pink diamonds are scattered around it.",
+    "The badge is a dark plum eight-sided badge."
+  ],
+  "Benevolent": [
+    "Two cyan birds face each other with their wings raised, each standing on a short perch.",
+    "A small heart and a flat bar sit above them.",
+    "The badge is a very dark teal eight-sided badge."
+  ],
+  "Blighted": [
+    "Five bright red hollow squares of different sizes, scattered from the upper left to the lower right.",
+    "The badge is a dark red-brown eight-sided badge."
+  ],
+  "Brewer": [
+    "A wide dull gray pot with a long paddle lying slanted across its top.",
+    "Two small crosses float above it.",
+    "The badge is a charcoal gray eight-sided badge, its symbol faint."
+  ],
+  "Brutal": [
+    "What looks like a bright magenta clenched fist, its curled fingers at the lower left.",
+    "Two pointed spikes rise from it toward the upper left and upper right.",
+    "The badge is a dark purple eight-sided badge with a magenta rim."
+  ],
+  "Butcher": [
+    "A bright red angular rune.",
+    "Three bars run right from a tall upright stroke, and the top two bend down at their ends.",
+    "The badge is a dark red-brown eight-sided badge."
+  ],
+  "Castellan": [
+    "A pale blue castle with a pointed tower at the center and broad walls on each side.",
+    "An arched doorway opens at its base.",
+    "The badge is a dark slate eight-sided badge."
+  ],
+  "Cold": [
+    "Pale blue swirling streaks, broken and ragged, crossing the face diagonally.",
+    "The badge is a steel blue eight-sided badge with a pale blue rim."
+  ],
+  "Cultist": [
+    "A bright red rune of stacked angular strokes, with a small open box at the top and a wide bar at the bottom.",
+    "The badge is a dark red-brown eight-sided badge."
+  ],
+  "Defensive": [
+    "What looks like a pale blue round shield with a dark ring at its center.",
+    "Jagged spikes stand along its top edge.",
+    "The badge is a steel blue eight-sided badge with a pale blue rim."
+  ],
+  "Destructive": [
+    "What looks like a bright pink lightning bolt with jagged edges, zigzagging in the shape of a Z.",
+    "Two small hollow squares sit beside it.",
+    "The badge is a dark purple eight-sided badge with a magenta rim."
+  ],
+  "Diabolical": [
+    "A bright red square ring with a small square at its center.",
+    "Two upright strokes rise from its top, joined at their base.",
+    "The badge is a dark red-brown eight-sided badge."
+  ],
+  "Draculian": [
+    "A bright red rune: an open-topped box with a zigzag inside.",
+    "Three strokes rise above it and two short dashes hang below.",
+    "The badge is a dark red-brown eight-sided badge."
+  ],
+  "Ecofriendly": [
+    "A light green spiral above a wide curved arc.",
+    "Rows of short upright green strokes fill the space below.",
+    "The badge is an olive green eight-sided badge."
+  ],
+  "Eldritch": [
+    "Irregular bright blue blobs scattered from the upper left to the lower right.",
+    "Their edges are ragged.",
+    "The badge is a dark navy eight-sided badge."
+  ],
+  "Electric": [
+    "A jagged, forking bright blue streak running from top to bottom.",
+    "Small sparks scatter around it.",
+    "The badge is a dark navy eight-sided badge."
+  ],
+  "Elevated": [
+    "A pale blue shape rising from a flat curved base into two tall curling tips.",
+    "Short flat dashes stick out on each side.",
+    "The badge is a dark slate eight-sided badge."
+  ],
+  "Elven": [
+    "A light green pointed arch on two tall legs.",
+    "Small leafy knots sit at its upper corners.",
+    "The badge is an olive green eight-sided badge."
+  ],
+  "EmptyPerk": [
+    "A dim blue-gray question mark.",
+    "It sits on a near-black eight-sided badge with a gray rim."
+  ],
+  "Entrepreneur": [
+    "A pale blue eight-sided coin with a thick rim.",
+    "A diagonal cross marks its face.",
+    "The badge is a dark slate eight-sided badge."
+  ],
+  "Exiler": [
+    "Bright pink squares set in an X, with a small hollow ring at the center.",
+    "The badge is a dark purple eight-sided badge with a magenta rim."
+  ],
+  "Expander": [
+    "A pink rounded shape with a dark keyhole at its center, inside an eight-sided frame.",
+    "Small arrows point left and right, and tiny diamonds surround it.",
+    "The badge is a dark plum eight-sided badge."
+  ],
+  "Expansionism": [
+    "A pale blue flag on a thin pole, the flag pointing right.",
+    "The pole stands on a short flat base.",
+    "The badge is a dark slate eight-sided badge."
+  ],
+  "Explosive": [
+    "A bright red rounded pot with a hollow square at its center and a lid above it.",
+    "Three small hollow squares sit in an arc over the top.",
+    "The badge is a dark red-brown eight-sided badge."
+  ],
+  "Farsighted": [
+    "A cyan hooked shape at the left and a curved arc crossed by short lines at the right.",
+    "Both stand on two flat lines.",
+    "The badge is a very dark teal eight-sided badge."
+  ],
+  "Fixer": [
+    "An orange and yellow shape made of slanted ribs.",
+    "It splits into two rounded points at the top and two short feet at the bottom.",
+    "The badge is a dark gold eight-sided badge."
+  ],
+  "Fortifier": [
+    "A pale blue castle tower with a notched top.",
+    "Two small dark windows sit in its face, and an arched doorway opens at its base.",
+    "The badge is a dark slate eight-sided badge."
+  ],
+  "Gardener": [
+    "Many small light green sprouts scattered over the whole face, denser toward the bottom.",
+    "The badge is an olive green eight-sided badge."
+  ],
+  "Goon": [
+    "An orange and yellow grinning face with angry slanted brows.",
+    "A wide mouth full of teeth stretches across its lower half.",
+    "The badge is a dark gold eight-sided badge."
+  ],
+  "Healer": [
+    "A light green tree with a squared, rounded crown.",
+    "Its short trunk splits into spreading roots at the bottom.",
+    "The badge is an olive green eight-sided badge."
+  ],
+  "Heir": [
+    "An orange and yellow crown with a tall spike at its center.",
+    "A small square and an eye-shaped mark sit below it.",
+    "The badge is a dark gold eight-sided badge."
+  ],
+  "Holy": [
+    "A small pale blue figure with a round head and arms spread.",
+    "A ring with short rays around it rises behind the head.",
+    "The badge is a dark slate eight-sided badge."
+  ],
+  "Horologist": [
+    "A bright pink check mark at the center.",
+    "Small pink marks form a ring around it.",
+    "The badge is a dark purple eight-sided badge with a magenta rim."
+  ],
+  "Hunter": [
+    "A row of five short upright gray bars above three long flat lines.",
+    "The badge is a charcoal gray eight-sided badge, its symbol faint."
+  ],
+  "Hurler": [
+    "Three gray rounded stones of different sizes.",
+    "A small one sits at the top, a large oval at the right, and a medium one at the lower left.",
+    "The badge is a charcoal gray eight-sided badge."
+  ],
+  "Immigrant": [
+    "A pale blue axe with a broad curved head at the upper left.",
+    "Its handle runs down to the lower right.",
+    "The badge is a steel blue eight-sided badge with a pale blue rim."
+  ],
+  "Impervious": [
+    "Three upright gray slabs, tallest on the left and shortest on the right.",
+    "They stand in an L-shaped corner.",
+    "The badge is a charcoal gray eight-sided badge."
+  ],
+  "Incendiary": [
+    "A gray flame with a few pointed tips rising from a rounded base.",
+    "The badge is a charcoal gray eight-sided badge, its symbol faint."
+  ],
+  "Ingenious": [
+    "Four pale blue outlined panels in a two-by-two grid.",
+    "The top left panel holds a check mark, and the top right has a cut corner.",
+    "The badge is a dark slate eight-sided badge."
+  ],
+  "Innovator": [
+    "A tan and copper light bulb with a dark filament inside.",
+    "A short ribbed base sits below it, and curved lines frame its sides.",
+    "The badge is a dark brown eight-sided badge with a copper rim."
+  ],
+  "Invoker": [
+    "A jagged bright magenta shape broken into blocks, wider at the bottom than at the top.",
+    "The badge is a dark purple eight-sided badge with a magenta rim."
+  ],
+  "Jurassic": [
+    "A ragged pale blue shape made of broken horizontal bands, wider than it is tall.",
+    "The badge is a steel blue eight-sided badge with a pale blue rim."
+  ],
+  "Khan": [
+    "What looks like a pale blue horse's head facing left.",
+    "Its ears point up at the top, and its neck curves down to the lower right.",
+    "The badge is a steel blue eight-sided badge with a pale blue rim."
+  ],
+  "Leader": [
+    "A pale blue banner hanging from a tall pole.",
+    "A smaller rounded shape sits at the lower right of the pole.",
+    "The badge is a steel blue eight-sided badge with a pale blue rim."
+  ],
+  "Leftist": [
+    "A pink cone that widens from left to right and ends at a tall upright bar.",
+    "Small pink dots surround it.",
+    "The badge is a dark plum eight-sided badge."
+  ],
+  "Lucky": [
+    "A pale blue outlined box with a small latch at its front.",
+    "A wider block sits on top, and a downward-pointing triangle rests above that.",
+    "The badge is a dark slate eight-sided badge."
+  ],
+  "Lunatic": [
+    "A pink diamond outline with a rounded shape at its center, marked by a dark curve.",
+    "Tiny diamonds sit near its corners.",
+    "The badge is a dark plum eight-sided badge."
+  ],
+  "Mad": [
+    "A tan and copper creature sitting upright on a flat base, its head tipped back.",
+    "Short lines stream from its head to the right.",
+    "The badge is a dark brown eight-sided badge with a copper rim."
+  ],
+  "Manipulative": [
+    "A bright magenta arched shape with long drips hanging from its lower edge.",
+    "Two dark holes sit near its left side.",
+    "The badge is a dark purple eight-sided badge with a magenta rim."
+  ],
+  "Martyr": [
+    "A bright red figure in the shape of a T, with a square head above and a flat base below.",
+    "Small red dots sit beside its arms.",
+    "The badge is a dark red-brown eight-sided badge."
+  ],
+  "Mauler": [
+    "A cyan diamond made of horizontal stripes, with a bright green band across its middle.",
+    "The badge is a very dark teal eight-sided badge."
+  ],
+  "Moderate": [
+    "What looks like a pink balance scale, tipped.",
+    "Its post stands on a low mound, its beam slanting up to the right.",
+    "A flat pan hangs below each end, the left lower.",
+    "The badge is a dark plum eight-sided badge."
+  ],
+  "MultiplayerAuthoritarian": [
+    "A pale gray-green diamond at upper left.",
+    "Below and to the right, two lines cross at a right angle.",
+    "The badge is a dark gray-green badge with four rounded lobes."
+  ],
+  "MultiplayerExpander": [
+    "A pale gray-green rounded shape with a dark keyhole at its center, inside an eight-sided frame.",
+    "The badge is a dark gray-green badge with four rounded lobes."
+  ],
+  "MultiplayerHardy": [
+    "A pale gray-green box with a dark band across its middle and a raised block on its top.",
+    "The badge is a dark gray-green badge with four rounded lobes."
+  ],
+  "MultiplayerLeftist": [
+    "A pale gray-green cone that widens from left to right and ends at a tall upright bar.",
+    "The badge is a dark gray-green badge with four rounded lobes."
+  ],
+  "MultiplayerModerate": [
+    "What looks like a pale gray-green balance scale, tipped.",
+    "Its post stands on a low mound, its beam slanting up to the right.",
+    "A pan hangs below each end.",
+    "The badge is a dark gray-green badge with four rounded lobes."
+  ],
+  "MultiplayerVerticalist": [
+    "A pale gray-green diamond split across the middle by a gap.",
+    "Its top half points up and its bottom half points down.",
+    "The badge is a dark gray-green badge with four rounded lobes."
+  ],
+  "Mystic": [
+    "A bright blue pickaxe slanting from the lower left to the upper right.",
+    "Wavy squiggles curl around its head.",
+    "The badge is a dark navy eight-sided badge."
+  ],
+  "Nationalist": [
+    "A pink rectangle with a dark diamond outline at its center and a bright dot inside.",
+    "Small pink crosses surround it.",
+    "The badge is a dark plum eight-sided badge."
+  ],
+  "Nurturer": [
+    "A pale blue rounded shape with a dotted ring at its center.",
+    "Drips hang from its lower left edge.",
+    "The badge is a dark slate eight-sided badge."
+  ],
+  "Oligarch": [
+    "A large orange figure with arms raised high.",
+    "Six small stick figures stand in two rows below it.",
+    "The badge is a dark gold eight-sided badge."
+  ],
+  "Opportunist": [
+    "A tan and copper face framed by long straight hair.",
+    "It has dark narrowed eyes and a flat mouth.",
+    "The badge is a dark brown eight-sided badge with a copper rim."
+  ],
+  "Pagan": [
+    "A bright red raised hand with four fingers spread.",
+    "A dark slot crosses its palm, and a small dot sits to its right.",
+    "The badge is a dark red-brown eight-sided badge."
+  ],
+  "Patron": [
+    "Two orange hands cupped around a round coin marked with an S.",
+    "The badge is a dark gold eight-sided badge."
+  ],
+  "Peddler": [
+    "A round orange and yellow globe with dark marks across it.",
+    "It stands on a short stand with a flat foot.",
+    "The badge is a dark gold eight-sided badge."
+  ],
+  "Persistent": [
+    "A pale blue square loop drawn as a single line.",
+    "It ends in an arrowhead pointing right at its lower right corner.",
+    "The badge is a dark slate eight-sided badge."
+  ],
+  "Physicist": [
+    "A pair of bright magenta goggles with two square lenses.",
+    "A strap arches over the top.",
+    "The badge is a dark purple eight-sided badge with a magenta rim."
+  ],
+  "Planner": [
+    "An orange outlined coin marked with an S.",
+    "It rests on top of two flat ovals.",
+    "The badge is a dark gold eight-sided badge."
+  ],
+  "Politician": [
+    "A small pale blue figure with a round head standing behind a podium.",
+    "The podium rests on a wide flat base.",
+    "The badge is a dark slate eight-sided badge."
+  ],
+  "Pollinator": [
+    "Three small light green figures with round heads and short legs.",
+    "The one at the lower left is the largest.",
+    "The badge is an olive green eight-sided badge."
+  ],
+  "Prodigious": [
+    "A pale blue shallow bowl on a flat base.",
+    "Thin upright streaks rise from it.",
+    "The badge is a dark slate eight-sided badge."
+  ],
+  "Progressive": [
+    "Three tan and copper triangles stacked one above another, all pointing up.",
+    "The badge is a dark brown eight-sided badge with a copper rim."
+  ],
+  "Protector": [
+    "A cyan shield with two points along its top edge.",
+    "Stripes run across its lower part.",
+    "The badge is a very dark teal eight-sided badge."
+  ],
+  "Quick": [
+    "Two pale blue rounded shapes slanting up to the right.",
+    "Each trails short streaks to its left.",
+    "The badge is a dark slate eight-sided badge."
+  ],
+  "Ranger": [
+    "A small tan and copper figure in a pointed hood, standing with legs apart.",
+    "Its arms reach out to hold a long bar across its body.",
+    "The badge is a dark brown eight-sided badge with a copper rim."
+  ],
+  "Rebellious": [
+    "Two pale blue curved blades crossed in an X, their handles at the bottom.",
+    "The badge is a steel blue eight-sided badge with a pale blue rim."
+  ],
+  "Recruiter": [
+    "A cyan hooked shape and a short blade meet in a V.",
+    "Below them sits a small base of bars.",
+    "The badge is a very dark teal eight-sided badge."
+  ],
+  "Reptilian": [
+    "A pale blue head facing left with a pointed top and dark eye marks.",
+    "Small speckles run down its right side.",
+    "The badge is a steel blue eight-sided badge with a pale blue rim."
+  ],
+  "Resilient": [
+    "A pale blue goblet with a jagged rim.",
+    "It stands on a short stem and a wide foot.",
+    "The badge is a dark slate eight-sided badge."
+  ],
+  "Ruthless": [
+    "Jagged bright blue fragments spread from top to bottom, broken by dark gaps.",
+    "The badge is a dark navy eight-sided badge."
+  ],
+  "Scavenger": [
+    "Two pale blue brick blocks, the left one taller.",
+    "Uneven upright spikes rise along their tops.",
+    "The badge is a dark slate eight-sided badge."
+  ],
+  "Scholar": [
+    "A bright blue shape, broad and ragged at the top, narrowing to a long point at the bottom.",
+    "The badge is a dark navy eight-sided badge."
+  ],
+  "Scientific": [
+    "What looks like a tan and copper mouse facing right, with two rounded ears.",
+    "Its body stretches out to the left and ends in a thin tail.",
+    "The badge is a dark brown eight-sided badge with a copper rim."
+  ],
+  "Scrollmaster": [
+    "A bright blue unrolled scroll with curled edges.",
+    "Dark lines of writing cover its face.",
+    "The badge is a dark navy eight-sided badge."
+  ],
+  "Seasoned": [
+    "Two pink triangles stacked one above the other, each pointing up and resting on a flat bar.",
+    "Small diamonds surround them.",
+    "The badge is a dark plum eight-sided badge."
+  ],
+  "Seer": [
+    "A bright blue blot slanting from the upper left to the lower right.",
+    "Thin streaks trail from its lower edge.",
+    "The badge is a dark navy eight-sided badge."
+  ],
+  "Sentinel": [
+    "A cyan oval ringed by thin lines.",
+    "A right-pointing arrow lies inside it.",
+    "The badge is a very dark teal eight-sided badge."
+  ],
+  "Smuggler": [
+    "An orange and yellow figure in a wide-brimmed hat and long coat.",
+    "It stands behind a small shield marked with two T shapes.",
+    "The badge is a dark gold eight-sided badge."
+  ],
+  "Sorcerous": [
+    "Bright blue curved strokes swirling in a ring.",
+    "A spiky shape sits at the top center.",
+    "The badge is a dark navy eight-sided badge."
+  ],
+  "Spreader": [
+    "Irregular light green upright streaks and blotches.",
+    "A row of small dots runs along the bottom.",
+    "The badge is an olive green eight-sided badge."
+  ],
+  "Stubborn": [
+    "Three cyan dots in a triangle at the left.",
+    "A squared numeral 3 stands to their right.",
+    "The badge is a very dark teal eight-sided badge."
+  ],
+  "Sturdy": [
+    "A wall of gray bricks in staggered rows.",
+    "The badge is a charcoal gray eight-sided badge, its symbol faint."
+  ],
+  "Summoner": [
+    "A bright red square frame with two small hollow squares inside.",
+    "Drips run down from its bottom edge.",
+    "The badge is a dark red-brown eight-sided badge."
+  ],
+  "Swift": [
+    "A pale blue round shape at the center with a dark hook inside it.",
+    "Broken curved arcs circle it.",
+    "The badge is a dark slate eight-sided badge."
+  ],
+  "Tactician": [
+    "Gray rings around a small spiral at the center.",
+    "The outer rings are broken into arcs.",
+    "The badge is a charcoal gray eight-sided badge, its symbol faint."
+  ],
+  "Tamer": [
+    "Light green blotches spread around a small ring at the center.",
+    "Their edges are ragged.",
+    "The badge is an olive green eight-sided badge."
+  ],
+  "Tenacious": [
+    "Light green blocky shapes in two rows.",
+    "A small cup-shaped mark sits at the upper left.",
+    "The badge is an olive green eight-sided badge."
+  ],
+  "Thorough": [
+    "What looks like a pale blue hammer, tilted.",
+    "Its head runs across the top from the upper left to the right, and its handle slants down to the lower left.",
+    "The badge is a dark slate eight-sided badge."
+  ],
+  "Toxic": [
+    "A light green frog seen from the front, its round body covered in dark spots.",
+    "Two large ring-shaped eyes bulge from the top of its head.",
+    "The badge is an olive green eight-sided badge."
+  ],
+  "Trashy": [
+    "A lumpy tan and copper heap with a few dark spots.",
+    "Small specks are scattered around it.",
+    "The badge is a dark brown eight-sided badge with a copper rim."
+  ],
+  "Tycoon": [
+    "What looks like a rich man's face: a slanted yellow hat on a wide brim, a square eyeglass below it, and a curled orange mustache.",
+    "A thin cane stands at its right.",
+    "The badge is dark gold and eight-sided."
+  ],
+  "Vain": [
+    "A pale gray-green oval frame holding a face with dark eyes and an open mouth.",
+    "Small dotted diamonds surround it.",
+    "The badge is a dark gray-green badge with four rounded lobes."
+  ],
+  "Valiant": [
+    "What looks like a cyan boot standing upright, its toe pointing left.",
+    "Short horizontal lines trail out to its right and below it.",
+    "The badge is a very dark teal eight-sided badge."
+  ],
+  "Verticalist": [
+    "A pink diamond split across the middle by a gap.",
+    "Its top half points up and its bottom half points down, and small dots surround it.",
+    "The badge is a dark plum eight-sided badge."
+  ],
+  "Vigilant": [
+    "A large pale gray-green rounded shield outlined in darker dots.",
+    "Small dotted diamonds sit around it.",
+    "The badge is a dark gray-green badge with four rounded lobes."
+  ],
+  "Warden": [
+    "A gray tower with a notched top, standing on a wide flat base.",
+    "The badge is a charcoal gray eight-sided badge, its symbol faint."
+  ],
+  "Wise": [
+    "A rounded bright magenta shape with an arched top.",
+    "Small square holes are cut into it, two near the top and two below.",
+    "The badge is a dark purple eight-sided badge with a magenta rim."
+  ],
+  "Wrathful": [
+    "A pale blue bird with both wings raised high.",
+    "It stands on a short flat base.",
+    "The badge is a dark slate eight-sided badge."
+  ]
+}
