@@ -1,0 +1,789 @@
+{
+  "Archer 1": [
+    "En liten bågskytt som står till vänster och är vänd åt höger, med en liten båge hållen framför sig.",
+    "Huvudet är slätt och i mellanton, utan ansikte, ovanför en bredare kropp.",
+    "En liten utbuktning sticker ut uppe till vänster, bredvid huvudet, förmodligen draghandens armbåge eller ett koger.",
+    "Två mörka ben står på bleka fötter.",
+    "Bågen är en kort kurva som buktar åt höger, med spetsarna vända tillbaka mot bågskytten.",
+    "En pil ligger tvärs över bågens mitt och pekar åt höger."
+  ],
+  "Archer 2": [
+    "En liten bågskytt som står till vänster och är vänd åt höger, med en båge hållen framför sig.",
+    "En alldeles blek spets sitter överst på huvudet, förmodligen en mössa.",
+    "En mörk fläck sitter längst fram i ansiktet, och en liten utbuktning sticker ut till vänster om huvudet, förmodligen draghandens armbåge eller ett koger.",
+    "Under huvudet står en bredare kropp på två mörka ben med bleka fötter.",
+    "Bågen är en kurva som buktar åt höger, med ljusa spetsar upptill och nedtill.",
+    "En pil ligger tvärs över bågens mitt och pekar åt höger."
+  ],
+  "Archer 3": [
+    "En liten bågskytt som står till vänster och är vänd åt höger, med en hög båge hållen framför sig.",
+    "Tre alldeles bleka fyrkanter bildar en spetsig topp ovanför huvudet, förmodligen en huva eller en mössa.",
+    "En mörk fläck sitter längst fram i ansiktet, och en liten utbuktning sticker ut till vänster om huvudet.",
+    "Under huvudet står en bredare kropp på två mörka ben med bleka fötter.",
+    "Bågen är högre än bågskytten och buktar åt höger.",
+    "En pil ligger tvärs över bågens mitt, med sin alldeles bleka spets vid bågen."
+  ],
+  "Ballista 1": [
+    "En liten krigsmaskin på ett stativ, sedd från sidan, förmodligen en stor monterad armborst.",
+    "Huvuddelen är en lång blek bjälke som sluttar ner från övre vänstra hörnet till högra kanten, med en mörk undersida.",
+    "En mörk kåpa täcker bjälkens övre vänstra ände, och en kort blek del sticker ut under den.",
+    "En tjock mörk stolpe står upprätt nära högra änden.",
+    "Under mitten leder ett blekt stöd ner till en mörk fot."
+  ],
+  "Ballista 2": [
+    "En liten krigsmaskin på ett stativ, sedd från sidan, förmodligen en stor monterad armborst.",
+    "Huvuddelen är en lång blek bjälke som sluttar ner från övre vänstra hörnet till högra kanten, med en mörk undersida.",
+    "En mörk kåpa täcker övre vänstra änden, och en kort blek del sticker ut under den.",
+    "En hög mörk stolpe reser sig maskinens hela höjd vid högra änden.",
+    "Under mitten leder ett blekt stöd ner till en mycket mörk fot."
+  ],
+  "Ballista 3": [
+    "En tung krigsmaskin på ett stativ, sedd från sidan, förmodligen en stor monterad armborst.",
+    "Huvuddelen är en lång blek bjälke som sluttar ner från övre vänstra hörnet till högra kanten.",
+    "Mörka kanter löper längs ovansidan och undersidan, så att bjälken ser tjock ut.",
+    "En kort blek del sticker ut nere till vänster.",
+    "En hög mörk stolpe reser sig maskinens hela höjd vid högra änden.",
+    "Under mitten leder ett blekt stöd ner till en lång, bred, mycket mörk fot."
+  ],
+  "Boar Enemy 1": [
+    "Ett undersätsigt vildsvin i mellanton på fyra korta ben, sett från sidan och vänt åt höger.",
+    "Ryggen stiger i steg från en låg bakdel till en hög skuldra och ett högt huvud.",
+    "Huvudet har ett mörkt öga, och en blek betar sitter längst fram på trynet under det.",
+    "En kort svans sticker upp från bakdelen uppe till vänster.",
+    "Magen är ett blekt band längs kroppens undersida.",
+    "De fyra benen är bleka upptill och skuggade vid fötterna, och står isär mitt i ett steg."
+  ],
+  "Boar Enemy 2": [
+    "Ett långt, lågt vildsvin i mellanton på fyra korta ben, sett från sidan och vänt åt höger.",
+    "Ryggen stiger i steg från bakdelen till ett högt huvud, med en ljusare kam längs ovansidan.",
+    "Huvudet har ett mörkt öga och ett blekt band längs ansiktets framsida.",
+    "Två korta bleka betar sticker ut från trynet, en högt upp och en lågt ner.",
+    "En tunn svans pekar snett uppåt från bakdelen uppe till vänster.",
+    "Magen är ett blekt band, och benen är bleka upptill och skuggade vid fötterna, isär mitt i ett steg."
+  ],
+  "Boar Enemy 3": [
+    "Ett långt, lågt vildsvin i mellanton på fyra korta ben, sett från sidan och vänt åt höger.",
+    "Två bleka taggar står uppe på huvudet, och en tredje blek tagg reser sig över mitten av ryggen.",
+    "Ryggen stiger i steg från bakdelen till huvudet.",
+    "Huvudet har ett mörkt öga och ett blekt band längs ansiktets framsida.",
+    "Två långa bleka betar pekar framåt från trynet, en högt upp och en lågt ner.",
+    "En tunn svans pekar snett uppåt från bakdelen, och de fyra benen är bleka med skuggade fötter."
+  ],
+  "Bomber 1": [
+    "En smal, mycket mörk gestalt som står upprätt med armarna utsträckta rakt åt sidorna.",
+    "Huvudet slutar i en spetsig huva, med ett steg ut åt höger under spetsen.",
+    "Kroppen är en hög, mörk kolonn.",
+    "Från högra handen stiger en blek ringel uppåt och ut åt höger, förmodligen rök.",
+    "Två korta mörka ben står på bleka fötter."
+  ],
+  "Bomber 2": [
+    "En smal, mycket mörk gestalt som står upprätt med armarna utsträckta rakt åt sidorna.",
+    "Huvudet slutar i en spetsig huva, med ett steg ut åt höger under spetsen, och en liten mörk fyrkant svävar i luften snett upp till höger.",
+    "Kroppen är en hög, mörk kolonn.",
+    "Vid varje hand stiger en blek, krokig ringel uppåt och bort från kroppen, förmodligen rök.",
+    "Två korta mörka ben står på bleka fötter."
+  ],
+  "Bomber 3": [
+    "En smal, mycket mörk gestalt som står upprätt med armarna utsträckta rakt åt sidorna.",
+    "Huvudet har en liten spets överst, och breda mörka axlar sträcker sig ut under det.",
+    "Kroppen är en hög, mörk kolonn.",
+    "Vid varje hand stiger en blek, krokig ringel uppåt och bort från kroppen, förmodligen rök.",
+    "En liten blek fyrkant svävar i luften ovanför varje ringel.",
+    "Två korta mörka ben står på bleka fötter."
+  ],
+  "Defender 1": [
+    "En kort, bred riddare sedd framifrån, som håller en hög mörk sköld vid varje sida.",
+    "Hjälmen är mörk, med ett rutigt ansikte i ljust och mellanton innanför och ett mörkt hakskydd under.",
+    "Ljusa armar sträcker sig ut från axlarna över sköldarnas övre kanter.",
+    "Kroppen är ljus, med ett skuggat bröst.",
+    "Två korta mörka ben står under.",
+    "Den vänstra skölden vilar mot kroppen, och den högra står en bit ifrån."
+  ],
+  "Defender 2": [
+    "En kort, bred riddare sedd framifrån, som håller en mörk sköld vid varje sida.",
+    "Hjälmen har mörka sidor, ett rutigt ansikte i ljust och mellanton och ett mörkt hakskydd under ansiktet.",
+    "Ljusa armar sträcker sig ut från axlarna över sköldarnas övre kanter.",
+    "Kroppen är ljus, med ett skuggat bröst och ett mycket mörkt bälte tvärs över midjan.",
+    "Två korta mörka ben står under.",
+    "Den högra skölden är bredare än den vänstra."
+  ],
+  "Defender 3": [
+    "En kort, bred riddare sedd framifrån, som håller en hög, mycket mörk sköld vid varje sida.",
+    "Hjälmen har mycket mörka sidor, ett rutigt ansikte och ett mycket mörkt hakskydd under ansiktet.",
+    "Ljusa armar sträcker sig ut från axlarna över sköldarnas övre kanter.",
+    "Kroppen är ljus, med ett skuggat bröst.",
+    "Ett brett, mycket mörkt bälte löper över midjan och går ihop med den vänstra skölden.",
+    "Två korta mörka ben står under, och båda sköldarna når ner till marken."
+  ],
+  "Demon 1": [
+    "En mycket mörk demon sedd framifrån, som står upprätt med breda vingar utbredda åt båda sidor.",
+    "Två raka mörka horn reser sig från huvudets topp, med ett ljust band mellan sig.",
+    "Kroppen är en smal mörk kolonn i mitten.",
+    "Varje vinge stiger i steg till en höjd spets överst och har en mycket mörk kant, med skuggade och ljusa fält innanför.",
+    "Två tunna mörka ben står under, med ett par små bleka fläckar bredvid det vänstra."
+  ],
+  "Dragon 1": [
+    "En drake i flykt, med kroppen sluttande från övre vänstra hörnet ner mot nedre högra.",
+    "En lång hals leder till det lilla huvudet nere till höger, som har ett mörkt öga och en tunn ljus tagg som reser sig bakom det.",
+    "Två stora vingar i mellanton breder ut sig, en som stiger mot övre högra hörnet och en som sträcker sig ut åt vänster.",
+    "En mycket mörk krok sitter längst fram på den övre vingen.",
+    "Ett tunt ben hänger under kroppen.",
+    "Den mörka svansen löper bort åt övre vänstra hörnet, med en rad korta taggar längs ovansidan."
+  ],
+  "Dwarf 1": [
+    "En kort, bred dvärg sedd framifrån, som står med armarna ut åt sidorna.",
+    "Hjälmen har ett horn som kröker sig uppåt på varje sida och ett ljust skydd nedför mitten, mellan två mörka ögon.",
+    "Ett kort skägg i mellanton slutar i en spets på bröstet.",
+    "Kroppen är mycket mörk, med skuggade remmar över axlarna och mörka axelskydd ovanpå dem.",
+    "Skuggade armar slutar i ljusa händer.",
+    "Högra handen håller en mycket mörk hammare, med skaftet vågrätt och huvudet upprätt.",
+    "Två skuggade ben står under."
+  ],
+  "Dwarf 2": [
+    "En kort, bred dvärg sedd framifrån, som står med armarna ut åt sidorna.",
+    "Hjälmen har ett horn som kröker sig uppåt på varje sida och ett ljust skydd nedför mitten, mellan två mörka ögon.",
+    "Ett brett skägg i mellanton täcker det mesta av bröstet och slutar i en spets nära midjan.",
+    "Kroppen är mycket mörk, med skuggade remmar och stora mörka axelskydd.",
+    "Skuggade armar slutar i ljusa händer.",
+    "Högra handen håller en mycket mörk hammare, med skaftet vågrätt och huvudet upprätt.",
+    "Två skuggade ben står under."
+  ],
+  "Dwarf 3": [
+    "En kort, bred dvärg sedd framifrån, som står med armarna ut åt sidorna.",
+    "Hjälmen har ett högt horn som reser sig på varje sida och en ljus kam överst.",
+    "Ett ljust skydd löper nedför mitten, mellan två mörka ögon.",
+    "Ett stort skägg i mellanton täcker hela bröstet och räcker ner till midjan.",
+    "Kroppen är mycket mörk, med skuggade remmar och stora mörka axelskydd som har små, ljusare spetsar.",
+    "Skuggade armar slutar i ljusa händer, och högra handen håller en hög, mycket mörk hammare.",
+    "Två skuggade ben står under."
+  ],
+  "Elf 1": [
+    "En lång, smal bågskytt i mellanton och ljusa toner, som står upprätt med en hög mörk båge hållen till höger.",
+    "Huvudet är långt och smalt och slutar i en enda spets överst, förmodligen en huva.",
+    "En kort mörk del hänger vid kroppens vänstra sida, förmodligen ett koger.",
+    "Två tunna ben står isär under kroppen.",
+    "En pil löper från bröstet över till bågen.",
+    "Bågen är lika hög som bågskytten, och dess mörka spetsar kröker sig tillbaka mot bågskytten upptill och nedtill."
+  ],
+  "Elf 2": [
+    "En lång, smal bågskytt i mellanton och ljusa toner, som står upprätt med en hög mörk båge hållen till höger.",
+    "Huvudet är långt och smalt och slutar i en enda spets överst, förmodligen en huva.",
+    "Axlarna breder ut sig åt båda sidor under huvudet, och en kort mörk del hänger vid kroppens vänstra sida, förmodligen ett koger.",
+    "Två tunna ben står isär under kroppen.",
+    "En pil löper från bröstet över till bågen.",
+    "Bågen är mörk, med ljusare spetsar som kröker sig tillbaka mot bågskytten."
+  ],
+  "Elf 3": [
+    "En lång, smal bågskytt i ljusa och mörka toner, som står upprätt med en hög randig båge hållen till höger.",
+    "Huvudet är långt, smalt och alldeles blekt och slutar i en enda spets överst, förmodligen en huva.",
+    "En mörk del böjer sig runt kroppens nedre vänstra sida, förmodligen ett koger, och mörka linjer korsar bröstet.",
+    "Två mörka ben står isär under kroppen.",
+    "En pil löper från bröstet över till bågen.",
+    "Bågen har mörka och ljusare ränder längs hela sin längd, med ljusare spetsar som kröker sig tillbaka mot bågskytten."
+  ],
+  "Executioner 1": [
+    "En huvförsedd gestalt sedd framifrån, som håller ett långt, mycket mörkt vapen vågrätt tvärs över midjan.",
+    "Huvan är hög och ljus, med ett alldeles blekt band tvärs över den nedre delen där ansiktet syns.",
+    "Under den är bröstet mörkt, och ljusa armar sträcker sig ut från axlarna.",
+    "Den vänstra armen hänger ner vid sidan.",
+    "Vapnet är en lång, tung stång som sträcker sig ut åt höger, förmodligen ett blad, med ett kort handtag under sin vänstra ände.",
+    "Två mörka ben slutar i ljusa fötter, det högra kortare."
+  ],
+  "Executioner 2": [
+    "En huvförsedd gestalt sedd framifrån, som håller ett långt, mycket mörkt vapen vågrätt tvärs över midjan.",
+    "Huvan är hög och ljus, med ett alldeles blekt band tvärs över den nedre delen där ansiktet syns.",
+    "Under den är bröstet mörkt, med ljusa armar och mörka axelskydd i vardera änden.",
+    "Den vänstra armen hänger ner mörk vid sidan.",
+    "Vapnet är en mycket lång, tung stång som sträcker sig långt ut åt höger, förmodligen ett blad, med ett kort handtag under sin vänstra ände.",
+    "Två långa mörka ben står isär under."
+  ],
+  "Executioner 3": [
+    "En huvförsedd gestalt sedd framifrån, som håller ett långt, mycket mörkt vapen vågrätt tvärs över bröstet.",
+    "Den höga, ljusa huvan blir bredare nertill, med ett alldeles blekt band tvärs över den där ansiktet syns.",
+    "Under den är bröstet mörkt, med mörka axelskydd som sticker ut på båda sidor.",
+    "Vapnet är en lång stång som sträcker sig långt ut åt höger, där änden vinklar rakt upp, förmodligen en yxas huvud.",
+    "Ett kort handtag hänger under dess vänstra ände, bredvid en ljus hand.",
+    "Två mörka ben står isär under, det vänstra längre."
+  ],
+  "Frog 1": [
+    "En liten, låg groda sedd framifrån, bredare än den är hög.",
+    "Kroppen är en bred, mörk fyrkant i mitten.",
+    "Två små bleka ögon sticker upp från kroppens ovansida, ett nära varje hörn, med ett mellanrum mellan sig.",
+    "Ett ben i mellanton löper ner längs varje sida, från halva kroppens höjd och ner under den.",
+    "Utrymmet under kroppen, mellan benen, är öppet."
+  ],
+  "Garrison 1": [
+    "En liten, undersätsig gestalt vänd framåt under en bred, välvd hjälm.",
+    "Den ljusa hjälmen täcker gestaltens övre hälft och är bredast vid kanten.",
+    "Två bleka fyrkanter sitter längs kanten med en mörkare fyrkant mellan sig, och ett smalt ansikte syns under.",
+    "Ett blekt skaft korsar kroppen snett, från bröstets nedre vänstra del upp förbi högra axeln, där det sticker ut åt höger.",
+    "Kroppen är i mellanton, med en liten hand på vardera sidan och två bleka fötter under."
+  ],
+  "Ghost 1": [
+    "Ett litet, alldeles blekt spöke, högre än det är brett, med en rundad topp.",
+    "Två mörkare fyrkantiga ögon sitter bredvid varandra nära toppen av huvudet.",
+    "Under dem går kroppen rakt ner och blir sedan bredare nära botten.",
+    "Nederkanten är fransig och bruten av luckor i ojämna remsor som hänger ner.",
+    "Kroppens högra sida är svagt skuggad.",
+    "Inga armar eller ben syns."
+  ],
+  "Gigafunghi 1": [
+    "En hög, mörk svampvarelse i våningar som blir bredare mot botten.",
+    "Överst sitter en spetsig hatt med två stora ljusa fläckar, vars spets krullar sig till en spiral uppe till höger.",
+    "Under hattens breda brätte finns en rundare våning med en ljus fläck på varje sida.",
+    "Mitten smalnar av kring en hög, mycket mörk öppning kantad av tunna ljusa linjer.",
+    "Därunder vidgas kroppen till en bred bas med ljusa fläckar.",
+    "Tunna mörka rötter krullar sig till spiraler på båda sidor nederst, och korta hänger ner."
+  ],
+  "Golem 1": [
+    "En bred, tung gestalt, nästan kvadratisk, vänd framåt på två korta mörka ben.",
+    "Ett litet fyrkantigt huvud i mellanton sitter överst, med ett mörkt band tvärs över pannan och två lysande ögon under.",
+    "Breda axlar i mellanton sträcker sig ut från båda sidor av huvudet, var och en med ett mörkt hörn längst ut.",
+    "Bröstet och magen är mycket mörka.",
+    "Tjocka mörka armar hänger ner längs kroppen till stora, fyrkantiga knytnävar i mellanton i höfthöjd."
+  ],
+  "Golem 2": [
+    "En bred, tung gestalt, bredare än den är hög, vänd framåt på två korta mörka ben.",
+    "Ett litet fyrkantigt huvud i mellanton sitter överst, med ett mörkt band tvärs över pannan och två lysande ögon under.",
+    "Breda axlar sträcker sig ut från båda sidor av huvudet, var och en med en lysande spets som sticker upp och ut längst ut.",
+    "Bröstet och magen är mycket mörka.",
+    "Tjocka mörka armar hänger ner längs kroppen till stora, fyrkantiga knytnävar i mellanton i höfthöjd."
+  ],
+  "Golem 3": [
+    "En bred, tung, nästan kvadratisk gestalt, vänd framåt på två tunna mörka ben med långt avstånd emellan.",
+    "Ett litet fyrkantigt huvud i mellanton sitter överst, med ett mörkt band tvärs över pannan och två lysande ögon under.",
+    "Breda axlar sträcker sig ut från båda sidor av huvudet, var och en med en stor, trappstegsformad lysande fläck längst ut.",
+    "Bröstet och magen är mycket mörka.",
+    "Tjocka mörka armar hänger ner till stora, fyrkantiga knytnävar, var och en med en lysande remsa längs ytterkanten."
+  ],
+  "Hound 1": [
+    "En liten, mörk hund som står i profil och är vänd åt höger, med huvudet högt.",
+    "Ett enda spetsigt öra står upp överst på huvudet, och ett mycket mörkt öga sitter under det.",
+    "Trynet sticker ut åt höger, med en ljus fläck under.",
+    "Kroppen är kort och vågrät, och en kort svans sticker upp baktill, till vänster.",
+    "Tre ben syns, i mellanton med mörka fötter: två under bakre halvan och ett under bröstet."
+  ],
+  "Hound 2": [
+    "En lång, låg, mörk hund som står i profil och är vänd åt höger.",
+    "Ett högt spetsigt öra står upp bak på huvudet, med ett mycket mörkt öga framför.",
+    "En ljus rand löper snett nedför huvudets framsida till trynet, och en ljus fläck sitter under ögat.",
+    "Kroppen är lång och vågrät, med en kort svans som sticker upp baktill, till vänster.",
+    "Fyra tunna ben i mellanton står under den, tre av dem med mörka fötter."
+  ],
+  "Hound 3": [
+    "En lång, låg, mörk hund som står i profil och är vänd åt höger, med en rand i mellanton längs ryggen från svans till nacke.",
+    "Huvudet är mest ljust, med ett mycket mörkt öga i mitten och ett mörkt öra som står upp bakom det.",
+    "En kant i mellanton löper nedför örats baksida och ner på halsen, med en ljus rand bredvid.",
+    "En kort svans i mellanton sticker upp baktill, till vänster.",
+    "Fyra tunna ben står under kroppen, tre av dem med mörka fötter."
+  ],
+  "Imp 1": [
+    "En liten, mycket mörk, behornad varelse som står upprätt och greppar en hög mörk stång till höger om sig.",
+    "Det fyrkantiga huvudet sitter uppe till vänster, med ett kort horn som reser sig från toppen.",
+    "En mörk arm löper rakt åt höger under huvudet mot stången.",
+    "Stången reser sig till toppen, med en kort krok som sticker ut åt höger nära den övre änden, förmodligen en högaffel eller ett spjut.",
+    "Under armen är underkroppen ljus, med två korta mörka ben och en bred mörk fot längs botten till vänster."
+  ],
+  "Imp 2": [
+    "En liten, mycket mörk, behornad varelse som står upprätt och greppar en hög mörk stång till höger om sig.",
+    "Det fyrkantiga huvudet sitter uppe till vänster, med ett högt ljust horn längs vänstra sidan och ett kort ljust horn uppe till höger.",
+    "En mörk arm löper rakt åt höger under huvudet till stången, som har en kort krok nära toppen, förmodligen en högaffel eller ett spjut.",
+    "Under armen är underkroppen ljus, med två korta mörka ben och en bred mörk fot längs botten till vänster."
+  ],
+  "Imp 3": [
+    "En liten, mycket mörk, behornad varelse som står upprätt och greppar en hög mörk stång till höger om sig.",
+    "Tre höga ljusa spetsar reser sig längs överkanten.",
+    "De två första är horn, ett längs det fyrkantiga huvudets vänstra sida och ett uppe till höger, och den tredje sitter överst på stången.",
+    "En mörk arm löper rakt åt höger under huvudet till stången, som har en kort krok nära toppen, förmodligen en högaffel eller ett spjut.",
+    "Under armen är underkroppen ljus, med en bred mörk fot längs botten till vänster."
+  ],
+  "Lab Rat 1": [
+    "Ett litet, långt, lågt djur i ljus ton som står i profil och är vänt åt höger.",
+    "Ryggen höjer sig till en svag puckel i mitten och sluttar ner mot båda ändarna.",
+    "I högra änden har huvudet ett mycket mörkt öga, ett ljust öra som står upp ovanför det och en mörk nosspets.",
+    "En kort mörk svansspets sticker ut längst till vänster.",
+    "Två korta mörka ben står under kroppen, ett nära mitten och ett nära framsidan."
+  ],
+  "Leech 1": [
+    "En tjock, benlös varelse med en låg, rundad kropp och en rund mun vänd åt höger.",
+    "Kroppen är ljus upptill och i mellanton nedtill.",
+    "En mycket mörk kant kröker sig längs bakänden till vänster, och en mörk remsa löper längs undersidan.",
+    "I högra änden är munnen ett mycket mörkt kors med en blek tand i var och en av dess fyra vinklar."
+  ],
+  "Leech 2": [
+    "En tjock, benlös varelse med en lång, låg, rundad kropp och en rund mun vänd åt höger.",
+    "Kroppen är ljus upptill och i mellanton nedtill.",
+    "En mycket mörk kant kröker sig längs bakänden till vänster, och en mörk remsa löper längs undersidan.",
+    "I högra änden är munnen ett mycket mörkt kors omgivet av åtta bleka tänder.",
+    "En tand sitter i var och en av korsets vinklar och en vid spetsen på varje korsarm."
+  ],
+  "Leech 3": [
+    "En stor, tjock, benlös varelse med en lång, låg, rundad kropp och en bred rund mun vänd åt höger.",
+    "Kroppen är ljus upptill och i mellanton nedtill.",
+    "En mycket mörk kant kröker sig längs bakänden till vänster, och en mörk remsa löper längs undersidan.",
+    "I högra änden är munnen en bred, mycket mörk skiva.",
+    "Bleka tänder kransar dess kant, och fyra till sitter i en fyrkant innanför, kring mitten."
+  ],
+  "MeatTroll 1": [
+    "En undersätsig varelse av rått rött kött, vänd framåt, utan hals och utan tydligt ansikte.",
+    "Huvudet är en rundad kupol som går rakt ner i breda, sluttande axlar.",
+    "Framsidan är fläckig, med rosaröda fläckar och mörkröda streck.",
+    "En tunn arm hänger ner från varje axel, hålls ut från kroppen och slutar i en mörkare spets.",
+    "Under axlarna smalnar kroppen av till en kort, tjock bål på två korta ben.",
+    "En ljusare röd rand löper nedför varje bens yttersida."
+  ],
+  "Mercenary 1": [
+    "En liten soldat vänd framåt, med en fyrkantig sköld till vänster och en hög, mycket mörk stång som står upprätt till höger, förmodligen ett spjut.",
+    "Huvudet har en mörk ovansida, ett ansikte i mellanton och en mycket mörk haka.",
+    "Bröstet är ljust, med ett mörkt axelskydd till vänster.",
+    "Högra armen sträcker sig ut och greppar spjutet.",
+    "Skölden är i mellanton med en mörk mitt och täcker underkroppen till vänster.",
+    "Två mörka ben slutar i ljusa fötter."
+  ],
+  "Mercenary 2": [
+    "En liten soldat vänd framåt, med en fyrkantig sköld till vänster och en hög, mycket mörk stång till höger, förmodligen ett spjut.",
+    "Huvudet har ett ansikte i mellanton, med en mörk hjälm som täcker ovansidan och högra sidan, och en mycket mörk haka.",
+    "Ett stort mörkt axelskydd täcker vänstra axeln, och bröstet är ljust.",
+    "Högra armen greppar spjutet, som når soldatens hela höjd.",
+    "Skölden har en mörk mitt och ett ljust nedre hörn och täcker underkroppen.",
+    "Två mörka ben slutar i mörka fötter."
+  ],
+  "Mercenary 3": [
+    "En liten, bred soldat vänd framåt, med en fyrkantig sköld till vänster och en hög, mycket mörk stång till höger, förmodligen ett spjut.",
+    "En mycket mörk hjälm täcker huvudets ovansida och högra sida och lämnar ett litet ansikte i mellanton till vänster.",
+    "Breda mörka axelskydd sträcker sig ut åt vänster, och bröstet är ljust.",
+    "Högra armen greppar spjutet, som når soldatens hela höjd.",
+    "Skölden har en mörk mitt med ljusa fläckar runt om.",
+    "Två mörka ben slutar i mycket mörka fötter."
+  ],
+  "Mob 1": [
+    "En liten person i ljus ton som står vänd mot betraktaren, med båda armarna utsträckta.",
+    "Från huvudets topp ner till bröstet är den vänstra halvan i mellanton och den högra ljus.",
+    "Vänstra handen håller en kort mörk pinne upprätt.",
+    "Högra handen greppar ett högt mörkt redskap, vars huvud är en del i mellanton med en mörk spets vinklad åt övre vänstra hörnet.",
+    "Ett blekt bälte korsar underkroppen snett, och två ben står isär under."
+  ],
+  "Mob 2": [
+    "En liten person i ljus ton som står vänd mot betraktaren, med båda armarna utsträckta.",
+    "Mörkt hår eller en mörk mössa täcker huvudets ovansida.",
+    "Under det är den vänstra halvan, ner till bröstet, i mellanton och den högra ljus.",
+    "Vänstra handen håller en kort mörk pinne upprätt.",
+    "Högra handen greppar en hög mörk högaffel som står upprätt, med två piggar överst.",
+    "Ett blekt bälte korsar underkroppen snett, och två ben står isär under."
+  ],
+  "Mob 3": [
+    "En liten person i ljus ton som står vänd mot betraktaren och håller ett högt redskap upprätt i vardera handen.",
+    "Mörkt hår eller en mörk mössa täcker huvudets ovansida, och under det är den vänstra halvan i mellanton och den högra ljus.",
+    "Vänstra handen greppar en mörk pinne med en del i mellanton och en mörk spets vinklad åt övre vänstra hörnet överst, förmodligen en hacka eller en yxa.",
+    "Högra handen greppar en hög mörk högaffel med två piggar.",
+    "Ett blekt bälte korsar underkroppen snett, och två ben står isär under."
+  ],
+  "Ogre 1": [
+    "En stor, tung best med en bred, mycket mörk kropp och ett litet huvud i mellanton, vänd framåt.",
+    "Huvudet har två mörka ögon, en ljus näsa emellan, en mörk mun under och en mörk fläck överst.",
+    "Ett litet spetsigt öra sticker ut på varje sida.",
+    "Mörka axlar breder ut sig, och korta, tjocka armar sticker rakt ut i bröstets höjd, mycket mörka upptill och mörka under.",
+    "Kroppen står på två tunna mörka ben vid sina ytterkanter."
+  ],
+  "Ogre 2": [
+    "En stor, hög best med en bred, mycket mörk kropp och ett litet huvud i mellanton, vänd framåt.",
+    "Huvudet har två mörka ögon, en lång ljus näsa emellan, en mörk mun under och en mörk fläck överst.",
+    "Ett litet spetsigt öra sticker ut på varje sida.",
+    "Mörka axlar breder ut sig, och tjocka armar sticker ut åt sidorna.",
+    "Varje arm är mycket mörk upptill och mörk nedtill, med en knytnäve i mellanton som hänger längst ut.",
+    "Kroppen står på två tunna mörka ben vid sina ytterkanter."
+  ],
+  "Ogre 3": [
+    "En stor, bred best med en bred, mycket mörk kropp och ett huvud i mellanton, vänd framåt.",
+    "Huvudet har två mörka ögon, en bred ljus näsa emellan, en mörk mun under och en bred käke.",
+    "Ett litet spetsigt öra sticker ut på varje sida.",
+    "Mörka axlar breder ut sig, var och en med en ljusare spets längst ut.",
+    "Tjocka armar sticker ut åt sidorna, mycket mörka upptill och mörka nedtill, var och en med en stor knytnäve i mellanton.",
+    "Kroppen står på två tunna mörka ben vid sina ytterkanter."
+  ],
+  "Orbiter 1": [
+    "En pytteliten upprätt gestalt med båda händerna uppsträckta och en kort stång som svävar på varje sida.",
+    "Huvudet är en liten ljus fyrkant med en mörk rand nedför mitten.",
+    "Under huvudet pekar en mycket mörk hand uppåt på varje sida, med ett mellanrum emellan.",
+    "Kroppen under händerna är mycket mörk, med en ljus ände på varje sida och en ljus nederkant.",
+    "Två fyrkantiga mörka fötter står isär under, inte fästa vid kroppen.",
+    "De två smala mörka stängerna svävar i höjd med underkroppen utan att röra den."
+  ],
+  "Orbiter 2": [
+    "En pytteliten upprätt gestalt med båda händerna uppsträckta och en mörk stång som svävar på varje sida.",
+    "Huvudet är en liten ljus fyrkant med en mycket mörk rand nedför mitten.",
+    "Under huvudet pekar en mycket mörk hand uppåt på varje sida, med ett mellanrum emellan.",
+    "Kroppen under händerna är mycket mörk, med en mörk ände på varje sida och en mörk nederkant.",
+    "Två fyrkantiga mörka fötter står isär under.",
+    "Den vänstra stången är kort, och den högra når upp till kroppens topp."
+  ],
+  "Orbiter 3": [
+    "En pytteliten upprätt gestalt i mörka toner, med båda händerna uppsträckta och en stång som svävar på varje sida.",
+    "Huvudet är en mycket mörk fyrkant med ett litet hack i mellanton överst i mitten.",
+    "Under huvudet pekar en mycket mörk hand uppåt på varje sida, med ett mellanrum emellan.",
+    "Kroppen under händerna är mycket mörk, med mörka ändar och en mörk nederkant.",
+    "Två fyrkantiga fötter står isär under, mörka upptill och mycket mörka under.",
+    "Den vänstra stången är kort, och den högre högra har en mycket mörk topp."
+  ],
+  "Paladin 1": [
+    "En liten pansarklädd riddare vänd åt höger bakom en hög sköld.",
+    "Huvudet är slätt och ljust, utan ansikte.",
+    "Ett mörkt axelskydd täcker vänstra axeln och stiger ner i steg mot ryggen.",
+    "Kroppen är ljus, med en kant i mellanton till vänster.",
+    "Skölden täcker högra sidan, med en kant i mellanton, en ljus framsida och ett steg uppe till vänster.",
+    "Ett långt mörkt svärd, hållet vågrätt, korsar underkroppen från vänstra kanten till skölden.",
+    "Under står en liten fot och en bredare."
+  ],
+  "Paladin 2": [
+    "En liten pansarklädd riddare vänd åt höger bakom en hög sköld.",
+    "Huvudet är en mörk hjälm med en ljus öppning nere i fronten.",
+    "En mörk rand löper från hjälmen nedför vänstra sidan till midjan.",
+    "Kroppen är ljus, med en vänster sida i mellanton.",
+    "Skölden täcker högra sidan, med en kant i mellanton, en ljus framsida och ett steg uppe till vänster.",
+    "Ett långt mörkt svärd, hållet vågrätt, korsar underkroppen till skölden.",
+    "Under står en liten fot och en bredare."
+  ],
+  "Paladin 3": [
+    "En liten pansarklädd riddare vänd åt höger bakom en hög sköld.",
+    "Huvudet är en hög mörk hjälm med en mycket mörk fyrkantig glugg nära fronten.",
+    "En mörk rand löper nedför kroppens vänstra sida.",
+    "Kroppen är ljus, med en vänster sida i mellanton.",
+    "Skölden täcker högra sidan, med en kant i mellanton, en ljus framsida och ett steg uppe till vänster.",
+    "Ett långt mörkt svärd, hållet vågrätt, korsar underkroppen och sticker ut bakom ryggen.",
+    "Under står en liten fot och en bredare."
+  ],
+  "Raptor 1": [
+    "En liten tvåbent reptil som springer åt höger, med kroppen sluttande uppåt från svans till huvud.",
+    "Huvudet, uppe till höger, är långt och lågt, med ett mörkt öga nära fronten.",
+    "En mörk rand löper längs halsens ovansida och övre delen av ryggen.",
+    "Kroppen är i mellanton, med en liten ljus arm som sträcker sig framåt under halsen.",
+    "En lång svans smalnar av ner åt vänster, blek vid spetsen.",
+    "Två tunna mörka ben sticker ut under, ett böjt bakåt och ett som kliver framåt."
+  ],
+  "Raptor 2": [
+    "En liten tvåbent reptil som springer åt höger, med kroppen sluttande uppåt från svans till huvud.",
+    "En mörk kam av två block kröner huvudet, som har ett mörkt öga nära fronten.",
+    "En bred mörk rand löper längs halsens och ryggens ovansida.",
+    "Kroppen i mellanton har en liten ljus arm under halsen och en mörk fläck på bröstet.",
+    "En lång svans smalnar av ner åt vänster, blek vid spetsen.",
+    "Två långa, tunna mörka ben sträcker sig bakåt och kliver framåt."
+  ],
+  "Raptor 3": [
+    "En liten tvåbent reptil som springer åt höger, med kroppen sluttande uppåt från svans till huvud.",
+    "En mörk kam av två block kröner huvudet.",
+    "Nosen har en mörk spets och ett mörkt öga, och den mörka underkäken håller ett blekt block.",
+    "Mörka ränder korsar halsen och ryggen snett.",
+    "En ljus arm sträcker sig framåt under halsen.",
+    "En lång svans smalnar av ner åt vänster, blek vid spetsen.",
+    "Två tjocka ben, ljusa framtill och mörka baktill, sträcker sig bakåt och kliver framåt."
+  ],
+  "Replicator 1": [
+    "En liten, fyrkantigt byggd gestalt som står upprätt med armarna utsträckta åt sidorna.",
+    "Det fyrkantiga huvudet är rutigt, med ljusa hörn, en mörk fyrkant mitt på varje sida och en ljus mitt.",
+    "Kroppen har mörka och mycket mörka stående ränder, och de två yttre ränderna fortsätter ner som benen.",
+    "En kort, mycket mörk arm sticker ut åt vänster.",
+    "Till höger sträcker sig en mycket mörk arm ut till en mörk hand i änden.",
+    "De två mörka benen står isär."
+  ],
+  "Replicator 2": [
+    "En liten, fyrkantigt byggd gestalt som står upprätt med armarna utsträckta åt sidorna.",
+    "Det fyrkantiga huvudet är rutigt, med ljusa hörn, en mörk fyrkant mitt på varje sida och en ljus mitt.",
+    "Den breda kroppen har mörka och mycket mörka stående ränder, och de två yttre ränderna fortsätter ner som benen.",
+    "En mycket mörk arm, två fyrkanter hög, sticker ut åt vänster.",
+    "Till höger pekar en kort mörk arm utåt, med en mörk hand som hänger under den där den möter kroppen."
+  ],
+  "Replicator 3": [
+    "En liten, fyrkantigt byggd gestalt som står upprätt.",
+    "Det fyrkantiga huvudet har ljusa hörn och en ljus mitt, genomkorsat av ett mörkt plustecken.",
+    "Plusets armar sticker ut förbi huvudet, en fyrkant upp och en fyrkant ut åt varje sida.",
+    "Den breda, höga kroppen har mörka och mycket mörka stående ränder, och de två yttre ränderna fortsätter ner som benen.",
+    "Till höger pekar en kort mörk arm utåt, med en mörk hand som hänger under den där den möter kroppen."
+  ],
+  "Scapegoat 1": [
+    "Ett litet fyrbent djur med en lång, låg kropp som går åt höger.",
+    "Huvudet sitter på en kort hals i högra änden, med ett mörkt öga och en blek fläck nere i ansiktets framkant.",
+    "Ett platt horn löper rakt bakåt från huvudets topp.",
+    "Ryggen är i mellanton och magen blek.",
+    "Bakbenet vinklas ut bakåt och ett mittben når ner, båda med mörka hovar, och de andra två är mörka stumpar."
+  ],
+  "Scapegoat 2": [
+    "Ett litet fyrbent djur med en lång, låg kropp som går åt höger.",
+    "Huvudet sitter på en kort hals i högra änden, med ett mörkt öga och en blek fläck nere i framkanten.",
+    "Ett horn löper bakåt från huvudet och slutar i en liten uppåtvänd spets.",
+    "Ryggen höjer sig i en låg puckel, i mellanton med ljusare fläckar, och magen är blek.",
+    "Bakbenet vinklas ut bakåt och ett mittben når ner, båda med mörka hovar, och de andra två är mörka stumpar."
+  ],
+  "Scapegoat 3": [
+    "Ett litet fyrbent djur med en lång, platt kropp som går åt höger.",
+    "Huvudet i högra änden har ett mörkt öga och en blek fläck under det.",
+    "Ett långt ljust horn löper bakåt från huvudet och vänder uppåt vid spetsen.",
+    "Ett litet blekt block sitter strax framför och under hakan.",
+    "Ryggen är i mellanton med ljusare fläckar, och magen är blek.",
+    "Bakbenet vinklas ut bakåt och ett mittben når ner, båda med mörka hovar, och de andra två är mörka stumpar."
+  ],
+  "Shaman 1": [
+    "En liten klädd gestalt i en hög spetsig huva, med ena armen höjd åt höger.",
+    "Huvan är blek, med en smal mörk öppning nedför framsidan och en fläck i mellanton på bröstet under den.",
+    "Kåpan är ljus till höger och blek till vänster, där den breder ut sig i steg till en bred nederkant.",
+    "Ett mörkt band korsar den nedre kåpan.",
+    "En mörk arm sträcker sig ut från högra sidan och böjer sig uppåt."
+  ],
+  "Shaman 2": [
+    "En liten klädd gestalt i en hög spetsig huva, med ena armen höjd åt höger.",
+    "Två små mörka fyrkanter svävar ovanför, en på var sida om huvans spets.",
+    "Huvan är blek, med en smal mörk öppning nedför framsidan och en fläck i mellanton på bröstet.",
+    "Kåpan är ljus till höger och blek till vänster, där den breder ut sig i steg till en lång nederkant.",
+    "Ett mörkt band korsar den nedre kåpan.",
+    "En mörk arm sträcker sig ut från högra sidan och böjer sig uppåt."
+  ],
+  "Shaman 3": [
+    "En liten klädd gestalt i en hög spetsig huva, med ena armen höjd åt höger.",
+    "En liten mörk del formad som ett L står på var sida om huvans spets, utan att röra den, med foten vänd utåt.",
+    "Huvan är blek, med en smal mörk öppning nedför framsidan och en fläck i mellanton på bröstet.",
+    "Kåpan är ljus till höger och blek till vänster, där den släpar ut i steg till en lång nederkant.",
+    "Ett mörkt skärp korsar den nedre kåpan.",
+    "En mörk arm sträcker sig ut från högra sidan och böjer sig uppåt."
+  ],
+  "Skeleton 1": [
+    "Vad som ser ut som ett pyttelitet skelett som står vänt mot betraktaren, uppbyggt av separata ljusa och bleka ben med mellanrum emellan.",
+    "Skallen är en bred ljus stång överst, med en blek fyrkant under mitten, förmodligen käken.",
+    "Under den sitter två ljusa fyrkanter bredvid varandra som axlar, med en enda fyrkant under mellanrummet för ryggraden.",
+    "En bred blek stång korsar mitten, förmodligen höfterna.",
+    "Under den hänger en ljus fyrkant i mitten, med en ljus hand ute på varje sida.",
+    "Två bleka fötter står isär nederst."
+  ],
+  "Slime 1": [
+    "En låg, enkel slemvarelse med en rundad topp och en platt undersida, bredare än den är hög.",
+    "Den har inget ansikte och inga lemmar.",
+    "Kroppen har en enda mellanton och stiger i steg från en bred mitt till en smal topp.",
+    "En ljus kant löper nedför övre högra sidan.",
+    "De nedre hörnen är avskurna, så att botten är något smalare än mitten."
+  ],
+  "SmallSlime 1": [
+    "En liten, enkel slemvarelse med en välvd topp och en platt undersida, bredare än den är hög.",
+    "Den har inget ansikte och inga lemmar.",
+    "Kroppen har en enda mellanton och smalnar i steg av till en kort, smal topp.",
+    "En ljus kant löper nedför övre högra sidan.",
+    "De nedre hörnen är avskurna, så att botten är något smalare än mitten."
+  ],
+  "Soldier 1": [
+    "En pytteliten soldat som står upprätt, med ett långt vapen bredvid sig till höger, förmodligen ett spjut.",
+    "Huvudet är slätt och i mellanton, utan ansikte, ovanpå en bredare kropp.",
+    "Två mörka ben står på bleka fötter.",
+    "Spjutet rör inte soldaten.",
+    "Det står upprätt vid sin nedre ände och lutar sedan uppåt åt höger, med toppen i höjd med huvudets topp."
+  ],
+  "Soldier 2": [
+    "En pytteliten soldat som står upprätt och är vänd åt höger, med ett långt vapen bredvid sig till höger, förmodligen ett spjut.",
+    "En blek kam ligger över huvudets topp, mot baksidan.",
+    "Huvudet är i mellanton, med en mörk fläck nere i framkanten.",
+    "En ljus rand korsar överkroppen, förmodligen en arm.",
+    "Två mörka ben står på bleka fötter.",
+    "Spjutet står upprätt vid sin nedre ände och lutar sedan uppåt åt höger, med toppen i höjd med huvudet."
+  ],
+  "Soldier 3": [
+    "En pytteliten soldat som står upprätt och är vänd åt höger, med ett långt vapen bredvid sig till höger, förmodligen ett spjut.",
+    "En blek plym reser sig från huvudets topp och löper bakåt mot övre vänstra hörnet i sicksack.",
+    "Huvudet är i mellanton, med en mörk fläck nere i framkanten.",
+    "En ljus rand korsar överkroppen, förmodligen en arm.",
+    "Två mörka ben står på bleka fötter.",
+    "Spjutet står upprätt vid sin nedre ände och lutar sedan uppåt åt höger, med en blek kant längs den lutande delen."
+  ],
+  "Thief 1": [
+    "En liten, hukande gestalt med benen isär, med vad som ser ut som två bleka dolkar, en i vardera handen.",
+    "Huvudet är slätt och ljust, uppe till höger, utan ansikte.",
+    "En mörk kropp är hopkrupen bakom och under huvudet.",
+    "Vänstra armen sträcker sig ut åt vänster, och dess dolk pekar rakt upp strax ovanför och bortom handen.",
+    "Högra armen sträcker sig vågrätt ut, och dess dolk hänger rakt ner från handen.",
+    "Två tunna ben står isär under, med bleka fötter."
+  ],
+  "Thief 2": [
+    "En liten, hukande gestalt med benen isär, med vad som ser ut som två bleka dolkar, en i vardera handen.",
+    "Huvudet sitter uppe till höger, ljust upptill, med en mörk mask som täcker det nedre framtill.",
+    "En mörk kropp är hopkrupen bakom och under huvudet.",
+    "Vänstra armen sträcker sig ut åt vänster, och dess dolk pekar rakt upp strax ovanför och bortom handen.",
+    "Högra armen sträcker sig vågrätt ut, och dess dolk hänger rakt ner från handen.",
+    "Två tunna mörka ben står isär under, med bleka fötter."
+  ],
+  "Thief 3": [
+    "En liten gestalt som står rak med benen isär, med vad som ser ut som två bleka dolkar, en i vardera handen.",
+    "Huvudet har en mörk mössa överst, ett ljust ansikte under den och en mörk mask över ansiktets nedre del.",
+    "Ett blekt band löper snett över det mörka bröstet.",
+    "Vänstra armen sträcker sig ut, och dess dolk pekar rakt upp strax ovanför och bortom handen.",
+    "Högra armen sträcker sig vågrätt ut, och dess dolk hänger rakt ner från handen.",
+    "Två långa mörka ben står isär under."
+  ],
+  "Trapper 1": [
+    "En liten stående gestalt, sedd framifrån, med händerna utsträckta lågt och benen brett isär.",
+    "En mörk spetsig hatt sitter på huvudet, med spetsen upp åt vänster.",
+    "Under hatten finns ett ljust ansikte, något mer skuggat på högra halvan.",
+    "Ett brett mörkt band löper över axlarna.",
+    "Under det har den ljusa kroppen en ljus hand ute på varje sida, med ett mellanrum emellan.",
+    "Två ben i mellanton står isär och når ner till botten."
+  ],
+  "Trapper 2": [
+    "En liten stående gestalt, sedd framifrån, med händerna utsträckta lågt och benen brett isär.",
+    "En mörk spetsig hatt sitter på huvudet, med spetsen upp åt vänster.",
+    "Hatten kommer ner över ansiktets vänstra halva, och bara den högra halvan i mellanton syns.",
+    "Ett brett mörkt band löper över axlarna.",
+    "Under det har den ljusa kroppen en mörk hand ute på varje sida, med ett mellanrum emellan.",
+    "Två ben i mellanton slutar i mörka stövlar."
+  ],
+  "Trapper 3": [
+    "En liten stående gestalt i djupa, mörka toner, sedd framifrån, med händerna utsträckta lågt och benen brett isär.",
+    "En mycket mörk spetsig hatt sitter på huvudet, med spetsen upp åt vänster.",
+    "Under hatten är ansiktet mörkt på vänstra halvan och i mellanton på den högra.",
+    "Ett brett, mycket mörkt band löper över axlarna.",
+    "Under det har den mörka kroppen en mörk hand ute på varje sida, med ett mellanrum emellan.",
+    "Två ben i mellanton slutar i mörka stövlar."
+  ],
+  "Walls 1": [
+    "Ett upprätt, mycket mörkt vinrött föremål, äggformat med en spetsig topp.",
+    "Nära toppen sitter en rundad varmgrå fläck med mörkare grå kanter.",
+    "Från fläckens nederkant löper en tunn mörkgrå remsa ner nästan till nedre kanten.",
+    "En bredare mörkgrå fläck breder ut sig bredvid remsan, till vänster om den, med två små ljusare grå fläckar längs sin vänstra sida.",
+    "Föremålets högra halva är slätt mörkt vinrött."
+  ],
+  "Walls 2": [
+    "Ett upprätt, mycket mörkt vinrött föremål, högt med raka sidor och en rundad topp och botten.",
+    "Nära toppen sitter ett varmgrått kors, med armar kantade av mörkare grått.",
+    "Nedför vänstra halvan löper en kolumn av tre mörkgrå trappsteg, ett under det andra.",
+    "Varje steg sjunker från sin övre vänstra del till sin nedre högra del.",
+    "Föremålets högra halva är slätt mörkt vinrött."
+  ],
+  "Walls 3": [
+    "Ett upprätt, mycket mörkt vinrött föremål, högt och smalt med raka sidor och en rundad topp och botten.",
+    "Tvärs över toppen sitter en bred varmgrå fläck, med mörkgrå övre hörn och blekt rosagrå nedre hörn.",
+    "Två blekt rosagrå fyrkanter hänger från dess nederkant.",
+    "Nedför vänstra halvan löper en kolumn av tre förskjutna par av fyrkanter, en blekt rosagrå och en mörkgrå, som stiger ner åt höger.",
+    "Föremålets högra halva är slätt mörkt vinrött."
+  ],
+  "Warlock 1": [
+    "En liten stående gestalt, sedd framifrån, som håller en hög stav i mellanton till höger.",
+    "En liten mössa i mellanton sitter på huvudet, med ett mörkt band under.",
+    "Ansiktet har en mörk fläck på vänstra sidan och en mörk haka.",
+    "Ena armen på kroppen i mellanton når ner till vänster.",
+    "Den andra sträcker sig rakt ut till staven, som står från huvudets höjd nästan ner till marken.",
+    "Mörka ben delar sig innanför en ljus nederkant som breder ut sig nertill."
+  ],
+  "Warlock 2": [
+    "En liten stående gestalt, sedd framifrån, som håller en hög stav i mellanton till höger.",
+    "Hatten har en bred platt topp över en smalare kulle.",
+    "Under den är ansiktet mörkt.",
+    "Ena armen på kroppen i mellanton når ner till vänster, och en liten lysande fyrkant lyser vid dess hand.",
+    "Den andra sträcker sig rakt ut till staven, som har en lysande spets och når nästan ner till marken.",
+    "Mörka ben delar sig innanför en ljus nederkant som breder ut sig nertill."
+  ],
+  "Warlock 3": [
+    "En liten stående gestalt, sedd framifrån, som håller en hög stav till höger.",
+    "En lysande blek båge kröker sig över huvudet i mellanton, med sina två sidor nedåt bredvid det.",
+    "Ansiktet och hakan under är mörka.",
+    "Ena armen på kroppen når ner till vänster och håller en liten lysande gnista, tre bleka fyrkanter i sicksack.",
+    "Den andra sträcker sig rakt ut till staven, som är lysande i övre änden och i mellanton nedtill.",
+    "Mörka ben delar sig innanför en ljus nederkant nertill."
+  ],
+  "Warlord 1": [
+    "En ryttare på ett galopperande fyrbent djur, vänd åt höger.",
+    "Ryttaren, mot baksidan, har en platt, mycket mörk mössa på ett huvud i mellanton.",
+    "En arm sträcks upp åt övre vänstra hörnet, och ett mörkt ben hänger ner.",
+    "Djurets kropp i mellanton är lång och vågrät.",
+    "Huvudet reser sig uppe till höger, med mörka kanter fram och bak och ett ljust öra överst.",
+    "En blek svans pekar snett ner åt nedre vänstra hörnet.",
+    "Fyra mörka ben sprider sig åt olika håll under."
+  ],
+  "Warlord 2": [
+    "En ryttare på ett galopperande fyrbent djur, vänd åt höger.",
+    "Ryttaren, mot baksidan, har en mycket mörk spetsig mössa på ett huvud i mellanton.",
+    "En mycket mörk rand löper från ansiktet ner över bröstet.",
+    "En arm sträcks upp åt övre vänstra hörnet, och ett mörkt ben hänger ner.",
+    "Djurets kropp är lång och vågrät.",
+    "Huvudet uppe till höger är mörkt, med ett ljust öra och en mule i mellanton.",
+    "En blek svans pekar snett ner åt nedre vänstra hörnet.",
+    "Fyra mörka ben sprider sig åt olika håll under."
+  ],
+  "Warlord 3": [
+    "En ryttare på ett galopperande fyrbent djur, vänd åt höger.",
+    "Ryttaren, mot baksidan, bär en mycket mörk spetsig mössa som täcker huvudets vänstra sida och lämnar ett ljust ansikte.",
+    "En mycket mörk arm sträcks upp åt övre vänstra hörnet, och ett mörkt ben hänger ner.",
+    "Djurets kropp är lång och vågrät.",
+    "Huvudet uppe till höger är mörkt, med ett ljust öra och en mule i mellanton.",
+    "En blek svans pekar snett ner åt nedre vänstra hörnet.",
+    "Fyra mörka ben sprider sig åt olika håll under."
+  ],
+  "Warlord 4": [
+    "En ryttare på ett galopperande fyrbent djur, vänd åt höger.",
+    "Ryttaren, mot baksidan, bär en mycket mörk hjälm med en kort kam, vars sidor omger ett litet ljust ansikte.",
+    "En mycket mörk arm är böjd med underarmen rakt upp, och ett mörkt ben hänger ner.",
+    "Djurets kropp är lång och vågrät.",
+    "Huvudet uppe till höger är mörkt, med en ljus ton längs ovansidan och framsidan.",
+    "En blek svans pekar snett ner åt nedre vänstra hörnet.",
+    "Fyra mörka ben sprider sig åt olika håll under."
+  ],
+  "Warper 1": [
+    "En smal stående gestalt, sedd framifrån, med en mörk hatt, breda mörka axlar och en lång kropp.",
+    "Hatten har en kort fyrkantig kulle och ett brett brätte.",
+    "Under den finns ett ljust ansikte, med ett mörkt band över hakan.",
+    "Breda mörka axlar breder ut sig på båda sidor om ett bröst i mellanton.",
+    "En kort mörk arm hänger under varje axel, och en liten mörk hand sitter längre ut vid varje kant.",
+    "En slät kolumn i mellanton löper från bröstet till botten, utan separata ben."
+  ],
+  "Warper 2": [
+    "En smal stående gestalt, sedd framifrån, med en hög mörk hatt, breda mörka axlar och en lång kropp.",
+    "Hatten har en hög fyrkantig kulle och ett brett brätte.",
+    "Under den finns ett ljust ansikte, med ett mörkt band över hakan.",
+    "Breda mörka axlar breder ut sig på båda sidor om ett bröst i mellanton.",
+    "En kort mörk arm hänger under varje axel, och en lång mörk hand hänger längre ut vid varje kant.",
+    "En slät kolumn i mellanton löper från bröstet till botten, utan separata ben."
+  ],
+  "Warper 3": [
+    "En smal stående gestalt, sedd framifrån, med en mycket hög mörk hatt, breda mörka axlar och en lång kropp.",
+    "Hatten har en mycket hög fyrkantig kulle och ett brett brätte.",
+    "Under den finns ett ljust ansikte, med ett mörkt band över hakan.",
+    "Axlarna breder ut sig runt ett litet bröst i mellanton, och ett mörkt band korsar midjan.",
+    "En kort mörk arm hänger under varje axel, och en lång mörk hand hänger längre ut vid varje kant.",
+    "En slät kolumn i mellanton löper från midjan till botten."
+  ],
+  "WarperMinnion 1": [
+    "En kort, bred, mörk varelse sedd framifrån, med tunna armar och två korta ben.",
+    "Kroppen stiger i steg på båda sidor till en platt topp.",
+    "Mitt på kroppen sitter en liten fyrkant, rutig i ljus ton och mellanton.",
+    "Tunna armar vinklas ner från kroppens sidor till en liten mörk hand vid varje ytterkant.",
+    "En mörk remsa löper under den rutiga fyrkanten, och två korta mörka ben står isär under."
+  ],
+  "WarperMinnion 2": [
+    "En liten mörk varelse med en hög, fyrkantig kropp och korta ben, sedd framifrån.",
+    "En smal mörk remsa löper över kroppens topp.",
+    "Kroppens framsida är en stor slät ljus fyrkant, med mörka sidor.",
+    "En mycket mörk arm sticker ut från varje sida nära kroppens nederkant, med en liten mörk hand under och bortom den.",
+    "En mörk remsa löper under den ljusa fyrkanten, och två mörka ben står isär under."
+  ],
+  "WarperMinnion 3": [
+    "En kort, bred varelse sedd framifrån, med armar och två korta ben.",
+    "Den mörka kroppen stiger i steg på båda sidor till en smal platt topp.",
+    "Kroppens mitt är ljus, genomkorsad av en mycket mörk böjd linje som löper ner från toppen och sedan svänger åt höger.",
+    "Mörka armar sluttar ner på varje sida till en liten mörk hand vid varje ytterkant.",
+    "Under kroppen står två korta mörka ben isär."
+  ],
+  "Wizard 1": [
+    "En liten klädd gestalt under en stor, krokig hatt, med en kort stav till höger.",
+    "Hatten i mellanton är böjd, med spetsen pekande mot övre vänstra hörnet och en andra kort spets som står upp till höger.",
+    "Brättet sträcker sig ut åt vänster.",
+    "Under brättet sitter ett mörkt ansikte, med ett skägg i mellanton under.",
+    "Den mörka kåpan har mörka armar som hänger på båda sidor och en blek nederkant delad av mörka veck.",
+    "Ovanför högra handen reser sig en kort stav med en lysande spets."
+  ],
+  "Wizard 2": [
+    "En liten klädd gestalt under en stor, krokig hatt, med en lång stav till höger.",
+    "Hatten i mellanton är böjd, med spetsen pekande mot övre vänstra hörnet och en andra kort spets som står upp till höger.",
+    "Under brättet finns ett brett mörkt ansikte, med ett skägg i mellanton under.",
+    "Den mörka kåpan har ljusare axlar, mörka armar som hänger på båda sidor och en blek nederkant delad av mörka veck.",
+    "Bredvid högra handen står en lång stav med en lysande spets, som når ner till marken."
+  ],
+  "Wizard 3": [
+    "En liten klädd gestalt under en hög, krokig hatt, med en lång stav till höger.",
+    "Hatten i mellanton är böjd i steg, med spetsen vid övre vänstra hörnet och en andra spets som står upp till höger.",
+    "Under brättet finns ett brett mörkt ansikte, med ett skägg i mellanton under.",
+    "Den mörka kåpan har bleka axlar, mörka armar på båda sidor och en blek nederkant delad av mörka veck.",
+    "En lång stav står bredvid högra handen, med en blek fyruddig stjärna med lysande mitt överst."
+  ]
+}

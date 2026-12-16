@@ -1,0 +1,375 @@
+{
+ "Blood backdrop": [
+  "En kal röd slätt under en röd himmel.",
+  "Förvridna, lövlösa svarta träd med mörkröda streck står utspridda över rödbrun mark, de största längst fram till vänster och höger.",
+  "Bakom dem går ett lågt band av mörka, risiga buskar över hela motivets bredd.",
+  "Ovanför ligger himlen i vågiga molnband, klarröda och orange nära horisonten och mörkare röda högre upp.",
+  "Överst går den över i mörkt brunrött, med små mörkröda moln längs övre kanten.",
+  "Ljuset är hett och rött, och platsen är torr och livlös."
+ ],
+ "Blood card": [
+  "Ett rött spelkort med ett svart K och en svart ruter i övre vänstra och nedre högra hörnet.",
+  "I mitten står en tunn röd kung, framåtböjd och vänd åt vänster.",
+  "Hans ansikte är smalt och benigt, med runda svarta ögonhålor som var och en rymmer en liten orange prick.",
+  "En taggig svart krona sitter på hans huvud, och långt rött och orange hår flyter bakåt från den åt höger.",
+  "Hans tunna armar har ringar av åsar, och hans ben är svarta.",
+  "Med båda händerna greppar han en lång stång som går diagonalt från övre vänstra hörnet ner till kortets nederkant.",
+  "I dess nedre ände sitter ett stort halvmånformat blad med vit kontur, med ena spetsen krokad uppåt åt vänster.",
+  "Bakgrunden är röd med mörkare röda fläckar."
+ ],
+ "Blood face": [
+  "Ett runt porträtt i rött och svart, en närbild av en kung med dödskalleansikte.",
+  "En taggig svart krona går tvärs över cirkelns topp, lutad åt vänster.",
+  "Under den är ansiktet mörkrött och kraftigt konturerat i svart.",
+  "Två runda svarta ögonhålor rymmer var sin liten orange prick, och en klarorange fläck sitter på ansiktets vänstra sida.",
+  "Orange hårslingor syns vid högra kanten.",
+  "Bakgrunden är klarröd."
+ ],
+ "Blood rebellion": [
+  "Ett skadat mörkrött spelkort, med runda skåror uppskurna i övre kanten och båda sidorna och ett runt hål nära nere till höger.",
+  "Övre vänstra hörnet är utsmetat i mörkt och dess K och ruter är nästan borta.",
+  "Ett svart K och en ruter finns kvar i nedre högra hörnet.",
+  "I mitten står en tunn röd kung, framåtböjd och vänd åt vänster.",
+  "Svarta lodräta repor går ner över hans taggiga svarta krona och hans ansikte och döljer det mesta av det.",
+  "Långt rött och orange hår flyter bakåt åt höger.",
+  "Med båda händerna greppar han en lång stång som går diagonalt ner till kortets nederkant.",
+  "I dess nedre ände sitter ett stort halvmånformat blad med blekgrå kontur.",
+  "Mörka kladdar fläckar kanten och hörnen."
+ ],
+ "Greed backdrop": [
+  "En bred sträcka av böljande klargul och brun mark under en bärnstensfärgad himmel.",
+  "Längs horisonten går en lång rad av orange stenpelare under platta tak, i fyra avsnitt med luckor mellan.",
+  "Ett klargult sken stiger från horisontens mitt, och bleka strålar breder ut sig ovanför det.",
+  "Tjocka bärnstensfärgade moln fyller himlens övre hörn.",
+  "Närmare ligger bruna dyner bakom mjuka vågor av klargult.",
+  "Skattkistor av guld ligger halvt nedsjunkna i det gula, två till vänster och en till höger.",
+  "Två öppna händer sträcker sig upp ur det, en till vänster och en strax till höger om mitten.",
+  "Nere till höger är en tung, flinande man med en hög spetsig krona nedsjunken till bröstet i det gula.",
+  "Ljuset är varmt och gyllene."
+ ],
+ "Greed card": [
+  "Ett gyllene orange spelkort med ett mörkbrunt K och en ruter i övre vänstra och nedre högra hörnet.",
+  "I mitten sitter en stor, tung kung med ett brett runt ansikte, flinande.",
+  "På hans huvud sitter en hög spetsig krona med ett runt emblem framtill.",
+  "Ett mörkt tyg lindar sig runt hans hals och axlar, och ett klart guldhalsband hänger tvärs över hans bröst.",
+  "Under det är hans kropp en bred, rundad mantel.",
+  "Vid hans sida, på kortets högra sida, håller han en skattkista av guld med vit kontur och ett litet lås på framsidan.",
+  "Han sitter på en hög av mörka skattkistor som fyller kortets nederdel.",
+  "Svaga orange ringar pryder bakgrunden."
+ ],
+ "Greed face": [
+  "Ett runt porträtt i orange och mörkbrunt, en närbild av en tung kungs ansikte.",
+  "Han flinar brett, med fylliga kinder och en bred näsa.",
+  "Ovanför hans panna sitter den nedre delen av en krona, med ett ringformat emblem i övre mitten.",
+  "Mörka veck ramar in hans ansikte på båda sidor, och ett mörkt tyg täcker hans hals under hakan.",
+  "Slät orange bakgrund syns till vänster."
+ ],
+ "Greed rebellion": [
+  "Ett skadat gyllene orange spelkort, med taggiga skåror utrivna ur övre kanten och båda sidorna.",
+  "Mörkröda fläckar breder ut sig runt kanten och klättrar upp längs nedre högra hörnet.",
+  "K och ruter uppe till vänster är borta, och ett mörkbrunt K och en ruter finns kvar i nedre högra hörnet.",
+  "I mitten sitter en stor, tung kung i en hög spetsig krona med ett runt emblem framtill.",
+  "Mörka lodräta linjer går ner över hans ansikte och döljer det, och vidare ner över hans mantel.",
+  "Ett mörkt tyg lindar sig runt hans axlar och ett guldhalsband korsar hans bröst.",
+  "Vid sin sida håller han en skattkista av guld med blekgrå kontur, med mörkrött som rinner ner under den.",
+  "Han sitter på en hög av mörka skattkistor.",
+  "Färgerna är matta och blekta."
+ ],
+ "Joker backdrop": [
+  "En dimmig grå ödemark av ruiner under en blekgrå himmel.",
+  "Långt bort står trasiga torn och stenbågar i dis, och ett klart ljus glöder lågt vid horisontens mitt.",
+  "Spelkort svävar i luften: ett stort lutande kort med ett K till vänster, ett upprätt till höger och mindre kort utspridda över himlen.",
+  "I förgrunden ligger en hög av spillror och rutiga golvplattor.",
+  "Till vänster av den reser sig en låg stenpelare bakom ett klot med ett flinande ansikte.",
+  "I mitten ligger en lutande mörk ram och en stor urtavla.",
+  "Till höger om den finns ett andra flinande klot, ytterligare en låg pelare och en krona med kulförsedda spetsar som vilar på ett stenblock.",
+  "En lång stång ligger nere till höger, bredvid ett kugghjul i hörnet."
+ ],
+ "Joker card": [
+  "Ett blekgrått spelkort med ordet JOKER i grå bokstäver längs dess vänstra och högra kant.",
+  "Det har varken K eller färgmärke.",
+  "I mitten sitter en narr med båda armarna utsträckta åt sidorna.",
+  "Hans hatt har böjda spetsar på var sida, var och en med en liten kula i änden.",
+  "Hans ansikte är blekt, med en bred, vågig mun, och en stor krusig krage ligger runt hans hals.",
+  "Ovanför honom svävar nio små fyrkantiga blekblå kort i en båge, vart och ett med en prick i mitten.",
+  "Under hans midja ligger en mörk hög av föremål: en stor rund skiva, en platt ask, en urtavla nere till vänster, en dödskalle till höger och en liten halvmåne.",
+  "Mörka böjda linjer går runt högen."
+ ],
+ "Joker face": [
+  "Ett runt porträtt i blekgrått, ljusblått och mörkt marinblått, en närbild av en narr.",
+  "Hans hatt har böjda spetsar som hänger åt vänster och höger, var och en med en liten kula i änden, med högra sidan i mörk skugga.",
+  "Hans ansikte är blekt, med en bred, vågig mun i ljusblått.",
+  "Under det fyller en tjock krusig krage av bleka och grå veck cirkelns nederdel."
+ ],
+ "Joker rebellion": [
+  "Ett skadat, mörknat grått spelkort, med runda skåror uppskurna i övre vänstra hörnet, övre kanten och högra sidan.",
+  "Ordet JOKER längs dess vänstra och högra kant är blekt och delvis borta.",
+  "I mitten sitter en narr med båda armarna utsträckta åt sidorna.",
+  "Han har en hatt med böjda spetsar med kulor i ändarna, ett blekt ansikte och en stor krusig krage.",
+  "Ovanför honom svävar nio små fyrkantiga blågrå kort i en båge, vart och ett med en prick i mitten.",
+  "Ett högt, enkelt grått fält med spetsig topp täcker mitten av kortets nedre del och döljer det mesta av en mörk hög av föremål under narren.",
+  "En dödskalle syns till höger om det och en del av en platt ask till vänster.",
+  "Mörka kladdar grumlar kanten."
+ ],
+ "Nature backdrop": [
+  "En mörk skog om natten, sedd från kanten av en gräsbevuxen glänta.",
+  "En rad av sex runda, lummiga träd står tvärs över mitten, upplysta i grönt mot djup skugga.",
+  "Bakom och mellan dem bleknar tunna svarta stammar bort i mörkret under ett svartgrönt lövtak.",
+  "Par av små vita ögon glöder i mörkret mellan stammarna.",
+  "Vid foten av fyra av träden står små gröna figurer mot stammarna, var och en med ett runt glödande huvud och tunna kvistarmar.",
+  "Framför sträcker sig en glänta av mossa och gräs i gröna och olivgröna fläckar ner till botten, prickad med bleka blågröna tussar.",
+  "Scenen är svagt belyst och tyst."
+ ],
+ "Nature card": [
+  "Ett grönt spelkort med ett svart K och en ruter i övre vänstra och nedre högra hörnet.",
+  "I mitten sitter en kung av mörkgrönt trä, i skräddarställning på en massa slingrande rötter.",
+  "Hans huvud är en trädstam med ett ansikte: vidöppna stirrande ögon med ljusgröna mittpartier, en platt näsa och en vidöppen mun.",
+  "Tunna kvistar sticker upp från hans huvudtopp, och tjocka grenar breder ut sig bakom det åt båda sidor och bildar ett lövtak över kortets övre del.",
+  "Hans kropp är en stam med ringar av åsar.",
+  "Hans armar sträcker sig ut åt sidorna och slutar i böjda klor.",
+  "Två vita ringlande slingor stiger på var sida om hans korsade rötter.",
+  "Bakgrunden är grön med olivgröna fläckar."
+ ],
+ "Nature face": [
+  "Ett runt porträtt i gröna nyanser och svart, en närbild av ett ansikte av trä.",
+  "Två vida ögon med klargröna mittpartier stirrar rakt fram under en tung, åsad panna.",
+  "Näsan är bred och platt, och under den gapar munnen, vid och mörk.",
+  "Djupa svarta fåror skär genom kinderna och runt ansiktet, och mörkgröna grenar fyller övre delen och sidorna."
+ ],
+ "Nature rebellion": [
+  "Ett skadat grönt spelkort, med små skåror utrivna ur övre kanten och båda sidorna.",
+  "Mörkt rödbruna fläckar täcker kanten och sprider sig uppåt från nedre högra hörnet.",
+  "K och ruter uppe till vänster är borta, och ett svart K och en ruter finns kvar i nedre högra hörnet.",
+  "I mitten sitter en kung av mörkgrönt trä, i skräddarställning på slingrande rötter.",
+  "Tjocka grenar breder ut sig bakom hans huvud åt båda sidor över kortets övre del.",
+  "Svarta lodräta strimmor går ner över hans ansikte och döljer det mesta av det, och en rödbrun kladd fläckar vänstra sidan av hans huvud.",
+  "Hans kropp är en stam med åsar, och hans armar sträcker sig ut åt sidorna och slutar i böjda klor.",
+  "Två bleka grå ringlande slingor stiger på var sida om hans rötter."
+ ],
+ "Nomads backdrop": [
+  "Ett läger på en blek, öppen glänta om natten.",
+  "Tre randiga tält står på den, ett till vänster och två till höger, det bortre mindre.",
+  "Varje tält har mörka och bleka lodräta ränder, ett spetsigt tak med en stång i toppen och vit vågkantad list under taket.",
+  "Svärd står nedstuckna i marken nära tälten.",
+  "Bakom gläntan reser sig en lång kedja av mörka, taggiga berg.",
+  "Ovanför dem lyser en full måne mitt på en blå nattehimmel bland mörka moln.",
+  "Små bleka vingade drakar flyger över himlen, två till vänster och en till höger.",
+  "Ljuset är kallt och blått."
+ ],
+ "Nomads card": [
+  "Ett blått spelkort med ett mörkt marinblått K och en ruter i övre vänstra och nedre högra hörnet.",
+  "I mitten står en skäggig man med armarna korslagda över bröstet.",
+  "Han bär en rundad hjälm med ett blekt band tvärs över pannan, och ett långt blekt skägg faller ner över hans bröst.",
+  "En rad korta bleka ränder går tvärs över hans mage ovanför ett bälte med ett spänne.",
+  "En lång kappa faller i veck ner till kortets nederkant.",
+  "Bakom honom uppe till vänster ringlar sig en mörk drake med öppna käkar med vita kanter runt hans huvud.",
+  "Uppe till höger sträcker sig en mörk hand med klor nedåt.",
+  "Mörka virvlar med vita kanter ringlar sig genom den blekblå bakgrunden till vänster och i de nedre hörnen."
+ ],
+ "Nomads face": [
+  "Ett runt porträtt i blå nyanser, en närbild av en mans ansikte.",
+  "Han bär en rundad hjälm med en vit fläck upptill och ett blekt band tvärs över pannan, vars nedre kant är skårad.",
+  "Under bandet ligger hans ansikte i skugga, med en liten klar glimt till höger.",
+  "Ett långt blekt skägg med mörka strån fyller cirkelns nederdel."
+ ],
+ "Nomads rebellion": [
+  "Ett skadat spelkort i matt gråblått, med små skåror utrivna ur övre kanten och båda sidorna.",
+  "Mörkröda fläckar breder ut sig över hörnen och över figuren.",
+  "Övre vänstra hörnet är mörkt och dess K är nästan borta, medan ett mörkt K och en ruter finns kvar i nedre högra hörnet.",
+  "I mitten står en skäggig man med armarna korslagda över bröstet, en rundad hjälm på huvudet och en lång kappa som faller i veck ner till botten.",
+  "Mörka lodräta strimmor går ner över hans ansikte och döljer det mesta av det.",
+  "En rad korta bleka ränder går tvärs över hans mage ovanför ett bälte.",
+  "Bakom honom uppe till vänster ringlar sig en mörk drake med öppna käkar runt hans huvud, och en mörk hand med klor sträcker sig nedåt uppe till höger."
+ ],
+ "Nothing backdrop": [
+  "En grön dal vid foten av tre snöiga berg.",
+  "Tallar står på gräset längs vänstra och högra kanten, stora längst fram och mindre längre bak.",
+  "Mitt i dalen ligger en liten blå sjö, med en tunn bäck som rinner från den mot framkanten.",
+  "Några små tallar står nära dess strand.",
+  "Bakom sjön sträcker sig en mörk tallskog över hela bredden.",
+  "Ovanför skogen reser sig tre grå berg med vita toppar, ett till vänster, ett i mitten och ett till höger.",
+  "Bleka moln samlas runt deras toppar.",
+  "Himlen ovanför är platt, dämpat grön.",
+  "Platsen är lugn och tyst, helt i mjukt grönt och blågrönt."
+ ],
+ "Nothing card": [
+  "Ett blekgrönt spelkort med ett mörkgrått K och en ruter i övre vänstra och nedre högra hörnet.",
+  "I mitten står en kung i en lång, mörkt blågrön kappa som når ner till marken.",
+  "Hans krona är ett högt band med fyrkantiga skåror längs övre kanten, med blekblå kontur.",
+  "Mörkt hår faller ner till hans axlar på båda sidor om ansiktet.",
+  "Ett ljusblått spänne sitter på axeln till höger.",
+  "I armvecket till vänster håller han en öppen bok med blekblå sidor, vars kanter har vit kontur.",
+  "Bakom hans huvud och axlar täcker en stor grå spiral med taggiga uddar runt kanten den gröna bakgrunden.",
+  "Kortets kant är fläckig med ljusare gröna fläckar."
+ ],
+ "Nothing face": [
+  "Ett runt porträtt av en kungs huvud och axlar.",
+  "Hans krona är ett högt band med fyrkantiga skåror längs övre kanten, med blekblå kontur.",
+  "Mörkt hår hänger ner på båda sidor om ett ansikte skuggat i grönt.",
+  "Under det täcker en mörkt blågrön kappa hans axlar, med ett ljusblått spänne på högra sidan.",
+  "Grå och gröna virvlar fyller bakgrunden runt honom."
+ ],
+ "Nothing rebellion": [
+  "Ett sönderrivet blekgrönt spelkort, stänkt med mörkröda fläckar, med ett mörkgrått K och en ruter i nedre högra hörnet.",
+  "Röda fläckar täcker övre vänstra hörnet.",
+  "Kanterna är trasiga, med luckor uppskurna i övre kanten och i vänstra och högra sidan.",
+  "I mitten står en kung i en lång, mörkt blågrön kappa som når ner till marken.",
+  "Hans krona är ett högt band med fyrkantiga skåror längs övre kanten, med blekblå kontur.",
+  "Mörka strimmor går ner över hans ansikte, och en rund röd fläck sitter bredvid det.",
+  "I armvecket till vänster håller han en öppen bok med blekblå sidor.",
+  "En grå spiral med taggiga uddar fyller utrymmet bakom honom.",
+  "Runda röda droppar stänker över hans kappa, och tjocka röda fläckar breder ut sig längs nederkanten."
+ ],
+ "Progress backdrop": [
+  "En dammig orange slätt framför en lång hög av staplade däck.",
+  "Däcken är mörkbruna, staplade i en låg mur som går över hela bredden.",
+  "I förgrunden ligger enstaka däck utspridda på den torra, fläckiga marken.",
+  "Till vänster ligger vad som ser ut som en rund hög av stenar: en stor blekgrå sten omgiven av mindre orangebruna stenar.",
+  "Vid högra kanten lyfter en liten mörk grävmaskin på larvfötter en lång böjd arm framför däckhögen.",
+  "Himlen är blekt orange, med mjuka moln längs toppen.",
+  "Ljuset är varmt och disigt, och allt är i orange och bruna nyanser."
+ ],
+ "Progress card": [
+  "Ett orangebrunt spelkort med ett svart K och en ruter i övre vänstra och nedre högra hörnet.",
+  "I mitten står en muskulös man med bar överkropp i en mörk huva och mask.",
+  "Masken har ett runt mintgrönt öga och en lång, spetsig näbb som sluttar nedåt åt höger.",
+  "Hans bröst och mage är ljust beigebruna, med stora, tydligt markerade muskler.",
+  "Ett tjockt mörkt bälte går runt hans midja.",
+  "Armen till vänster är böjd, med en rund skyddsplatta på axeln.",
+  "Hans andra arm hänger ner åt höger, med mintgrönt ljus längs underarmen och på näven.",
+  "Två vågiga rör, mörkbruna med mintgröna kanter, stiger bakom hans axlar till kortets överkant.",
+  "Ett mörkt däck ligger nere till vänster.",
+  "Bakgrunden bakom honom är mörkbrun."
+ ],
+ "Progress face": [
+  "Ett runt porträtt av ett huvud med huva och mask på en orange bakgrund.",
+  "Huvan är mörkbrun och täcker hela huvudet.",
+  "I maskens mitt sitter ett runt mintgrönt öga.",
+  "Under ögat pekar en lång, blekt beigebrun näbb nedåt åt höger, med en mintgrön kant längs ovansidan.",
+  "Ett mörkt rör med mintgrön kant böjer sig ner längs högra sidan.",
+  "Mörka axlar fyller cirkelns nederdel."
+ ],
+ "Progress rebellion": [
+  "Ett sönderrivet orangebrunt spelkort, fläckat med mörkrött, med ett svart K och en ruter i nedre högra hörnet.",
+  "Röda fläckar täcker övre vänstra hörnet, och kanterna är trasiga, med luckor uppskurna i övre kanten och i vänstra och högra sidan.",
+  "I mitten står en muskulös man med bar överkropp i en mörk huva och mask.",
+  "Masken har ett runt mintgrönt öga och en lång, spetsig näbb som sluttar nedåt åt höger.",
+  "Mörkröda droppar rinner ner över hans huva och hans ljust beigebruna bröst.",
+  "Ett tjockt mörkt bälte går runt hans midja.",
+  "Den ena armen är böjd, och den andra hänger ner åt höger med mintgrönt ljus längs underarmen.",
+  "Två vågiga rör med mintgröna kanter stiger bakom hans axlar.",
+  "Ett mörkt däck ligger nere till vänster, och röda fläckar breder ut sig längs de nedre kanterna."
+ ],
+ "Spells backdrop": [
+  "Ett gräsbevuxet fält om natten under en stor fullmåne.",
+  "Månen sitter högt mitt på himlen, blekt violett och märkt av kratrar.",
+  "Mörka moln hänger i övre vänstra och övre högra hörnet, med mjukare violetta moln längre ner.",
+  "Tvärs över fältets mitt går en lång, låg stenrygg.",
+  "Stora bleka kristaller sticker upp i sneda vinklar bakom den, några ensamma och några i klungor.",
+  "Taggiga mörka växter växer vid deras fötter.",
+  "I förgrunden sticker små blå kristaller upp ur det mörka gräset till vänster och höger.",
+  "Allt är i djupblått och lila, och ljuset är svalt och stilla."
+ ],
+ "Spells card": [
+  "Ett blåviolett spelkort med ett mörkt marinblått K och en ruter i övre vänstra och nedre högra hörnet.",
+  "I mitten sitter en gammal kung, vänd framåt.",
+  "Han bär en hög krona med platt ovansida och en liten knopp överst.",
+  "Hans ögon är små och klarblå, och ett långt, blekt skägg faller ner över hans bröst.",
+  "Bakom hans axlar reser sig vad som ser ut som två stora befjädrade vingar.",
+  "Han bär en mörk, tung kåpa.",
+  "Ena handen, vid hans midja, greppar en lång stav med vit kontur.",
+  "Staven går snett över hans kropp från nere till vänster upp till övre högra hörnet, och dess topp är en knölig, rundad knopp."
+ ],
+ "Spells face": [
+  "Ett runt porträtt av en gammal kung, med mörkröd kontur.",
+  "Han bär en krona med en liten spets överst.",
+  "Två små, klarblå ögon tittar ut under kronan.",
+  "Ett långt, blekt violett skägg täcker ansiktets nedre hälft, med ljusare streck.",
+  "En huva med mörkröd kant ramar in hans huvud på båda sidor.",
+  "Bakgrunden är blåviolett."
+ ],
+ "Spells rebellion": [
+  "Ett sönderrivet blåviolett spelkort, fläckat med mörkrött, med ett mörkt marinblått K och en ruter i nedre högra hörnet.",
+  "Röda fläckar täcker övre vänstra hörnet, och kanterna är trasiga, med luckor uppskurna i övre kanten och i vänstra och högra sidan.",
+  "I mitten sitter en gammal kung i en hög krona med platt ovansida och en mörk, tung kåpa.",
+  "Mörkröda droppar rinner ner från hans krona över hans ansikte och skägg och döljer dem.",
+  "Runda röda fläckar smetar ut utrymmet bredvid hans huvud och vänstra sidan av hans bröst.",
+  "Bakom hans axlar reser sig vad som ser ut som två stora befjädrade vingar.",
+  "Ena handen greppar en lång stav med vit kontur, som går från nere till vänster upp till en knölig knopp uppe till höger.",
+  "Röda fläckar breder ut sig längs nederkanten."
+ ],
+ "Stone backdrop": [
+  "En kal grå slätt framför en rad höga stenpelare med platt ovansida.",
+  "Pelarna är mörkgrå, med mörkröda streck som rinner ner längs sidorna.",
+  "Lägre, trasiga stenar fyller luckorna mellan dem.",
+  "Framför pelarna går en mörkröd linje tvärs över marken från sida till sida.",
+  "Runda grå stenkupoler sticker upp ur marken till vänster och höger, med grunda mörkröda gropar bredvid.",
+  "Nere i mitten breder en mörk fläck av sprickor ut sig över den grå marken.",
+  "Himlen är platt blekgrå, med tunna molnslingor längs toppen.",
+  "Ljuset är matt och platsen är tom."
+ ],
+ "Stone card": [
+  "Ett grått spelkort med ett mörkgrått K och en ruter i övre vänstra och nedre högra hörnet.",
+  "I mitten står en enorm, mörkgrå stenjätte hopkrupen, lutad framåt med mycket långa armar.",
+  "En krona av grova stenar reser sig från dess topp: en hög rundad platta med en vit spricka längs den, små knoppar och vassa spetsar.",
+  "Under kronan markerar en liten vit Y-formad spricka mitten av huvudet.",
+  "Dess axlar är breda och tunga.",
+  "Armen till vänster böjer sig ner till en stor knytnäve nära kortets nederkant.",
+  "Den andra armen sträcker sig ner längs högra sidan till en hand nära botten.",
+  "En tunn vit linje markerar de yttre kanterna på båda armarna.",
+  "Mörka spetsiga stenar reser sig mellan dess ben i bakgrunden."
+ ],
+ "Stone face": [
+  "En rund närbild av ett mörkgrått stenhuvud.",
+  "Överst står en hög mörk sten med en vit taggig spricka längs framsidan.",
+  "En mindre rundad sten står till vänster om den och en fyrkantig sten till höger.",
+  "Under dem består huvudet av grova, sneda plattor, med en vit Y-formad spricka i mitten.",
+  "Lågt till vänster finns vad som ser ut som ett runt uthugget öga.",
+  "Blekgrå bakgrund syns överst."
+ ],
+ "Stone rebellion": [
+  "Ett sönderrivet grått spelkort, fläckat med mörkrött, med ett svagt grått K i nedre högra hörnet.",
+  "Röda fläckar täcker övre vänstra hörnet, och kanterna är trasiga, med luckor uppskurna i övre kanten och i vänstra och högra sidan.",
+  "I mitten står en enorm, mörkgrå stenjätte hopkrupen, lutad framåt med mycket långa armar.",
+  "En krona av grova stenar och spetsar reser sig från dess topp.",
+  "Mörkröda droppar rinner ner över dess huvud, och runda röda fläckar smetar ut dess huvud och bröst.",
+  "Armen till vänster böjer sig ner till en stor knytnäve, och den andra sträcker sig ner längs högra sidan till en hand.",
+  "En tunn blek linje markerar de yttre kanterna på båda armarna.",
+  "Tjocka röda fläckar breder ut sig längs nederkanten och högra kanten."
+ ],
+ "Time backdrop": [
+  "Ett platt, blekt lila rutnätsgolv som sträcker sig bakåt under en mörk nattehimmel.",
+  "Rosa och lila lådor med vita konturer och små gnistor står på golvet, två stora framtill till vänster och höger och mindre bakom.",
+  "Bortom golvet ligger en bank av lila moln.",
+  "Tre små mörka timglas i lutande ramar svävar över molnen, med sanden i varje glödande vit.",
+  "På den mörka himlen ovanför är svaga cirklar med visare, små romber och pyttesmå rosa stjärnor utspridda.",
+  "Ljuset är svagt och lila."
+ ],
+ "Time card": [
+  "Ett lila spelkort med ett mörkt K och en ruter i övre vänstra och nedre högra hörnet.",
+  "I mitten står en lång figur i cylinderhatt och lång rock, med en klocka som huvud.",
+  "Cylinderhatten är mörklila, med ett blekrosa band och en liten kronform framtill.",
+  "Under brättet är huvudet en rund rosa urtavla med två visare, en som pekar uppåt och en som pekar åt vänster.",
+  "Rosa droppar hänger från urtavlans nederkant.",
+  "Den mörka rocken har en enda knapp och en trasig, söndersliten fåll.",
+  "I handen till vänster håller han en käpp med vit kontur, med en liten urtavla överst.",
+  "Hans andra hand vilar nära höften, och en rund bit är fäst vid den ärmen."
+ ],
+ "Time face": [
+  "En rund närbild av ett huvud med urtavla under en cylinderhatt.",
+  "Cylinderhatten är mörklila med ett brett blekrosa band.",
+  "Dess breda brätte går tvärs över cirkelns mitt.",
+  "Under den sitter en rund rosa urtavla med mörkare lila ring, med två svarta visare, en som pekar uppåt och en som pekar åt vänster.",
+  "En mörk skugga faller längs högra sidan."
+ ],
+ "Time rebellion": [
+  "Ett sönderrivet lila spelkort med ett mörkt K och en ruter i nedre högra hörnet.",
+  "Mörklila fläckar täcker hörnen, och stora luckor är uppskurna i övre kanten och i vänstra och högra sidan.",
+  "I mitten står en lång figur i cylinderhatt och lång rock, med en klocka som huvud.",
+  "Cylinderhatten är mörklila med ett blekrosa band, och mörka klorspår skär tvärs över dess framsida.",
+  "Under brättet är den runda rosa urtavlan sönderskuren av mörka lodräta repor, och droppar hänger från dess nederkant.",
+  "Den mörka rocken har en enda knapp och en trasig fåll.",
+  "I handen till vänster håller han en käpp med en liten, repad urtavla överst.",
+  "Hans andra hand vilar nära höften."
+ ]
+}

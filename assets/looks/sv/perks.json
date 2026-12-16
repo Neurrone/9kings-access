@@ -1,0 +1,572 @@
+{
+  "Admiral": [
+    "En bred beige hatt med lång, platt brätte och spetsig kulle.",
+    "En tunn böjd linje välver sig över toppen.",
+    "Den ligger på ett mörkbrunt åttakantigt märke med kopparfärgad kant."
+  ],
+  "Aggressive": [
+    "Två ljusblå vapen korsade i ett X.",
+    "Det som når mot övre höger har ett brett huvud.",
+    "De ligger på ett stålblått åttakantigt märke med ljusblå kant."
+  ],
+  "Agile": [
+    "Två klara magentafärgade vinklar som pekar åt höger, en bakom den andra.",
+    "Tre små ihåliga fyrkanter finns runt dem.",
+    "Märket är ett mörklila åttakantigt märke med magentafärgad kant."
+  ],
+  "Agricultural": [
+    "En cyanfärgad pil som pekar rakt upp och reser sig från tre rader platta block på en lång baslinje.",
+    "Märket är ett mycket mörkt blågrönt åttakantigt märke."
+  ],
+  "Ambitious": [
+    "En blekt grågrön hög, bred vid foten, med ett litet upphöjt block överst.",
+    "Små prickade romber ligger runt den.",
+    "Märket är ett mörkt grågrönt märke med fyra rundade flikar."
+  ],
+  "Arcane": [
+    "En klarblå gestalt i lång klänning med runt huvud och utsträckta armar.",
+    "Tunna strålar sprider sig från kroppen åt alla håll.",
+    "Märket är ett mörkt marinblått åttakantigt märke."
+  ],
+  "Armored": [
+    "En rund kopparfärgad hjälm med ett galler av lodräta stänger över framsidan.",
+    "En beige ljusrefflex går ner längs vänstra sidan.",
+    "Den ligger på ett mörkbrunt åttakantigt märke med kopparfärgad kant."
+  ],
+  "Authoritarian": [
+    "En rosa romb omgiven av små prickar uppe till vänster.",
+    "Nedanför och till höger korsar två tunna rosa linjer varandra i rät vinkel.",
+    "Märket är ett mörkt plommonfärgat åttakantigt märke."
+  ],
+  "Ballisteer": [
+    "En matt grå upprättstående stolpe med rundad topp och utsvängd fot.",
+    "Den står på två platta stänger.",
+    "Märket är ett kolgrått åttakantigt märke med en svag symbol."
+  ],
+  "Banisher": [
+    "Ett stort rosa X.",
+    "Små rosa romber ligger utspridda runt det.",
+    "Märket är ett mörkt plommonfärgat åttakantigt märke."
+  ],
+  "Benevolent": [
+    "Två cyanfärgade fåglar vänder sig mot varandra med lyfta vingar, var och en stående på en kort sittpinne.",
+    "Ett litet hjärta och en platt stång finns ovanför dem.",
+    "Märket är ett mycket mörkt blågrönt åttakantigt märke."
+  ],
+  "Blighted": [
+    "Fem klarröda ihåliga fyrkanter i olika storlek, utspridda från övre vänstra till nedre högra hörnet.",
+    "Märket är ett mörkt rödbrunt åttakantigt märke."
+  ],
+  "Brewer": [
+    "En bred matt grå gryta med en lång paddel som ligger snett över toppen.",
+    "Två små kors svävar ovanför den.",
+    "Märket är ett kolgrått åttakantigt märke med en svag symbol."
+  ],
+  "Brutal": [
+    "Det som ser ut som en klar magentafärgad knuten näve, med de böjda fingrarna nere till vänster.",
+    "Två spetsiga taggar reser sig från den mot övre vänster och övre höger.",
+    "Märket är ett mörklila åttakantigt märke med magentafärgad kant."
+  ],
+  "Butcher": [
+    "En klarröd kantig runa.",
+    "Tre stänger går åt höger från ett högt lodrätt streck, och de två översta böjer nedåt i ändarna.",
+    "Märket är ett mörkt rödbrunt åttakantigt märke."
+  ],
+  "Castellan": [
+    "Ett ljusblått slott med ett spetsigt torn i mitten och breda murar på varje sida.",
+    "En välvd dörröppning finns vid foten.",
+    "Märket är ett mörkt skiffergrått åttakantigt märke."
+  ],
+  "Cold": [
+    "Ljusblå virvlande streck, trasiga och ojämna, som går snett över ytan.",
+    "Märket är ett stålblått åttakantigt märke med ljusblå kant."
+  ],
+  "Cultist": [
+    "En klarröd runa av staplade kantiga streck, med en liten öppen ruta överst och en bred stång nederst.",
+    "Märket är ett mörkt rödbrunt åttakantigt märke."
+  ],
+  "Defensive": [
+    "Det som ser ut som en ljusblå rund sköld med en mörk ring i mitten.",
+    "Skarpa taggar står längs överkanten.",
+    "Märket är ett stålblått åttakantigt märke med ljusblå kant."
+  ],
+  "Destructive": [
+    "Det som ser ut som en klarrosa blixt med skarpa kanter, som sicksackar i form av ett Z.",
+    "Två små ihåliga fyrkanter ligger bredvid.",
+    "Märket är ett mörklila åttakantigt märke med magentafärgad kant."
+  ],
+  "Diabolical": [
+    "En klarröd fyrkantig ring med en liten fyrkant i mitten.",
+    "Två upprätta streck reser sig från toppen, förenade vid foten.",
+    "Märket är ett mörkt rödbrunt åttakantigt märke."
+  ],
+  "Draculian": [
+    "En klarröd runa: en ruta utan lock med ett sicksackmönster inuti.",
+    "Tre streck reser sig ovanför den och två korta streck hänger nedanför.",
+    "Märket är ett mörkt rödbrunt åttakantigt märke."
+  ],
+  "Ecofriendly": [
+    "En ljusgrön spiral ovanför en bred böjd båge.",
+    "Rader av korta upprätta gröna streck fyller utrymmet nedanför.",
+    "Märket är ett olivgrönt åttakantigt märke."
+  ],
+  "Eldritch": [
+    "Oregelbundna klarblå kladdar utspridda från övre vänstra till nedre högra hörnet.",
+    "Deras kanter är ojämna.",
+    "Märket är ett mörkt marinblått åttakantigt märke."
+  ],
+  "Electric": [
+    "Ett hackigt, grenande klarblått streck som går uppifrån och ner.",
+    "Små gnistor sprider sig runt det.",
+    "Märket är ett mörkt marinblått åttakantigt märke."
+  ],
+  "Elevated": [
+    "En ljusblå form som reser sig från en platt böjd bas till två höga, krökta spetsar.",
+    "Korta platta streck sticker ut på var sida.",
+    "Märket är ett mörkt skiffergrått åttakantigt märke."
+  ],
+  "Elven": [
+    "En ljusgrön spetsbåge på två höga ben.",
+    "Små lövade knutar sitter i dess övre hörn.",
+    "Märket är ett olivgrönt åttakantigt märke."
+  ],
+  "EmptyPerk": [
+    "Ett svagt blågrått frågetecken.",
+    "Det ligger på ett nästan svart åttakantigt märke med grå kant."
+  ],
+  "Entrepreneur": [
+    "Ett ljusblått åttakantigt mynt med tjock kant.",
+    "Ett diagonalt kors markerar dess framsida.",
+    "Märket är ett mörkt skiffergrått åttakantigt märke."
+  ],
+  "Exiler": [
+    "Klarrosa fyrkanter placerade i ett X, med en liten ihålig ring i mitten.",
+    "Märket är ett mörklila åttakantigt märke med magentafärgad kant."
+  ],
+  "Expander": [
+    "En rosa rundad form med ett mörkt nyckelhål i mitten, inuti en åttakantig ram.",
+    "Små pilar pekar åt vänster och höger, och små romber omger den.",
+    "Märket är ett mörkt plommonfärgat åttakantigt märke."
+  ],
+  "Expansionism": [
+    "En ljusblå flagga på en tunn stång, med flaggan pekande åt höger.",
+    "Stången står på en kort platt bas.",
+    "Märket är ett mörkt skiffergrått åttakantigt märke."
+  ],
+  "Explosive": [
+    "En klarröd rund kruka med en ihålig fyrkant i mitten och ett lock ovanpå.",
+    "Tre små ihåliga fyrkanter ligger i en båge över toppen.",
+    "Märket är ett mörkt rödbrunt åttakantigt märke."
+  ],
+  "Farsighted": [
+    "En cyanfärgad krökt form till vänster och en böjd båge med korta streck över till höger.",
+    "Båda står på två platta linjer.",
+    "Märket är ett mycket mörkt blågrönt åttakantigt märke."
+  ],
+  "Fixer": [
+    "En orange och gul form av sneda revben.",
+    "Den delar sig i två rundade spetsar upptill och två korta fötter nedtill.",
+    "Märket är ett mörkt guldfärgat åttakantigt märke."
+  ],
+  "Fortifier": [
+    "Ett ljusblått slottstorn med en kantad topp.",
+    "Två små mörka fönster sitter på framsidan, och en välvd dörröppning finns vid foten.",
+    "Märket är ett mörkt skiffergrått åttakantigt märke."
+  ],
+  "Gardener": [
+    "Många små ljusgröna groddar utspridda över hela ytan, tätare mot botten.",
+    "Märket är ett olivgrönt åttakantigt märke."
+  ],
+  "Goon": [
+    "Ett orange och gult flinande ansikte med arga sneda ögonbryn.",
+    "En bred mun full av tänder sträcker sig över den nedre halvan.",
+    "Märket är ett mörkt guldfärgat åttakantigt märke."
+  ],
+  "Healer": [
+    "Ett ljusgrönt träd med en fyrkantig, rundad krona.",
+    "Den korta stammen delar sig i spretande rötter nedtill.",
+    "Märket är ett olivgrönt åttakantigt märke."
+  ],
+  "Heir": [
+    "En orange och gul krona med en hög spets i mitten.",
+    "En liten fyrkant och ett ögonformat märke finns under den.",
+    "Märket är ett mörkt guldfärgat åttakantigt märke."
+  ],
+  "Holy": [
+    "En liten ljusblå gestalt med runt huvud och utsträckta armar.",
+    "En ring med korta strålar runt sig reser sig bakom huvudet.",
+    "Märket är ett mörkt skiffergrått åttakantigt märke."
+  ],
+  "Horologist": [
+    "En klarrosa bock i mitten.",
+    "Små rosa märken bildar en ring runt den.",
+    "Märket är ett mörklila åttakantigt märke med magentafärgad kant."
+  ],
+  "Hunter": [
+    "En rad med fem korta upprätta grå stänger ovanför tre långa platta linjer.",
+    "Märket är ett kolgrått åttakantigt märke med en svag symbol."
+  ],
+  "Hurler": [
+    "Tre grå rundade stenar i olika storlek.",
+    "En liten ligger överst, en stor oval till höger och en medelstor nere till vänster.",
+    "Märket är ett kolgrått åttakantigt märke."
+  ],
+  "Immigrant": [
+    "En ljusblå yxa med brett böjt huvud uppe till vänster.",
+    "Skaftet går nedåt mot nedre höger.",
+    "Märket är ett stålblått åttakantigt märke med ljusblå kant."
+  ],
+  "Impervious": [
+    "Tre upprätta grå plattor, högst till vänster och lägst till höger.",
+    "De står i ett L-format hörn.",
+    "Märket är ett kolgrått åttakantigt märke."
+  ],
+  "Incendiary": [
+    "En grå låga med några spetsiga toppar som reser sig från en rundad bas.",
+    "Märket är ett kolgrått åttakantigt märke med en svag symbol."
+  ],
+  "Ingenious": [
+    "Fyra ljusblå panelkonturer i ett rutnät om två gånger två.",
+    "Panelen uppe till vänster har en bock, och den uppe till höger har ett avhugget hörn.",
+    "Märket är ett mörkt skiffergrått åttakantigt märke."
+  ],
+  "Innovator": [
+    "En beige och kopparfärgad glödlampa med en mörk glödtråd inuti.",
+    "En kort räfflad sockel sitter under den, och böjda linjer ramar in dess sidor.",
+    "Märket är ett mörkbrunt åttakantigt märke med kopparfärgad kant."
+  ],
+  "Invoker": [
+    "En hackig klar magentafärgad form uppdelad i block, bredare nedtill än upptill.",
+    "Märket är ett mörklila åttakantigt märke med magentafärgad kant."
+  ],
+  "Jurassic": [
+    "En ojämn ljusblå form av trasiga vågräta band, bredare än den är hög.",
+    "Märket är ett stålblått åttakantigt märke med ljusblå kant."
+  ],
+  "Khan": [
+    "Det som ser ut som ett ljusblått hästhuvud som vetter åt vänster.",
+    "Öronen pekar upp överst, och halsen kröker sig nedåt mot nedre höger.",
+    "Märket är ett stålblått åttakantigt märke med ljusblå kant."
+  ],
+  "Leader": [
+    "En ljusblå banderoll som hänger från en hög stång.",
+    "En mindre rundad form sitter nere till höger om stången.",
+    "Märket är ett stålblått åttakantigt märke med ljusblå kant."
+  ],
+  "Leftist": [
+    "En rosa kon som vidgar sig från vänster till höger och slutar vid en hög upprätt stång.",
+    "Små rosa prickar omger den.",
+    "Märket är ett mörkt plommonfärgat åttakantigt märke."
+  ],
+  "Lucky": [
+    "En ljusblå ruta i konturer med en liten hasp på framsidan.",
+    "Ett bredare block ligger ovanpå, och en nedåtpekande triangel vilar ovanför det.",
+    "Märket är ett mörkt skiffergrått åttakantigt märke."
+  ],
+  "Lunatic": [
+    "En rosa romb i kontur med en rundad form i mitten, markerad av en mörk kurva.",
+    "Små romber finns nära dess hörn.",
+    "Märket är ett mörkt plommonfärgat åttakantigt märke."
+  ],
+  "Mad": [
+    "En beige och kopparfärgad varelse som sitter upprätt på en platt bas med huvudet bakåtlutat.",
+    "Korta streck strömmar från huvudet åt höger.",
+    "Märket är ett mörkbrunt åttakantigt märke med kopparfärgad kant."
+  ],
+  "Manipulative": [
+    "En klar magentafärgad välvd form med långa droppar som hänger från nedre kanten.",
+    "Två mörka hål finns nära vänstra sidan.",
+    "Märket är ett mörklila åttakantigt märke med magentafärgad kant."
+  ],
+  "Martyr": [
+    "En klarröd gestalt formad som ett T, med ett fyrkantigt huvud ovanför och en platt bas nedanför.",
+    "Små röda prickar finns bredvid armarna.",
+    "Märket är ett mörkt rödbrunt åttakantigt märke."
+  ],
+  "Mauler": [
+    "En cyanfärgad romb av vågräta ränder, med ett klargrönt band över mitten.",
+    "Märket är ett mycket mörkt blågrönt åttakantigt märke."
+  ],
+  "Moderate": [
+    "Det som ser ut som en rosa balansvåg, lutande.",
+    "Stolpen står på en låg kulle, och tvärbalken slutar snett uppåt åt höger.",
+    "En platt vågskål hänger under varje ända, den vänstra lägre.",
+    "Märket är ett mörkt plommonfärgat åttakantigt märke."
+  ],
+  "MultiplayerAuthoritarian": [
+    "En blekt grågrön romb uppe till vänster.",
+    "Nedanför och till höger korsar två linjer varandra i rät vinkel.",
+    "Märket är ett mörkt grågrönt märke med fyra rundade flikar."
+  ],
+  "MultiplayerExpander": [
+    "En blekt grågrön rundad form med ett mörkt nyckelhål i mitten, inuti en åttakantig ram.",
+    "Märket är ett mörkt grågrönt märke med fyra rundade flikar."
+  ],
+  "MultiplayerHardy": [
+    "En blekt grågrön ruta med ett mörkt band över mitten och ett upphöjt block överst.",
+    "Märket är ett mörkt grågrönt märke med fyra rundade flikar."
+  ],
+  "MultiplayerLeftist": [
+    "En blekt grågrön kon som vidgar sig från vänster till höger och slutar vid en hög upprätt stång.",
+    "Märket är ett mörkt grågrönt märke med fyra rundade flikar."
+  ],
+  "MultiplayerModerate": [
+    "Det som ser ut som en blekt grågrön balansvåg, lutande.",
+    "Stolpen står på en låg kulle, och tvärbalken slutar snett uppåt åt höger.",
+    "En vågskål hänger under varje ända.",
+    "Märket är ett mörkt grågrönt märke med fyra rundade flikar."
+  ],
+  "MultiplayerVerticalist": [
+    "En blekt grågrön romb delad tvärs över mitten av ett mellanrum.",
+    "Den övre halvan pekar uppåt och den nedre halvan nedåt.",
+    "Märket är ett mörkt grågrönt märke med fyra rundade flikar."
+  ],
+  "Mystic": [
+    "En klarblå hacka som lutar från nedre vänster till övre höger.",
+    "Vågiga snirklar ringlar sig runt huvudet.",
+    "Märket är ett mörkt marinblått åttakantigt märke."
+  ],
+  "Nationalist": [
+    "En rosa rektangel med en mörk rombkontur i mitten och en ljus prick inuti.",
+    "Små rosa kors omger den.",
+    "Märket är ett mörkt plommonfärgat åttakantigt märke."
+  ],
+  "Nurturer": [
+    "En ljusblå rundad form med en prickad ring i mitten.",
+    "Droppar hänger från nedre vänstra kanten.",
+    "Märket är ett mörkt skiffergrått åttakantigt märke."
+  ],
+  "Oligarch": [
+    "En stor orange gestalt med högt lyfta armar.",
+    "Sex små streckgubbar står i två rader nedanför den.",
+    "Märket är ett mörkt guldfärgat åttakantigt märke."
+  ],
+  "Opportunist": [
+    "Ett beige och kopparfärgat ansikte inramat av långt rakt hår.",
+    "Det har mörka hopknipna ögon och en rak mun.",
+    "Märket är ett mörkbrunt åttakantigt märke med kopparfärgad kant."
+  ],
+  "Pagan": [
+    "En klarröd lyft hand med fyra spretande fingrar.",
+    "En mörk springa går tvärs över handflatan, och en liten prick finns till höger om den.",
+    "Märket är ett mörkt rödbrunt åttakantigt märke."
+  ],
+  "Patron": [
+    "Två orange händer som håller om ett runt mynt märkt med ett S.",
+    "Märket är ett mörkt guldfärgat åttakantigt märke."
+  ],
+  "Peddler": [
+    "En rund orange och gul glob med mörka märken över sig.",
+    "Den står på ett kort stativ med platt fot.",
+    "Märket är ett mörkt guldfärgat åttakantigt märke."
+  ],
+  "Persistent": [
+    "En ljusblå fyrkantig slinga ritad som en enda linje.",
+    "Den slutar i en pilspets som pekar åt höger vid nedre högra hörnet.",
+    "Märket är ett mörkt skiffergrått åttakantigt märke."
+  ],
+  "Physicist": [
+    "Ett par klara magentafärgade skyddsglasögon med två fyrkantiga glas.",
+    "Ett band välver sig över toppen.",
+    "Märket är ett mörklila åttakantigt märke med magentafärgad kant."
+  ],
+  "Planner": [
+    "Ett orange mynt i kontur märkt med ett S.",
+    "Det vilar ovanpå två platta ovaler.",
+    "Märket är ett mörkt guldfärgat åttakantigt märke."
+  ],
+  "Politician": [
+    "En liten ljusblå gestalt med runt huvud som står bakom en talarstol.",
+    "Talarstolen vilar på en bred platt bas.",
+    "Märket är ett mörkt skiffergrått åttakantigt märke."
+  ],
+  "Pollinator": [
+    "Tre små ljusgröna gestalter med runda huvuden och korta ben.",
+    "Den nere till vänster är störst.",
+    "Märket är ett olivgrönt åttakantigt märke."
+  ],
+  "Prodigious": [
+    "En ljusblå grund skål på en platt bas.",
+    "Tunna upprätta streck reser sig från den.",
+    "Märket är ett mörkt skiffergrått åttakantigt märke."
+  ],
+  "Progressive": [
+    "Tre beige och kopparfärgade trianglar staplade ovanpå varandra, alla pekande uppåt.",
+    "Märket är ett mörkbrunt åttakantigt märke med kopparfärgad kant."
+  ],
+  "Protector": [
+    "En cyanfärgad sköld med två spetsar längs överkanten.",
+    "Ränder går tvärs över den nedre delen.",
+    "Märket är ett mycket mörkt blågrönt åttakantigt märke."
+  ],
+  "Quick": [
+    "Två ljusblå rundade former som lutar uppåt åt höger.",
+    "Var och en drar korta streck efter sig åt vänster.",
+    "Märket är ett mörkt skiffergrått åttakantigt märke."
+  ],
+  "Ranger": [
+    "En liten beige och kopparfärgad gestalt i spetsig huva, som står med brett isär ben.",
+    "Armarna sträcker sig ut och håller en lång stång över kroppen.",
+    "Märket är ett mörkbrunt åttakantigt märke med kopparfärgad kant."
+  ],
+  "Rebellious": [
+    "Två ljusblå böjda blad korsade i ett X, med handtagen nedtill.",
+    "Märket är ett stålblått åttakantigt märke med ljusblå kant."
+  ],
+  "Recruiter": [
+    "En cyanfärgad krökt form och ett kort blad möts i ett V.",
+    "Nedanför dem finns en liten bas av stänger.",
+    "Märket är ett mycket mörkt blågrönt åttakantigt märke."
+  ],
+  "Reptilian": [
+    "Ett ljusblått huvud som vetter åt vänster med spetsig topp och mörka ögonmärken.",
+    "Små fläckar går nedför dess högra sida.",
+    "Märket är ett stålblått åttakantigt märke med ljusblå kant."
+  ],
+  "Resilient": [
+    "En ljusblå bägare med hackig kant.",
+    "Den står på ett kort skaft och en bred fot.",
+    "Märket är ett mörkt skiffergrått åttakantigt märke."
+  ],
+  "Ruthless": [
+    "Hackiga klarblå fragment som sprider sig uppifrån och ner, avbrutna av mörka mellanrum.",
+    "Märket är ett mörkt marinblått åttakantigt märke."
+  ],
+  "Scavenger": [
+    "Två ljusblå tegelblock, det vänstra högre.",
+    "Ojämna upprätta taggar reser sig längs deras översidor.",
+    "Märket är ett mörkt skiffergrått åttakantigt märke."
+  ],
+  "Scholar": [
+    "En klarblå form, bred och ojämn upptill, som smalnar av till en lång spets nedtill.",
+    "Märket är ett mörkt marinblått åttakantigt märke."
+  ],
+  "Scientific": [
+    "Det som ser ut som en beige och kopparfärgad mus som vetter åt höger, med två rundade öron.",
+    "Kroppen sträcker sig ut åt vänster och slutar i en tunn svans.",
+    "Märket är ett mörkbrunt åttakantigt märke med kopparfärgad kant."
+  ],
+  "Scrollmaster": [
+    "En klarblå utrullad skriftrulle med böjda kanter.",
+    "Mörka rader av skrift täcker framsidan.",
+    "Märket är ett mörkt marinblått åttakantigt märke."
+  ],
+  "Seasoned": [
+    "Två rosa trianglar staplade ovanpå varandra, var och en pekande uppåt och vilande på en platt stång.",
+    "Små romber omger dem.",
+    "Märket är ett mörkt plommonfärgat åttakantigt märke."
+  ],
+  "Seer": [
+    "En klarblå fläck som lutar från övre vänstra till nedre högra hörnet.",
+    "Tunna streck släpar från dess nedre kant.",
+    "Märket är ett mörkt marinblått åttakantigt märke."
+  ],
+  "Sentinel": [
+    "En cyanfärgad oval omgiven av tunna linjer.",
+    "En åt höger pekande pil ligger inuti den.",
+    "Märket är ett mycket mörkt blågrönt åttakantigt märke."
+  ],
+  "Smuggler": [
+    "En orange och gul gestalt i bredbrättad hatt och lång rock.",
+    "Den står bakom en liten sköld märkt med två T-former.",
+    "Märket är ett mörkt guldfärgat åttakantigt märke."
+  ],
+  "Sorcerous": [
+    "Klarblå böjda streck som virvlar i en ring.",
+    "En taggig form sitter överst i mitten.",
+    "Märket är ett mörkt marinblått åttakantigt märke."
+  ],
+  "Spreader": [
+    "Oregelbundna ljusgröna upprätta streck och fläckar.",
+    "En rad små prickar går längs botten.",
+    "Märket är ett olivgrönt åttakantigt märke."
+  ],
+  "Stubborn": [
+    "Tre cyanfärgade prickar i en triangel till vänster.",
+    "En kantig siffra 3 står till höger om dem.",
+    "Märket är ett mycket mörkt blågrönt åttakantigt märke."
+  ],
+  "Sturdy": [
+    "En mur av grå tegelstenar i förskjutna rader.",
+    "Märket är ett kolgrått åttakantigt märke med en svag symbol."
+  ],
+  "Summoner": [
+    "En klarröd fyrkantig ram med två små ihåliga fyrkanter inuti.",
+    "Droppar rinner nedåt från nedre kanten.",
+    "Märket är ett mörkt rödbrunt åttakantigt märke."
+  ],
+  "Swift": [
+    "En ljusblå rund form i mitten med en mörk krok inuti.",
+    "Brutna böjda bågar cirklar runt den.",
+    "Märket är ett mörkt skiffergrått åttakantigt märke."
+  ],
+  "Tactician": [
+    "Grå ringar runt en liten spiral i mitten.",
+    "De yttre ringarna är brutna i bågar.",
+    "Märket är ett kolgrått åttakantigt märke med en svag symbol."
+  ],
+  "Tamer": [
+    "Ljusgröna fläckar som sprider sig runt en liten ring i mitten.",
+    "Deras kanter är ojämna.",
+    "Märket är ett olivgrönt åttakantigt märke."
+  ],
+  "Tenacious": [
+    "Ljusgröna kantiga former i två rader.",
+    "Ett litet bägarformat märke sitter uppe till vänster.",
+    "Märket är ett olivgrönt åttakantigt märke."
+  ],
+  "Thorough": [
+    "Det som ser ut som en ljusblå hammare, lutad.",
+    "Huvudet går över toppen från övre vänster åt höger, och skaftet lutar nedåt mot nedre vänster.",
+    "Märket är ett mörkt skiffergrått åttakantigt märke."
+  ],
+  "Toxic": [
+    "En ljusgrön groda sedd framifrån, med rund kropp täckt av mörka fläckar.",
+    "Två stora ringformade ögon buktar ut från överdelen av huvudet.",
+    "Märket är ett olivgrönt åttakantigt märke."
+  ],
+  "Trashy": [
+    "En knölig beige och kopparfärgad hög med några mörka fläckar.",
+    "Små prickar ligger utspridda runt den.",
+    "Märket är ett mörkbrunt åttakantigt märke med kopparfärgad kant."
+  ],
+  "Tycoon": [
+    "Det som ser ut som ansiktet på en rik man: en sned gul hatt på en bred brätte, ett fyrkantigt monokel under den och en krullad orange mustasch.",
+    "En tunn käpp står till höger om det.",
+    "Märket är mörkt guldfärgat och åttakantigt."
+  ],
+  "Vain": [
+    "En blekt grågrön oval ram som innesluter ett ansikte med mörka ögon och öppen mun.",
+    "Små prickade romber omger den.",
+    "Märket är ett mörkt grågrönt märke med fyra rundade flikar."
+  ],
+  "Valiant": [
+    "Det som ser ut som en cyanfärgad känga som står upprätt, med tån pekande åt vänster.",
+    "Korta vågräta linjer drar ut åt höger om den och under den.",
+    "Märket är ett mycket mörkt blågrönt åttakantigt märke."
+  ],
+  "Verticalist": [
+    "En rosa romb delad tvärs över mitten av ett mellanrum.",
+    "Den övre halvan pekar uppåt och den nedre halvan nedåt, och små prickar omger den.",
+    "Märket är ett mörkt plommonfärgat åttakantigt märke."
+  ],
+  "Vigilant": [
+    "En stor blekt grågrön rundad sköld med kontur av mörkare prickar.",
+    "Små prickade romber ligger runt den.",
+    "Märket är ett mörkt grågrönt märke med fyra rundade flikar."
+  ],
+  "Warden": [
+    "Ett grått torn med kantad topp, som står på en bred platt bas.",
+    "Märket är ett kolgrått åttakantigt märke med en svag symbol."
+  ],
+  "Wise": [
+    "En rundad klar magentafärgad form med välvd topp.",
+    "Små fyrkantiga hål är skurna i den, två nära toppen och två nedanför.",
+    "Märket är ett mörklila åttakantigt märke med magentafärgad kant."
+  ],
+  "Wrathful": [
+    "En ljusblå fågel med båda vingarna högt lyfta.",
+    "Den står på en kort platt bas.",
+    "Märket är ett mörkt skiffergrått åttakantigt märke."
+  ]
+}

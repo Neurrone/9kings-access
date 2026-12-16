@@ -1,0 +1,100 @@
+{
+  "Map_KingOfNothing": [
+    "En bred grön äng sedd uppifrån, omgiven av tallar.",
+    "Gräset är mjukt grönt med svaga mörkare fläckar, och mitten är öppen.",
+    "Längs toppen går en tjock mur av grå stenar.",
+    "Den stiger från vänstra kanten till toppen, sjunker till en spets uppe till höger och stiger sedan mot högra kanten.",
+    "Mörkgröna tallar står tätt längs vänstra sidan och tvärs över botten.",
+    "Fler tallar står i en lös grupp till höger och längs murens fot, med några låga, runda buskar bland träden.",
+    "Nere till vänster ligger en blå sjö med rödbrun strand, och en grå stenblock står längst ut vid vänstra kanten.",
+    "Ljuset är mjukt och grönt, med små gula prickar som svävar i luften."
+  ],
+  "Map_KingOfSpells": [
+    "Ett mörkt lilablått fält om natten med en bred fläck av blek stenläggning i mitten.",
+    "Stenläggningen är lilagrå sten, spräckt och trasig i kanterna, med små grästussar mellan plattorna.",
+    "Runt den är marken täckt av mörkt blålila gräs.",
+    "Klungor av höga, klarblå kristaller står runt fältets kanter: flera till vänster, en rad längs toppen, tre stora till höger och några längs botten.",
+    "Små snirkliga växter växer i gräset, de flesta blågröna och några mörkröda.",
+    "I övre vänstra och övre högra hörnet går mörka stenmurar med tunna blå sprickor längs kanterna, med platt grågrå mark bortom dem.",
+    "Ljuset är svagt och svalt, i djupblått och lila."
+  ],
+  "Map_KingOfGreed": [
+    "En bred, öppen sträcka av gyllene sand med rader av vågiga orange linjer.",
+    "Två långa, låga murar av ljusbrun sten går längs övre vänstra och övre högra kanten.",
+    "Var och en har en rad bågformade öppningar och en platt gång ovanpå med olivgrön list.",
+    "Hörnet av en tredje mur skjuter in från vänstra kanten, längre ner.",
+    "Några bruna stenar ligger halvt nedsjunkna i sanden.",
+    "Till vänster är en stor, tung figur i sandens färg nedsjunken till bröstet, med ett runt ansikte och en öppen hand lyft ur sanden på var sida.",
+    "Nära botten sticker en enda hand upp ur sanden, och nere till höger ligger en andra halvt nergrävd figur på sidan i sned ställning.",
+    "Ljuset är varmt och gyllene, starkast i mitten."
+  ],
+  "Map_KingOfBlood": [
+    "En kal slätt av rödbrun jord med en stor fläck av trasiga stenplattor i mitten.",
+    "Plattorna är mörkt rödbruna, spruckna och ojämna i kanterna, med små torra orange gräståtar mellan dem.",
+    "Några sprickor nere till vänster glöder orangerött.",
+    "Runt den står förvridna, lövlösa träd med mörka stammar med klarröda streck.",
+    "Det är fyra längs vänstra sidan, en rad tvärs över toppen, två uppe till höger och en grupp längs botten.",
+    "Mörkröda fläckar med orange prickar ligger på marken nära toppen och vid högra kanten, och en liten rund grop finns till vänster.",
+    "I övre vänstra och övre högra hörnet går mörkröda stenmurar med små dödskallar bland stenarna.",
+    "Ljuset är svagt och rött, och platsen är torr och död."
+  ],
+  "Map_KingOfNature": [
+    "En dimmig glänta i en gammal skog, med en bred yta av blek blågrön mossa i mitten.",
+    "Mörkare grönt gräs växer i gläntans kanter.",
+    "Stora träd står runt den, med tjocka blågrå stammar med ringar av band och rötter som breder ut sig över marken.",
+    "Små bleka runda ansikten med mörka ögon sitter inbäddade i barken på många stammar.",
+    "Varje träd har en platt, utbredd krona av klargröna löv.",
+    "Träden trängs längs toppen och ner längs vänstra sidan, med ett högt, smalt träd som står något framför dem.",
+    "Flera till står uppe till höger, och en rad av dem går längs botten.",
+    "Ljuset är svagt och blågrönt, och platsen är tyst."
+  ],
+  "Map_KingOfNomads": [
+    "En bred, blek slätt av frostig mark med utspridda stora mörka stenblock.",
+    "Marken är blekt grå-blå, med svaga driv och streck.",
+    "Stenblocken är mörkt grågröna med virvlande mönster ristade i dem och ett lager frost ovanpå.",
+    "Stora block står uppe till vänster, vid toppen, uppe till höger och vid högra kanten.",
+    "Mindre, rundade block ligger till vänster om mitten, nere till vänster och längs botten, med ett stort platt block i nedre mitten.",
+    "En tunn, spetsig sten står till höger om mitten, mot toppen.",
+    "Vid vänstra kanten når mörkt blågrönt vatten in på två ställen, med bleka band längs stranden.",
+    "Ljuset är kallt och blekt, starkast i mitten, och små ljusa prickar svävar i luften."
+  ],
+  "Map_KingOfStone": [
+    "En bred, blekgrå slätt av dammig mark, öppen i mitten.",
+    "Mörkgrå stenblock ligger utspridda över den, rundade och platta ovanpå, de flesta mot kanterna.",
+    "Fläckar av torrt, spetsigt grågrönbrunt gräs ligger här och där, några av dem runt ett stenblock.",
+    "Nära toppen, något till höger om mitten, ligger en låg, rund kupol av mörk sten med trappstegsformade ringar.",
+    "Vid högra kanten är tre runda stenar med platt ovansida sammanfogade i en klunga.",
+    "Bortom slätten, i övre vänstra och övre högra hörnet och nere till vänster, ligger högar av stora, mörka, rundade stenar, suddiga och dunkla.",
+    "Ljuset är matt och grått, och platsen är kal och tyst."
+  ],
+  "Map_KingOfProgress": [
+    "En dammig orange slätt med en stor rombformad fläck av blekrosa mark i mitten.",
+    "Fläcken är randig med tunna rosa och krämfärgade linjer.",
+    "Runt den ligger små bruna stenar och bleka småstenar.",
+    "Högar av bruna säckar och lådor står i båda övre hörnen, nere till vänster och längs botten.",
+    "Staplar av vad som ser ut som stora bruna metallmuttrar står uppe till vänster och till höger.",
+    "Uppe till höger ligger vad som ser ut som en rund hög av stenar: en stor blekgrå sten omgiven av mindre orangebruna stenar.",
+    "Böjda maskinarmar med klor sträcker sig in uppe till vänster, bredvid den högen och vid vänstra kanten.",
+    "Nere till vänster står en hel mörk grävmaskin på en randig plattform.",
+    "Ljuset är varmt och disigt orange."
+  ],
+  "Map_KingOfTime": [
+    "Ett upphöjt golv av blekt lila plattor i ett fint rutnät, öppet i mitten.",
+    "Dess närmaste kant går tvärs över nedre vänstra delen, där en vägg av mörka rutnätsrutor stupar ner i svart.",
+    "Dess bortre kant går längs övre högra delen, och bortom den ligger en mörklila himmel med svaga moln.",
+    "Stora lila block står runt hela den öppna mitten, vart och ett med vit kontur och prickat med små gnistor.",
+    "Flera står längs toppen, ett till höger, några till vänster och två nära främre kanten.",
+    "Vid vänstra kanten och längs framkanten lutar höga, smala, mörklila skåp med spetsiga toppar i sneda vinklar.",
+    "Var och en har en glödande vit panel på framsidan, med ett rosa sken runt den.",
+    "Ljuset är svagt och lila, starkast i mitten."
+  ],
+  "Map_MultiplayerEnd": [
+    "Ett platt golv av slät blekgrå sten, upphöjt över ett svart tomrum.",
+    "Längs övre vänstra delen stiger ett långt steg till en högre nivå, vars sida är klädd med grå tegelstenar.",
+    "Längs övre högra delen går en låg upphöjd kant längs hela bortre sidan, med svart bortom den.",
+    "Den närmaste kanten går tvärs över nedre vänstra delen, där golvet slutar i ett mörkt band över det svarta.",
+    "Nära kanterna ligger tunna fyrkantiga plattor upphöjda på golvet, några med små sprickor, och fyrkantiga gropar sjunker ner i det, ofta bredvid varandra.",
+    "Den öppna mitten är kal och slät.",
+    "Ljuset är blekt och kallt, starkast i mitten och bleknar till mörkgrått vid kanterna."
+  ]
+}
