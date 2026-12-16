@@ -1,0 +1,572 @@
+{
+  "Admiral": [
+    "Topi lebar berwarna cokelat muda kekuningan dengan pinggiran panjang yang rata dan puncak yang runcing.",
+    "Satu garis tipis melengkung di atasnya.",
+    "Topi itu terletak di atas lencana cokelat tua bersisi delapan dengan tepi tembaga."
+  ],
+  "Aggressive": [
+    "Dua senjata biru pucat bersilang membentuk X.",
+    "Senjata yang mengarah ke kanan atas berkepala lebar.",
+    "Keduanya terletak di atas lencana biru baja bersisi delapan dengan tepi biru pucat."
+  ],
+  "Agile": [
+    "Dua tanda panah bersudut berwarna magenta terang yang menunjuk ke kanan, satu di belakang yang lain.",
+    "Tiga kotak kecil berongga ada di sekelilingnya.",
+    "Lencananya bersisi delapan, berwarna ungu tua, dengan tepi magenta."
+  ],
+  "Agricultural": [
+    "Panah sian yang menunjuk lurus ke atas, naik dari tiga baris balok datar di atas garis dasar yang panjang.",
+    "Lencananya bersisi delapan dan berwarna hijau toska sangat tua."
+  ],
+  "Ambitious": [
+    "Gundukan hijau keabu-abuan pucat yang lebar di dasarnya, dengan balok kecil yang menonjol di puncaknya.",
+    "Berlian-berlian kecil dari titik-titik tersebar di sekelilingnya.",
+    "Lencananya berwarna hijau keabu-abuan tua dengan empat lekuk membulat."
+  ],
+  "Arcane": [
+    "Sosok biru terang berjubah panjang dengan kepala bulat dan kedua lengan terbentang lebar.",
+    "Sinar-sinar tipis memancar dari tubuhnya ke segala arah.",
+    "Lencananya bersisi delapan dan berwarna biru tua."
+  ],
+  "Armored": [
+    "Helm tembaga yang membulat dengan kisi batang tegak di bagian depannya.",
+    "Sorotan cokelat muda kekuningan memanjang di sisi kirinya.",
+    "Helm itu terletak di atas lencana cokelat tua bersisi delapan dengan tepi tembaga."
+  ],
+  "Authoritarian": [
+    "Berlian merah muda yang dikelilingi titik-titik kecil di kiri atas.",
+    "Di bawah dan ke kanannya, dua garis tipis merah muda bersilang membentuk sudut siku-siku.",
+    "Lencananya bersisi delapan dan berwarna ungu plum tua."
+  ],
+  "Ballisteer": [
+    "Tiang tegak abu-abu kusam dengan ujung atas membulat dan kaki yang melebar.",
+    "Tiang itu berdiri di atas dua batang datar.",
+    "Lencananya bersisi delapan, berwarna abu-abu arang, dan lambangnya samar."
+  ],
+  "Banisher": [
+    "Huruf X merah muda yang besar.",
+    "Berlian-berlian kecil berwarna merah muda tersebar di sekelilingnya.",
+    "Lencananya bersisi delapan dan berwarna ungu plum tua."
+  ],
+  "Benevolent": [
+    "Dua burung sian saling berhadapan dengan sayap terangkat, masing-masing berdiri di atas dahan pendek.",
+    "Hati kecil dan batang datar ada di atas keduanya.",
+    "Lencananya bersisi delapan dan berwarna hijau toska sangat tua."
+  ],
+  "Blighted": [
+    "Lima kotak berongga berwarna merah terang dengan ukuran berbeda-beda, tersebar dari kiri atas ke kanan bawah.",
+    "Lencananya bersisi delapan dan berwarna cokelat kemerahan tua."
+  ],
+  "Brewer": [
+    "Periuk lebar berwarna abu-abu kusam dengan dayung panjang yang tergeletak miring di atasnya.",
+    "Dua tanda silang kecil melayang di atasnya.",
+    "Lencananya bersisi delapan, berwarna abu-abu arang, dan lambangnya samar."
+  ],
+  "Brutal": [
+    "Yang tampak seperti kepalan tangan magenta terang, dengan jari-jari yang menekuk di kiri bawah.",
+    "Dua duri runcing naik darinya ke arah kiri atas dan kanan atas.",
+    "Lencananya bersisi delapan, berwarna ungu tua, dengan tepi magenta."
+  ],
+  "Butcher": [
+    "Rune bersudut berwarna merah terang.",
+    "Tiga batang mengarah ke kanan dari goresan tegak yang tinggi, dan dua batang teratas melengkung ke bawah di ujungnya.",
+    "Lencananya bersisi delapan dan berwarna cokelat kemerahan tua."
+  ],
+  "Castellan": [
+    "Kastel biru pucat dengan menara runcing di tengah dan dinding lebar di kedua sisinya.",
+    "Pintu melengkung terbuka di dasarnya.",
+    "Lencananya bersisi delapan dan berwarna abu-abu batu tulis tua."
+  ],
+  "Cold": [
+    "Goresan biru pucat yang berputar-putar, terputus-putus dan bergerigi, melintang miring di permukaannya.",
+    "Lencananya bersisi delapan, berwarna biru baja, dengan tepi biru pucat."
+  ],
+  "Cultist": [
+    "Rune merah terang dari goresan bersudut yang bertumpuk, dengan kotak kecil terbuka di atas dan batang lebar di bawah.",
+    "Lencananya bersisi delapan dan berwarna cokelat kemerahan tua."
+  ],
+  "Defensive": [
+    "Yang tampak seperti perisai bulat biru pucat dengan cincin gelap di tengahnya.",
+    "Duri-duri bergerigi berdiri di sepanjang tepi atasnya.",
+    "Lencananya bersisi delapan, berwarna biru baja, dengan tepi biru pucat."
+  ],
+  "Destructive": [
+    "Yang tampak seperti petir merah muda terang bertepi bergerigi, berkelok-kelok membentuk huruf Z.",
+    "Dua kotak kecil berongga ada di sampingnya.",
+    "Lencananya bersisi delapan, berwarna ungu tua, dengan tepi magenta."
+  ],
+  "Diabolical": [
+    "Cincin persegi merah terang dengan kotak kecil di tengahnya.",
+    "Dua goresan tegak naik dari sisi atasnya, menyatu di pangkalnya.",
+    "Lencananya bersisi delapan dan berwarna cokelat kemerahan tua."
+  ],
+  "Draculian": [
+    "Rune merah terang berupa kotak yang terbuka di atas dengan garis zigzag di dalamnya.",
+    "Tiga goresan naik di atasnya dan dua garis pendek menggantung di bawahnya.",
+    "Lencananya bersisi delapan dan berwarna cokelat kemerahan tua."
+  ],
+  "Ecofriendly": [
+    "Spiral hijau muda di atas busur lebar yang melengkung.",
+    "Baris-baris goresan hijau pendek yang tegak memenuhi ruang di bawahnya.",
+    "Lencananya bersisi delapan dan berwarna hijau zaitun."
+  ],
+  "Eldritch": [
+    "Gumpalan biru terang yang tidak beraturan, tersebar dari kiri atas ke kanan bawah.",
+    "Tepinya bergerigi.",
+    "Lencananya bersisi delapan dan berwarna biru tua."
+  ],
+  "Electric": [
+    "Kilatan biru terang yang bergerigi dan bercabang, memanjang dari atas ke bawah.",
+    "Percikan kecil tersebar di sekelilingnya.",
+    "Lencananya bersisi delapan dan berwarna biru tua."
+  ],
+  "Elevated": [
+    "Bentuk biru pucat yang naik dari dasar datar yang melengkung menjadi dua ujung tinggi yang menggulung.",
+    "Garis-garis datar pendek mencuat di kedua sisinya.",
+    "Lencananya bersisi delapan dan berwarna abu-abu batu tulis tua."
+  ],
+  "Elven": [
+    "Lengkung runcing hijau muda di atas dua kaki yang tinggi.",
+    "Simpul-simpul kecil berdaun ada di sudut atasnya.",
+    "Lencananya bersisi delapan dan berwarna hijau zaitun."
+  ],
+  "EmptyPerk": [
+    "Tanda tanya biru keabu-abuan yang redup.",
+    "Tanda itu terletak di atas lencana bersisi delapan yang hampir hitam, dengan tepi abu-abu."
+  ],
+  "Entrepreneur": [
+    "Koin bersisi delapan berwarna biru pucat dengan tepi tebal.",
+    "Tanda silang diagonal menandai permukaannya.",
+    "Lencananya bersisi delapan dan berwarna abu-abu batu tulis tua."
+  ],
+  "Exiler": [
+    "Kotak-kotak merah muda terang tersusun membentuk X, dengan cincin kecil berongga di tengahnya.",
+    "Lencananya bersisi delapan, berwarna ungu tua, dengan tepi magenta."
+  ],
+  "Expander": [
+    "Bentuk membulat berwarna merah muda dengan lubang kunci gelap di tengahnya, di dalam bingkai bersisi delapan.",
+    "Panah-panah kecil menunjuk ke kiri dan kanan, dan berlian-berlian mungil mengelilinginya.",
+    "Lencananya bersisi delapan dan berwarna ungu plum tua."
+  ],
+  "Expansionism": [
+    "Bendera biru pucat pada tiang tipis, dengan bendera menghadap ke kanan.",
+    "Tiang itu berdiri di atas alas datar yang pendek.",
+    "Lencananya bersisi delapan dan berwarna abu-abu batu tulis tua."
+  ],
+  "Explosive": [
+    "Periuk bulat merah terang dengan kotak berongga di tengahnya dan tutup di atasnya.",
+    "Tiga kotak kecil berongga membentuk busur di atas bagian puncaknya.",
+    "Lencananya bersisi delapan dan berwarna cokelat kemerahan tua."
+  ],
+  "Farsighted": [
+    "Bentuk berkait berwarna sian di sebelah kiri dan busur melengkung yang disilang garis-garis pendek di sebelah kanan.",
+    "Keduanya berdiri di atas dua garis datar.",
+    "Lencananya bersisi delapan dan berwarna hijau toska sangat tua."
+  ],
+  "Fixer": [
+    "Bentuk oranye dan kuning yang tersusun dari rusuk-rusuk miring.",
+    "Bentuk itu bercabang menjadi dua ujung membulat di atas dan dua kaki pendek di bawah.",
+    "Lencananya bersisi delapan dan berwarna emas tua."
+  ],
+  "Fortifier": [
+    "Menara kastel biru pucat dengan puncak bergerigi.",
+    "Dua jendela kecil yang gelap ada di mukanya, dan pintu melengkung terbuka di dasarnya.",
+    "Lencananya bersisi delapan dan berwarna abu-abu batu tulis tua."
+  ],
+  "Gardener": [
+    "Banyak tunas kecil berwarna hijau muda tersebar di seluruh permukaan, makin rapat ke arah bawah.",
+    "Lencananya bersisi delapan dan berwarna hijau zaitun."
+  ],
+  "Goon": [
+    "Wajah oranye dan kuning yang menyeringai dengan alis miring yang marah.",
+    "Mulut lebar penuh gigi membentang di separuh bagian bawahnya.",
+    "Lencananya bersisi delapan dan berwarna emas tua."
+  ],
+  "Healer": [
+    "Pohon hijau muda dengan tajuk persegi yang membulat.",
+    "Batangnya yang pendek bercabang menjadi akar-akar yang menyebar di bagian bawah.",
+    "Lencananya bersisi delapan dan berwarna hijau zaitun."
+  ],
+  "Heir": [
+    "Mahkota oranye dan kuning dengan ujung tinggi yang runcing di tengahnya.",
+    "Kotak kecil dan tanda berbentuk mata ada di bawahnya.",
+    "Lencananya bersisi delapan dan berwarna emas tua."
+  ],
+  "Holy": [
+    "Sosok kecil berwarna biru pucat dengan kepala bulat dan kedua lengan terbentang.",
+    "Cincin dengan sinar-sinar pendek di sekelilingnya naik di belakang kepala.",
+    "Lencananya bersisi delapan dan berwarna abu-abu batu tulis tua."
+  ],
+  "Horologist": [
+    "Tanda centang merah muda terang di tengah.",
+    "Tanda-tanda kecil berwarna merah muda membentuk cincin di sekelilingnya.",
+    "Lencananya bersisi delapan, berwarna ungu tua, dengan tepi magenta."
+  ],
+  "Hunter": [
+    "Satu baris lima batang tegak pendek berwarna abu-abu di atas tiga garis datar yang panjang.",
+    "Lencananya bersisi delapan, berwarna abu-abu arang, dan lambangnya samar."
+  ],
+  "Hurler": [
+    "Tiga batu bulat berwarna abu-abu dengan ukuran berbeda-beda.",
+    "Yang kecil di atas, yang besar berbentuk oval di kanan, dan yang sedang di kiri bawah.",
+    "Lencananya bersisi delapan dan berwarna abu-abu arang."
+  ],
+  "Immigrant": [
+    "Kapak biru pucat dengan kepala lebar yang melengkung di kiri atas.",
+    "Gagangnya turun ke arah kanan bawah.",
+    "Lencananya bersisi delapan, berwarna biru baja, dengan tepi biru pucat."
+  ],
+  "Impervious": [
+    "Tiga lempeng tegak berwarna abu-abu, yang tertinggi di kiri dan yang terpendek di kanan.",
+    "Lempeng-lempeng itu berdiri di sudut berbentuk L.",
+    "Lencananya bersisi delapan dan berwarna abu-abu arang."
+  ],
+  "Incendiary": [
+    "Nyala api abu-abu dengan beberapa ujung runcing yang naik dari dasar yang membulat.",
+    "Lencananya bersisi delapan, berwarna abu-abu arang, dan lambangnya samar."
+  ],
+  "Ingenious": [
+    "Empat panel bergaris tepi berwarna biru pucat dalam kisi dua kali dua.",
+    "Panel kiri atas berisi tanda centang, dan panel kanan atas memiliki sudut yang terpotong.",
+    "Lencananya bersisi delapan dan berwarna abu-abu batu tulis tua."
+  ],
+  "Innovator": [
+    "Bola lampu berwarna cokelat muda kekuningan dan tembaga dengan filamen gelap di dalamnya.",
+    "Dudukan pendek beralur ada di bawahnya, dan garis-garis melengkung membingkai kedua sisinya.",
+    "Lencananya bersisi delapan, berwarna cokelat tua, dengan tepi tembaga."
+  ],
+  "Invoker": [
+    "Bentuk bergerigi berwarna magenta terang yang terpecah menjadi balok-balok, lebih lebar di bawah daripada di atas.",
+    "Lencananya bersisi delapan, berwarna ungu tua, dengan tepi magenta."
+  ],
+  "Jurassic": [
+    "Bentuk compang-camping berwarna biru pucat yang tersusun dari pita-pita datar yang terputus, lebih lebar daripada tingginya.",
+    "Lencananya bersisi delapan, berwarna biru baja, dengan tepi biru pucat."
+  ],
+  "Khan": [
+    "Yang tampak seperti kepala kuda berwarna biru pucat yang menghadap ke kiri.",
+    "Telinganya menunjuk ke atas, dan lehernya melengkung turun ke kanan bawah.",
+    "Lencananya bersisi delapan, berwarna biru baja, dengan tepi biru pucat."
+  ],
+  "Leader": [
+    "Panji biru pucat yang menggantung dari tiang tinggi.",
+    "Bentuk membulat yang lebih kecil ada di kanan bawah tiang.",
+    "Lencananya bersisi delapan, berwarna biru baja, dengan tepi biru pucat."
+  ],
+  "Leftist": [
+    "Kerucut merah muda yang melebar dari kiri ke kanan dan berakhir pada batang tegak yang tinggi.",
+    "Titik-titik kecil berwarna merah muda mengelilinginya.",
+    "Lencananya bersisi delapan dan berwarna ungu plum tua."
+  ],
+  "Lucky": [
+    "Kotak biru pucat bergaris tepi dengan kait kecil di bagian depannya.",
+    "Balok yang lebih lebar ada di atasnya, dan segitiga yang menunjuk ke bawah berada di atas balok itu.",
+    "Lencananya bersisi delapan dan berwarna abu-abu batu tulis tua."
+  ],
+  "Lunatic": [
+    "Garis tepi berlian berwarna merah muda dengan bentuk membulat di tengahnya, yang ditandai satu lengkung gelap.",
+    "Berlian-berlian mungil ada di dekat sudut-sudutnya.",
+    "Lencananya bersisi delapan dan berwarna ungu plum tua."
+  ],
+  "Mad": [
+    "Makhluk berwarna cokelat muda kekuningan dan tembaga yang duduk tegak di atas alas datar, kepalanya menengadah.",
+    "Garis-garis pendek mengalir dari kepalanya ke kanan.",
+    "Lencananya bersisi delapan, berwarna cokelat tua, dengan tepi tembaga."
+  ],
+  "Manipulative": [
+    "Bentuk melengkung berwarna magenta terang dengan tetesan panjang yang menggantung dari tepi bawahnya.",
+    "Dua lubang gelap ada di dekat sisi kirinya.",
+    "Lencananya bersisi delapan, berwarna ungu tua, dengan tepi magenta."
+  ],
+  "Martyr": [
+    "Sosok merah terang berbentuk huruf T, dengan kepala persegi di atas dan alas datar di bawah.",
+    "Titik-titik kecil berwarna merah ada di samping kedua lengannya.",
+    "Lencananya bersisi delapan dan berwarna cokelat kemerahan tua."
+  ],
+  "Mauler": [
+    "Berlian sian yang tersusun dari garis-garis datar, dengan pita hijau terang melintang di bagian tengahnya.",
+    "Lencananya bersisi delapan dan berwarna hijau toska sangat tua."
+  ],
+  "Moderate": [
+    "Yang tampak seperti timbangan berwarna merah muda yang miring.",
+    "Tiangnya berdiri di atas gundukan rendah, dan balok timbangannya miring naik ke kanan.",
+    "Satu piringan datar menggantung di bawah tiap ujung, yang kiri lebih rendah.",
+    "Lencananya bersisi delapan dan berwarna ungu plum tua."
+  ],
+  "MultiplayerAuthoritarian": [
+    "Berlian berwarna hijau keabu-abuan pucat di kiri atas.",
+    "Di bawah dan ke kanannya, dua garis bersilang membentuk sudut siku-siku.",
+    "Lencananya berwarna hijau keabu-abuan tua dengan empat lekuk membulat."
+  ],
+  "MultiplayerExpander": [
+    "Bentuk membulat berwarna hijau keabu-abuan pucat dengan lubang kunci gelap di tengahnya, di dalam bingkai bersisi delapan.",
+    "Lencananya berwarna hijau keabu-abuan tua dengan empat lekuk membulat."
+  ],
+  "MultiplayerHardy": [
+    "Kotak berwarna hijau keabu-abuan pucat dengan pita gelap melintang di tengahnya dan balok yang menonjol di atasnya.",
+    "Lencananya berwarna hijau keabu-abuan tua dengan empat lekuk membulat."
+  ],
+  "MultiplayerLeftist": [
+    "Kerucut berwarna hijau keabu-abuan pucat yang melebar dari kiri ke kanan dan berakhir pada batang tegak yang tinggi.",
+    "Lencananya berwarna hijau keabu-abuan tua dengan empat lekuk membulat."
+  ],
+  "MultiplayerModerate": [
+    "Yang tampak seperti timbangan berwarna hijau keabu-abuan pucat yang miring.",
+    "Tiangnya berdiri di atas gundukan rendah, dan balok timbangannya miring naik ke kanan.",
+    "Satu piringan menggantung di bawah tiap ujung.",
+    "Lencananya berwarna hijau keabu-abuan tua dengan empat lekuk membulat."
+  ],
+  "MultiplayerVerticalist": [
+    "Berlian berwarna hijau keabu-abuan pucat yang terbelah di tengah oleh celah.",
+    "Bagian atasnya menunjuk ke atas dan bagian bawahnya menunjuk ke bawah.",
+    "Lencananya berwarna hijau keabu-abuan tua dengan empat lekuk membulat."
+  ],
+  "Mystic": [
+    "Beliung biru terang yang miring dari kiri bawah ke kanan atas.",
+    "Coretan bergelombang melingkar di sekitar kepalanya.",
+    "Lencananya bersisi delapan dan berwarna biru tua."
+  ],
+  "Nationalist": [
+    "Persegi panjang merah muda dengan garis tepi berlian gelap di tengahnya dan titik terang di dalamnya.",
+    "Tanda silang kecil berwarna merah muda mengelilinginya.",
+    "Lencananya bersisi delapan dan berwarna ungu plum tua."
+  ],
+  "Nurturer": [
+    "Bentuk membulat berwarna biru pucat dengan cincin bertitik di tengahnya.",
+    "Tetesan menggantung dari tepi kiri bawahnya.",
+    "Lencananya bersisi delapan dan berwarna abu-abu batu tulis tua."
+  ],
+  "Oligarch": [
+    "Sosok oranye yang besar dengan kedua lengan terangkat tinggi.",
+    "Enam sosok garis kecil berdiri dalam dua baris di bawahnya.",
+    "Lencananya bersisi delapan dan berwarna emas tua."
+  ],
+  "Opportunist": [
+    "Wajah berwarna cokelat muda kekuningan dan tembaga yang dibingkai rambut panjang yang lurus.",
+    "Matanya gelap dan menyipit, dan mulutnya datar.",
+    "Lencananya bersisi delapan, berwarna cokelat tua, dengan tepi tembaga."
+  ],
+  "Pagan": [
+    "Tangan merah terang yang terangkat dengan empat jari terbuka.",
+    "Celah gelap melintang di telapaknya, dan satu titik kecil ada di sebelah kanannya.",
+    "Lencananya bersisi delapan dan berwarna cokelat kemerahan tua."
+  ],
+  "Patron": [
+    "Dua tangan oranye yang menangkup koin bulat bertanda huruf S.",
+    "Lencananya bersisi delapan dan berwarna emas tua."
+  ],
+  "Peddler": [
+    "Bola dunia bulat berwarna oranye dan kuning dengan tanda-tanda gelap di permukaannya.",
+    "Bola itu berdiri di atas penyangga pendek berkaki datar.",
+    "Lencananya bersisi delapan dan berwarna emas tua."
+  ],
+  "Persistent": [
+    "Lingkaran persegi berwarna biru pucat yang digambar dengan satu garis.",
+    "Garis itu berakhir pada kepala panah yang menunjuk ke kanan di sudut kanan bawahnya.",
+    "Lencananya bersisi delapan dan berwarna abu-abu batu tulis tua."
+  ],
+  "Physicist": [
+    "Sepasang kacamata pelindung berwarna magenta terang dengan dua lensa persegi.",
+    "Tali melengkung di atasnya.",
+    "Lencananya bersisi delapan, berwarna ungu tua, dengan tepi magenta."
+  ],
+  "Planner": [
+    "Koin bergaris tepi berwarna oranye dan bertanda huruf S.",
+    "Koin itu terletak di atas dua bentuk oval datar.",
+    "Lencananya bersisi delapan dan berwarna emas tua."
+  ],
+  "Politician": [
+    "Sosok kecil berwarna biru pucat dengan kepala bulat yang berdiri di belakang mimbar.",
+    "Mimbar itu bertumpu pada alas lebar yang datar.",
+    "Lencananya bersisi delapan dan berwarna abu-abu batu tulis tua."
+  ],
+  "Pollinator": [
+    "Tiga sosok kecil berwarna hijau muda dengan kepala bulat dan kaki pendek.",
+    "Yang di kiri bawah paling besar.",
+    "Lencananya bersisi delapan dan berwarna hijau zaitun."
+  ],
+  "Prodigious": [
+    "Mangkuk dangkal berwarna biru pucat di atas alas datar.",
+    "Goresan tipis yang tegak naik darinya.",
+    "Lencananya bersisi delapan dan berwarna abu-abu batu tulis tua."
+  ],
+  "Progressive": [
+    "Tiga segitiga berwarna cokelat muda kekuningan dan tembaga yang bertumpuk satu di atas yang lain, semuanya menunjuk ke atas.",
+    "Lencananya bersisi delapan dan berwarna cokelat tua."
+  ],
+  "Protector": [
+    "Perisai sian dengan dua ujung runcing di sepanjang tepi atasnya.",
+    "Garis-garis melintang di bagian bawahnya.",
+    "Lencananya bersisi delapan dan berwarna hijau toska sangat tua."
+  ],
+  "Quick": [
+    "Dua bentuk membulat berwarna biru pucat yang miring naik ke kanan.",
+    "Masing-masing meninggalkan goresan pendek di sebelah kirinya.",
+    "Lencananya bersisi delapan dan berwarna abu-abu batu tulis tua."
+  ],
+  "Ranger": [
+    "Sosok kecil berwarna cokelat muda kekuningan dan tembaga dengan tudung runcing, berdiri dengan kaki terbuka.",
+    "Kedua lengannya terulur memegang batang panjang melintang di depan tubuhnya.",
+    "Lencananya bersisi delapan, berwarna cokelat tua, dengan tepi tembaga."
+  ],
+  "Rebellious": [
+    "Dua bilah melengkung berwarna biru pucat yang bersilang membentuk X, dengan gagang di bagian bawah.",
+    "Lencananya bersisi delapan, berwarna biru baja, dengan tepi biru pucat."
+  ],
+  "Recruiter": [
+    "Bentuk berkait berwarna sian dan bilah pendek bertemu membentuk V.",
+    "Alas kecil dari batang-batang ada di bawahnya.",
+    "Lencananya bersisi delapan dan berwarna hijau toska sangat tua."
+  ],
+  "Reptilian": [
+    "Kepala berwarna biru pucat yang menghadap ke kiri dengan puncak runcing dan tanda mata yang gelap.",
+    "Bintik-bintik kecil memanjang di sisi kanannya.",
+    "Lencananya bersisi delapan, berwarna biru baja, dengan tepi biru pucat."
+  ],
+  "Resilient": [
+    "Piala biru pucat dengan tepi bergerigi.",
+    "Piala itu berdiri di atas tangkai pendek dan kaki yang lebar.",
+    "Lencananya bersisi delapan dan berwarna abu-abu batu tulis tua."
+  ],
+  "Ruthless": [
+    "Serpihan bergerigi berwarna biru terang yang tersebar dari atas ke bawah, terputus oleh celah-celah gelap.",
+    "Lencananya bersisi delapan dan berwarna biru tua."
+  ],
+  "Scavenger": [
+    "Dua balok bata berwarna biru pucat, yang kiri lebih tinggi.",
+    "Duri-duri tegak yang tidak rata naik di sepanjang sisi atasnya.",
+    "Lencananya bersisi delapan dan berwarna abu-abu batu tulis tua."
+  ],
+  "Scholar": [
+    "Bentuk biru terang yang lebar dan compang-camping di atas, menyempit menjadi ujung panjang yang runcing di bawah.",
+    "Lencananya bersisi delapan dan berwarna biru tua."
+  ],
+  "Scientific": [
+    "Yang tampak seperti tikus berwarna cokelat muda kekuningan dan tembaga yang menghadap ke kanan, dengan dua telinga membulat.",
+    "Tubuhnya terentang ke kiri dan berakhir pada ekor yang tipis.",
+    "Lencananya bersisi delapan, berwarna cokelat tua, dengan tepi tembaga."
+  ],
+  "Scrollmaster": [
+    "Gulungan naskah biru terang yang terbuka dengan tepi menggulung.",
+    "Garis-garis tulisan gelap menutupi permukaannya.",
+    "Lencananya bersisi delapan dan berwarna biru tua."
+  ],
+  "Seasoned": [
+    "Dua segitiga merah muda yang bertumpuk satu di atas yang lain, masing-masing menunjuk ke atas dan bertumpu pada batang datar.",
+    "Berlian-berlian kecil mengelilinginya.",
+    "Lencananya bersisi delapan dan berwarna ungu plum tua."
+  ],
+  "Seer": [
+    "Noda biru terang yang miring dari kiri atas ke kanan bawah.",
+    "Goresan tipis menjuntai dari tepi bawahnya.",
+    "Lencananya bersisi delapan dan berwarna biru tua."
+  ],
+  "Sentinel": [
+    "Oval sian yang dikelilingi garis-garis tipis.",
+    "Panah yang menunjuk ke kanan terletak di dalamnya.",
+    "Lencananya bersisi delapan dan berwarna hijau toska sangat tua."
+  ],
+  "Smuggler": [
+    "Sosok oranye dan kuning bertopi lebar dan berjubah panjang.",
+    "Sosok itu berdiri di belakang perisai kecil yang bertanda dua bentuk T.",
+    "Lencananya bersisi delapan dan berwarna emas tua."
+  ],
+  "Sorcerous": [
+    "Goresan melengkung berwarna biru terang yang berputar membentuk cincin.",
+    "Bentuk berduri ada di tengah bagian atas.",
+    "Lencananya bersisi delapan dan berwarna biru tua."
+  ],
+  "Spreader": [
+    "Goresan dan noda tegak berwarna hijau muda yang tidak beraturan.",
+    "Satu baris titik kecil memanjang di sepanjang bagian bawah.",
+    "Lencananya bersisi delapan dan berwarna hijau zaitun."
+  ],
+  "Stubborn": [
+    "Tiga titik sian membentuk segitiga di sebelah kiri.",
+    "Angka 3 yang bersudut persegi berdiri di sebelah kanannya.",
+    "Lencananya bersisi delapan dan berwarna hijau toska sangat tua."
+  ],
+  "Sturdy": [
+    "Dinding bata berwarna abu-abu dengan baris-baris yang bersusun selang-seling.",
+    "Lencananya bersisi delapan, berwarna abu-abu arang, dan lambangnya samar."
+  ],
+  "Summoner": [
+    "Bingkai persegi merah terang dengan dua kotak kecil berongga di dalamnya.",
+    "Tetesan mengalir turun dari tepi bawahnya.",
+    "Lencananya bersisi delapan dan berwarna cokelat kemerahan tua."
+  ],
+  "Swift": [
+    "Bentuk bulat berwarna biru pucat di tengah dengan kait gelap di dalamnya.",
+    "Busur-busur melengkung yang terputus melingkarinya.",
+    "Lencananya bersisi delapan dan berwarna abu-abu batu tulis tua."
+  ],
+  "Tactician": [
+    "Cincin-cincin abu-abu mengelilingi spiral kecil di tengah.",
+    "Cincin-cincin luarnya terpecah menjadi busur-busur.",
+    "Lencananya bersisi delapan, berwarna abu-abu arang, dan lambangnya samar."
+  ],
+  "Tamer": [
+    "Noda-noda hijau muda menyebar di sekeliling cincin kecil di tengah.",
+    "Tepinya bergerigi.",
+    "Lencananya bersisi delapan dan berwarna hijau zaitun."
+  ],
+  "Tenacious": [
+    "Bentuk-bentuk berbalok berwarna hijau muda dalam dua baris.",
+    "Tanda kecil berbentuk cangkir ada di kiri atas.",
+    "Lencananya bersisi delapan dan berwarna hijau zaitun."
+  ],
+  "Thorough": [
+    "Yang tampak seperti palu berwarna biru pucat yang miring.",
+    "Kepalanya melintang di bagian atas dari kiri atas ke kanan, dan gagangnya miring turun ke kiri bawah.",
+    "Lencananya bersisi delapan dan berwarna abu-abu batu tulis tua."
+  ],
+  "Toxic": [
+    "Katak hijau muda yang dilihat dari depan, dengan badan bulat yang penuh bintik gelap.",
+    "Dua mata besar berbentuk cincin menonjol dari atas kepalanya.",
+    "Lencananya bersisi delapan dan berwarna hijau zaitun."
+  ],
+  "Trashy": [
+    "Tumpukan berbenjol berwarna cokelat muda kekuningan dan tembaga dengan beberapa bintik gelap.",
+    "Butiran-butiran kecil tersebar di sekelilingnya.",
+    "Lencananya bersisi delapan, berwarna cokelat tua, dengan tepi tembaga."
+  ],
+  "Tycoon": [
+    "Yang tampak seperti wajah orang kaya: topi kuning miring di atas pinggiran lebar, kaca mata satu lensa berbentuk persegi di bawahnya, dan kumis oranye yang melengkung.",
+    "Tongkat tipis berdiri di sebelah kanannya.",
+    "Lencananya bersisi delapan dan berwarna emas tua."
+  ],
+  "Vain": [
+    "Bingkai oval berwarna hijau keabu-abuan pucat yang memuat wajah bermata gelap dan mulut terbuka.",
+    "Berlian-berlian kecil dari titik-titik mengelilinginya.",
+    "Lencananya berwarna hijau keabu-abuan tua dengan empat lekuk membulat."
+  ],
+  "Valiant": [
+    "Yang tampak seperti sepatu bot berwarna sian yang berdiri tegak, ujung kakinya menunjuk ke kiri.",
+    "Garis-garis datar pendek memanjang di sebelah kanan dan di bawahnya.",
+    "Lencananya bersisi delapan dan berwarna hijau toska sangat tua."
+  ],
+  "Verticalist": [
+    "Berlian merah muda yang terbelah di tengah oleh celah.",
+    "Bagian atasnya menunjuk ke atas dan bagian bawahnya menunjuk ke bawah, dan titik-titik kecil mengelilinginya.",
+    "Lencananya bersisi delapan dan berwarna ungu plum tua."
+  ],
+  "Vigilant": [
+    "Perisai membulat yang besar berwarna hijau keabu-abuan pucat dengan garis tepi titik-titik yang lebih gelap.",
+    "Berlian-berlian kecil dari titik-titik ada di sekelilingnya.",
+    "Lencananya berwarna hijau keabu-abuan tua dengan empat lekuk membulat."
+  ],
+  "Warden": [
+    "Menara abu-abu dengan puncak bergerigi, berdiri di atas alas lebar yang datar.",
+    "Lencananya bersisi delapan, berwarna abu-abu arang, dan lambangnya samar."
+  ],
+  "Wise": [
+    "Bentuk membulat berwarna magenta terang dengan puncak melengkung.",
+    "Lubang-lubang persegi kecil terpotong di dalamnya, dua di dekat atas dan dua di bawahnya.",
+    "Lencananya bersisi delapan, berwarna ungu tua, dengan tepi magenta."
+  ],
+  "Wrathful": [
+    "Burung biru pucat dengan kedua sayap terangkat tinggi.",
+    "Burung itu berdiri di atas alas datar yang pendek.",
+    "Lencananya bersisi delapan dan berwarna abu-abu batu tulis tua."
+  ]
+}
