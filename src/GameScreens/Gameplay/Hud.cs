@@ -44,15 +44,47 @@ namespace NineKingsAccess.GameScreens.Gameplay
                 if (wave == null) continue;
                 int index = view.m_Items.IndexOf(item);
                 b.AddItem(GameUi.Id(item, P), GameUi.ItemNode(
-                    () => Loc.T("timeline.item", new { year = wave.WaveNumber, name = TextUtil.StripRichText(wave.Name) }),
+                    () => Loc.T("timeline.item", new { year = wave.WaveNumber, name = WaveText(view, wave, title: true) }),
                     highlight: () => GameUi.Highlight(item.gameObject),
                     state: () => index < view.m_SelectedIndex ? Loc.T("timeline.past")
                         : index == view.m_SelectedIndex ? Loc.T("timeline.current") : null,
-                    tooltip: () => TextUtil.StripRichText(wave.Description)));
+                    tooltip: () => ItemTooltip(view, item, wave)));
             }
             AddIcon(b, view.m_ChaosIcon);
-            AddIcon(b, view.m_CataclysmIcon);
+            AddIcon(b, view.m_CataclysmIcon, () => BlessingPlots.Describe(BlessingPlots.PendingProphecy()));
             b.PopContext();
+        }
+
+        // A year's title or text as its popup gives them (CalendarPopup.SetWave): the Disaster year
+        // shows the blessing's.
+        private static string WaveText(GameplayUI_PlacingView view, Core.WaveProperties wave, bool title)
+        {
+            string blessing, description;
+            if (wave.Type == WaveType.Disaster && view.TryGetEffectiveCataclysmText(false, out blessing, out description))
+                return TextUtil.StripRichText(title ? blessing : description);
+            return TextUtil.StripRichText(title ? wave.Name : wave.Description);
+        }
+
+        // The year's text, then the plots the blessing striking that year will hit. The Grace decree's
+        // year has a second popup with its blessing (CalendarPopup.ShowSecondary).
+        private static string ItemTooltip(GameplayUI_PlacingView view, GameplayUI_PlacingView_TimelineItem item, Core.WaveProperties wave)
+        {
+            var parts = new List<string> { WaveText(view, wave, title: false) };
+            if (wave.Type == WaveType.Disaster) parts.Add(BlessingPlots.Describe(BlessingPlots.PendingProphecy()));
+            if (item.secondaryPopupPrefab != null)
+            {
+                parts.Add(BlessingPlots.GraceText());
+                parts.Add(BlessingPlots.Describe(BlessingPlots.PendingGrace()));
+            }
+            return Sentences(parts);
+        }
+
+        private static string Sentences(List<string> parts)
+        {
+            var kept = new List<string>();
+            foreach (var part in parts)
+                if (!string.IsNullOrWhiteSpace(part)) kept.Add(part);
+            return kept.Count > 0 ? string.Join(" ", kept) : null;
         }
 
         // "YEAR 3", and "+2" beside it after years travelled back.
@@ -64,15 +96,17 @@ namespace NineKingsAccess.GameScreens.Gameplay
             return year;
         }
 
-        // The chaos and blessing icons beside the timeline, with the title and text their popups show.
-        private static void AddIcon(GraphBuilder b, GameplayUI_PlacingView_TimelineItem icon)
+        // The chaos and blessing icons beside the timeline, with the title and text their popups show,
+        // and for the blessing the plots it will strike.
+        private static void AddIcon(GraphBuilder b, GameplayUI_PlacingView_TimelineItem icon, System.Func<string> more = null)
         {
             if (GameUi.Shown(icon) == null || string.IsNullOrEmpty(icon.m_Title + icon.m_Description)) return;
+            bool titled = !string.IsNullOrEmpty(icon.m_Title);
             b.AddItem(GameUi.Id(icon, P), GameUi.ItemNode(
-                () => TextUtil.StripRichText(string.IsNullOrEmpty(icon.m_Title) ? icon.m_Description : icon.m_Title),
+                () => TextUtil.StripRichText(titled ? icon.m_Title : icon.m_Description),
                 highlight: () => GameUi.Highlight(icon.gameObject),
-                tooltip: string.IsNullOrEmpty(icon.m_Title) ? (System.Func<string>)null
-                    : () => TextUtil.StripRichText(icon.m_Description)));
+                tooltip: !titled && more == null ? (System.Func<string>)null
+                    : () => Sentences(new List<string> { titled ? TextUtil.StripRichText(icon.m_Description) : null, more?.Invoke() })));
         }
 
         // ---- speed controls (GameplayUI_ChangeSpeedView) ----

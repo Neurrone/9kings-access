@@ -12,13 +12,14 @@ namespace NineKingsAccess.GameScreens.Gameplay
     /// What hovering a plot shows. Pointing at a plot with a card on it opens the game's plot popup
     /// (Core.Popups.TerrainPopup) after a moment: the card's name and stars, its stats as the game
     /// words them ("Health: 120"), each with the change a held card would make, its unit count, its
-    /// description, and the spells cast on it, each with how many times. A plot a cataclysm will strike
-    /// shows an alert, whose words the game's calendar popup gives.
+    /// description, and the spells cast on it, each with how many times. While the blessing's plots
+    /// are marked, a target plot's popup adds what the blessing will do to it.
     ///
     /// <see cref="Open"/> reads the popup into the details reader, the spells as links to their
     /// pages. When the popup is not up (it waits for a hover, and the tutorial holds it back until it
-    /// teaches hovering) the same lines are made from the numbers the game would fill it with. <see cref="Alert"/> is the alert's
-    /// words, for the plot's state.
+    /// teaches hovering) the same lines are made from the numbers the game would fill it with. The
+    /// blessing's line is the mod's at all times (<see cref="BlessingPlots.Details"/>), not only while
+    /// the plots are marked, so the popup's own is left out.
     /// </summary>
     internal static class PlotStats
     {
@@ -36,7 +37,9 @@ namespace NineKingsAccess.GameScreens.Gameplay
             var popup = Popup(area);
             if (popup != null)
             {
-                DetailsScreen.Open(GameUi.Text(popup.m_CardName), string.Join("\n", Lines(popup)), Spells(area));
+                var shown = Lines(popup);
+                shown.AddRange(BlessingPlots.Details(area));
+                DetailsScreen.Open(GameUi.Text(popup.m_CardName), string.Join("\n", shown), Spells(area));
                 return;
             }
             // Ask for the popup as hovering does (the tutorial's hover step waits for it), and read the
@@ -44,7 +47,11 @@ namespace NineKingsAccess.GameScreens.Gameplay
             area.ShowPopup(0f);
             var lines = DataLines(area);
             if (lines == null) CardReader.OpenCard(area.Placed);
-            else DetailsScreen.Open(area.Placed.ItemName, string.Join("\n", lines), Spells(area));
+            else
+            {
+                lines.AddRange(BlessingPlots.Details(area));
+                DetailsScreen.Open(area.Placed.ItemName, string.Join("\n", lines), Spells(area));
+            }
         }
 
         /// <summary>The plot's unit count, as its popup would show it; -1 when the popup would not.</summary>
@@ -84,7 +91,6 @@ namespace NineKingsAccess.GameScreens.Gameplay
             if (shown.ShowStun) lines.Add(Term("TerrainPopup_Stun", a.stunDuration.ToString(Core.Global.FORMAT_ONE_DECIMAL_SECONDS)));
             if (shown.ShowCardDescription && !string.IsNullOrWhiteSpace(a.cardDescription))
                 lines.Add(TextUtil.StripRichText(a.cardDescription));
-            if (!string.IsNullOrWhiteSpace(a.cataclysmDescription)) lines.Add(TextUtil.StripRichText(a.cataclysmDescription));
             return lines;
         }
 
@@ -119,7 +125,6 @@ namespace NineKingsAccess.GameScreens.Gameplay
             Stat(lines, popup.m_EffectStacks, popup.m_NextEffectStacksText);
             Stat(lines, popup.m_Stun, popup.m_NextStunText);
             if (Shown(popup.m_CardDescription)) lines.Add(GameUi.Text(popup.m_CardDescription));
-            if (Shown(popup.m_CataclysmDescription)) lines.Add(GameUi.Text(popup.m_CataclysmDescription));
             return lines;
         }
 
@@ -148,17 +153,6 @@ namespace NineKingsAccess.GameScreens.Gameplay
                 links.Add(new DetailsScreen.Link { Label = label, Open = () => CardReader.OpenCard(card) });
             }
             return links;
-        }
-
-        /// <summary>The cataclysm alert on a plot, in the calendar popup's words ("Earthquake: this
-        /// plot…"); null when the plot has none.</summary>
-        public static string Alert(KingdomArea area)
-        {
-            if (area == null || area.m_AlertIcon == null || !area.m_AlertIcon.activeInHierarchy) return null;
-            var view = GameplayUI.PlacingView;
-            string title, description;
-            if (view == null || !view.TryGetEffectiveCataclysmText(true, out title, out description)) return null;
-            return TextUtil.StripRichText(title + ": " + description);
         }
 
         /// <summary>KingdomArea.TryGetPopupData. Under IL2CPP the generated wrapper is unusable: it

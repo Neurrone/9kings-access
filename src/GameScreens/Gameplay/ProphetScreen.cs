@@ -10,8 +10,9 @@ namespace NineKingsAccess.GameScreens.Gameplay
     /// pages. The first types out the prophet's words ("Milord, the prophet has foreseen a blessing in 9
     /// years.") and then shows Continue; the words are read once whole. The second spins through the
     /// blessings and stops on one: its name and what it does are read once it stops, then Accept and
-    /// the reroll with its cost, and the gold. A reroll says the new blessing. After Accept the view
-    /// fades and the game marks the blessing's plots on the kingdom. The view has no back.
+    /// the reroll with its cost, and the gold. The blessing's text ends with the plots it has picked
+    /// (<see cref="BlessingPlots"/>). A reroll says the new blessing. After Accept the view fades and
+    /// the game marks the blessing's plots on the kingdom. The view has no back.
     /// </summary>
     public sealed class ProphetScreen : PanelScreen<GameplayUI_ProphetView>
     {
@@ -64,7 +65,7 @@ namespace NineKingsAccess.GameScreens.Gameplay
             if (!second.gameObject.activeInHierarchy || !second.Name.gameObject.activeInHierarchy) return;
             b.AddItem(BlessingId, GameUi.ItemNode(() => GameUi.Text(second.Name),
                 highlight: () => GameUi.Highlight(second.Icon.gameObject),
-                tooltip: () => GameUi.Text(second.Description),
+                tooltip: () => WithPlots(GameUi.Text(second.Description), view),
                 look: () => NineKingsAccess.Looks.Looks.Blessing(second.Icon.sprite)));
             if (GameUi.Shown(second.ContinueBtn) != null)
                 b.AddItem(GameUi.Id(second.ContinueBtn, P), GameUi.ButtonNode(second.ContinueBtn));
@@ -74,9 +75,17 @@ namespace NineKingsAccess.GameScreens.Gameplay
             b.AddItem(ControlId.Structural(P + ":gold"), DecisionViews.Gold());
         }
 
-        // The blessing on offer, its name and what it does, as said after a reroll.
+        // The blessing on offer, its name, what it does and its plots, as said after a reroll.
         private static string Blessing(GameplayUI_ProphetView view)
-            => GameUi.Text(view.m_Screen02.Name) + ". " + GameUi.Text(view.m_Screen02.Description);
+            => GameUi.Text(view.m_Screen02.Name) + ". " + WithPlots(GameUi.Text(view.m_Screen02.Description), view);
+
+        // The plots the blessing on offer has picked (each reroll picks again), which the game marks
+        // on the kingdom only after Accept.
+        private static string WithPlots(string description, GameplayUI_ProphetView view)
+        {
+            var plots = BlessingPlots.Describe(view.SelectedBlessing);
+            return plots == null ? description : description + " " + plots;
+        }
 
         public override void OnUpdate()
         {

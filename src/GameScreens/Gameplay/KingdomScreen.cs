@@ -170,7 +170,7 @@ namespace NineKingsAccess.GameScreens.Gameplay
 
         // ---- kingdom ----
 
-        private const int GridOffset = 3; // game coordinates run -2 to 2; spoken ones 1 to 5
+        internal const int GridOffset = 3; // game coordinates run -2 to 2; spoken ones 1 to 5
 
         private static bool Shown(KingdomArea area)
             => area != null && (area.Unlocked || area.HasPlaced || Construction.ShowsLocked(area));
@@ -300,8 +300,8 @@ namespace NineKingsAccess.GameScreens.Gameplay
             var view = CardDrag.View();
             if (view != null && view.IsDragging && !area.CanPlace(view.SelectedCard))
                 parts.Add(Loc.T("drag.cant_place"));
-            var alert = PlotStats.Alert(area);
-            if (alert != null) parts.Add(alert);
+            var blessing = BlessingPlots.OnPlot(area);
+            if (blessing != null) parts.Add(blessing);
             return parts.Count > 0 ? string.Join(", ", parts) : null;
         }
 
