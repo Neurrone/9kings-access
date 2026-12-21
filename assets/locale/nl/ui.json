@@ -113,6 +113,7 @@
   "perks.removed": "{perk} verwijderd",
   "plot.damage": "{value} schade toegebracht",
   "plot.change": "{plot}: {change}",
+  "plot.times": "{change} ({count}x)",
   "plot.blessing": "{blessing} in jaar {year}",
   "quest.change_view": "Kaartweergave",
   "quest.completed": "Voltooide quests: {count}",

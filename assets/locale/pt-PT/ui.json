@@ -113,6 +113,7 @@
   "perks.removed": "{perk} removida",
   "plot.damage": "causou {value} de dano",
   "plot.change": "{plot}: {change}",
+  "plot.times": "{change} ({count}x)",
   "plot.blessing": "{blessing} no ano {year}",
   "quest.change_view": "Vista do mapa",
   "quest.completed": "Missões concluídas: {count}",

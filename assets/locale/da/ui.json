@@ -113,6 +113,7 @@
   "perks.removed": "{perk} fjernet",
   "plot.damage": "gjorde {value} skade",
   "plot.change": "{plot}: {change}",
+  "plot.times": "{change} ({count}x)",
   "plot.blessing": "{blessing} i år {year}",
   "quest.change_view": "Kortvisning",
   "quest.completed": "Gennemførte missioner: {count}",

@@ -113,6 +113,7 @@
   "perks.removed": "Прибрано: {perk}",
   "plot.damage": "завдано шкоди: {value}",
   "plot.change": "{plot}: {change}",
+  "plot.times": "{change} ({count}x)",
   "plot.blessing": "{blessing} у {year} році",
   "quest.change_view": "Вигляд карти",
   "quest.completed": "Виконано завдань: {count}",

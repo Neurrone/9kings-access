@@ -113,6 +113,7 @@
   "perks.removed": "{perk} dilepas",
   "plot.damage": "memberi {value} kerusakan",
   "plot.change": "{plot}: {change}",
+  "plot.times": "{change} ({count}x)",
   "plot.blessing": "{blessing} pada tahun {year}",
   "quest.change_view": "Tampilan peta",
   "quest.completed": "{count} quest selesai",

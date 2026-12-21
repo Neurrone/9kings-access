@@ -113,6 +113,7 @@
   "perks.removed": "Премахнато: {perk}",
   "plot.damage": "нанесе {value} щети",
   "plot.change": "{plot}: {change}",
+  "plot.times": "{change} ({count}x)",
   "plot.blessing": "{blessing} през година {year}",
   "quest.change_view": "Изглед на картата",
   "quest.completed": "Изпълнени куестове: {count}",

@@ -113,6 +113,7 @@
   "perks.removed": "{perk} entfernt",
   "plot.damage": "{value} Schaden verursacht",
   "plot.change": "{plot}: {change}",
+  "plot.times": "{change} ({count}x)",
   "plot.blessing": "{blessing} im Jahr {year}",
   "quest.change_view": "Kartenansicht",
   "quest.completed": "Abgeschlossene Quests: {count}",

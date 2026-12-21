@@ -113,6 +113,7 @@
   "perks.removed": "{perk}を削除",
   "plot.damage": "{value}ダメージを与えた",
   "plot.change": "{plot}、{change}",
+  "plot.times": "{change}、{count}回",
   "plot.blessing": "{blessing}、{year}年目",
   "quest.change_view": "マップ表示",
   "quest.completed": "クエスト{count}件クリア",

@@ -113,6 +113,7 @@
   "perks.removed": "已移除{perk}",
   "plot.damage": "造成了{value}點傷害",
   "plot.change": "{plot}，{change}",
+  "plot.times": "{change}，{count}次",
   "plot.blessing": "{blessing}，第{year}年",
   "quest.change_view": "地圖檢視",
   "quest.completed": "已完成{count}個征戰任務",

@@ -14,10 +14,11 @@ namespace NineKingsAccess.GameScreens.Gameplay
     /// and as "Level up" over a plot that levels. They are gathered and, once they stop for a moment,
     /// said as one line, plot by plot in the order they came, kept short:
     /// - the same text on a plot more than once is said once: a flat number is added up, any other text
-    ///   gets its count after it, as a plot's spells do;
+    ///   gets its count after it ("RECRUIT! (3x)");
     /// - a plot whose health, damage, hits per second and move speed all rose by the same percent gets
     ///   the game's own word for that ("+2% Stats Boost"), as its popups say it for a boost to all four;
-    /// - changes by the same number share it: "+2% Hits/Second, Move Speed, Damage";
+    /// - changes by the same number, as many times, share both: "+2% Hits/Second, Damage (3x)". They
+    ///   come after the changes without a number, so it is clear what the count is for;
     /// - plots with the very same changes are said together: "Archer, Soldier: +2% Damage".
     /// </summary>
     internal static class YearEffects
@@ -30,6 +31,13 @@ namespace NineKingsAccess.GameScreens.Gameplay
             public readonly List<string> Order = new List<string>();
             public readonly Dictionary<string, int> Counts = new Dictionary<string, int>();
             public string Level;
+        }
+
+        // One change to a plot, and how many times it came.
+        private struct Change
+        {
+            public string Text;
+            public int Count;
         }
 
         private static readonly List<KingdomArea> _order = new List<KingdomArea>();
@@ -81,7 +89,7 @@ namespace NineKingsAccess.GameScreens.Gameplay
                 bool known = _levels.TryGetValue(area, out var was);
                 _levels[area] = (card, level);
                 if (!known || card == null || was.card != (UnityEngine.Object)card || level <= was.level) continue;
-                if (PlacementReport.Active) continue; // the placement report says a placement's level
+                if (PlacementReport.CoversLevels) continue; // the placement report says a placement's level
                 Get(area).Level = LocalizationManager.GetTermTranslation("KingSelection_KingLevel").Replace("{VAR1}", level.ToString());
                 _lastAt = Time.unscaledTime;
             }
@@ -106,11 +114,10 @@ namespace NineKingsAccess.GameScreens.Gameplay
             foreach (var area in _order)
             {
                 var plot = _plots[area];
-                var parts = new List<string>();
-                if (plot.Level != null) parts.Add(plot.Level);
-                Merge(plot, parts);
-                AllStats(parts);
-                parts = ShareNumbers(parts);
+                var merged = Merge(plot);
+                AllStats(merged);
+                var parts = ShareNumbers(merged);
+                if (plot.Level != null) parts.Insert(0, plot.Level);
                 if (parts.Count == 0) continue;
                 var change = string.Join(", ", parts);
                 int at = changes.IndexOf(change);
@@ -130,9 +137,10 @@ namespace NineKingsAccess.GameScreens.Gameplay
             if (lines.Count > 0) Tts.Speak(string.Join(". ", lines));
         }
 
-        // Each text once: flat numbers with the same words added up, others with their count.
-        private static void Merge(Plot plot, List<string> parts)
+        // Each text once, with its count: flat numbers with the same words are added up instead.
+        private static List<Change> Merge(Plot plot)
         {
+            var changes = new List<Change>();
             var flat = new Dictionary<string, (int at, long sum)>();
             foreach (var text in plot.Order)
             {
@@ -144,45 +152,51 @@ namespace NineKingsAccess.GameScreens.Gameplay
                     if (flat.TryGetValue(words, out var entry)) flat[words] = (entry.at, entry.sum + value * count);
                     else
                     {
-                        flat[words] = (parts.Count, value * count);
-                        parts.Add(null); // filled below, keeping the order the texts came in
+                        flat[words] = (changes.Count, value * count);
+                        changes.Add(default); // filled below, keeping the order the texts came in
                     }
                     continue;
                 }
-                parts.Add(count > 1 ? text + ", " + count : text);
+                changes.Add(new Change { Text = text, Count = count });
             }
             foreach (var pair in flat)
-                parts[pair.Value.at] = (pair.Value.sum >= 0 ? "+" : "") + pair.Value.sum + " " + pair.Key;
+                changes[pair.Value.at] = new Change { Text = (pair.Value.sum >= 0 ? "+" : "") + pair.Value.sum + " " + pair.Key, Count = 1 };
+            return changes;
         }
 
-        // The four stat boosts by one percent, said as the game's "Stats Boost" in the first one's place.
-        private static void AllStats(List<string> parts)
+        // The four stat boosts by one percent, as many times each, said as the game's "Stats Boost" in
+        // the first one's place, or counted with the ones the game itself worded that way.
+        private static void AllStats(List<Change> changes)
         {
             string amount = null;
-            var at = new int[StatTerms.Length];
-            for (int t = 0; t < StatTerms.Length; t++)
+            int count = 0;
+            var at = new List<int>();
+            foreach (var term in StatTerms)
             {
-                at[t] = -1;
-                var pattern = Template(StatTerms[t]);
+                var pattern = Template(term);
                 if (pattern == null) return;
-                for (int i = 0; i < parts.Count; i++)
+                int found = -1;
+                for (int i = 0; i < changes.Count && found < 0; i++)
                 {
-                    var m = pattern.Match(parts[i]);
+                    var m = pattern.Match(changes[i].Text);
                     if (!m.Success) continue;
-                    if (amount == null) amount = m.Groups[1].Value;
-                    if (m.Groups[1].Value == amount) { at[t] = i; break; }
+                    if (amount == null)
+                    {
+                        amount = m.Groups[1].Value;
+                        count = changes[i].Count;
+                    }
+                    if (m.Groups[1].Value == amount && changes[i].Count == count) found = i;
                 }
-                if (at[t] < 0) return;
+                if (found < 0) return;
+                at.Add(found);
             }
             var all = Fill(AllStatsTerm, amount);
             if (all == null) return;
-            int first = parts.Count;
-            foreach (var i in at) first = Mathf.Min(first, i);
-            parts[first] = all;
-            var drop = new List<int>(at);
-            drop.Remove(first);
-            drop.Sort();
-            for (int i = drop.Count - 1; i >= 0; i--) parts.RemoveAt(drop[i]);
+            at.Sort();
+            int same = changes.FindIndex(c => c.Text == all);
+            if (same >= 0) changes[same] = new Change { Text = all, Count = changes[same].Count + count };
+            else changes[at[0]] = new Change { Text = all, Count = count };
+            for (int i = at.Count - 1; i >= (same >= 0 ? 0 : 1); i--) changes.RemoveAt(at[i]);
         }
 
         // A boost term as its popup words it, with the amount ("+2%") to be found where {VAR1} is.
@@ -202,24 +216,35 @@ namespace NineKingsAccess.GameScreens.Gameplay
             return text.Replace("%", string.Empty).Replace("+{VAR1}", "{VAR1}").Replace("{VAR1}", amount);
         }
 
-        // Changes that start with the same number share it, said once at the first of them.
-        private static List<string> ShareNumbers(List<string> parts)
+        // The changes as they are said. Those that start with the same number and came as many times share
+        // both, said at the first of them, after the changes that start with no number.
+        private static List<string> ShareNumbers(List<Change> changes)
         {
-            var result = new List<string>();
-            var byNumber = new Dictionary<string, int>();
-            foreach (var part in parts)
+            var plain = new List<string>();
+            var shared = new List<Change>();
+            var byNumber = new Dictionary<(string, int), int>();
+            foreach (var change in changes)
             {
-                var m = Leading.Match(part);
-                if (!m.Success) { result.Add(part); continue; }
-                var number = m.Groups[1].Value;
-                if (byNumber.TryGetValue(number, out int at)) result[at] += ", " + m.Groups[2].Value;
+                var m = Leading.Match(change.Text);
+                if (!m.Success)
+                {
+                    plain.Add(Counted(change));
+                    continue;
+                }
+                var key = (m.Groups[1].Value, change.Count);
+                if (byNumber.TryGetValue(key, out int at))
+                    shared[at] = new Change { Text = shared[at].Text + ", " + m.Groups[2].Value, Count = change.Count };
                 else
                 {
-                    byNumber[number] = result.Count;
-                    result.Add(part);
+                    byNumber[key] = shared.Count;
+                    shared.Add(change);
                 }
             }
-            return result;
+            foreach (var change in shared) plain.Add(Counted(change));
+            return plain;
         }
+
+        private static string Counted(Change change)
+            => change.Count > 1 ? Loc.T("plot.times", new { change = change.Text, count = change.Count }) : change.Text;
     }
 }

@@ -113,6 +113,7 @@
   "perks.removed": "Αφαιρέθηκε: {perk}",
   "plot.damage": "προκάλεσε ζημιά {value}",
   "plot.change": "{plot}: {change}",
+  "plot.times": "{change} ({count}x)",
   "plot.blessing": "{blessing} το έτος {year}",
   "quest.change_view": "Προβολή χάρτη",
   "quest.completed": "Ολοκληρωμένες αποστολές: {count}",

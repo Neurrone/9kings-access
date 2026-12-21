@@ -113,6 +113,7 @@
   "perks.removed": "Odebráno: {perk}",
   "plot.damage": "způsobené poškození: {value}",
   "plot.change": "{plot}: {change}",
+  "plot.times": "{change} ({count}x)",
   "plot.blessing": "{blessing} v roce {year}",
   "quest.change_view": "Pohled na mapu",
   "quest.completed": "Splněné úkoly: {count}",

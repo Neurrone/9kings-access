@@ -113,6 +113,7 @@
   "perks.removed": "{perk} kaldırıldı",
   "plot.damage": "{value} hasar verdi",
   "plot.change": "{plot}: {change}",
+  "plot.times": "{change} ({count}x)",
   "plot.blessing": "{blessing}, {year}. sene",
   "quest.change_view": "Harita görünümü",
   "quest.completed": "{count} görev tamamlandı",

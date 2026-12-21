@@ -113,6 +113,7 @@
   "perks.removed": "{perk} eliminat",
   "plot.damage": "a provocat {value} daune",
   "plot.change": "{plot}: {change}",
+  "plot.times": "{change} ({count}x)",
   "plot.blessing": "{blessing} în anul {year}",
   "quest.change_view": "Vedere hartă",
   "quest.completed": "Expediții încheiate: {count}",

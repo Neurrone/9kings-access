@@ -113,6 +113,7 @@
   "perks.removed": "{perk} retiré",
   "plot.damage": "{value} DÉG infligés",
   "plot.change": "{plot} : {change}",
+  "plot.times": "{change} ({count}x)",
   "plot.blessing": "{blessing} en l'an {year}",
   "quest.change_view": "Vue de la carte",
   "quest.completed": "Quêtes terminées : {count}",

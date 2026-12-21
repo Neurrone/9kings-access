@@ -113,6 +113,7 @@
   "perks.removed": "Poistettu: {perk}",
   "plot.damage": "teki vahinkoa {value}",
   "plot.change": "{plot}: {change}",
+  "plot.times": "{change} ({count}x)",
   "plot.blessing": "{blessing} vuonna {year}",
   "quest.change_view": "Karttanäkymä",
   "quest.completed": "Suoritetut tehtävät: {count}",

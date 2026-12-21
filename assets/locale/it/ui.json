@@ -113,6 +113,7 @@
   "perks.removed": "{perk} rimossa",
   "plot.damage": "inflitti {value} danni",
   "plot.change": "{plot}: {change}",
+  "plot.times": "{change} ({count}x)",
   "plot.blessing": "{blessing} nell'anno {year}",
   "quest.change_view": "Vista mappa",
   "quest.completed": "Missioni completate: {count}",
