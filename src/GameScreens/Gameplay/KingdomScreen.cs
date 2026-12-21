@@ -11,9 +11,9 @@ namespace NineKingsAccess.GameScreens.Gameplay
 {
     /// <summary>
     /// A run's main view (GameplayUI over the kingdom). Each part is a stop while the game shows it:
-    /// the battle (<see cref="Battle"/>) while one is on; the kingdom, a grid of the plots the game
-    /// shows (locked plots are hidden, as in the game), each read as its card, level and unit count, or
-    /// empty; the cards in hand with the Pit after them; the year timeline with the next enemy king's
+    /// the battle (<see cref="Battle"/>) while one is on; the kingdom, a grid of all its plots,
+    /// each read as its card, level and unit count, or empty, or locked (the game hides those outside
+    /// expansion mode; they are here so the arrows can cross them); the cards in hand with the Pit after them; the year timeline with the next enemy king's
     /// reroll at its top (<see cref="Hud"/>); the gold and lives with the decrees in play after them. The speed
     /// controls are keys (<see cref="Hud.PressSpeed"/>), and H, G, S and T jump to the hand, the grid,
     /// the status and the timeline (<see cref="Jump"/>).
@@ -22,7 +22,7 @@ namespace NineKingsAccess.GameScreens.Gameplay
     /// drawn on screen: columns go from its left corner towards its bottom corner, rows from its left
     /// corner towards its top corner, so 1, 1 is the left corner. The full kingdom is 5 by 5 and the
     /// coordinates count over all of it, so a plot keeps its coordinates as plots are unlocked; the
-    /// first nine plots are columns and rows 2 to 4. Arrows skip plots that aren't shown.
+    /// first nine plots are columns and rows 2 to 4.
     ///
     /// Enter on a card picks it up (CardDrag) and moves to the kingdom, on the plot last visited (kept
     /// by the mod; the first plot the card can go on before any); Enter on a plot puts it there,
