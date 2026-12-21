@@ -28,7 +28,7 @@ Many cards act only on adjacent plots. A Forest adds health to them, a Blacksmit
 
 The one exception is the Distillery decree, which makes Cauldrons affect diagonal plots as well.
 
-On the kingdom grid, the arrow keys move along rows and columns, so the plot one arrow press away is adjacent. The exception is a locked, hidden plot: the arrows skip over it to the next shown plot, which is not adjacent. A plot is adjacent when its coordinates differ from yours by exactly 1 in one of the two numbers, and not at all in the other.
+On the kingdom grid, the arrow keys move along rows and columns, so the plot one arrow press away is adjacent. Plots you do not own yet are in the grid too, and read as "Locked". A plot is adjacent when its coordinates differ from yours by exactly 1 in one of the two numbers, and not at all in the other.
 
 ## Placing a card
 

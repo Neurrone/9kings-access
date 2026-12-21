@@ -40,7 +40,7 @@ namespace NineKingsAccess.GameScreens.Gameplay
         private bool _placingPit;       // the held card is being thrown in the Pit (released once hovered)
         private bool _cancelling;       // the held card is being put back (released once off the plots)
         private int _waitFrames;
-        private static KingdomArea _lastPlot; // the plot last focused, where picking up a card lands
+        private static KingdomArea _lastPlot; // the shown plot last focused, where picking up a card lands
 
         // Lives and gold as last spoken; gold is spoken once it has held still for a moment.
         private const float GoldQuiet = 0.2f;
@@ -175,6 +175,10 @@ namespace NineKingsAccess.GameScreens.Gameplay
         private static bool Shown(KingdomArea area)
             => area != null && (area.Unlocked || area.HasPlaced || Construction.ShowsLocked(area));
 
+        // A locked plot the game is not showing: in the grid only so the arrows can cross it, since a
+        // plot can be bought that touches the rest of the kingdom at a corner.
+        private static bool OnlyCrossed(KingdomArea area) => !Shown(area);
+
         private static ControlId PlotId(KingdomArea area)
         {
             var g = area.GetGridPosition();
@@ -227,10 +231,19 @@ namespace NineKingsAccess.GameScreens.Gameplay
                 byPos[g] = area;
                 b.AddNode(PlotId(area), PlotNode(area, g));
             }
-            // Each arrow goes to the nearest shown plot that way along the row or column.
-            foreach (var area in areas)
+            // After the shown plots, so the grid is still entered on one of those.
+            foreach (var area in KingdomAreaManager.areas)
             {
+                if (area == null || !OnlyCrossed(area)) continue;
                 var g = area.GetGridPosition();
+                byPos[g] = area;
+                b.AddNode(PlotId(area), PlotNode(area, g));
+            }
+            // Each arrow goes to the nearest plot that way along the row or column.
+            foreach (var pair in byPos)
+            {
+                var area = pair.Value;
+                var g = pair.Key;
                 Link(b, byPos, area, g, 0, 1, GraphDir.Up);
                 Link(b, byPos, area, g, 0, -1, GraphDir.Down);
                 Link(b, byPos, area, g, -1, 0, GraphDir.Left);
@@ -256,9 +269,9 @@ namespace NineKingsAccess.GameScreens.Gameplay
         private NodeVtable PlotNode(KingdomArea area, UnityEngine.Vector2Int g)
         {
             return GameUi.ItemNode(
-                () => Construction.ShowsLocked(area) && area.Placed == null ? Construction.LockedLabel()
+                () => (Construction.ShowsLocked(area) || OnlyCrossed(area)) && area.Placed == null ? Construction.LockedLabel()
                     : area.Placed != null ? area.Placed.ItemName : Loc.T("game.plot_empty"),
-                highlight: () => { _lastPlot = area; CardDrag.PointAt(area); },
+                highlight: () => { if (Shown(area)) _lastPlot = area; CardDrag.PointAt(area); },
                 activate: () => OnPlot(area),
                 details: () => PlotStats.Open(area),
                 state: () => PlacementReport.Holds(area) ? PlacementReport.FrozenState : PlotState(area),
@@ -290,6 +303,7 @@ namespace NineKingsAccess.GameScreens.Gameplay
         // The card's level and unit count, as the plot's popup shows them, and while a card is held, whether it can go here.
         private static string PlotState(KingdomArea area)
         {
+            if (OnlyCrossed(area)) return null;
             if (Construction.ShowsLocked(area) && area.Placed == null) return Construction.LockedState(area);
             var parts = new List<string>();
             if (area.Placed != null)
@@ -314,7 +328,7 @@ namespace NineKingsAccess.GameScreens.Gameplay
                 else if (area.Placed != null) PlotStats.Open(area);
                 return;
             }
-            if (!area.CanPlace(view.SelectedCard))
+            if (OnlyCrossed(area) || !area.CanPlace(view.SelectedCard))
             {
                 Tts.Speak(Loc.T("drag.cant_place"), interrupt: true);
                 return;
