@@ -59,7 +59,7 @@ namespace NineKingsAccess.GameScreens.Multiplayer
             if (Unlocked(panel))
             {
                 b.BeginStop("unlocked");
-                b.AddItem(UnlockedId, GraphNodes.Text(() => GameUi.Text(panel.m_UnlockedItemName)));
+                b.AddItem(UnlockedId, GraphNodes.Text(() => UnlockedName(panel)));
                 b.AddItem(GameUi.Id(panel.m_UnlockItemContinueButton, P), GameUi.ButtonNode(panel.m_UnlockItemContinueButton));
                 return;
             }
@@ -87,6 +87,28 @@ namespace NineKingsAccess.GameScreens.Multiplayer
                 () => GameUi.Text(panel.m_BackButtonLabel)));
         }
 
+        // An item's name. The game's Blank Eyes ask for "Skin_BlankEye", but its text has them under
+        // "Skin_BlankEyes", so the game shows them without a name.
+        private static string ItemName(KingSkinItemSO item)
+        {
+            if (item == null) return null;
+            var name = LocalizationManager.GetTermTranslation(item.Name);
+            return string.IsNullOrEmpty(name) ? LocalizationManager.GetTermTranslation(item.Name + "s") : name;
+        }
+
+        // The item won, as the game names it. When the game has no name to show, the item is the worn part
+        // whose own name is missing: the game puts an item on as it is won.
+        private static string UnlockedName(MultiplayerHubUI_KingCustomizationScreen panel)
+        {
+            var shown = GameUi.Text(panel.m_UnlockedItemName);
+            KingSkinsSO skins;
+            KingSkin skin;
+            if (!string.IsNullOrWhiteSpace(shown) || !panel.TryGetSelectedKingCustomization(out skins, out skin)) return shown;
+            foreach (var item in new[] { skins.Heads[skin.head], skins.Eyes[skin.eyes], skins.Mouths[skin.mouth], skins.Backgrounds[skin.background] })
+                if (item != null && string.IsNullOrEmpty(LocalizationManager.GetTermTranslation(item.Name))) return ItemName(item);
+            return shown;
+        }
+
         // One part of the face: its label, and the name of the item the game shows on it.
         private static void AddPart(GraphBuilder b, MultiplayerHubUI_KingCustomizationScreen panel, TMPro.TMP_Text label,
             Button left, Button right, Func<KingSkinsSO, KingSkin, KingSkinItemSO> item)
@@ -98,7 +120,7 @@ namespace NineKingsAccess.GameScreens.Multiplayer
                 KingSkin skin;
                 if (!panel.TryGetSelectedKingCustomization(out skins, out skin)) return null;
                 var chosen = item(skins, skin);
-                return chosen != null ? LocalizationManager.GetTermTranslation(chosen.Name) : null;
+                return ItemName(chosen);
             }, left, right).WithLook(() =>
             {
                 KingSkinsSO skins;
