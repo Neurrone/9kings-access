@@ -159,7 +159,7 @@
   "tutorial.hover": "Välj en tomt i kungariket (G) och tryck på Blanksteg för att se dess värden.",
   "tutorial.king_reroll": "Slumpa om din nästa fiende: tryck på T för tidslinjen och på Retur vid omslumpningen högst upp.",
   "tutorial.none": "Inget tutorialmeddelande",
-  "tutorial.pit": "Kasta ett kort i gropen för att få lite guld: ta upp det med Retur, tryck sedan på H, gå till gropen i slutet av din hand och tryck på Retur.",
+  "tutorial.pit": "Kasta ett kort i gropen för att få lite guld: ta upp det med Retur, tryck sedan på P för att gå till gropen och tryck på Retur.",
   "tutorial.speed": "Ändra stridens hastighet med 1, 2 och 3. Accent grave pausar.",
   "tutorial.troop": "Ta upp ett truppkort från din hand (H) med Retur och placera det på en tom tomt med Retur för att skapa en armé.",
   "value.blank": "tom",

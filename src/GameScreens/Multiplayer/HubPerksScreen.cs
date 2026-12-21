@@ -16,9 +16,9 @@ namespace NineKingsAccess.GameScreens.Multiplayer
     /// category arrows when the game pages the hand (the king's, universal and multiplayer perks); the
     /// three loadouts, the loaded one selected; then Reset, Play, which starts the game, and Back.
     ///
-    /// Enter on a perk in hand or on the board picks it up, and Enter on a slot puts it there, with the
+    /// Enter on a perk in hand or on the board picks it up (from the hand, focus moves to the board), and Enter on a slot puts it there, with the
     /// game's own rules: onto a filled slot from the hand it replaces the perk there, from another slot
-    /// it swaps. Delete takes a perk off the board. Focus starts in the hand, as in the game. Escape
+    /// it swaps. Delete takes a perk off the board. Focus starts in the hand, as in the game, and H goes back to it. Escape
     /// drops a held perk, else goes back to the hub as the game's back does. A perk's description is
     /// read with it, and Space opens it.
     /// </summary>
@@ -28,6 +28,10 @@ namespace NineKingsAccess.GameScreens.Multiplayer
 
         private Perk _held;
         private MultiplayerHubPerkSlot _heldFrom;
+        private MultiplayerHubPerkSlot _lastSlot; // the slot last focused, where picking up a perk from the hand lands
+
+        private static readonly NineKingsAccess.Input.InputCategory[] Categories =
+            { NineKingsAccess.Input.InputCategory.Perks, NineKingsAccess.Input.InputCategory.UI };
 
         public override string Key => "mp.perks";
         public override int Layer => NineKingsAccess.Screens.Layers.Base;
@@ -40,7 +44,14 @@ namespace NineKingsAccess.GameScreens.Multiplayer
 
         public override string ScreenName => Panel() is var p && p != null ? GameUi.Text(p.texts.screenTitle) : null;
 
-        public override void OnPush() => Drop();
+        public override System.Collections.Generic.IReadOnlyList<NineKingsAccess.Input.InputCategory> InputCategories => Categories;
+
+        public override void OnPush()
+        {
+            Drop();
+            _lastSlot = null;
+        }
+
         public override void OnPop() => Drop();
 
         private void Drop()
@@ -99,7 +110,7 @@ namespace NineKingsAccess.GameScreens.Multiplayer
             int minX = int.MaxValue, minY = int.MaxValue;
             foreach (var slot in slots)
             {
-                if (slot == null || !slot.gameObject.activeInHierarchy || !slot.IsCurrentlyUnlocked) continue;
+                if (!Shown(slot)) continue;
                 List<MultiplayerHubPerkSlot> row;
                 if (!rows.TryGetValue(slot.gridPosition.y, out row)) rows[slot.gridPosition.y] = row = new List<MultiplayerHubPerkSlot>();
                 row.Add(slot);
@@ -130,7 +141,7 @@ namespace NineKingsAccess.GameScreens.Multiplayer
             System.Func<string> description = () => slot.perk != null
                 ? TextUtil.StripRichText(slot.perk.GetDescription()) : LocalizationManager.GetTermTranslation("Perks_Empty");
             var node = GameUi.ItemNode(label,
-                highlight: () => GameUi.Highlight(slot.gameObject),
+                highlight: () => { _lastSlot = slot; GameUi.Highlight(slot.gameObject); },
                 activate: () => OnSlot(perks, slot),
                 details: () => NineKingsAccess.Screens.DetailsScreen.Open(label(), description()),
                 state: level, tooltip: description, position: position,
@@ -143,7 +154,7 @@ namespace NineKingsAccess.GameScreens.Multiplayer
         {
             var hand = perks.handPerks._handPerks;
             if (hand == null || hand.Count == 0) return;
-            b.BeginStop("hand").PushContext(Loc.T("perks.hand"));
+            b.BeginStop(KingSelect.PerksScreen.HandStop).PushContext(Loc.T("perks.hand"));
             for (int i = 0; i < hand.Count; i++)
             {
                 var handPerk = hand[i];
@@ -156,7 +167,7 @@ namespace NineKingsAccess.GameScreens.Multiplayer
                     ? LocalizationManager.GetTermTranslation("Perks_Unlock") : TextUtil.StripRichText(handPerk.perk.GetDescription());
                 b.AddItem(GameUi.Id(handPerk, P), GameUi.ItemNode(label,
                     highlight: () => GameUi.Highlight(handPerk.gameObject),
-                    activate: placeholder ? (System.Action)null : () => PickUp(handPerk.perk, null),
+                    activate: placeholder ? (System.Action)null : () => PickUpFromHand(perks, handPerk.perk),
                     details: () => NineKingsAccess.Screens.DetailsScreen.Open(label(), description()),
                     tooltip: description,
                     position: GraphNodes.Position(i + 1, hand.Count),
@@ -180,6 +191,25 @@ namespace NineKingsAccess.GameScreens.Multiplayer
                 OnFocus = () => GameUi.Highlight(perks.m_RightCategoryButton.gameObject),
                 OnAdjust = (sign, large) => GameUi.Press(sign < 0 ? perks.m_LeftCategoryButton : perks.m_RightCategoryButton),
             };
+        }
+
+        private static bool Shown(MultiplayerHubPerkSlot slot)
+            => slot != null && slot.gameObject.activeInHierarchy && slot.IsCurrentlyUnlocked;
+
+        // Picking a perk up from the hand moves to the board, as picking up a card moves to the kingdom:
+        // back to the slot last visited, else the first empty one, else the first.
+        private void PickUpFromHand(MultiplayerHubPerksUI perks, Perk perk)
+        {
+            PickUp(perk, null);
+            var land = Shown(_lastSlot) ? _lastSlot : null;
+            if (land == null)
+                foreach (var slot in perks.slotsManager.slots)
+                {
+                    if (!Shown(slot)) continue;
+                    if (land == null) land = slot;
+                    if (slot.perk == null) { land = slot; break; }
+                }
+            if (land != null) NineKingsAccess.UI.Navigation.FocusNode(GameUi.Id(land, P));
         }
 
         private void PickUp(Perk perk, MultiplayerHubPerkSlot from)

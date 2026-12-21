@@ -46,6 +46,9 @@ namespace NineKingsAccess.UI
         /// <summary>Jump to a Tab-stop for a hotkey, said at once; false when it isn't shown.</summary>
         public static bool JumpToStop(object stopKey) => Active != null && Active.JumpToStop(stopKey);
 
+        /// <summary>Jump to a node for a hotkey, said at once; false when it isn't shown.</summary>
+        public static bool JumpToNode(UI.Graph.ControlId id) => Active != null && Active.JumpToNode(id);
+
         /// <summary>Jump to the next stop holding a grid; false when there is none.</summary>
         public static bool JumpToGrid() => Active != null && Active.JumpToGrid();
 

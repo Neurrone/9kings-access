@@ -159,7 +159,7 @@
   "tutorial.hover": "Choose a plot in the kingdom (G) and press Space to check its stats.",
   "tutorial.king_reroll": "Re-roll your next enemy: press T for the timeline, and Enter on the reroll at its top.",
   "tutorial.none": "No tutorial message",
-  "tutorial.pit": "Throw a card into the pit to get a little bit of gold: pick it up with Enter, then press H, go to the Pit at the end of your hand, and press Enter.",
+  "tutorial.pit": "Throw a card into the pit to get a little bit of gold: pick it up with Enter, then press P to go to the Pit, and press Enter.",
   "tutorial.speed": "Adjust the speed of battle with 1, 2 and 3. Backquote pauses.",
   "tutorial.troop": "Pick up a troop card from your hand (H) with Enter and place it on an empty plot with Enter to create an army.",
   "value.blank": "blank",
