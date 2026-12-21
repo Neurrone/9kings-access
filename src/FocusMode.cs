@@ -58,6 +58,9 @@ namespace NineKingsAccess
         {
             if (!_on) return;
             Apply();
+#if IL2CPP
+            KeyboardInUse();
+#endif
         }
 
 #if IL2CPP
@@ -77,6 +80,18 @@ namespace NineKingsAccess
                 return;
             InputSystem.DisableDevice(keyboard);
             Main.Log?.Log("FocusMode: disabled the game's keyboard device " + keyboard.name);
+        }
+
+        // The game goes into gamepad mode while a card is held by the gamepad pick-up (which CardDrag
+        // uses), and back when it sees a key (Core.Input.UpdateInputType). With the keyboard device off
+        // it never sees one, and stays in gamepad mode: the tutorial then waits for a gamepad button. So
+        // a key press makes the same change here, in the same way: set the device, tell the listeners.
+        private static void KeyboardInUse()
+        {
+            if (!UnityEngine.Input.anyKey || Core.Input.InputDevice != Core.InputType.Gamepad) return;
+            if (GameplayInterface.GameplayUI_HoverCardView.m_GamepadDragOwner != null) return;
+            Core.Input.InputDevice = Core.InputType.Keyboard;
+            Core.Input.OnInputDeviceChange?.Invoke(Core.InputType.Gamepad, Core.InputType.Keyboard);
         }
 
         private static void Release()
