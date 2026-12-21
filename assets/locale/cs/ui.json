@@ -93,6 +93,7 @@
   "mp.next_rank": "další hodnost: {rank}",
   "mp.rank_points": "{points}: {count} z {max}",
   "mp.reward": "Medaile: {count}",
+  "mp.season": "Sezóna",
   "mp.show_code": "Zobrazit kód",
   "mp.stars": "Hvězdy: {count}",
   "mp.unlock_item": "{item}, medaile: {cost}",

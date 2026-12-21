@@ -93,6 +93,7 @@
   "mp.next_rank": "seuraava sijoitus, {rank}",
   "mp.rank_points": "{points}: {count}, tavoite {max}",
   "mp.reward": "Mitalit: {count}",
+  "mp.season": "Kausi",
   "mp.show_code": "Näytä koodi",
   "mp.stars": "Tähdet: {count}",
   "mp.unlock_item": "{item}, {cost} mitalia",

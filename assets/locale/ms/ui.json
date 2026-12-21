@@ -93,6 +93,7 @@
   "mp.next_rank": "kedudukan seterusnya, {rank}",
   "mp.rank_points": "{count} daripada {max} {points}",
   "mp.reward": "{count} pingat",
+  "mp.season": "Musim",
   "mp.show_code": "Tunjukkan kod",
   "mp.stars": "{count} bintang",
   "mp.unlock_item": "{item}, {cost} pingat",

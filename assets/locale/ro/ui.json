@@ -93,6 +93,7 @@
   "mp.next_rank": "rangul următor, {rank}",
   "mp.rank_points": "{count} din {max} {points}",
   "mp.reward": "{count} medalii",
+  "mp.season": "Sezon",
   "mp.show_code": "Arată codul",
   "mp.stars": "{count} stele",
   "mp.unlock_item": "{item}, {cost} medalii",

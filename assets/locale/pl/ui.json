@@ -93,6 +93,7 @@
   "mp.next_rank": "następna ranga: {rank}",
   "mp.rank_points": "{points}: {count} z {max}",
   "mp.reward": "Medale: {count}",
+  "mp.season": "Sezon",
   "mp.show_code": "Pokaż kod",
   "mp.stars": "Gwiazdki: {count}",
   "mp.unlock_item": "{item}, medale: {cost}",

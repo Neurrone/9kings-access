@@ -93,6 +93,7 @@
   "mp.next_rank": "következő rang, {rank}",
   "mp.rank_points": "{max} {points} közül {count}",
   "mp.reward": "Érmék: {count}",
+  "mp.season": "Évad",
   "mp.show_code": "Kód megjelenítése",
   "mp.stars": "Csillagok: {count}",
   "mp.unlock_item": "{item}, {cost} érem",

@@ -93,6 +93,7 @@
   "mp.next_rank": "下一段位，{rank}",
   "mp.rank_points": "{count}，共{max}{points}",
   "mp.reward": "{count}枚勋章",
+  "mp.season": "赛季",
   "mp.show_code": "显示代码",
   "mp.stars": "{count}颗星",
   "mp.unlock_item": "{item}，{cost}枚勋章",

@@ -93,6 +93,7 @@
   "mp.next_rank": "次のランク、{rank}",
   "mp.rank_points": "{max}中{count}{points}",
   "mp.reward": "メダル{count}個",
+  "mp.season": "シーズン",
   "mp.show_code": "コードを表示",
   "mp.stars": "星{count}個",
   "mp.unlock_item": "{item}、メダル{cost}個",

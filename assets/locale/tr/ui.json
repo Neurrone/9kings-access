@@ -93,6 +93,7 @@
   "mp.next_rank": "sonraki rütbe, {rank}",
   "mp.rank_points": "{points}: {max} üzerinden {count}",
   "mp.reward": "{count} madalya",
+  "mp.season": "Sezon",
   "mp.show_code": "Kodu göster",
   "mp.stars": "{count} yıldız",
   "mp.unlock_item": "{item}, {cost} madalya",

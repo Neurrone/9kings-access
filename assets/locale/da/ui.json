@@ -93,6 +93,7 @@
   "mp.next_rank": "næste rang, {rank}",
   "mp.rank_points": "{count} af {max} {points}",
   "mp.reward": "Medaljer: {count}",
+  "mp.season": "Sæson",
   "mp.show_code": "Vis kode",
   "mp.stars": "Stjerner: {count}",
   "mp.unlock_item": "{item}, medaljer: {cost}",

@@ -93,6 +93,7 @@
   "mp.next_rank": "다음 랭크, {rank}",
   "mp.rank_points": "{points} {max} 중 {count}",
   "mp.reward": "메달 {count}개",
+  "mp.season": "시즌",
   "mp.show_code": "코드 보기",
   "mp.stars": "별 {count}개",
   "mp.unlock_item": "{item}, 메달 {cost}개",

@@ -93,6 +93,7 @@
   "mp.next_rank": "volgende rang, {rank}",
   "mp.rank_points": "{count} van {max} {points}",
   "mp.reward": "Medailles: {count}",
+  "mp.season": "Seizoen",
   "mp.show_code": "Code tonen",
   "mp.stars": "Sterren: {count}",
   "mp.unlock_item": "{item}, medailles: {cost}",

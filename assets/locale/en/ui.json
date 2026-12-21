@@ -93,6 +93,7 @@
   "mp.next_rank": "next rank, {rank}",
   "mp.rank_points": "{count} of {max} {points}",
   "mp.reward": "{count} medals",
+  "mp.season": "Season",
   "mp.show_code": "Show code",
   "mp.stars": "{count} stars",
   "mp.unlock_item": "{item}, {cost} medals",

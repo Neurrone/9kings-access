@@ -93,6 +93,7 @@
   "mp.next_rank": "следващо класиране, {rank}",
   "mp.rank_points": "{count} от {max} {points}",
   "mp.reward": "Медали: {count}",
+  "mp.season": "Сезон",
   "mp.show_code": "Покажи кода",
   "mp.stars": "Звезди: {count}",
   "mp.unlock_item": "{item}, медали: {cost}",
