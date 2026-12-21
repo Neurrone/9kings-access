@@ -303,7 +303,9 @@ namespace NineKingsAccess.GameScreens.Gameplay
         // The card's level and unit count, as the plot's popup shows them, and while a card is held, whether it can go here.
         private static string PlotState(KingdomArea area)
         {
-            if (OnlyCrossed(area)) return null;
+            var view = CardDrag.View();
+            bool holding = view != null && view.IsDragging;
+            if (OnlyCrossed(area)) return holding ? Loc.T("drag.cant_place") : null;
             if (Construction.ShowsLocked(area) && area.Placed == null) return Construction.LockedState(area);
             var parts = new List<string>();
             if (area.Placed != null)
@@ -311,8 +313,7 @@ namespace NineKingsAccess.GameScreens.Gameplay
                     .Replace("{VAR1}", area.Placed.TooltipLevel.ToString()));
             long units = PlotStats.Units(area);
             if (units >= 0) parts.Add(Plural.T("count.units", units, new { count = units }));
-            var view = CardDrag.View();
-            if (view != null && view.IsDragging && !area.CanPlace(view.SelectedCard))
+            if (holding && !area.CanPlace(view.SelectedCard))
                 parts.Add(Loc.T("drag.cant_place"));
             var blessing = BlessingPlots.OnPlot(area);
             if (blessing != null) parts.Add(blessing);
