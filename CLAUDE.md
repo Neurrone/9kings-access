@@ -76,7 +76,7 @@ From the repo root:
 
 ## Steam install
 
-- The owner's copy always gets the Debug build: `dotnet build`, then `sh tools/install-steam.sh --debug` (dev server on, speech not muted). Install Release there only when asked for it.
+- After every change, install it into the owner's copy without asking, always as the Debug build: `dotnet build`, then `sh tools/install-steam.sh --debug` (dev server on, speech not muted). If the game is running, hot-reload the module instead (below). Install Release there only when asked for it.
 - `dotnet build -c Release`, then `tools/install-steam.sh` installs the Release build into Steam's copy of the game (default library, or a game folder as the argument). The game must be closed.
 - `--debug` installs the Debug build with the dev server on and speech not muted, for changing things while the owner plays. Hot reload: `dotnet build module/NineKingsAccess.Module.csproj`, then `sh tools/install-steam.sh --debug --module-only`, then `curl -X POST --data '' 127.0.0.1:8774/reload`.
 - Never launch, stop or send input to the owner's copy unless asked. Reading it through the dev server is fine.
