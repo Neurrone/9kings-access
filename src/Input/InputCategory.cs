@@ -19,7 +19,9 @@ namespace NineKingsAccess.Input
         /// Listed before UI, so its keys win over UI's where they share one (Backslash).</summary>
         Battle,
         /// <summary>The kingdom screen's own keys: the speed controls (Backquote, 1 to 4) and the jumps
-        /// to its stops (H hand, G grid, S status, T timeline).</summary>
+        /// to its stops (H hand, P Pit, S status, T timeline).</summary>
         Kingdom,
+        /// <summary>The perks screens: H jumps to the perks in hand.</summary>
+        Perks,
     }
 }

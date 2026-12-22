@@ -27,6 +27,36 @@ namespace NineKingsAccess.UI
         public static GraphBuilder GridContext(GraphBuilder b, string label)
             => b.PushContext(label, Loc.T("role.grid"), positions: false, grid: true);
 
+        /// <summary>Wire a grid whose rows can have gaps or differ in length (a perk board the Expander
+        /// widened): each arrow goes to the nearest cell that way in the same row or column, so up and
+        /// down keep the column. Add the cells with AddNode first; this only connects them.</summary>
+        public static void LinkGrid(GraphBuilder b, IList<KeyValuePair<UnityEngine.Vector2Int, ControlId>> cells)
+        {
+            foreach (var from in cells)
+            {
+                LinkNearest(b, cells, from, 0, 1, GraphDir.Up);
+                LinkNearest(b, cells, from, 0, -1, GraphDir.Down);
+                LinkNearest(b, cells, from, -1, 0, GraphDir.Left);
+                LinkNearest(b, cells, from, 1, 0, GraphDir.Right);
+            }
+        }
+
+        private static void LinkNearest(GraphBuilder b, IList<KeyValuePair<UnityEngine.Vector2Int, ControlId>> cells,
+            KeyValuePair<UnityEngine.Vector2Int, ControlId> from, int dx, int dy, GraphDir dir)
+        {
+            ControlId best = null;
+            int bestDistance = int.MaxValue;
+            var g = from.Key;
+            foreach (var to in cells)
+            {
+                var d = to.Key - g;
+                // Same line only: along x for left and right, along y for up and down.
+                int distance = dx != 0 ? (d.y == 0 ? d.x * dx : 0) : (d.x == 0 ? d.y * dy : 0);
+                if (distance > 0 && distance < bestDistance) { best = to.Value; bestDistance = distance; }
+            }
+            if (best != null) b.Connect(from.Value, dir, best);
+        }
+
         /// <summary>The label part (always first in the standard order).</summary>
         public static NodeAnnouncement LabelPart(Func<string> label)
             => new NodeAnnouncement(label, kind: AnnouncementKinds.Label);

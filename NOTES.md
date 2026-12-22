@@ -38,12 +38,14 @@ When you drop a card on a plot that already has one, such as an upgrade, an ench
 
 ## Effects at the start and end of a year
 
-Many cards act on their own as a battle begins or a year ends: a Farm adds units, a Temple boosts its neighbours. When they have finished, you hear one line, plot by plot, such as "Vault: +9 Gold. Paladin: RECRUIT!, +2% Stats Boost. Archer, Soldier: +2% Hits/Second, Move Speed, Damage." To keep it short:
+Many cards act on their own as a battle begins or a year ends: a Farm adds units, a Temple boosts its neighbours. When they have finished, you hear one line, plot by plot, such as "Vault: +9 Gold. Paladin: RECRUIT!, +2% Stats Boost. Archer, Soldier: +2% Hits/Second, Damage (3x)." To keep it short:
 
-- Numbers of the same kind on one plot are added up. Any other change heard more than once on a plot is followed by how many times it happened.
+- Numbers of the same kind on one plot are added up. Any other change heard more than once on a plot is followed by how many times it happened, such as "RECRUIT! (3x)".
 - When health, damage, hits per second and move speed all rise by the same percent, you hear the game's "Stats Boost" instead.
-- Changes by the same number say the number once.
+- Changes by the same number that happened equally often are read together, with the number and the count said once.
 - Plots with exactly the same changes are named together.
+
+When the last card you play starts the battle, you first hear what the card itself changed, then this line.
 
 ## How a battle works
 

@@ -17,6 +17,10 @@ namespace NineKingsAccess.GameScreens.Gameplay
     ///   "Health: 150").
     /// A card dropped on an empty plot is new as a whole, so the plot's usual reading says it; only the
     /// floating texts are added. The report ends once the texts have stopped for a moment.
+    ///
+    /// The year's last card begins the battle as it lands, and the kingdom's own effects then float up
+    /// while the report still runs. Only the texts the card itself had waiting stay with the report; the
+    /// rest go to the year's summary (<see cref="YearEffects"/>).
     /// </summary>
     internal static class PlacementReport
     {
@@ -30,6 +34,11 @@ namespace NineKingsAccess.GameScreens.Gameplay
         private static float _startGame, _startReal, _lastReal;
         private static List<string> _linesBefore;
         private static Dictionary<string, int> _spellsBefore;
+        private static bool _changesSaid;
+        // The game time the battle was first seen to have begun, or -1, and how many of the card's own
+        // texts each plot still had waiting then.
+        private static float _battleAt = -1f;
+        private static readonly Dictionary<KingdomArea, int> _waiting = new Dictionary<KingdomArea, int>();
 
         /// <summary>Start a report for a card the game is about to drop on <paramref name="area"/>.
         /// <paramref name="state"/> is the plot's reading now, kept while the report runs.</summary>
@@ -43,13 +52,55 @@ namespace NineKingsAccess.GameScreens.Gameplay
             _startReal = _lastReal = Time.unscaledTime;
             _linesBefore = PlotStats.DataLines(area) ?? new List<string>();
             _spellsBefore = Spells(area);
+            _changesSaid = false;
+            _battleAt = -1f;
+            _waiting.Clear();
         }
 
         /// <summary>The plot's reading is held at what it was before the drop while its report runs.</summary>
         public static bool Active => _area != null;
 
-        /// <summary>When the report began, in game time: texts older than that aren't its.</summary>
-        public static float Started => _startGame;
+        /// <summary>A level gained now is the placement's: it runs, and the battle had not begun by the
+        /// last frame.</summary>
+        public static bool CoversLevels => Active && (_battleAt < 0f || Time.time <= _battleAt);
+
+        /// <summary>See whether the card has begun the battle. Called each frame before the texts are
+        /// read.</summary>
+        public static void WatchBattle()
+        {
+            if (!Active || _battleAt >= 0f || Wave.Data == null || !Wave.Data.WaitingToBegin) return;
+            _battleAt = Time.time;
+            var areas = KingdomAreaManager.areas;
+            if (areas == null) return;
+            foreach (var area in areas)
+            {
+                if (area == null || area._areaPopupRequests == null) continue;
+#if IL2CPP
+                // The field: IL2CPP may have no build of Count for this queue's type.
+                int count = area._areaPopupRequests._size;
+#else
+                int count = area._areaPopupRequests.Count;
+#endif
+                if (count > 0) _waiting[area] = count;
+            }
+        }
+
+        /// <summary>Whether a text that went up over <paramref name="plot"/> at <paramref name="start"/>
+        /// (game time) is this report's. Asked once for each text.</summary>
+        public static bool Takes(KingdomArea plot, float start)
+        {
+            if (!Active || start < _startGame) return false;
+            if (_battleAt < 0f || start < _battleAt) return true;
+            if (_waiting.TryGetValue(plot, out int left))
+            {
+                if (left > 1) _waiting[plot] = left - 1;
+                else _waiting.Remove(plot);
+                return true;
+            }
+            // The kingdom's own effects: the plot's reading stays held while they come.
+            _lastReal = Time.unscaledTime;
+            return false;
+        }
 
         public static bool Holds(KingdomArea area) => _area != null && area == _area && !_wasEmpty;
 
@@ -64,6 +115,9 @@ namespace NineKingsAccess.GameScreens.Gameplay
         public static void Tick()
         {
             if (_area == null) return;
+            // Said before the battle's effects change the plot too: the game holds those back until every
+            // unit is on its plot.
+            if (_battleAt >= 0f && _waiting.Count == 0 && Wave.Data.AreasSpawningAllies <= 0) SayChanges();
             float now = Time.unscaledTime;
             bool settled = now - _startReal >= Settle && now - _lastReal >= Quiet && !KingdomAreaManager.LevelingUpTerrains;
             if (settled || now - _startReal >= Longest) Finish();
@@ -83,31 +137,34 @@ namespace NineKingsAccess.GameScreens.Gameplay
 
         private static void Finish()
         {
-            var area = _area;
-            bool held = !_wasEmpty;
-            _area = null;
-            _frozenState = null;
-            if (area != null && held)
+            SayChanges();
+            bool held = _area != null && !_wasEmpty;
+            Reset();
+            // The plot's reading was held; take its new value as said, so it isn't read out now.
+            if (held) NineKingsAccess.UI.Navigation.RebaselineLive();
+        }
+
+        // The spells new to the plot and, when no text went up over it, the lines of its popup that changed.
+        private static void SayChanges()
+        {
+            if (_changesSaid) return;
+            _changesSaid = true;
+            if (_area == null || _wasEmpty) return;
+            var changes = new List<string>();
+            foreach (var pair in Spells(_area))
             {
-                var changes = new List<string>();
-                var spells = Spells(area);
-                foreach (var pair in spells)
-                {
-                    int before;
-                    _spellsBefore.TryGetValue(pair.Key, out before);
-                    if (pair.Value > before) changes.Add(pair.Value != 1 ? pair.Key + ", " + pair.Value : pair.Key);
-                }
-                if (!_textOnArea)
-                {
-                    var lines = PlotStats.DataLines(area);
-                    if (lines != null)
-                        foreach (var line in lines)
-                            if (!_linesBefore.Contains(line)) changes.Add(line);
-                }
-                if (changes.Count > 0) Tts.Speak(string.Join(", ", changes));
-                // The plot's reading was held; take its new value as said, so it isn't read out now.
-                NineKingsAccess.UI.Navigation.RebaselineLive();
+                int before;
+                _spellsBefore.TryGetValue(pair.Key, out before);
+                if (pair.Value > before) changes.Add(pair.Value != 1 ? pair.Key + ", " + pair.Value : pair.Key);
             }
+            if (!_textOnArea)
+            {
+                var lines = PlotStats.DataLines(_area);
+                if (lines != null)
+                    foreach (var line in lines)
+                        if (!_linesBefore.Contains(line)) changes.Add(line);
+            }
+            if (changes.Count > 0) Tts.Speak(string.Join(", ", changes));
         }
 
         // The spells on a plot by name, with how many times each was cast, as its popup lists them.

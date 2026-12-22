@@ -11,18 +11,18 @@ namespace NineKingsAccess.GameScreens.Gameplay
 {
     /// <summary>
     /// A run's main view (GameplayUI over the kingdom). Each part is a stop while the game shows it:
-    /// the battle (<see cref="Battle"/>) while one is on; the kingdom, a grid of the plots the game
-    /// shows (locked plots are hidden, as in the game), each read as its card, level and unit count, or
-    /// empty; the cards in hand with the Pit after them; the year timeline with the next enemy king's
+    /// the battle (<see cref="Battle"/>) while one is on; the kingdom, a grid of all its plots,
+    /// each read as its card, level and unit count, or empty, or locked (the game hides those outside
+    /// expansion mode; they are here so the arrows can cross them); the cards in hand with the Pit after them; the year timeline with the next enemy king's
     /// reroll at its top (<see cref="Hud"/>); the gold and lives with the decrees in play after them. The speed
-    /// controls are keys (<see cref="Hud.PressSpeed"/>), and H, G, S and T jump to the hand, the grid,
-    /// the status and the timeline (<see cref="Jump"/>).
+    /// controls are keys (<see cref="Hud.PressSpeed"/>), and H, P, G, S and T jump to the hand, the Pit,
+    /// the grid, the status and the timeline (<see cref="Jump"/>).
     ///
     /// The kingdom grid uses the game's own plot coordinates, which run along the edges of the diamond
     /// drawn on screen: columns go from its left corner towards its bottom corner, rows from its left
     /// corner towards its top corner, so 1, 1 is the left corner. The full kingdom is 5 by 5 and the
     /// coordinates count over all of it, so a plot keeps its coordinates as plots are unlocked; the
-    /// first nine plots are columns and rows 2 to 4. Arrows skip plots that aren't shown.
+    /// first nine plots are columns and rows 2 to 4.
     ///
     /// Enter on a card picks it up (CardDrag) and moves to the kingdom, on the plot last visited (kept
     /// by the mod; the first plot the card can go on before any); Enter on a plot puts it there,
@@ -41,6 +41,7 @@ namespace NineKingsAccess.GameScreens.Gameplay
         private bool _cancelling;       // the held card is being put back (released once off the plots)
         private int _waitFrames;
         private static KingdomArea _lastPlot; // the shown plot last focused, where picking up a card lands
+        private static ControlId _lastCard;   // the hand card last focused, where H lands (not on the Pit after it)
 
         // Lives and gold as last spoken; gold is spoken once it has held still for a moment.
         private const float GoldQuiet = 0.2f;
@@ -99,6 +100,7 @@ namespace NineKingsAccess.GameScreens.Gameplay
             _placing = null;
             _placingPit = false;
             _cancelling = false;
+            _lastCard = null;
         }
 
         public override void Build(GraphBuilder b)
@@ -141,7 +143,7 @@ namespace NineKingsAccess.GameScreens.Gameplay
                 var card = cards[i];
                 if (card == null || card.Card == null) continue;
                 b.AddItem(GameUi.Id(card, P), GameUi.ItemNode(() => card.Card.ItemName,
-                    highlight: () => GameUi.Highlight(card.gameObject),
+                    highlight: () => { _lastCard = GameUi.Id(card, P); GameUi.Highlight(card.gameObject); },
                     // While an offer is hidden to show the kingdom, the hand is shown but can't be played.
                     activate: () => { if (OfferView.Viewing) CardReader.OpenCard(card.Card, card.Popup); else PickUp(card); },
                     details: () => CardReader.OpenCard(card.Card, card.Popup),
@@ -385,8 +387,29 @@ namespace NineKingsAccess.GameScreens.Gameplay
         /// <summary>A hotkey's jump to one of the kingdom's stops, or word that it isn't shown.</summary>
         internal static void Jump(object stop, string nameKey)
         {
-            if (!NineKingsAccess.UI.Navigation.JumpToStop(stop))
-                Tts.Speak(Loc.T("nav.not_shown", new { name = Loc.T(nameKey) }), interrupt: true);
+            if (!NineKingsAccess.UI.Navigation.JumpToStop(stop)) NotShown(Loc.T(nameKey));
+        }
+
+        private static void NotShown(string name) => Tts.Speak(Loc.T("nav.not_shown", new { name }), interrupt: true);
+
+        // H: the card last visited, else the first one. The Pit shares the hand's stop, so the stop's own
+        // memory would land there after P.
+        internal static void JumpToHand()
+        {
+            if (NineKingsAccess.UI.Navigation.JumpToNode(_lastCard)) return;
+            var hand = GameplayUI.HandCards;
+            if (hand != null && hand.IsActive())
+                foreach (var card in hand.Cards)
+                    if (card != null && NineKingsAccess.UI.Navigation.JumpToNode(GameUi.Id(card, P))) return;
+            Jump(HandStop, "game.hand");
+        }
+
+        // P: the Pit.
+        internal static void JumpToPit()
+        {
+            var pit = Hud.Pit();
+            if (pit == null || !NineKingsAccess.UI.Navigation.JumpToNode(Hud.PitId(pit)))
+                NotShown(LocalizationManager.GetTermTranslation("UI_Pit"));
         }
 
         // The game's own words for its lives, as hovering them shows.

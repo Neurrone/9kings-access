@@ -255,11 +255,17 @@ namespace NineKingsAccess
                 () => GameScreens.Gameplay.Hud.PressSpeed(GameScreens.Gameplay.Hud.SpeedKey.Auto)).AddBinding(KeyCode.Alpha4);
             // Jumps to the kingdom screen's stops.
             InputManager.Register("kingdom.go_hand", "Go to hand", InputCategory.Kingdom,
-                () => GameScreens.Gameplay.KingdomScreen.Jump(GameScreens.Gameplay.KingdomScreen.HandStop, "game.hand")).AddBinding(KeyCode.H);
+                () => GameScreens.Gameplay.KingdomScreen.JumpToHand()).AddBinding(KeyCode.H);
+            InputManager.Register("kingdom.go_pit", "Go to the Pit", InputCategory.Kingdom,
+                () => GameScreens.Gameplay.KingdomScreen.JumpToPit()).AddBinding(KeyCode.P);
             InputManager.Register("kingdom.go_status", "Go to status", InputCategory.Kingdom,
                 () => GameScreens.Gameplay.KingdomScreen.Jump(GameScreens.Gameplay.KingdomScreen.StatusStop, "game.status")).AddBinding(KeyCode.S);
             InputManager.Register("kingdom.go_timeline", "Go to timeline", InputCategory.Kingdom,
                 () => GameScreens.Gameplay.KingdomScreen.Jump(GameScreens.Gameplay.Hud.TimelineStop, "game.timeline")).AddBinding(KeyCode.T);
+
+            // ---- Perks: a king's perks, in single player and before a multiplayer game ----
+            InputManager.Register("perks.go_hand", "Go to hand", InputCategory.Perks,
+                () => GameScreens.Gameplay.KingdomScreen.Jump(GameScreens.KingSelect.PerksScreen.HandStop, "perks.hand")).AddBinding(KeyCode.H);
         }
     }
 }

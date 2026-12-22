@@ -12,7 +12,8 @@ namespace NineKingsAccess.GameScreens.Gameplay
     /// game's pool of floating texts (Core.HitEffect, one Core.Effects.HitIndicator each) at a fixed
     /// height over the plot, which is how a text is matched to its plot; damage numbers and other
     /// floating texts start elsewhere and are left out. Each new text goes to the placement report
-    /// while one runs, else to the year's summary (<see cref="YearEffects"/>).
+    /// while one runs, else, and once the last card of a year has begun its battle, to the year's
+    /// summary (<see cref="YearEffects"/>).
     /// </summary>
     internal static class PlotTexts
     {
@@ -58,6 +59,7 @@ namespace NineKingsAccess.GameScreens.Gameplay
             float now = Time.time;
             float from = _since < 0f ? now : _since;
             _since = now;
+            PlacementReport.WatchBattle();
             for (int i = 0; i < _texts.Count; i++)
             {
                 var text = _texts[i];
@@ -73,7 +75,7 @@ namespace NineKingsAccess.GameScreens.Gameplay
                 if (plot == null) continue;
                 var words = TextUtil.StripRichText(text.m_Text.text);
                 if (string.IsNullOrWhiteSpace(words)) continue;
-                if (PlacementReport.Active && start >= PlacementReport.Started) PlacementReport.OnText(plot, words.Trim());
+                if (PlacementReport.Takes(plot, start)) PlacementReport.OnText(plot, words.Trim());
                 else YearEffects.Add(plot, words.Trim());
             }
         }

@@ -247,11 +247,13 @@ namespace NineKingsAccess.GameScreens.Gameplay
 
         public static UnityEngine.Vector3 PitCenter(ThePit pit) => pit.m_Renderer.bounds.center;
 
+        public static ControlId PitId(ThePit pit) => GameUi.Id(pit, P);
+
         public static void BuildPit(GraphBuilder b, System.Action onActivate)
         {
             var pit = Pit();
             if (pit == null) return;
-            b.AddItem(GameUi.Id(pit, P), GameUi.ItemNode(() => GameUi.Text(pit.m_DiscardCardsPopupTitle),
+            b.AddItem(PitId(pit), GameUi.ItemNode(() => GameUi.Text(pit.m_DiscardCardsPopupTitle),
                 highlight: () => CardDrag.PointAt(PitCenter(pit)),
                 activate: onActivate,
                 state: () =>

@@ -65,6 +65,10 @@ namespace NineKingsAccess.UI
         /// first node) and say it, interrupting. False when the screen shows no such stop.</summary>
         public virtual bool JumpToStop(object stopKey) => false;
 
+        /// <summary>A hotkey's jump to one node: land on it now and say it, interrupting. False when the
+        /// screen doesn't show it.</summary>
+        public virtual bool JumpToNode(Graph.ControlId id) => false;
+
         /// <summary>G: jump to the next Tab-stop holding a grid, after the focused one and round to the
         /// first. False when the screen shows no grid.</summary>
         public virtual bool JumpToGrid() => false;

@@ -99,6 +99,14 @@ namespace NineKingsAccess.UI
             return LandOnStop(stopKey);
         }
 
+        public override bool JumpToNode(ControlId id)
+        {
+            var node = id != null ? _graph?.Current?.NodeAt(id) : null;
+            if (node == null) return false;
+            Land(node);
+            return true;
+        }
+
         private static string LookAt(string key)
             => NineKingsAccess.Looks.LookBook.Get(key) ?? Loc.T("look.none");
 
@@ -461,14 +469,20 @@ namespace NineKingsAccess.UI
             // Remembered position → SELECTED member → first node (the shared StopLanding — so Tab
             // into a radio/tab group lands on the current pick, not the top).
             var land = KeyGraph.StopLanding(_graph.Current, _graph.State, stopKey);
-            if (land == null || !_graph.Focus(land.Id)) return true;
+            if (land != null) Land(land);
+            return true;
+        }
+
+        // Focus a node now and say it, interrupting.
+        private void Land(GraphNode land)
+        {
+            if (!_graph.Focus(land.Id)) return;
 
             var node = _graph.CurrentNode;
             PlayHover(node);
             Speak(ComposeMove(_lastSpokenNode, node, entry: false), interrupt: true);
             _lastSpokenKey = node.Id;
             _lastSpokenNode = node;
-            return true;
         }
 
         // The landed node's own hover sound when it declares one.
