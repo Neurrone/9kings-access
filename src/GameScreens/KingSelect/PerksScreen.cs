@@ -121,30 +121,32 @@ namespace NineKingsAccess.GameScreens.KingSelect
         {
             var slots = perks.slotsManager.slots;
             if (slots == null) return;
-            var rows = new SortedDictionary<int, List<PerkSlot>>(Comparer<int>.Create((a, c) => c.CompareTo(a)));
+            var shown = new List<PerkSlot>();
             int minX = int.MaxValue, minY = int.MaxValue;
             foreach (var slot in slots)
             {
                 if (!Shown(slot)) continue;
-                List<PerkSlot> row;
-                if (!rows.TryGetValue(slot.gridPosition.y, out row)) rows[slot.gridPosition.y] = row = new List<PerkSlot>();
-                row.Add(slot);
+                shown.Add(slot);
                 minX = Mathf.Min(minX, slot.gridPosition.x);
                 minY = Mathf.Min(minY, slot.gridPosition.y);
             }
-            if (rows.Count == 0) return;
+            if (shown.Count == 0) return;
+            shown.Sort((a, c) => a.gridPosition.y != c.gridPosition.y
+                ? c.gridPosition.y.CompareTo(a.gridPosition.y) : a.gridPosition.x.CompareTo(c.gridPosition.x));
 
+            // The Expander opens slots beside the board row by row, so rows differ in length: the arrows
+            // go by the slots' places, not their order in a row.
             b.BeginStop("board");
             GraphNodes.GridContext(b, Loc.T("perks.board"));
-            foreach (var row in rows.Values)
+            var cells = new List<KeyValuePair<Vector2Int, ControlId>>();
+            foreach (var slot in shown)
             {
-                row.Sort((a, c) => a.gridPosition.x.CompareTo(c.gridPosition.x));
-                b.StartRow("board");
-                foreach (var slot in row)
-                    b.AddItem(GameUi.Id(slot, P), SlotNode(perks, slot,
-                        GraphNodes.GridPosition(slot.gridPosition.x - minX + 1, slot.gridPosition.y - minY + 1)));
-                b.EndRow();
+                var id = GameUi.Id(slot, P);
+                b.AddNode(id, SlotNode(perks, slot,
+                    GraphNodes.GridPosition(slot.gridPosition.x - minX + 1, slot.gridPosition.y - minY + 1)));
+                cells.Add(new KeyValuePair<Vector2Int, ControlId>(slot.gridPosition, id));
             }
+            GraphNodes.LinkGrid(b, cells);
             b.PopContext();
         }
 

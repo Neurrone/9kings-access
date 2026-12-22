@@ -45,31 +45,31 @@ namespace NineKingsAccess.GameScreens.Gameplay
         // Top row first, as on screen (grid y is highest at the top).
         private static void BuildBoard(GraphBuilder b, GameplayUI_PerkShowcase panel)
         {
-            var rows = new SortedDictionary<int, List<GameplayUI_PerkShowcase_PerkSlot>>(
-                Comparer<int>.Create((a, c) => c.CompareTo(a)));
+            var shown = new List<GameplayUI_PerkShowcase_PerkSlot>();
             int minX = int.MaxValue, minY = int.MaxValue;
             foreach (var slot in panel.slots)
             {
                 if (slot == null || !slot.gameObject.activeInHierarchy || !slot.IsCurrentlyUnlocked) continue;
-                List<GameplayUI_PerkShowcase_PerkSlot> row;
-                if (!rows.TryGetValue(slot.gridPosition.y, out row)) rows[slot.gridPosition.y] = row = new List<GameplayUI_PerkShowcase_PerkSlot>();
-                row.Add(slot);
+                shown.Add(slot);
                 minX = Mathf.Min(minX, slot.gridPosition.x);
                 minY = Mathf.Min(minY, slot.gridPosition.y);
             }
-            if (rows.Count == 0) return;
+            if (shown.Count == 0) return;
+            shown.Sort((a, c) => a.gridPosition.y != c.gridPosition.y
+                ? c.gridPosition.y.CompareTo(a.gridPosition.y) : a.gridPosition.x.CompareTo(c.gridPosition.x));
 
+            // Rows can differ in length (the Expander), so the arrows go by the slots' places.
             b.BeginStop("board");
             GraphNodes.GridContext(b, Loc.T("perks.board"));
-            foreach (var row in rows.Values)
+            var cells = new List<KeyValuePair<Vector2Int, ControlId>>();
+            foreach (var slot in shown)
             {
-                row.Sort((a, c) => a.gridPosition.x.CompareTo(c.gridPosition.x));
-                b.StartRow("board");
-                foreach (var slot in row)
-                    b.AddItem(GameUi.Id(slot, P), SlotNode(slot,
-                        GraphNodes.GridPosition(slot.gridPosition.x - minX + 1, slot.gridPosition.y - minY + 1)));
-                b.EndRow();
+                var id = GameUi.Id(slot, P);
+                b.AddNode(id, SlotNode(slot,
+                    GraphNodes.GridPosition(slot.gridPosition.x - minX + 1, slot.gridPosition.y - minY + 1)));
+                cells.Add(new KeyValuePair<Vector2Int, ControlId>(slot.gridPosition, id));
             }
+            GraphNodes.LinkGrid(b, cells);
             b.PopContext();
         }
 
